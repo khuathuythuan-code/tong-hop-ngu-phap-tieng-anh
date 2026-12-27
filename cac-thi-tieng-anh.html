@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Chuyên đề 08: Các thì tiếng Anh (9 Tenses) — Lí thuyết & Trắc nghiệm</title>
+  <title>Chuyên đề 08: Các thì tiếng Anh (9 thì + 30 câu tổng hợp) — Lí thuyết & Trắc nghiệm</title>
   <style>
     :root {
       --bg: #f3f5fa;
@@ -1787,13 +1787,13 @@
       <div class="brand">
         <div class="brand-badge">CĐ<span>08</span></div>
         <div class="brand-text">
-          <h1>Các thì tiếng Anh (9 Tenses)</h1>
-          <p>thì.docx · 9 mục · 90 câu trắc nghiệm</p>
+          <h1>Các thì tiếng Anh (9 thì + 30 câu tổng hợp)</h1>
+          <p>thì.docx · 10 mục · 120 câu trắc nghiệm</p>
         </div>
       </div>
 
       <div class="topbar-stats" id="globalStats">
-        <span class="stat-pill" id="statAnswered">Đã chọn: 0/90</span>
+        <span class="stat-pill" id="statAnswered">Đã chọn: 0/120</span>
         <span class="stat-pill good" id="statCorrect">Đúng: 0</span>
         <span class="stat-pill bad" id="statWrong">Sai: 0</span>
       </div>
@@ -1808,9 +1808,9 @@
   </header>
 
   <div class="layout">
-    <aside class="sidebar" aria-label="Mục lục 9 mục">
+    <aside class="sidebar" aria-label="Mục lục 10 mục">
       <div class="sidebar-header">
-        <h2>Mục lục chuyên đề (9 phần)</h2>
+        <h2>Mục lục chuyên đề (10 phần)</h2>
       </div>
       <nav class="sidebar-nav" id="sidebarNav"></nav>
       <div class="sidebar-footer">
@@ -1821,11 +1821,11 @@
     <main class="main" id="mainContent">
       <section class="intro-card">
         <div>
-          <h2>Các thì tiếng Anh (9 Tenses)</h2>
-          <p>Mỗi phần gồm <strong>tóm tắt lí thuyết, công thức, ví dụ và lưu ý</strong> trích từ <em>thì.docx</em> kèm <strong>10 câu trắc nghiệm</strong> ngay bên dưới. Bấm <strong>📘 Lí thuyết</strong> ở góc dưới bên phải để tra cứu nhanh bất cứ lúc nào, nộp từng mục hoặc nộp cả 90 câu và làm lại riêng câu sai.</p>
+          <h2>Các thì tiếng Anh (9 thì + 30 câu tổng hợp)</h2>
+          <p>Mỗi phần gồm <strong>tóm tắt lí thuyết, công thức, ví dụ và lưu ý</strong> trích từ <em>thì.docx</em> kèm <strong>10 câu trắc nghiệm</strong> ngay bên dưới. Bấm <strong>📘 Lí thuyết</strong> ở góc dưới bên phải để tra cứu nhanh bất cứ lúc nào, nộp từng mục hoặc nộp cả 120 câu và làm lại riêng câu sai.</p>
         </div>
         <div class="intro-chips">
-          <span class="intro-chip">📘 9 phần · 90 câu</span>
+          <span class="intro-chip">📘 10 phần · 120 câu</span>
           <span class="intro-chip">✍️ 10 câu / mục</span>
           <span class="intro-chip">🔁 Tự động lưu bài</span>
           <span class="intro-chip">💡 Giải thích chi tiết</span>
@@ -1841,7 +1841,7 @@
     <div class="modal">
       <div class="modal-header">
         <div>
-          <h3 id="modalTitle">Kết quả tổng hợp — Chuyên đề 08: Các thì tiếng Anh (9 Tenses)</h3>
+          <h3 id="modalTitle">Kết quả tổng hợp — Chuyên đề 08: Các thì tiếng Anh (9 thì + 30 câu tổng hợp)</h3>
           <p style="margin:3px 0 0;font-size:13px;color:var(--muted);">Nhấn vào từng mục bên dưới để chuyển nhanh tới phần cần xem lại.</p>
         </div>
         <button class="modal-close" id="btnCloseModal" type="button" aria-label="Đóng">×</button>
@@ -1871,7 +1871,7 @@
         </div>
         <button class="modal-close" id="btnCloseDrawer" type="button" aria-label="Đóng">×</button>
       </div>
-      <div class="drawer-tabs" id="drawerTabs" role="tablist" aria-label="Danh sách 9 mục ngữ pháp"></div>
+      <div class="drawer-tabs" id="drawerTabs" role="tablist" aria-label="Danh sách 10 mục ngữ pháp"></div>
       <div class="drawer-body" id="drawerBody"></div>
       <div class="drawer-footer">
         <button class="btn btn-sm" id="btnDrawerJump" type="button">Nhảy tới bài tập Mục 1</button>
@@ -1883,968 +1883,1186 @@
   <div class="toast" id="toast"></div>
 
   <script>
-    const STORAGE_KEY = "cd08_cac_thi_v1";
+    const STORAGE_KEY = "cd08_cac_thi_v2";
 
     const SECTIONS = [
   {
     "id": 1,
     "shortTitle": "Hiện tại đơn",
-    "title": "1. Thì Hiện tại đơn (Present Simple)",
+    "title": "1. Hiện tại đơn — Công thức & Dấu hiệu nhận biết",
     "page": "thì.docx",
     "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-head\"><strong>Động từ thường:</strong></div><div class=\"formula-line\"><strong>(+) Khẳng định:</strong> S số nhiều + Vo / S số ít + Vs(es)</div><div class=\"formula-line\"><strong>(−) Phủ định:</strong> S + don’t/doesn’t + Vo</div><div class=\"formula-line\"><strong>(?) Nghi vấn:</strong> Do/Does + S + Vo?</div></div>\n  <div class=\"formula\"><div class=\"formula-head\"><strong>Động từ to be:</strong></div><div class=\"formula-line\"><strong>(+) Khẳng định:</strong> S + am/is/are + adj/N</div><div class=\"formula-line\"><strong>(−) Phủ định:</strong> S + am/is/are + not</div><div class=\"formula-line\"><strong>(?) Nghi vấn:</strong> Am/Is/Are + S…?</div></div>\n  <div class=\"note-box\">\n    <strong>★ Dấu hiệu &amp; Cách dùng:</strong> lặp lại (<em>always, usually = often, sometimes, seldom, never</em>), <em>every/each + thời gian</em>, <em>Mondays, weekends, twice a week, three times a month</em>, sự thật hiển nhiên, lịch trình cố định.\n  </div>\n</div>\n",
     "questions": [
       {
-        "q": "My sister usually ______ to school by bike.",
+        "q": "Công thức <strong>khẳng định</strong> đúng của thì Hiện tại đơn với <strong>động từ thường</strong> (chủ ngữ số ít) là:",
         "opts": [
-          "went",
-          "goes",
-          "is going",
-          "go"
+          "S + am/is/are + V-ing",
+          "S + Vs/Ves",
+          "S + is + Vo",
+          "S + Vo"
         ],
         "ans": 1,
-        "exp": "<em>usually</em> + chủ ngữ số ít <em>My sister</em> → <strong>goes</strong>."
+        "exp": "Với chủ ngữ số ít ở thì Hiện tại đơn, động từ thường thêm <strong>-s/-es</strong>."
       },
       {
-        "q": "The sun ______ in the east and sets in the west.",
+        "q": "Công thức <strong>phủ định</strong> đúng của thì Hiện tại đơn với <strong>động từ thường</strong> là:",
         "opts": [
-          "rises",
-          "rise",
-          "is rising",
-          "rose"
+          "S + don’t/doesn’t + Vo",
+          "S + don’t/doesn’t + Vs",
+          "S + am/is/are + not + Vo",
+          "S + didn’t + Vo"
         ],
         "ans": 0,
-        "exp": "Sự thật hiển nhiên chia Hiện tại đơn → <strong>rises</strong>."
+        "exp": "Phủ định HTĐ với động từ thường: <strong>S + don’t/doesn’t + Vo</strong>."
       },
       {
-        "q": "______ your parents like coffee?",
+        "q": "Công thức <strong>nghi vấn</strong> đúng của thì Hiện tại đơn với <strong>động từ thường</strong> là:",
         "opts": [
-          "Does",
-          "Are",
-          "Did",
-          "Do"
+          "Are/Is + S + Vo?",
+          "Do/Does + S + Vs?",
+          "Did + S + Vo?",
+          "Do/Does + S + Vo?"
         ],
         "ans": 3,
-        "exp": "Chủ ngữ số nhiều <em>your parents</em> + động từ thường <em>like</em> → trợ động từ <strong>Do</strong>."
+        "exp": "Nghi vấn HTĐ với động từ thường: <strong>Do/Does + S + Vo?</strong>"
       },
       {
-        "q": "He ______ watch TV in the morning.",
+        "q": "Công thức <strong>khẳng định</strong> của thì Hiện tại đơn với <strong>động từ to be</strong> là:",
         "opts": [
-          "didn’t",
-          "don’t",
-          "isn’t",
-          "doesn’t"
+          "S + was/were + adj/N",
+          "S + do/does + adj/N",
+          "S + am/is/are + Vo",
+          "S + am/is/are + adj/N"
         ],
         "ans": 3,
-        "exp": "Phủ định HTĐ với chủ ngữ số ít <em>He</em> → <strong>doesn’t + Vo</strong>."
+        "exp": "HTĐ với to be: <strong>S + am/is/are + adj/N</strong>."
       },
       {
-        "q": "We go swimming ______ a week.",
+        "q": "Nhóm từ nào sau đây là <strong>dấu hiệu nhận biết</strong> của thì Hiện tại đơn?",
         "opts": [
-          "second",
-          "twice",
-          "yesterday",
-          "two"
+          "yesterday, last week, ago, in 2000",
+          "always, usually, sometimes, seldom, never",
+          "since, for, yet, already, just",
+          "now, at the moment, Look!, Listen!"
         ],
         "ans": 1,
-        "exp": "<em>twice a week</em> = 2 lần một tuần (dấu hiệu HTĐ)."
+        "exp": "Các trạng từ tần suất (<em>always, usually, often, sometimes, seldom, never</em>) là dấu hiệu của HTĐ."
       },
       {
-        "q": "The train to Hue ______ at 6:00 a.m. every day.",
+        "q": "Cụm từ nào sau đây <strong>KHÔNG</strong> phải là dấu hiệu của thì Hiện tại đơn?",
         "opts": [
-          "is leaving",
-          "leave",
-          "leaves",
-          "left"
+          "on Mondays",
+          "every day",
+          "at present",
+          "twice a week"
         ],
         "ans": 2,
-        "exp": "Lịch trình cố định chia HTĐ → <strong>leaves</strong>."
+        "exp": "<strong>at present</strong> là dấu hiệu của thì Hiện tại tiếp diễn."
       },
       {
-        "q": "She ______ a very good student.",
+        "q": "Trường hợp nào sau đây dùng thì <strong>Hiện tại đơn</strong>?",
         "opts": [
-          "am",
-          "are",
-          "is",
-          "does"
+          "Hành động đang xảy ra ngay lúc nói",
+          "Hành động đã kết thúc trong quá khứ",
+          "Sự thật hiển nhiên &amp; lịch trình cố định",
+          "Hành động xảy ra trước 1 hành động quá khứ"
         ],
         "ans": 2,
-        "exp": "Với tính từ/danh từ dùng <em>to be</em>: <em>She is…</em>"
+        "exp": "HTĐ dùng cho thói quen lặp lại, <strong>sự thật hiển nhiên</strong> và <strong>lịch trình, thời gian biểu cố định</strong>."
       },
       {
-        "q": "They ______ play soccer on Sundays because they are busy.",
+        "q": "Trạng từ <em>“seldom”</em> (dấu hiệu HTĐ) có nghĩa là gì?",
         "opts": [
-          "never",
-          "usually",
-          "often",
-          "always"
+          "hiếm khi",
+          "thường xuyên",
+          "không bao giờ",
+          "luôn luôn"
         ],
         "ans": 0,
-        "exp": "Ngữ cảnh <em>because they are busy</em> → <strong>never</strong> (không bao giờ)."
+        "exp": "<strong>seldom</strong> = hiếm khi (<em>always</em>: luôn luôn, <em>usually/often</em>: thường, <em>never</em>: không bao giờ)."
       },
       {
-        "q": "Does Nam ______ football after school?",
+        "q": "Trợ động từ dùng với chủ ngữ <strong>He / She / It</strong> ở câu phủ định và nghi vấn HTĐ là:",
         "opts": [
-          "plays",
-          "play",
-          "played",
-          "playing"
+          "do / don’t",
+          "does / doesn’t",
+          "is / isn’t",
+          "did / didn’t"
         ],
         "ans": 1,
-        "exp": "Sau trợ động từ <em>Does</em> luôn là <strong>Vo</strong> (<em>play</em>)."
+        "exp": "Chủ ngữ số ít (<em>He/She/It</em>) đi với <strong>does / doesn’t</strong> (+ Vo)."
       },
       {
-        "q": "Every weekend, my family ______ dinner together.",
+        "q": "Cụm <em>“three times a month”</em> là dấu hiệu nhận biết của thì nào?",
         "opts": [
-          "has",
-          "had",
-          "have",
-          "is having"
+          "Hiện tại đơn",
+          "Quá khứ đơn",
+          "Hiện tại tiếp diễn",
+          "Tương lai đơn"
         ],
         "ans": 0,
-        "exp": "<em>my family</em> (số ít) + <em>Every weekend</em> → <strong>has</strong>."
+        "exp": "Các cụm chỉ tần suất (<em>once/twice/three times a week/month</em>) là dấu hiệu của <strong>Hiện tại đơn</strong>."
       }
     ]
   },
   {
     "id": 2,
     "shortTitle": "Quá khứ đơn",
-    "title": "2. Thì Quá khứ đơn (Past Simple)",
+    "title": "2. Quá khứ đơn — Công thức & Dấu hiệu nhận biết",
     "page": "thì.docx",
     "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-head\"><strong>Động từ thường:</strong></div><div class=\"formula-line\"><strong>(+) Khẳng định:</strong> S + V2/Ved</div><div class=\"formula-line\"><strong>(−) Phủ định:</strong> S + didn’t + Vo</div><div class=\"formula-line\"><strong>(?) Nghi vấn:</strong> Did + S + Vo?</div></div>\n  <div class=\"formula\"><div class=\"formula-head\"><strong>To be:</strong></div><div class=\"formula-line\"><strong>(+) Khẳng định:</strong> S + was/were</div><div class=\"formula-line\"><strong>(−) Phủ định:</strong> S + was/were + not</div><div class=\"formula-line\"><strong>(?) Nghi vấn:</strong> Was/Were + S…?</div></div>\n  <div class=\"note-box\">\n    <strong>★ Dấu hiệu:</strong> <em>last + thời gian, … + ago, yesterday, in the past, in 2000…</em>\n  </div>\n</div>\n",
     "questions": [
       {
-        "q": "We ______ our grandparents last weekend.",
+        "q": "Công thức <strong>khẳng định</strong> đúng của thì Quá khứ đơn với <strong>động từ thường</strong> là:",
         "opts": [
-          "visits",
-          "visited",
-          "will visit",
-          "visit"
+          "S + was/were + V-ing",
+          "S + V2 / Ved",
+          "S + had + V3",
+          "S + Vo / Vs"
         ],
         "ans": 1,
-        "exp": "Có <em>last weekend</em> → QKĐ: <strong>visited</strong>."
+        "exp": "KĐ Quá khứ đơn với động từ thường: <strong>S + V2/Ved</strong>."
       },
       {
-        "q": "He ______ go to school yesterday because he was sick.",
+        "q": "Công thức <strong>phủ định</strong> đúng của thì Quá khứ đơn với <strong>động từ thường</strong> là:",
         "opts": [
-          "don’t",
-          "wasn’t",
-          "didn’t",
-          "doesn’t"
+          "S + didn’t + V2/Ved",
+          "S + don’t + Vo",
+          "S + didn’t + Vo",
+          "S + wasn’t/weren’t + Vo"
         ],
         "ans": 2,
-        "exp": "Phủ định QKĐ với động từ thường <em>go</em> → <strong>didn’t + Vo</strong>."
+        "exp": "PĐ Quá khứ đơn: <strong>S + didn’t + Vo</strong> (động từ đưa về nguyên mẫu)."
       },
       {
-        "q": "______ you see Lan at the party last night?",
+        "q": "Công thức <strong>nghi vấn</strong> đúng của thì Quá khứ đơn với <strong>động từ thường</strong> là:",
         "opts": [
-          "Were",
-          "Have",
-          "Do",
-          "Did"
+          "Was/Were + S + Vo?",
+          "Do/Does + S + Vo?",
+          "Did + S + V2/Ved?",
+          "Did + S + Vo?"
         ],
         "ans": 3,
-        "exp": "Câu hỏi QKĐ với động từ thường <em>see</em> → <strong>Did</strong>."
+        "exp": "NV Quá khứ đơn: <strong>Did + S + Vo?</strong>"
       },
       {
-        "q": "My father ______ born in 1980.",
+        "q": "Công thức <strong>khẳng định</strong> của thì Quá khứ đơn với <strong>động từ to be</strong> là:",
         "opts": [
-          "is",
-          "were",
-          "was",
-          "are"
+          "S + am/is/are + adj/N",
+          "S + been + adj/N",
+          "S + was/were + adj/N",
+          "S + did + adj/N"
         ],
         "ans": 2,
-        "exp": "<em>in 1980</em> + chủ ngữ số ít → <strong>was</strong>."
+        "exp": "To be ở Quá khứ đơn là <strong>was / were</strong>."
       },
       {
-        "q": "They ______ at home two hours ago.",
+        "q": "Nhóm từ nào sau đây là <strong>dấu hiệu nhận biết</strong> của thì Quá khứ đơn?",
         "opts": [
-          "was",
-          "did",
-          "are",
-          "were"
+          "now, at present, Listen!",
+          "just, already, recently, so far",
+          "tomorrow, next week, in the future",
+          "yesterday, last week, 2 days ago, in 2000"
         ],
         "ans": 3,
-        "exp": "<em>two hours ago</em> + chủ ngữ số nhiều <em>They</em> → <strong>were</strong>."
+        "exp": "<em>yesterday, last…, …ago, in the past, mốc năm quá khứ</em> là dấu hiệu QKĐ."
       },
       {
-        "q": "Did she ______ a new dress yesterday?",
+        "q": "Từ nào sau đây <strong>KHÔNG</strong> phải dấu hiệu của thì Quá khứ đơn?",
         "opts": [
-          "bought",
-          "buying",
-          "buy",
-          "buys"
+          "in the past",
+          "last night",
+          "up to now",
+          "two months ago"
         ],
         "ans": 2,
-        "exp": "Sau <em>Did</em> dùng động từ nguyên mẫu <strong>Vo</strong> (<em>buy</em>)."
+        "exp": "<strong>up to now</strong> là dấu hiệu của thì Hiện tại hoàn thành."
       },
       {
-        "q": "I ______ my homework before dinner last night.",
+        "q": "Chủ ngữ nào sau đây đi với <strong>was</strong> trong thì Quá khứ đơn?",
         "opts": [
-          "did",
-          "doing",
-          "done",
-          "do"
+          "I / He / She / It / Danh từ số ít",
+          "Mọi chủ ngữ",
+          "Chỉ We / They",
+          "You / We / They"
         ],
         "ans": 0,
-        "exp": "V2 của <em>do</em> là <strong>did</strong>."
+        "exp": "<strong>was</strong> đi với <em>I, He, She, It</em> và danh từ số ít; <strong>were</strong> đi với <em>You, We, They</em>."
       },
       {
-        "q": "In the past, people ______ mainly by bicycle.",
+        "q": "Trong câu <em>“I didn’t go to school yesterday.”</em>, dấu hiệu nhận biết thì là:",
         "opts": [
-          "will travel",
-          "travel",
-          "travels",
-          "traveled"
+          "go",
+          "I",
+          "school",
+          "yesterday"
         ],
         "ans": 3,
-        "exp": "<em>In the past</em> → QKĐ: <strong>traveled</strong>."
+        "exp": "<strong>yesterday</strong> (hôm qua) là dấu hiệu rõ ràng của QKĐ."
       },
       {
-        "q": "She ______ a letter to her pen pal three days ago.",
+        "q": "Chức năng chính của thì <strong>Quá khứ đơn</strong> là:",
         "opts": [
-          "writes",
-          "wrote",
-          "write",
-          "written"
+          "Diễn tả hành động đang xảy ra bây giờ",
+          "Diễn tả hành động đã kết thúc trong quá khứ",
+          "Diễn tả thói quen lặp lại ở hiện tại",
+          "Diễn tả dự đoán cho tương lai"
         ],
         "ans": 1,
-        "exp": "<em>three days ago</em> → V2 của <em>write</em> là <strong>wrote</strong>."
+        "exp": "QKĐ diễn tả hành động <strong>đã xảy ra và kết thúc hoàn toàn trong quá khứ</strong>."
       },
       {
-        "q": "Were the students happy after the trip? — Yes, they ______.",
+        "q": "Trong công thức <em>“S + didn’t + ______”</em>, dạng động từ điền vào là:",
         "opts": [
-          "were",
-          "did",
-          "was",
-          "are"
+          "Vo (nguyên mẫu)",
+          "V2 / Ved",
+          "V-ing",
+          "V3"
         ],
         "ans": 0,
-        "exp": "Hỏi bằng <em>Were</em> thì trả lời bằng <strong>were</strong>."
+        "exp": "Sau trợ động từ <em>didn’t</em> (hoặc <em>Did</em>) luôn dùng <strong>Vo</strong>."
       }
     ]
   },
   {
     "id": 3,
     "shortTitle": "Tương lai đơn & gần",
-    "title": "3. Tương lai đơn (will) & Tương lai gần (be going to)",
+    "title": "3. Tương lai đơn & Tương lai gần — Công thức & Dấu hiệu",
     "page": "thì.docx",
     "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-head\"><strong>Tương lai đơn (không chắc):</strong></div><div class=\"formula-line\">S + will + Vo</div><div class=\"formula-line\"><strong>(−) Phủ định:</strong> won’t + Vo</div><div class=\"formula-line\"><strong>(?) Nghi vấn:</strong> Will + S + Vo?</div></div>\n  <div class=\"formula\"><div class=\"formula-line\"><strong>Tương lai gần (chắc chắn):</strong> S + am/is/are + going to + Vo (có thể thay bằng HTTD hoặc <em>be about to</em>)</div></div>\n  <div class=\"note-box\">\n    <strong>★ Phân biệt nhanh:</strong><br/>\n    • <strong>will:</strong> quyết định đột xuất, dự đoán ý kiến cá nhân (<em>think, guess, promise</em>), lời mời/đề nghị.<br/>\n    • <strong>be going to:</strong> kế hoạch đã lên từ trước, dự đoán <strong>có bằng chứng rõ ràng</strong> (<em>Look at the dark clouds!</em>).<br/>\n    • Dấu hiệu chung: <em>next…, tomorrow, in the future</em>.\n  </div>\n</div>\n",
     "questions": [
       {
-        "q": "Look at those dark clouds! It ______ rain soon.",
+        "q": "Công thức <strong>khẳng định</strong> của thì <strong>Tương lai đơn</strong> là:",
         "opts": [
-          "was",
-          "is going to",
-          "will",
-          "is"
+          "S + will have + V3",
+          "S + will + Vo",
+          "S + will + V-ing",
+          "S + am/is/are + going to + Vo"
         ],
         "ans": 1,
-        "exp": "Dự đoán có bằng chứng (mây đen) → dùng <strong>be going to</strong>."
+        "exp": "Tương lai đơn: <strong>S + will + Vo</strong>."
       },
       {
-        "q": "“I forgot my pen.” — “Don’t worry, I ______ lend you mine.”",
+        "q": "Dạng viết tắt đúng của <strong>will not</strong> là:",
         "opts": [
-          "will",
-          "did",
-          "was",
-          "am going to"
+          "won’t",
+          "weren’t",
+          "want",
+          "willn’t"
         ],
         "ans": 0,
-        "exp": "Quyết định đột xuất / đề nghị giúp đỡ → dùng <strong>will</strong>."
+        "exp": "<strong>will not = won’t</strong>."
       },
       {
-        "q": "I think our team ______ the match tomorrow.",
+        "q": "Công thức <strong>khẳng định</strong> của thì <strong>Tương lai gần</strong> là:",
         "opts": [
-          "wins",
-          "is winning",
-          "will win",
-          "won"
+          "S + will + going to + Vo",
+          "S + going to + Vo",
+          "S + am/is/are + going to + Vo",
+          "S + am/is/are + V-ing + to"
         ],
         "ans": 2,
-        "exp": "Dự đoán ý kiến cá nhân (<em>I think</em>) → dùng <strong>will</strong>."
+        "exp": "Tương lai gần: <strong>S + am/is/are + going to + Vo</strong>."
       },
       {
-        "q": "We already bought the tickets. We ______ see a concert next Sunday.",
+        "q": "Nhóm dấu hiệu chung của <strong>thì Tương lai</strong> là:",
         "opts": [
-          "are going to",
-          "saw",
-          "go to",
-          "will"
+          "next…, tomorrow, in the future",
+          "since, for, yet, already",
+          "now, at the moment, Look!",
+          "last…, ago, yesterday"
         ],
         "ans": 0,
-        "exp": "Kế hoạch đã lên từ trước (đã mua vé) → dùng <strong>are going to</strong>."
+        "exp": "<em>next + thời gian, tomorrow, in the future</em> là dấu hiệu của tương lai."
       },
       {
-        "q": "She ______ come to the party tonight because she is busy.",
+        "q": "Khi dự đoán <strong>có bằng chứng, dấu hiệu rõ ràng</strong> (VD: <em>Look at the dark clouds!</em>), ta dùng:",
         "opts": [
-          "isn’t",
-          "didn’t",
-          "doesn’t",
-          "won’t"
+          "Tương lai đơn (will)",
+          "Hiện tại hoàn thành",
+          "Quá khứ đơn",
+          "Tương lai gần (be going to)"
         ],
         "ans": 3,
-        "exp": "Phủ định của <em>will</em> là <strong>won’t + Vo</strong>."
+        "exp": "Dự đoán <strong>có dấu hiệu/bằng chứng</strong> dùng <strong>be going to + Vo</strong>."
       },
       {
-        "q": "______ you help me carry these heavy bags, please?",
+        "q": "Khi diễn tả <strong>ý kiến cá nhân</strong> (<em>think, guess, promise</em>) hoặc <strong>quyết định đột xuất</strong>, ta dùng:",
         "opts": [
-          "Do",
-          "Are",
-          "Will",
-          "Did"
+          "Tương lai gần (be going to)",
+          "Hiện tại đơn",
+          "Tương lai đơn (will)",
+          "Quá khứ tiếp diễn"
         ],
         "ans": 2,
-        "exp": "Lời nhờ vả lịch sự đi với <em>you</em> → dùng <strong>Will</strong>."
+        "exp": "<em>think, guess, promise</em> và quyết định đột xuất dùng <strong>will + Vo</strong>."
       },
       {
-        "q": "I promise I ______ tell anyone your secret.",
+        "q": "Khi diễn tả <strong>kế hoạch đã lên từ trước</strong> (VD: đã mua vé trước), ta dùng:",
         "opts": [
-          "don’t",
-          "didn’t",
-          "am not",
-          "won’t"
+          "will + Vo",
+          "V2/Ved",
+          "had + V3",
+          "be going to + Vo"
         ],
         "ans": 3,
-        "exp": "Lời hứa (<em>promise</em>) dùng <strong>will / won’t</strong>."
+        "exp": "Kế hoạch đã có dự định từ trước dùng <strong>be going to</strong>."
       },
       {
-        "q": "Be careful! The glass is at the edge of the table. It ______ fall!",
+        "q": "Tương lai gần (<em>be going to + Vo</em>) có thể được thay thế bằng cách nào?",
         "opts": [
-          "is going to",
-          "falls",
-          "fell",
-          "will"
+          "HTTD hoặc am/is/are + about to + Vo",
+          "HTHT hoặc TLHT",
+          "don’t + Vo",
+          "QKĐ hoặc QKHT"
         ],
         "ans": 0,
-        "exp": "Có bằng chứng rõ ràng ngay trước mắt → <strong>is going to</strong>."
+        "exp": "Theo tài liệu: TLG có thể thay bằng <strong>HTTD</strong> hoặc <strong>be about to + Vo</strong>."
       },
       {
-        "q": "In the future, robots ______ do most housework.",
+        "q": "Công thức <strong>nghi vấn</strong> đúng của thì Tương lai đơn là:",
         "opts": [
-          "did",
-          "will",
-          "do",
-          "are"
+          "Will + S + V-ing?",
+          "Will + S + Vo?",
+          "Do + S + will + Vo?",
+          "Are + S + will + Vo?"
         ],
         "ans": 1,
-        "exp": "<em>In the future</em> → Tương lai đơn: <strong>will + Vo</strong>."
+        "exp": "NV Tương lai đơn: <strong>Will + S + Vo?</strong>"
       },
       {
-        "q": "Cụm từ nào có thể thay thế cho <em>“I am going to play games”</em> để chỉ việc sắp xảy ra?",
+        "q": "Câu <em>“Will you help me?”</em> là cách dùng nào của <strong>will</strong>?",
         "opts": [
-          "I have played games",
-          "I play games",
-          "I am about to play games",
-          "I played games"
+          "Sự thật hiển nhiên",
+          "Kế hoạch đã lên từ trước",
+          "Lời mời / đề nghị (khi đi với you)",
+          "Dự đoán có bằng chứng"
         ],
         "ans": 2,
-        "exp": "Theo tài liệu: TLG có thể thay bằng HTTD hoặc <strong>be about to + Vo</strong>."
+        "exp": "<strong>Will you + Vo?</strong> dùng để đưa ra lời mời hoặc đề nghị lịch sự."
       }
     ]
   },
   {
     "id": 4,
     "shortTitle": "Hiện tại tiếp diễn",
-    "title": "4. Thì Hiện tại tiếp diễn (Present Continuous)",
+    "title": "4. Hiện tại tiếp diễn — Công thức & Dấu hiệu nhận biết",
     "page": "thì.docx",
     "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>(+) Khẳng định:</strong> S + am/is/are + V-ing</div><div class=\"formula-line\"><strong>(−) Phủ định:</strong> S + am/is/are + not + V-ing</div><div class=\"formula-line\"><strong>(?) Nghi vấn:</strong> Am/Is/Are + S + V-ing?</div></div>\n  <div class=\"note-box\">\n    <strong>★ Dấu hiệu:</strong> <em>now, at present, at the moment, Listen!, Look!, Watch out!</em>\n  </div>\n</div>\n",
     "questions": [
       {
-        "q": "Listen! Someone ______ at the door.",
+        "q": "Công thức <strong>khẳng định</strong> đúng của thì Hiện tại tiếp diễn là:",
         "opts": [
-          "knocked",
-          "knock",
-          "is knocking",
-          "knocks"
+          "S + was/were + V-ing",
+          "S + have/has + V-ing",
+          "S + am/is/are + V-ing",
+          "S + am/is/are + Vo"
         ],
         "ans": 2,
-        "exp": "<em>Listen!</em> → Hiện tại tiếp diễn: <strong>is knocking</strong>."
+        "exp": "KĐ HTTD: <strong>S + am/is/are + V-ing</strong>."
       },
       {
-        "q": "Right now, the children ______ in the garden.",
+        "q": "Công thức <strong>phủ định</strong> đúng của thì Hiện tại tiếp diễn là:",
         "opts": [
-          "play",
-          "played",
-          "are playing",
-          "will play"
+          "S + don’t/doesn’t + V-ing",
+          "S + wasn’t/weren’t + V-ing",
+          "S + am/is/are + not + V-ing",
+          "S + am/is/are + not + Vo"
         ],
         "ans": 2,
-        "exp": "<em>Right now</em> + số nhiều → <strong>are playing</strong>."
+        "exp": "PĐ HTTD: <strong>S + am/is/are + not + V-ing</strong>."
       },
       {
-        "q": "Look! The bus ______.",
+        "q": "Công thức <strong>nghi vấn</strong> đúng của thì Hiện tại tiếp diễn là:",
         "opts": [
-          "come",
-          "comes",
-          "came",
-          "is coming"
+          "Am/Is/Are + S + Vo?",
+          "Do/Does + S + V-ing?",
+          "Was/Were + S + V-ing?",
+          "Am/Is/Are + S + V-ing?"
         ],
         "ans": 3,
-        "exp": "<em>Look!</em> → <strong>is coming</strong>."
+        "exp": "NV HTTD: <strong>Am/Is/Are + S + V-ing?</strong>"
       },
       {
-        "q": "She ______ her homework at the moment.",
+        "q": "Nhóm từ nào sau đây là <strong>dấu hiệu nhận biết</strong> của thì Hiện tại tiếp diễn?",
         "opts": [
-          "has done",
-          "does",
-          "did",
-          "is doing"
+          "since, for, yet, just",
+          "always, usually, often",
+          "yesterday, last week, ago",
+          "now, at present, at the moment"
         ],
         "ans": 3,
-        "exp": "<em>at the moment</em> → <strong>is doing</strong>."
+        "exp": "<em>now, at present, at the moment</em> đều mang nghĩa “bây giờ” → dấu hiệu HTTD."
       },
       {
-        "q": "Watch out! That car ______ very fast!",
+        "q": "Nhóm câu cảm thán nào là dấu hiệu của thì Hiện tại tiếp diễn?",
         "opts": [
-          "drove",
-          "is driving",
-          "drive",
-          "drives"
+          "Thank you!",
+          "Listen! / Look! / Watch out!",
+          "Sorry!",
+          "Congratulations!"
         ],
         "ans": 1,
-        "exp": "<em>Watch out!</em> → <strong>is driving</strong>."
+        "exp": "<strong>Listen!, Look!, Watch out!</strong> cảnh báo hành động đang xảy ra ngay lúc nói."
       },
       {
-        "q": "I ______ studying for my English test now.",
+        "q": "Từ nào sau đây <strong>KHÔNG</strong> phải dấu hiệu của thì Hiện tại tiếp diễn?",
         "opts": [
-          "do",
-          "am",
-          "are",
-          "is"
+          "now",
+          "this time yesterday",
+          "at present",
+          "at the moment"
         ],
         "ans": 1,
-        "exp": "Chủ ngữ <em>I</em> đi với <strong>am + V-ing</strong>."
+        "exp": "<strong>this time yesterday</strong> là dấu hiệu của thì Quá khứ tiếp diễn."
       },
       {
-        "q": "They ______ watching TV at present; they are reading books.",
+        "q": "Chức năng chính của thì <strong>Hiện tại tiếp diễn</strong> là:",
         "opts": [
-          "didn’t",
-          "aren’t",
-          "isn’t",
-          "don’t"
+          "Hành động xảy ra trước một mốc tương lai",
+          "Hành động đang xảy ra ở hiện tại",
+          "Hành động lặp lại hằng ngày",
+          "Hành động đã chấm dứt trong quá khứ"
         ],
         "ans": 1,
-        "exp": "Phủ định HTTD với <em>They</em> → <strong>aren’t</strong>."
+        "exp": "HTTD diễn tả hành động <strong>đang diễn ra ngay tại hiện tại / thời điểm nói</strong>."
       },
       {
-        "q": "What ______ you doing right now?",
+        "q": "Trong thì Hiện tại tiếp diễn, chủ ngữ <strong>I</strong> đi với động từ <em>to be</em> nào?",
         "opts": [
+          "was",
           "is",
-          "do",
-          "did",
-          "are"
+          "are",
+          "am"
         ],
         "ans": 3,
-        "exp": "Câu hỏi HTTD với <em>you</em> → <strong>are</strong>."
+        "exp": "<strong>I + am + V-ing</strong>."
       },
       {
-        "q": "Please be quiet! The baby ______.",
+        "q": "Cụm từ <em>“Watch out!”</em> trong dấu hiệu HTTD có nghĩa là gì?",
         "opts": [
-          "is sleeping",
-          "sleep",
-          "slept",
-          "sleeps"
+          "Coi chừng!",
+          "Tạm biệt!",
+          "Cảm ơn!",
+          "Đi ngủ đi!"
         ],
         "ans": 0,
-        "exp": "Ngữ cảnh đang diễn ra ngay lúc nói → <strong>is sleeping</strong>."
+        "exp": "<strong>Watch out!</strong> = Coi chừng! (cảnh báo việc đang diễn ra)."
       },
       {
-        "q": "My mom ______ dinner in the kitchen right now.",
+        "q": "Trong công thức <em>“Are they ______?”</em> (HTTD), dạng động từ cần điền là:",
         "opts": [
-          "is cooking",
-          "cooked",
-          "cooks",
-          "cook"
+          "V-ing",
+          "V2/Ved",
+          "Vo",
+          "V3"
         ],
         "ans": 0,
-        "exp": "<em>right now</em> → <strong>is cooking</strong>."
+        "exp": "HTTD luôn dùng động từ thêm <strong>-ing</strong>."
       }
     ]
   },
   {
     "id": 5,
     "shortTitle": "Quá khứ tiếp diễn",
-    "title": "5. Thì Quá khứ tiếp diễn (Past Continuous)",
+    "title": "5. Quá khứ tiếp diễn — Công thức & Dấu hiệu nhận biết",
     "page": "thì.docx",
     "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>(+) Khẳng định:</strong> S + was/were + V-ing</div><div class=\"formula-line\"><strong>(−) Phủ định:</strong> S + was/were + not + V-ing</div><div class=\"formula-line\"><strong>(?) Nghi vấn:</strong> Was/Were + S + V-ing?</div></div>\n  <div class=\"note-box\">\n    <strong>★ Dấu hiệu:</strong> <em>While + QKTD</em> · giờ / <em>this time + thời gian ở quá khứ</em> (VD: <em>at 11 o’clock last Monday, this time yesterday</em>).\n  </div>\n</div>\n",
     "questions": [
       {
-        "q": "At 8 o’clock yesterday evening, I ______ my homework.",
+        "q": "Công thức <strong>khẳng định</strong> đúng của thì Quá khứ tiếp diễn là:",
         "opts": [
-          "am doing",
-          "was doing",
-          "did",
-          "have done"
+          "S + had + V-ing",
+          "S + was/were + V-ing",
+          "S + am/is/are + V-ing",
+          "S + was/were + V3"
         ],
         "ans": 1,
-        "exp": "Giờ cụ thể + quá khứ → <strong>was doing</strong>."
+        "exp": "KĐ QKTD: <strong>S + was/were + V-ing</strong>."
       },
       {
-        "q": "This time yesterday, we ______ soccer in the park.",
+        "q": "Công thức <strong>phủ định</strong> đúng của thì Quá khứ tiếp diễn là:",
         "opts": [
-          "play",
-          "played",
-          "are playing",
-          "were playing"
+          "S + wasn’t/weren’t + Vo",
+          "S + didn’t + V-ing",
+          "S + hadn’t + V-ing",
+          "S + was/were + not + V-ing"
         ],
         "ans": 3,
-        "exp": "<em>This time yesterday</em> + <em>we</em> → <strong>were playing</strong>."
+        "exp": "PĐ QKTD: <strong>S + was/were + not + V-ing</strong>."
       },
       {
-        "q": "While I ______ games, my mother was cooking.",
+        "q": "Công thức <strong>nghi vấn</strong> đúng của thì Quá khứ tiếp diễn là:",
         "opts": [
-          "was playing",
-          "am playing",
-          "play",
-          "played"
+          "Was/Were + S + V-ing?",
+          "Had + S + V-ing?",
+          "Am/Is/Are + S + V-ing?",
+          "Did + S + V-ing?"
         ],
         "ans": 0,
-        "exp": "Hai hành động song song trong quá khứ: <strong>While + QKTD</strong>."
+        "exp": "NV QKTD: <strong>Was/Were + S + V-ing?</strong>"
       },
       {
-        "q": "______ you sleeping at 10 p.m. last night?",
+        "q": "Cụm từ nào sau đây là <strong>dấu hiệu nhận biết</strong> của thì Quá khứ tiếp diễn?",
         "opts": [
-          "Are",
-          "Did",
-          "Were",
-          "Was"
+          "next Monday",
+          "at the moment",
+          "this time yesterday",
+          "this time tomorrow"
         ],
         "ans": 2,
-        "exp": "Câu hỏi QKTD với <em>you</em> → <strong>Were</strong>."
+        "exp": "<strong>this time + thời gian quá khứ</strong> (<em>this time yesterday</em>) là dấu hiệu QKTD."
       },
       {
-        "q": "She ______ watching TV when the phone rang.",
+        "q": "Liên từ nào sau đây thường đi trực tiếp với thì <strong>Quá khứ tiếp diễn</strong>?",
         "opts": [
-          "were",
-          "did",
-          "is",
-          "was"
+          "Always",
+          "Ever",
+          "Tomorrow",
+          "While"
         ],
         "ans": 3,
-        "exp": "Chủ ngữ số ít <em>She</em> + đang diễn ra trong QK → <strong>was</strong>."
+        "exp": "Theo tài liệu: <strong>While + QKTD</strong> (trong khi…)."
       },
       {
-        "q": "At 11 o’clock last Monday, they ______ a math test.",
+        "q": "Cụm <em>“at 11 o’clock last Monday”</em> là dấu hiệu của thì nào?",
         "opts": [
-          "take",
-          "were taking",
-          "are taking",
-          "took"
+          "Hiện tại tiếp diễn",
+          "Quá khứ tiếp diễn",
+          "Tương lai tiếp diễn",
+          "Quá khứ đơn"
         ],
         "ans": 1,
-        "exp": "Giờ cụ thể trong quá khứ → <strong>were taking</strong>."
+        "exp": "Có <strong>giờ cụ thể + thời gian quá khứ</strong> → <strong>Quá khứ tiếp diễn</strong>."
       },
       {
-        "q": "He ______ listening to the teacher during the lesson yesterday.",
+        "q": "Dấu hiệu nào sau đây <strong>KHÔNG</strong> phải của thì Quá khứ tiếp diễn?",
         "opts": [
-          "wasn’t",
-          "isn’t",
-          "didn’t",
-          "weren’t"
+          "by the time next year",
+          "this time last week",
+          "at 8 p.m. yesterday",
+          "while"
         ],
         "ans": 0,
-        "exp": "Phủ định QKTD với <em>He</em> → <strong>wasn’t</strong>."
+        "exp": "<strong>by the time next year</strong> là dấu hiệu của Tương lai hoàn thành."
       },
       {
-        "q": "What were they ______ at 5 p.m. yesterday?",
+        "q": "Chức năng chính của thì <strong>Quá khứ tiếp diễn</strong> là:",
         "opts": [
-          "done",
-          "do",
-          "doing",
-          "did"
+          "Thói quen lặp lại",
+          "Sự thật hiển nhiên",
+          "Hành động đang xảy ra tại một thời điểm trong quá khứ",
+          "Hành động sẽ hoàn tất trước một mốc tương lai"
         ],
         "ans": 2,
-        "exp": "Sau <em>were</em> trong QKTD dùng <strong>V-ing</strong> → <em>doing</em>."
+        "exp": "QKTD diễn tả hành động <strong>đang diễn ra tại một thời điểm/giờ cụ thể ở quá khứ</strong>."
       },
       {
-        "q": "While Nam was reading, his sister ______ music.",
+        "q": "Chủ ngữ <strong>You / We / They</strong> trong thì Quá khứ tiếp diễn đi với:",
         "opts": [
-          "listens",
-          "was listening",
-          "is listening",
-          "listened"
+          "are + V-ing",
+          "were + V-ing",
+          "did + V-ing",
+          "was + V-ing"
         ],
         "ans": 1,
-        "exp": "Hai hành động song song trong quá khứ → <strong>was listening</strong>."
+        "exp": "<em>You / We / They</em> + <strong>were + V-ing</strong>."
       },
       {
-        "q": "It ______ heavily when we left the house yesterday.",
+        "q": "Cụm <em>“this time + thời gian ở quá khứ”</em> khác với <em>“this time + thời gian ở tương lai”</em> ở thì nào?",
         "opts": [
-          "was raining",
-          "rained",
-          "rains",
-          "is raining"
+          "QKTD vs TLTD",
+          "QKĐ vs TLĐ",
+          "HTHT vs TLHT",
+          "HTĐ vs HTTD"
         ],
         "ans": 0,
-        "exp": "Hành động đang diễn ra khi hành động khác xen vào → <strong>was raining</strong>."
+        "exp": "<em>this time + QK</em> → <strong>QKTD</strong>; <em>this time + TL</em> → <strong>TLTD</strong>."
       }
     ]
   },
   {
     "id": 6,
     "shortTitle": "Tương lai tiếp diễn",
-    "title": "6. Thì Tương lai tiếp diễn (Future Continuous)",
+    "title": "6. Tương lai tiếp diễn — Công thức & Dấu hiệu nhận biết",
     "page": "thì.docx",
     "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>(+) Khẳng định:</strong> S + will be + V-ing</div><div class=\"formula-line\"><strong>(−) Phủ định:</strong> S + will not (won’t) be + V-ing</div><div class=\"formula-line\"><strong>(?) Nghi vấn:</strong> Will + S + be + V-ing?</div></div>\n  <div class=\"note-box\">\n    <strong>★ Dấu hiệu:</strong> giờ / <em>this time + thời gian ở tương lai</em> (VD: <em>at 11 o’clock next Monday, this time tomorrow</em>).\n  </div>\n</div>\n",
     "questions": [
       {
-        "q": "This time tomorrow, we ______ on the beach.",
+        "q": "Công thức <strong>khẳng định</strong> đúng của thì Tương lai tiếp diễn là:",
         "opts": [
-          "relax",
-          "will relax",
-          "will be relaxing",
-          "relaxed"
-        ],
-        "ans": 2,
-        "exp": "<em>This time tomorrow</em> → TLTD: <strong>will be + V-ing</strong>."
-      },
-      {
-        "q": "At 9 a.m. next Monday, she ______ an English exam.",
-        "opts": [
-          "will be taking",
-          "will take",
-          "is taking",
-          "takes"
-        ],
-        "ans": 0,
-        "exp": "Giờ cụ thể trong tương lai → <strong>will be taking</strong>."
-      },
-      {
-        "q": "Will they ______ dinner at 7 p.m. tonight?",
-        "opts": [
-          "have",
-          "be having",
-          "be have",
-          "having"
-        ],
-        "ans": 1,
-        "exp": "Câu hỏi TLTD: <strong>Will + S + be + V-ing?</strong>"
-      },
-      {
-        "q": "At this time next year, I ______ in university.",
-        "opts": [
-          "will study",
-          "am studying",
-          "will be studying",
-          "studied"
-        ],
-        "ans": 2,
-        "exp": "<em>At this time next year</em> → <strong>will be studying</strong>."
-      },
-      {
-        "q": "Don’t call him at 8 p.m. tomorrow; he ______.",
-        "opts": [
-          "sleeps",
-          "will sleep",
-          "slept",
-          "will be sleeping"
-        ],
-        "ans": 3,
-        "exp": "Hành động sẽ đang diễn ra tại 8 p.m. ngày mai → <strong>will be sleeping</strong>."
-      },
-      {
-        "q": "He won’t ______ games at 10 p.m. tonight; he’ll be in bed.",
-        "opts": [
-          "be play",
-          "plays",
-          "playing",
-          "be playing"
-        ],
-        "ans": 3,
-        "exp": "Phủ định TLTD: <strong>won’t be + V-ing</strong>."
-      },
-      {
-        "q": "At 11 o’clock next Friday, we ______ to Da Lat.",
-        "opts": [
-          "drive",
-          "drove",
-          "will be driving",
-          "will drive"
-        ],
-        "ans": 2,
-        "exp": "Giờ cụ thể + tương lai → <strong>will be driving</strong>."
-      },
-      {
-        "q": "This time next week, Lan ______ her grandmother.",
-        "opts": [
-          "visited",
-          "will be visiting",
-          "visits",
-          "has visited"
-        ],
-        "ans": 1,
-        "exp": "<em>This time next week</em> → <strong>will be visiting</strong>."
-      },
-      {
-        "q": "Will you ______ at the library at 3 p.m. tomorrow?",
-        "opts": [
-          "be studying",
-          "studying",
-          "study",
-          "studied"
-        ],
-        "ans": 0,
-        "exp": "TLTD: <strong>Will + S + be + V-ing?</strong>"
-      },
-      {
-        "q": "Công thức khẳng định đúng của thì <strong>Tương lai tiếp diễn</strong> là:",
-        "opts": [
-          "S + will have + V3",
           "S + will + V-ing",
-          "S + be + V-ing",
-          "S + will be + V-ing"
+          "S + will have + V-ing",
+          "S + will be + V-ing",
+          "S + be + V-ing"
+        ],
+        "ans": 2,
+        "exp": "KĐ TLTD: <strong>S + will be + V-ing</strong>."
+      },
+      {
+        "q": "Công thức <strong>phủ định</strong> đúng của thì Tương lai tiếp diễn là:",
+        "opts": [
+          "S + will not be + V-ing",
+          "S + am not going to + V-ing",
+          "S + don’t be + V-ing",
+          "S + will not + V-ing"
+        ],
+        "ans": 0,
+        "exp": "PĐ TLTD: <strong>S + will not (won’t) be + V-ing</strong>."
+      },
+      {
+        "q": "Công thức <strong>nghi vấn</strong> đúng của thì Tương lai tiếp diễn là:",
+        "opts": [
+          "Will + S + V-ing?",
+          "Will + S + be + V-ing?",
+          "Will + be + S + Vo?",
+          "Be + S + will + V-ing?"
+        ],
+        "ans": 1,
+        "exp": "NV TLTD: <strong>Will + S + be + V-ing?</strong>"
+      },
+      {
+        "q": "Cụm từ nào sau đây là <strong>dấu hiệu nhận biết</strong> của thì Tương lai tiếp diễn?",
+        "opts": [
+          "this time yesterday",
+          "last Monday",
+          "this time tomorrow",
+          "at the moment"
+        ],
+        "ans": 2,
+        "exp": "<strong>this time + thời gian tương lai</strong> (<em>this time tomorrow</em>) là dấu hiệu TLTD."
+      },
+      {
+        "q": "Cụm <em>“at 11 o’clock next Monday”</em> là dấu hiệu của thì nào?",
+        "opts": [
+          "Quá khứ tiếp diễn",
+          "Tương lai đơn",
+          "Hiện tại đơn",
+          "Tương lai tiếp diễn"
         ],
         "ans": 3,
-        "exp": "TLTD luôn có công thức <strong>S + will be + V-ing</strong>."
+        "exp": "Có <strong>giờ cụ thể + thời gian tương lai</strong> → <strong>Tương lai tiếp diễn</strong>."
+      },
+      {
+        "q": "Từ nào sau đây <strong>KHÔNG</strong> phải dấu hiệu của thì Tương lai tiếp diễn?",
+        "opts": [
+          "at 9 p.m. tomorrow",
+          "at 8 a.m. next Friday",
+          "this time next week",
+          "at 8 a.m. yesterday"
+        ],
+        "ans": 3,
+        "exp": "<strong>at 8 a.m. yesterday</strong> là dấu hiệu của Quá khứ tiếp diễn."
+      },
+      {
+        "q": "Trong công thức <em>“S + will ______ + V-ing”</em>, từ còn thiếu là:",
+        "opts": [
+          "to",
+          "been",
+          "be",
+          "have"
+        ],
+        "ans": 2,
+        "exp": "TLTD luôn phải có trợ động từ <strong>be</strong> đứng giữa <em>will</em> và <em>V-ing</em>."
+      },
+      {
+        "q": "Chức năng chính của thì <strong>Tương lai tiếp diễn</strong> là:",
+        "opts": [
+          "Thói quen lặp lại mỗi ngày",
+          "Hành động đang xảy ra tại một thời điểm trong tương lai",
+          "Hành động đã hoàn thành trong quá khứ",
+          "Sự thật hiển nhiên"
+        ],
+        "ans": 1,
+        "exp": "TLTD diễn tả hành động <strong>đang diễn ra tại một giờ/thời điểm xác định ở tương lai</strong>."
+      },
+      {
+        "q": "Trong công thức <em>“Will you be ______ at 8 p.m. tonight?”</em>, dạng động từ đúng là:",
+        "opts": [
+          "V-ing",
+          "Vo",
+          "V2",
+          "V3"
+        ],
+        "ans": 0,
+        "exp": "Sau <em>will … be</em> ở TLTD luôn là <strong>V-ing</strong>."
+      },
+      {
+        "q": "Cặp <em>dấu hiệu – thì</em> nào dưới đây ghép <strong>ĐÚNG</strong>?",
+        "opts": [
+          "two days ago → Tương lai tiếp diễn",
+          "this time yesterday → Tương lai tiếp diễn",
+          "usually → Tương lai tiếp diễn",
+          "this time next year → Tương lai tiếp diễn"
+        ],
+        "ans": 3,
+        "exp": "<strong>this time next year</strong> có mốc tương lai → Tương lai tiếp diễn."
       }
     ]
   },
   {
     "id": 7,
     "shortTitle": "Hiện tại hoàn thành",
-    "title": "7. Thì Hiện tại hoàn thành (Present Perfect)",
+    "title": "7. Hiện tại hoàn thành — Công thức & Dấu hiệu nhận biết",
     "page": "thì.docx",
     "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>(+) Khẳng định:</strong> S + have/has + V3/Ved</div><div class=\"formula-line\"><strong>(−) Phủ định:</strong> S + haven’t/hasn’t + V3/Ved</div><div class=\"formula-line\"><strong>(?) Nghi vấn:</strong> Have/Has + S + V3/Ved?</div></div>\n  <div class=\"note-box\">\n    <strong>★ Dấu hiệu:</strong> <em>since</em> (+ điểm thời gian), <em>for</em> (+ khoảng thời gian), <em>just, already, recently, so far, lately, up to now, yet</em> (phủ định/nghi vấn), <em>ever, never, once/twice/three times…, before</em> (cuối câu), <em>first/second/third time…</em>\n  </div>\n</div>\n",
     "questions": [
       {
-        "q": "She ______ in Hanoi since 2018.",
+        "q": "Công thức <strong>khẳng định</strong> đúng của thì Hiện tại hoàn thành là:",
         "opts": [
-          "is living",
-          "lived",
-          "lives",
-          "has lived"
+          "S + have/has + V-ing",
+          "S + had + V3/Ved",
+          "S + have/has + Vo",
+          "S + have/has + V3/Ved"
         ],
         "ans": 3,
-        "exp": "Có <em>since + mốc thời gian</em> → HTHT: <strong>has lived</strong>."
+        "exp": "KĐ HTHT: <strong>S + have/has + V3/Ved</strong>."
       },
       {
-        "q": "We have known each other ______ ten years.",
+        "q": "Công thức <strong>phủ định</strong> đúng của thì Hiện tại hoàn thành là:",
         "opts": [
-          "since",
-          "in",
-          "ago",
-          "for"
+          "S + don’t have + V3",
+          "S + hasn’t + Vo",
+          "S + hadn’t + V3/Ved",
+          "S + haven’t/hasn’t + V3/Ved"
         ],
         "ans": 3,
-        "exp": "<em>ten years</em> là khoảng thời gian → dùng <strong>for</strong>."
+        "exp": "PĐ HTHT: <strong>S + have/has + not (haven’t/hasn’t) + V3/Ved</strong>."
       },
       {
-        "q": "Have you finished your homework ______?",
+        "q": "Công thức <strong>nghi vấn</strong> đúng của thì Hiện tại hoàn thành là:",
         "opts": [
-          "yet",
-          "since",
-          "just",
-          "already"
+          "Have/Has + S + V3/Ved?",
+          "Have/Has + S + Vo?",
+          "Do/Does + S + have + V3?",
+          "Had + S + V3/Ved?"
         ],
         "ans": 0,
-        "exp": "<strong>yet</strong> đứng cuối câu nghi vấn / phủ định HTHT."
+        "exp": "NV HTHT: <strong>Have/Has + S + V3/Ved?</strong>"
       },
       {
-        "q": "I have ______ seen that movie before.",
+        "q": "Phân biệt <strong>since</strong> và <strong>for</strong> trong thì HTHT:",
         "opts": [
-          "for",
-          "never",
-          "yet",
-          "ever"
+          "Cả hai chỉ dùng với QKĐ",
+          "since + điểm TG · for + khoảng TG",
+          "Cả hai chỉ dùng với khoảng TG",
+          "since + khoảng TG · for + điểm TG"
         ],
         "ans": 1,
-        "exp": "<strong>have never + V3 … before</strong> (chưa bao giờ trước đây)."
+        "exp": "<strong>since + điểm/mốc thời gian</strong> (kể từ) · <strong>for + khoảng thời gian</strong> (trong khoảng)."
       },
       {
-        "q": "They ______ already ______ lunch.",
+        "q": "Từ <strong>yet</strong> trong thì Hiện tại hoàn thành thường dùng trong loại câu nào?",
         "opts": [
-          "have / ate",
-          "have / eaten",
-          "did / eat",
-          "has / eaten"
+          "Chỉ câu mệnh lệnh",
+          "Câu phủ định và nghi vấn",
+          "Chỉ câu cảm thán",
+          "Chỉ câu khẳng định"
         ],
         "ans": 1,
-        "exp": "<em>They</em> → <strong>have</strong> + V3 (<em>eaten</em>)."
+        "exp": "<strong>yet</strong> đứng cuối câu <strong>phủ định</strong> và <strong>nghi vấn</strong>."
       },
       {
-        "q": "This is the first time I ______ Da Nang.",
+        "q": "Nhóm từ nào sau đây đều là <strong>dấu hiệu của thì Hiện tại hoàn thành</strong>?",
         "opts": [
-          "visited",
-          "will visit",
-          "have visited",
-          "visit"
+          "now, at present, Listen!",
+          "tomorrow, next month, in the future",
+          "just, already, recently, so far, lately, up to now",
+          "yesterday, last week, ago"
         ],
         "ans": 2,
-        "exp": "<em>This is the first time</em> → HTHT: <strong>have visited</strong>."
+        "exp": "Tất cả đều mang nghĩa “vừa mới / gần đây / cho tới nay” → dấu hiệu HTHT."
       },
       {
-        "q": "He hasn’t called me ______.",
+        "q": "Từ <strong>before</strong> là dấu hiệu của thì HTHT khi đứng ở vị trí nào?",
         "opts": [
-          "already",
-          "just",
-          "yet",
-          "ever"
+          "Đầu câu trước mệnh đề",
+          "Giữa S và will",
+          "Cuối câu",
+          "Sau giới từ in"
         ],
         "ans": 2,
-        "exp": "Câu phủ định HTHT dùng <strong>yet</strong> ở cuối câu."
+        "exp": "Theo tài liệu: <strong>before</strong> (trước đây) đặt ở <strong>cuối câu</strong> là dấu hiệu HTHT."
       },
       {
-        "q": "Have you ______ ridden an elephant?",
+        "q": "Cụm từ nào sau đây là dấu hiệu của thì Hiện tại hoàn thành?",
         "opts": [
-          "ever",
-          "since",
-          "for",
-          "yet"
+          "This is the first time…",
+          "Next Sunday",
+          "Every morning",
+          "At 8 o’clock yesterday"
         ],
         "ans": 0,
-        "exp": "Câu hỏi trải nghiệm dùng <strong>ever</strong> (đã từng)."
+        "exp": "<strong>first/second/third time…</strong> là dấu hiệu đặc trưng của HTHT."
       },
       {
-        "q": "So far, we ______ three chapters of the book.",
+        "q": "Cặp nghĩa đúng của <strong>ever / never</strong> trong HTHT là:",
         "opts": [
-          "have read",
-          "are reading",
-          "will read",
-          "read"
+          "ever: đã từng · never: chưa bao giờ",
+          "ever: ngày mai · never: hôm qua",
+          "ever: thường · never: luôn luôn",
+          "ever: chưa bao giờ · never: đã từng"
         ],
         "ans": 0,
-        "exp": "<em>So far</em> (cho tới nay) là dấu hiệu HTHT → <strong>have read</strong>."
+        "exp": "<strong>ever</strong> = đã từng; <strong>never</strong> = chưa bao giờ."
       },
       {
-        "q": "She has visited Japan three times ______.",
+        "q": "Từ nào sau đây <strong>KHÔNG</strong> phải dấu hiệu của thì Hiện tại hoàn thành?",
         "opts": [
+          "up to now",
+          "so far",
           "last year",
-          "yesterday",
-          "before",
-          "tomorrow"
+          "lately"
         ],
         "ans": 2,
-        "exp": "<em>before</em> đứng cuối câu là dấu hiệu của HTHT."
+        "exp": "<strong>last year</strong> là dấu hiệu của Quá khứ đơn."
       }
     ]
   },
   {
     "id": 8,
     "shortTitle": "Quá khứ hoàn thành",
-    "title": "8. Thì Quá khứ hoàn thành (Past Perfect)",
+    "title": "8. Quá khứ hoàn thành — Công thức & Dấu hiệu nhận biết",
     "page": "thì.docx",
     "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>(+) Khẳng định:</strong> S + had + V3/Ved</div><div class=\"formula-line\"><strong>(−) Phủ định:</strong> S + hadn’t + V3/Ved</div><div class=\"formula-line\"><strong>(?) Nghi vấn:</strong> Had + S + V3/Ved?</div></div>\n  <div class=\"note-box\">\n    <strong>★ Cách dùng &amp; Dấu hiệu:</strong> Xảy ra <strong>trước 1 hành động khác ở quá khứ</strong>.<br/>\n    <em>Before = by = by the time</em> (trước khi) · <em>After</em> (sau khi).\n  </div>\n</div>\n",
     "questions": [
       {
-        "q": "Before I arrived, the movie ______.",
+        "q": "Công thức <strong>khẳng định</strong> đúng của thì Quá khứ hoàn thành là:",
         "opts": [
-          "started",
-          "starts",
-          "has started",
-          "had started"
+          "S + had + Vo",
+          "S + have/has + V3/Ved",
+          "S + was/were + V3",
+          "S + had + V3/Ved"
         ],
         "ans": 3,
-        "exp": "Phim bắt đầu <strong>trước</strong> khi tôi đến → QKHT: <strong>had started</strong>."
+        "exp": "KĐ QKHT: <strong>S + had + V3/Ved</strong> (dùng <em>had</em> cho mọi chủ ngữ)."
       },
       {
-        "q": "After she ______ her homework, she went to bed.",
+        "q": "Công thức <strong>phủ định</strong> đúng của thì Quá khứ hoàn thành là:",
         "opts": [
-          "had finished",
-          "finished",
-          "finishes",
-          "has finished"
+          "S + had + not + V3/Ved",
+          "S + didn’t + V3",
+          "S + hadn’t + Vo",
+          "S + haven’t + V3"
         ],
         "ans": 0,
-        "exp": "<em>After + QKHT, QKĐ</em> → <strong>had finished</strong>."
+        "exp": "PĐ QKHT: <strong>S + had + not (hadn’t) + V3/Ved</strong>."
       },
       {
-        "q": "By the time we got to the airport, the plane ______ off.",
+        "q": "Công thức <strong>nghi vấn</strong> đúng của thì Quá khứ hoàn thành là:",
         "opts": [
-          "has taken",
-          "had taken",
-          "took",
-          "takes"
+          "Have + S + V3/Ved?",
+          "Had + S + V3/Ved?",
+          "Did + S + had + V3?",
+          "Had + S + Vo?"
         ],
         "ans": 1,
-        "exp": "<em>By the time + QKĐ, QKHT</em> → <strong>had taken</strong>."
+        "exp": "NV QKHT: <strong>Had + S + V3/Ved?</strong>"
       },
       {
-        "q": "They ______ dinner before 7 p.m. yesterday.",
+        "q": "Chức năng chính của thì <strong>Quá khứ hoàn thành</strong> là:",
         "opts": [
-          "have eaten",
-          "eat",
-          "ate",
-          "had eaten"
+          "Hành động xảy ra trước 1 mốc tương lai",
+          "Hành động đang xảy ra ngay bây giờ",
+          "Hành động lặp lại hằng ngày",
+          "Hành động xảy ra trước 1 hành động khác ở quá khứ"
         ],
         "ans": 3,
-        "exp": "<em>before + mốc thời gian QK</em> → <strong>had eaten</strong>."
+        "exp": "QKHT diễn tả hành động <strong>xảy ra trước một hành động/mốc thời gian ở quá khứ</strong>."
       },
       {
-        "q": "He ______ seen a tiger before he went to the zoo.",
+        "q": "Ba cụm từ nào dưới đây có nghĩa <strong>tương đương nhau</strong> (trước khi)?",
         "opts": [
-          "never",
-          "has never",
-          "had never",
-          "didn’t"
+          "Since = for = yet",
+          "After = while = when",
+          "Before = by = by the time",
+          "Already = just = ever"
         ],
         "ans": 2,
-        "exp": "Trước hành động QK (<em>went</em>) → <strong>had never seen</strong>."
+        "exp": "<strong>Before = by = by the time</strong> (+ mốc/mệnh đề quá khứ) là dấu hiệu của QKHT."
       },
       {
-        "q": "______ you finished your work before the boss arrived?",
+        "q": "Từ nào sau đây mang nghĩa “sau khi” và thường đi với QKHT?",
         "opts": [
-          "Had",
-          "Have",
-          "Do",
-          "Did"
+          "After",
+          "Now",
+          "Tomorrow",
+          "Before"
         ],
         "ans": 0,
-        "exp": "Câu hỏi QKHT dùng <strong>Had + S + V3?</strong>"
+        "exp": "<strong>After + QKHT, QKĐ</strong>."
       },
       {
-        "q": "By 2015, my brother ______ from university.",
+        "q": "Với chủ ngữ số ít <strong>He / She / It</strong>, trợ động từ của QKHT là:",
         "opts": [
-          "graduated",
-          "had graduated",
-          "has graduated",
-          "graduates"
+          "has",
+          "had",
+          "have",
+          "did"
         ],
         "ans": 1,
-        "exp": "<em>By + mốc thời gian quá khứ (2015)</em> → <strong>had graduated</strong>."
+        "exp": "QKHT dùng duy nhất trợ động từ <strong>had</strong> cho tất cả các ngôi."
       },
       {
-        "q": "She realized she ______ her keys at home.",
+        "q": "Trong công thức <em>“Before + QKĐ, ______”</em>, vế còn lại thường chia thì:",
         "opts": [
-          "has forgotten",
-          "forgot",
-          "forgets",
-          "had forgotten"
+          "Hiện tại tiếp diễn",
+          "Hiện tại đơn",
+          "Tương lai đơn",
+          "Quá khứ hoàn thành"
         ],
         "ans": 3,
-        "exp": "Quên chìa khóa xảy ra <strong>trước</strong> khi nhận ra (<em>realized</em>) → <strong>had forgotten</strong>."
+        "exp": "<strong>Before + QKĐ, QKHT</strong> (hành động xảy ra trước chia QKHT)."
       },
       {
-        "q": "When I opened the fridge, someone ______ all the cake.",
+        "q": "Cụm <em>“By 2010”</em> là dấu hiệu nhận biết của thì nào?",
         "opts": [
-          "ate",
-          "eats",
-          "had eaten",
-          "has eaten"
+          "Hiện tại đơn",
+          "Tương lai hoàn thành",
+          "Quá khứ hoàn thành",
+          "Hiện tại tiếp diễn"
         ],
         "ans": 2,
-        "exp": "Ăn bánh xảy ra <strong>trước</strong> khi mở tủ lạnh → <strong>had eaten</strong>."
+        "exp": "<strong>By + mốc thời gian quá khứ (2010)</strong> → Quá khứ hoàn thành."
       },
       {
-        "q": "They hadn’t ______ each other before the meeting.",
+        "q": "Dấu hiệu nào sau đây <strong>KHÔNG</strong> phải của thì Quá khứ hoàn thành?",
         "opts": [
-          "meeting",
-          "met",
-          "meet",
-          "meets"
+          "before + QKĐ",
+          "by the time + HTĐ (mốc TL)",
+          "by the time + QKĐ",
+          "after + QKHT"
         ],
         "ans": 1,
-        "exp": "Sau <em>hadn’t</em> dùng V3 của <em>meet</em> → <strong>met</strong>."
+        "exp": "<strong>by the time + HTĐ (mốc tương lai)</strong> là dấu hiệu của Tương lai hoàn thành."
       }
     ]
   },
   {
     "id": 9,
     "shortTitle": "Tương lai hoàn thành",
-    "title": "9. Thì Tương lai hoàn thành (Future Perfect)",
+    "title": "9. Tương lai hoàn thành — Công thức & Dấu hiệu nhận biết",
     "page": "thì.docx",
     "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>(+) Khẳng định:</strong> S + will have + V3/Ved</div><div class=\"formula-line\"><strong>(−) Phủ định:</strong> S + won’t have + V3/Ved</div><div class=\"formula-line\"><strong>(?) Nghi vấn:</strong> Will + S + have + V3/Ved?</div></div>\n  <div class=\"note-box\">\n    <strong>★ Cách dùng &amp; Dấu hiệu:</strong> Xảy ra <strong>trước 1 hành động / mốc thời gian trong tương lai</strong>.<br/>\n    <em>Before = by = by the time</em> (trước khi) · <em>After</em> (sau khi).\n  </div>\n</div>\n",
     "questions": [
+      {
+        "q": "Công thức <strong>khẳng định</strong> đúng của thì Tương lai hoàn thành là:",
+        "opts": [
+          "S + will be + V-ing",
+          "S + will have + V3/Ved",
+          "S + had + V3/Ved",
+          "S + will + V3/Ved"
+        ],
+        "ans": 1,
+        "exp": "KĐ TLHT: <strong>S + will have + V3/Ved</strong>."
+      },
+      {
+        "q": "Công thức <strong>phủ định</strong> đúng của thì Tương lai hoàn thành là:",
+        "opts": [
+          "S + will not have + V3/Ved",
+          "S + haven’t will + V3",
+          "S + will not be + V3/Ved",
+          "S + won’t + V3/Ved"
+        ],
+        "ans": 0,
+        "exp": "PĐ TLHT: <strong>S + will not (won’t) have + V3/Ved</strong>."
+      },
+      {
+        "q": "Công thức <strong>nghi vấn</strong> đúng của thì Tương lai hoàn thành là:",
+        "opts": [
+          "Have + S + will + V3/Ved?",
+          "Will + S + be + V3/Ved?",
+          "Will + S + has + V3/Ved?",
+          "Will + S + have + V3/Ved?"
+        ],
+        "ans": 3,
+        "exp": "NV TLHT: <strong>Will + S + have + V3/Ved?</strong> (luôn dùng <em>have</em>, không dùng <em>has</em>)."
+      },
+      {
+        "q": "Chức năng chính của thì <strong>Tương lai hoàn thành</strong> là:",
+        "opts": [
+          "Hành động xảy ra trước 1 hành động quá khứ",
+          "Hành động xảy ra trước 1 hành động / mốc thời gian trong tương lai",
+          "Hành động đang xảy ra bây giờ",
+          "Hành động lặp lại mỗi ngày"
+        ],
+        "ans": 1,
+        "exp": "TLHT nhấn mạnh việc <strong>đã hoàn tất trước một thời điểm/hành động trong tương lai</strong>."
+      },
+      {
+        "q": "Cụm từ nào sau đây là <strong>dấu hiệu của thì Tương lai hoàn thành</strong>?",
+        "opts": [
+          "at the moment",
+          "by the time + mốc tương lai / HTĐ",
+          "two years ago",
+          "this time yesterday"
+        ],
+        "ans": 1,
+        "exp": "<strong>before / by / by the time + mốc tương lai</strong> là dấu hiệu TLHT."
+      },
+      {
+        "q": "Cụm <em>“By 2030”</em> là dấu hiệu nhận biết của thì nào?",
+        "opts": [
+          "Quá khứ hoàn thành",
+          "Quá khứ đơn",
+          "Hiện tại tiếp diễn",
+          "Tương lai hoàn thành"
+        ],
+        "ans": 3,
+        "exp": "<strong>By + mốc thời gian tương lai (2030)</strong> → Tương lai hoàn thành."
+      },
+      {
+        "q": "Với chủ ngữ số ít <strong>She</strong>, công thức khẳng định TLHT đúng là:",
+        "opts": [
+          "She will have + V3",
+          "She will had + V3",
+          "She has will + V3",
+          "She will has + V3"
+        ],
+        "ans": 0,
+        "exp": "Sau <em>will</em> luôn giữ nguyên mẫu <strong>have</strong> (không bao giờ chia <em>has</em>)."
+      },
+      {
+        "q": "Trong công thức <em>“Before / By the time + HTĐ, ______”</em> (nói về tương lai), vế sau chia thì:",
+        "opts": [
+          "Hiện tại tiếp diễn",
+          "Quá khứ đơn",
+          "Tương lai hoàn thành",
+          "Quá khứ hoàn thành"
+        ],
+        "ans": 2,
+        "exp": "<strong>Before / By the time + HTĐ, TLHT</strong>."
+      },
+      {
+        "q": "Cặp <em>công thức – tên thì</em> nào dưới đây ghép <strong>SAI</strong>?",
+        "opts": [
+          "S + had + V3 → QKHT",
+          "S + will be + V-ing → TLTD",
+          "S + will have + V3 → TLTD",
+          "S + will have + V3 → TLHT"
+        ],
+        "ans": 2,
+        "exp": "<strong>S + will have + V3</strong> là <strong>TLHT</strong>, không phải TLTD."
+      },
+      {
+        "q": "So sánh dấu hiệu <strong>QKHT</strong> và <strong>TLHT</strong>:",
+        "opts": [
+          "Đều có before/by/by the time, nhưng QKHT gắn mốc QK còn TLHT gắn mốc TL",
+          "QKHT dùng now, TLHT dùng yesterday",
+          "Không có sự khác nhau",
+          "Cả hai đều chỉ dùng with since/for"
+        ],
+        "ans": 0,
+        "exp": "Cả hai đều dùng <em>before / by / by the time</em>, khác nhau ở mốc thời gian (quá khứ vs tương lai)."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "shortTitle": "Tổng hợp (30 câu trộn)",
+    "title": "10. Tổng hợp & Trộn các thì (30 câu trắc nghiệm)",
+    "page": "thì.docx",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"theory-subtitle\">Bảng tra nhanh 9 thì trước khi làm bài trộn</div>\n  <table class=\"theory-table\">\n    <thead><tr><th>Thì</th><th>Công thức khẳng định</th><th>Dấu hiệu chính</th></tr></thead>\n    <tbody>\n      <tr><td><strong>HTĐ</strong></td><td>S + Vo/Vs(es) · am/is/are</td><td><em>always, usually, often, sometimes, every, twice a week</em></td></tr>\n      <tr><td><strong>QKĐ</strong></td><td>S + V2/Ved · was/were</td><td><em>yesterday, last…, …ago, in the past, in 2000</em></td></tr>\n      <tr><td><strong>TLĐ / TLG</strong></td><td>S + will + Vo · be going to + Vo</td><td><em>tomorrow, next…, in the future, think/promise</em> (will) · bằng chứng/kế hoạch (going to)</td></tr>\n      <tr><td><strong>HTTD</strong></td><td>S + am/is/are + V-ing</td><td><em>now, at present, at the moment, Listen!, Look!, Watch out!</em></td></tr>\n      <tr><td><strong>QKTD</strong></td><td>S + was/were + V-ing</td><td><em>while</em>, giờ / <em>this time + QK</em></td></tr>\n      <tr><td><strong>TLTD</strong></td><td>S + will be + V-ing</td><td>giờ / <em>this time + TL</em></td></tr>\n      <tr><td><strong>HTHT</strong></td><td>S + have/has + V3/Ved</td><td><em>since, for, just, already, yet, ever, never, recently, so far, lately, before</em></td></tr>\n      <tr><td><strong>QKHT</strong></td><td>S + had + V3/Ved</td><td><em>before / by / by the time + QK</em>, <em>after + QKHT</em></td></tr>\n      <tr><td><strong>TLHT</strong></td><td>S + will have + V3/Ved</td><td><em>before / by / by the time + TL / HTĐ</em></td></tr>\n    </tbody>\n  </table>\n</div>\n",
+    "questions": [
+      {
+        "q": "My sister usually ______ to school by bicycle.",
+        "opts": [
+          "go",
+          "is going",
+          "went",
+          "goes"
+        ],
+        "ans": 3,
+        "exp": "<em>usually</em> + chủ ngữ số ít → HTĐ: <strong>goes</strong>."
+      },
+      {
+        "q": "Listen! Someone ______ at the front door.",
+        "opts": [
+          "knocks",
+          "has knocked",
+          "knocked",
+          "is knocking"
+        ],
+        "ans": 3,
+        "exp": "<em>Listen!</em> → HTTD: <strong>is knocking</strong>."
+      },
+      {
+        "q": "We ______ our grandparents in the countryside last weekend.",
+        "opts": [
+          "will visit",
+          "have visited",
+          "visited",
+          "visit"
+        ],
+        "ans": 2,
+        "exp": "<em>last weekend</em> → QKĐ: <strong>visited</strong>."
+      },
+      {
+        "q": "Look at those dark clouds! It ______ rain soon.",
+        "opts": [
+          "rained",
+          "will",
+          "is going to",
+          "rains"
+        ],
+        "ans": 2,
+        "exp": "Dự đoán có bằng chứng (mây đen) → TLG: <strong>is going to</strong>."
+      },
+      {
+        "q": "“I left my pen at home.” — “Don’t worry, I ______ lend you mine.”",
+        "opts": [
+          "was",
+          "will",
+          "have",
+          "am going to"
+        ],
+        "ans": 1,
+        "exp": "Quyết định đột xuất tại lúc nói → TLĐ: <strong>will</strong>."
+      },
+      {
+        "q": "At 8 o’clock yesterday evening, I ______ my homework.",
+        "opts": [
+          "was doing",
+          "did",
+          "am doing",
+          "have done"
+        ],
+        "ans": 0,
+        "exp": "Giờ cụ thể + quá khứ → QKTD: <strong>was doing</strong>."
+      },
+      {
+        "q": "This time tomorrow, we ______ on the beach in Da Nang.",
+        "opts": [
+          "relaxed",
+          "will be relaxing",
+          "will relax",
+          "are relaxing"
+        ],
+        "ans": 1,
+        "exp": "<em>This time tomorrow</em> → TLTD: <strong>will be relaxing</strong>."
+      },
+      {
+        "q": "She ______ in Hanoi since 2018.",
+        "opts": [
+          "lived",
+          "had lived",
+          "has lived",
+          "lives"
+        ],
+        "ans": 2,
+        "exp": "<em>since + mốc thời gian</em> → HTHT: <strong>has lived</strong>."
+      },
+      {
+        "q": "By the time we arrived at the station, the train ______.",
+        "opts": [
+          "leaves",
+          "had left",
+          "left",
+          "has left"
+        ],
+        "ans": 1,
+        "exp": "<em>By the time + QKĐ</em> → QKHT: <strong>had left</strong>."
+      },
       {
         "q": "By the time you arrive tonight, I ______ cooking dinner.",
         "opts": [
@@ -2857,103 +3075,224 @@
         "exp": "<em>By the time + HTĐ (mốc TL)</em> → TLHT: <strong>will have finished</strong>."
       },
       {
-        "q": "By 2030, scientists ______ a cure for many diseases.",
+        "q": "Have you finished your science project ______?",
         "opts": [
-          "will have found",
-          "had found",
-          "found",
-          "find"
+          "already",
+          "yet",
+          "just",
+          "since"
         ],
-        "ans": 0,
-        "exp": "<em>By + mốc tương lai (2030)</em> → <strong>will have found</strong>."
+        "ans": 1,
+        "exp": "<em>yet</em> đứng cuối câu nghi vấn HTHT."
       },
       {
-        "q": "Before next Friday, we ______ the project.",
+        "q": "Water ______ at 100 degrees Celsius.",
         "opts": [
-          "complete",
-          "had completed",
-          "completed",
-          "will have completed"
+          "is boiling",
+          "boil",
+          "boils",
+          "boiled"
+        ],
+        "ans": 2,
+        "exp": "Sự thật hiển nhiên → HTĐ: <strong>boils</strong>."
+      },
+      {
+        "q": "Watch out! That car ______ very fast!",
+        "opts": [
+          "drives",
+          "is driving",
+          "has driven",
+          "drove"
+        ],
+        "ans": 1,
+        "exp": "<em>Watch out!</em> → HTTD: <strong>is driving</strong>."
+      },
+      {
+        "q": "He ______ to Japan two years ago.",
+        "opts": [
+          "goes",
+          "went",
+          "has gone",
+          "had gone"
+        ],
+        "ans": 1,
+        "exp": "<em>two years ago</em> → QKĐ: <strong>went</strong>."
+      },
+      {
+        "q": "I think our team ______ the championship next month.",
+        "opts": [
+          "won",
+          "wins",
+          "will win",
+          "is winning"
+        ],
+        "ans": 2,
+        "exp": "<em>I think</em> (ý kiến cá nhân) + <em>next month</em> → TLĐ: <strong>will win</strong>."
+      },
+      {
+        "q": "We already bought the tickets. We ______ see a movie tonight.",
+        "opts": [
+          "saw",
+          "will",
+          "have seen",
+          "are going to"
         ],
         "ans": 3,
-        "exp": "<em>Before next Friday</em> → TLHT: <strong>will have completed</strong>."
+        "exp": "Kế hoạch đã lên từ trước (đã mua vé) → TLG: <strong>are going to</strong>."
       },
       {
-        "q": "She ______ her homework by 9 p.m. tonight.",
+        "q": "While my dad was reading a newspaper, my mom ______ dinner.",
         "opts": [
+          "is cooking",
+          "cooks",
+          "cooked",
+          "was cooking"
+        ],
+        "ans": 3,
+        "exp": "Hai hành động song song trong QK → QKTD: <strong>was cooking</strong>."
+      },
+      {
+        "q": "At 9 a.m. next Monday, she ______ an important interview.",
+        "opts": [
+          "will have",
+          "had",
+          "has",
+          "will be having"
+        ],
+        "ans": 3,
+        "exp": "Giờ cụ thể + tương lai → TLTD: <strong>will be having</strong>."
+      },
+      {
+        "q": "We have known each other ______ ten years.",
+        "opts": [
+          "ago",
+          "in",
+          "for",
+          "since"
+        ],
+        "ans": 2,
+        "exp": "<em>ten years</em> là khoảng thời gian → <strong>for</strong>."
+      },
+      {
+        "q": "After he ______ his homework, he went straight to bed.",
+        "opts": [
+          "had finished",
           "finished",
-          "will have finished",
-          "will finish",
-          "finishes"
+          "finishes",
+          "has finished"
         ],
-        "ans": 1,
-        "exp": "<em>by 9 p.m. tonight</em> → <strong>will have finished</strong>."
+        "ans": 0,
+        "exp": "<em>After + QKHT, QKĐ</em> → <strong>had finished</strong>."
       },
       {
-        "q": "Will you ______ the book by tomorrow?",
+        "q": "By 2030, scientists ______ many new clean energy sources.",
         "opts": [
-          "have reading",
-          "have read",
-          "had read",
-          "read"
+          "will have discovered",
+          "discovered",
+          "had discovered",
+          "discover"
         ],
-        "ans": 1,
-        "exp": "Câu hỏi TLHT: <strong>Will + S + have + V3?</strong>"
+        "ans": 0,
+        "exp": "<em>By + mốc tương lai (2030)</em> → TLHT: <strong>will have discovered</strong>."
       },
       {
-        "q": "They won’t ______ the bridge by the end of this year.",
+        "q": "______ your brother play badminton every afternoon?",
         "opts": [
-          "build",
-          "built",
-          "had built",
-          "have built"
+          "Did",
+          "Do",
+          "Is",
+          "Does"
         ],
         "ans": 3,
-        "exp": "Phủ định TLHT: <strong>won’t have + V3</strong> (<em>built</em>)."
+        "exp": "<em>every afternoon</em> + <em>your brother</em> (số ít) + <em>play</em> → <strong>Does</strong>."
       },
       {
-        "q": "By the end of the month, I ______ $500.",
+        "q": "She ______ her keys yesterday morning and couldn’t open the door.",
         "opts": [
-          "will have saved",
-          "saved",
-          "had saved",
-          "save"
+          "lost",
+          "has lost",
+          "loses",
+          "was losing"
         ],
         "ans": 0,
-        "exp": "<em>By the end of the month</em> → <strong>will have saved</strong>."
+        "exp": "<em>yesterday morning</em> → QKĐ: <strong>lost</strong>."
       },
       {
-        "q": "Before the teacher comes back, the students ______ the classroom.",
+        "q": "Right now, the students ______ for their final exam.",
         "opts": [
-          "cleaned",
-          "had cleaned",
-          "will have cleaned",
-          "clean"
+          "study",
+          "studied",
+          "are studying",
+          "have studied"
         ],
         "ans": 2,
-        "exp": "<em>Before + HTĐ</em> → hành động hoàn tất trước đó chia TLHT."
+        "exp": "<em>Right now</em> → HTTD: <strong>are studying</strong>."
       },
       {
-        "q": "By next June, Lan ______ English for five years.",
+        "q": "This is the first time I ______ Ha Long Bay.",
         "opts": [
-          "had learned",
-          "learned",
-          "will have learned",
-          "learns"
-        ],
-        "ans": 2,
-        "exp": "<em>By next June</em> → <strong>will have learned</strong>."
-      },
-      {
-        "q": "Công thức khẳng định đúng của thì <strong>Tương lai hoàn thành</strong> là:",
-        "opts": [
-          "S + will have + V3/Ved",
-          "S + will be + V-ing",
-          "S + will + Vo",
-          "S + had + V3/Ved"
+          "have visited",
+          "had visited",
+          "visit",
+          "visited"
         ],
         "ans": 0,
-        "exp": "TLHT có công thức <strong>S + will have + V3/Ved</strong>."
+        "exp": "<em>This is the first time</em> → HTHT: <strong>have visited</strong>."
+      },
+      {
+        "q": "Before 2015, my family ______ in a small town.",
+        "opts": [
+          "had lived",
+          "lives",
+          "has lived",
+          "will have lived"
+        ],
+        "ans": 0,
+        "exp": "<em>Before + mốc QK (2015)</em> → QKHT: <strong>had lived</strong>."
+      },
+      {
+        "q": "Don’t call me at 7 p.m. tomorrow because I ______ dinner with my family.",
+        "opts": [
+          "will be eating",
+          "eat",
+          "ate",
+          "have eaten"
+        ],
+        "ans": 0,
+        "exp": "Đang xảy ra tại 7 p.m. ngày mai → TLTD: <strong>will be eating</strong>."
+      },
+      {
+        "q": "I promise I ______ tell anyone your secret.",
+        "opts": [
+          "am not",
+          "didn’t",
+          "won’t",
+          "don’t"
+        ],
+        "ans": 2,
+        "exp": "Lời hứa (<em>I promise</em>) → TLĐ phủ định: <strong>won’t</strong>."
+      },
+      {
+        "q": "By the end of this week, we ______ all the exercises.",
+        "opts": [
+          "had finished",
+          "finish",
+          "finished",
+          "will have finished"
+        ],
+        "ans": 3,
+        "exp": "<em>By the end of this week</em> (mốc TL) → TLHT: <strong>will have finished</strong>."
+      },
+      {
+        "q": "So far, she ______ three novels by that author.",
+        "opts": [
+          "reads",
+          "is reading",
+          "had read",
+          "has read"
+        ],
+        "ans": 3,
+        "exp": "<em>So far</em> (cho tới nay) → HTHT: <strong>has read</strong>."
       }
     ]
   }
