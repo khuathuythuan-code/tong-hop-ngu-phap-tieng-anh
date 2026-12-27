@@ -1,0 +1,3421 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Chuyên đề 11: Tính từ, Trạng từ & Câu so sánh — Lí thuyết & Trắc nghiệm</title>
+  <style>
+    :root {
+      --bg: #f3f5fa;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text: #0f172a;
+      --text-secondary: #334155;
+      --muted: #64748b;
+
+      --primary: #3b5bdb;
+      --primary-hover: #2f4ac7;
+      --primary-soft: #edf2ff;
+      --primary-border: #bac8ff;
+
+      --success: #0b875b;
+      --success-soft: #e6f7ef;
+      --success-border: #8ed5b5;
+
+      --danger: #d93025;
+      --danger-soft: #fdecec;
+      --danger-border: #f5b4ae;
+
+      --warn: #b45309;
+      --warn-soft: #fff7e6;
+      --warn-border: #fcd38a;
+
+      --radius: 14px;
+      --radius-sm: 10px;
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+      --shadow-lg: 0 12px 32px rgba(15, 23, 42, 0.14);
+      --header-h: 74px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-h) + 18px);
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button,
+    a {
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    /* Sticky Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 1px 6px rgba(15, 23, 42, 0.04);
+    }
+
+    .topbar-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-badge {
+      flex-shrink: 0;
+      background: linear-gradient(135deg, #3b5bdb, #5c7cfa);
+      color: #fff;
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 0.03em;
+      padding: 8px 11px;
+      border-radius: 10px;
+      line-height: 1;
+      text-align: center;
+    }
+
+    .brand-badge span {
+      display: block;
+      font-size: 16px;
+      margin-top: 2px;
+    }
+
+    .brand-text h1 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-text p {
+      margin: 1px 0 0;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .topbar-stats {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .stat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+    }
+
+    .stat-pill.good {
+      background: var(--success-soft);
+      border-color: var(--success-border);
+      color: var(--success);
+    }
+
+    .stat-pill.bad {
+      background: var(--danger-soft);
+      border-color: var(--danger-border);
+      color: var(--danger);
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .progress-track {
+      height: 4px;
+      background: #e9eef7;
+      width: 100%;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #3b5bdb, #0ca678);
+      transition: width 0.25s ease;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 9px;
+      font-size: 13.5px;
+      font-weight: 600;
+      border: 1px solid var(--border-strong);
+      background: #fff;
+      color: var(--text);
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn:hover:not(:disabled) {
+      background: var(--surface-soft);
+      border-color: #94a3b8;
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-sm {
+      padding: 6px 11px;
+      font-size: 12.5px;
+      border-radius: 8px;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: var(--primary-hover);
+      border-color: var(--primary-hover);
+    }
+
+    .btn-retry {
+      background: var(--warn-soft);
+      border-color: var(--warn-border);
+      color: var(--warn);
+    }
+
+    .btn-retry:hover:not(:disabled) {
+      background: #ffedd5;
+      border-color: #f59e0b;
+    }
+
+    .btn-danger-ghost {
+      background: transparent;
+      border-color: transparent;
+      color: var(--muted);
+    }
+
+    .btn-danger-ghost:hover:not(:disabled) {
+      background: var(--danger-soft);
+      color: var(--danger);
+      border-color: var(--danger-border);
+    }
+
+    /* Layout */
+    .layout {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 270px minmax(0, 1fr);
+      gap: 22px;
+      align-items: start;
+    }
+
+    /* Sidebar Navigation */
+    .sidebar {
+      position: sticky;
+      top: calc(var(--header-h) + 18px);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      max-height: calc(100vh - var(--header-h) - 36px);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sidebar-header {
+      padding: 14px 16px 10px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-soft);
+    }
+
+    .sidebar-header h2 {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    .sidebar-nav {
+      overflow-y: auto;
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 10px;
+      border-radius: 9px;
+      text-decoration: none;
+      color: var(--text-secondary);
+      font-size: 13px;
+      font-weight: 500;
+      transition: all 0.15s ease;
+      border: 1px solid transparent;
+    }
+
+    .nav-item:hover {
+      background: var(--surface-soft);
+      color: var(--text);
+    }
+
+    .nav-item.active {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: var(--primary-border);
+      font-weight: 600;
+    }
+
+    .nav-num {
+      flex-shrink: 0;
+      width: 23px;
+      height: 23px;
+      border-radius: 7px;
+      background: #e2e8f0;
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .nav-item.active .nav-num {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .nav-meta {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .nav-title {
+      display: block;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      line-height: 1.3;
+    }
+
+    .nav-page {
+      display: block;
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 400;
+    }
+
+    .nav-badge {
+      flex-shrink: 0;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: #eef2f6;
+      color: var(--muted);
+    }
+
+    .nav-badge.progress {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .nav-badge.perfect {
+      background: var(--success-soft);
+      color: var(--success);
+    }
+
+    .nav-badge.has-wrong {
+      background: var(--danger-soft);
+      color: var(--danger);
+    }
+
+    .sidebar-footer {
+      padding: 10px 12px;
+      border-top: 1px solid var(--border);
+      background: var(--surface-soft);
+      display: flex;
+      justify-content: center;
+    }
+
+    /* Main Content */
+    .main {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      min-width: 0;
+    }
+
+    .intro-card {
+      background: linear-gradient(135deg, #3b5bdb 0%, #4c6ef5 60%, #5c7cfa 100%);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 22px 26px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .intro-card h2 {
+      margin: 0 0 6px;
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .intro-card p {
+      margin: 0;
+      font-size: 14px;
+      opacity: 0.94;
+      max-width: 680px;
+    }
+
+    .intro-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .intro-chip {
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+
+    /* Section Card */
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .section-header {
+      padding: 16px 22px;
+      background: linear-gradient(to right, #f8fafc, #ffffff);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .section-title-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .sec-number {
+      flex-shrink: 0;
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 17px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 3px 8px rgba(59, 91, 219, 0.25);
+    }
+
+    .section-title-group h2 {
+      margin: 0;
+      font-size: 17.5px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    .page-tag {
+      display: inline-block;
+      margin-top: 3px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--primary);
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      padding: 1px 8px;
+      border-radius: 999px;
+    }
+
+    .section-header-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    /* Theory Box */
+    .theory-wrap {
+      padding: 18px 22px;
+      background: #fbfcff;
+      border-bottom: 2px dashed #dbe4ff;
+    }
+
+    .theory-wrap.collapsed {
+      display: none;
+    }
+
+    .theory-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #2b45a8;
+      margin-bottom: 12px;
+    }
+
+    .theory-block {
+      margin-bottom: 12px;
+    }
+
+    .theory-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .formula {
+      display: block;
+      background: #eef2ff;
+      border-left: 4px solid var(--primary);
+      padding: 9px 13px;
+      border-radius: 0 8px 8px 0;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #1e293b;
+      margin: 6px 0;
+      overflow-wrap: break-word;
+    }
+
+    .formula .meaning {
+      font-weight: 500;
+      color: #334155;
+    }
+
+    .formula-sub {
+      display: inline-block;
+      margin-top: 4px;
+      font-weight: 600;
+      color: #334155;
+    }
+
+    .theory-subtitle {
+      margin: 12px 0 6px;
+      font-size: 14px;
+      font-weight: 700;
+      color: #1e3a8a;
+    }
+
+    .theory-desc {
+      margin: 4px 0 8px;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .example-box {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 9px;
+      padding: 9px 13px;
+      margin: 6px 0 10px;
+      font-size: 13.5px;
+    }
+
+    .example-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: #475569;
+      background: #f1f5f9;
+      padding: 2px 7px;
+      border-radius: 5px;
+      margin-bottom: 4px;
+    }
+
+    .example-box p {
+      margin: 3px 0;
+      color: #1e293b;
+    }
+
+    .example-box em {
+      color: #64748b;
+      font-style: italic;
+    }
+
+    .ex-bad {
+      color: var(--danger);
+      font-weight: 700;
+    }
+
+    .ex-good {
+      color: var(--success);
+      font-weight: 700;
+    }
+
+    .note-box {
+      background: var(--warn-soft);
+      border: 1px solid var(--warn-border);
+      border-left: 4px solid #d97706;
+      border-radius: 0 9px 9px 0;
+      padding: 9px 13px;
+      margin: 8px 0;
+      font-size: 13.5px;
+      color: #78350f;
+    }
+
+    .note-box strong {
+      color: #92400e;
+    }
+
+    /* OSASCOMP Grid */
+    .osascomp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .osas-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: #fff;
+      border: 1px solid #dbe4ff;
+      border-radius: 9px;
+      padding: 9px 11px;
+      font-size: 13px;
+    }
+
+    .osas-letter {
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      background: var(--primary);
+      color: #fff;
+      font-weight: 800;
+      font-size: 15px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .osas-item strong {
+      display: block;
+      color: var(--text);
+      font-size: 13px;
+    }
+
+    .osas-item span {
+      color: var(--muted);
+      font-size: 12.5px;
+    }
+
+    /* Table for Mục 11 */
+    .theory-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 13.5px;
+      background: #fff;
+      border-radius: 9px;
+      overflow: hidden;
+      border: 1px solid #dbe4ff;
+    }
+
+    .theory-table th,
+    .theory-table td {
+      padding: 9px 12px;
+      border: 1px solid #e2e8f0;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .theory-table th {
+      background: #eef2ff;
+      color: #1e3a8a;
+      font-weight: 700;
+    }
+
+    /* Quiz Section */
+    .quiz-wrap {
+      padding: 18px 22px 6px;
+    }
+
+    .quiz-header-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .quiz-label {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+
+    .retry-banner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--warn-soft);
+      border: 1px solid var(--warn-border);
+      color: #92400e;
+      padding: 10px 14px;
+      border-radius: 10px;
+      margin-bottom: 14px;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .question-card {
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 14px 16px;
+      margin-bottom: 13px;
+      background: #fff;
+      transition: border-color 0.2s, background-color 0.2s;
+    }
+
+    .question-card.state-correct {
+      border-color: var(--success-border);
+      background: #f6fdf9;
+    }
+
+    .question-card.state-wrong {
+      border-color: var(--danger-border);
+      background: #fff9f9;
+    }
+
+    .question-card.state-unanswered {
+      border-color: var(--warn-border);
+      background: #fffdf7;
+    }
+
+    .q-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .q-stem {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0;
+    }
+
+    .q-num {
+      color: var(--primary);
+      font-weight: 800;
+      margin-right: 4px;
+    }
+
+    .q-status-badge {
+      flex-shrink: 0;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .q-status-badge.ok {
+      background: var(--success-soft);
+      color: var(--success);
+      border: 1px solid var(--success-border);
+    }
+
+    .q-status-badge.err {
+      background: var(--danger-soft);
+      color: var(--danger);
+      border: 1px solid var(--danger-border);
+    }
+
+    .q-status-badge.skip {
+      background: var(--warn-soft);
+      color: var(--warn);
+      border: 1px solid var(--warn-border);
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .opt-btn {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      text-align: left;
+      padding: 9px 12px;
+      border-radius: 9px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-soft);
+      color: var(--text);
+      font-size: 13.8px;
+      line-height: 1.38;
+      transition: all 0.14s ease;
+      width: 100%;
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .opt-btn:disabled {
+      cursor: default;
+    }
+
+    .opt-key {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      background: #fff;
+      border: 1px solid var(--border-strong);
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-secondary);
+    }
+
+    .opt-btn.selected {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      font-weight: 600;
+    }
+
+    .opt-btn.selected .opt-key {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .opt-btn.correct-reveal {
+      border-color: var(--success);
+      background: var(--success-soft);
+      color: #065f46;
+      font-weight: 600;
+    }
+
+    .opt-btn.correct-reveal .opt-key {
+      background: var(--success);
+      border-color: var(--success);
+      color: #fff;
+    }
+
+    .opt-btn.wrong-reveal {
+      border-color: var(--danger);
+      background: var(--danger-soft);
+      color: #991b1b;
+      font-weight: 600;
+    }
+
+    .opt-btn.wrong-reveal .opt-key {
+      background: var(--danger);
+      border-color: var(--danger);
+      color: #fff;
+    }
+
+    /* Explanation Box */
+    .explain-box {
+      margin-top: 10px;
+      padding: 10px 13px;
+      border-radius: 9px;
+      background: #f1f5f9;
+      border-left: 4px solid var(--primary);
+      font-size: 13.5px;
+      color: #1e293b;
+      line-height: 1.5;
+    }
+
+    .explain-box.is-correct {
+      background: #ecfdf5;
+      border-left-color: var(--success);
+    }
+
+    .explain-box.is-wrong {
+      background: #fef2f2;
+      border-left-color: var(--danger);
+    }
+
+    .explain-box strong.exp-title {
+      display: inline-block;
+      margin-right: 4px;
+      font-weight: 700;
+    }
+
+    /* Section Footer Bar */
+    .section-footer {
+      padding: 14px 22px;
+      background: var(--surface-soft);
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .sec-result {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .score-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .score-chip.high {
+      background: var(--success-soft);
+      color: var(--success);
+    }
+
+    .score-chip.mid {
+      background: var(--warn-soft);
+      color: var(--warn);
+    }
+
+    .score-chip.low {
+      background: var(--danger-soft);
+      color: var(--danger);
+    }
+
+    .sec-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.5);
+      backdrop-filter: blur(3px);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: #fff;
+      border-radius: 16px;
+      max-width: 680px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: var(--shadow-lg);
+      animation: modalIn 0.2s ease;
+    }
+
+    @keyframes modalIn {
+      from { transform: translateY(12px) scale(0.98); opacity: 0; }
+      to { transform: translateY(0) scale(1); opacity: 1; }
+    }
+
+    .modal-header {
+      padding: 20px 24px 14px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .modal-header h3 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .modal-close {
+      background: #f1f5f9;
+      border: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      font-size: 18px;
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-close:hover {
+      background: #e2e8f0;
+    }
+
+    .modal-body {
+      padding: 18px 24px;
+    }
+
+    .overall-hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 20px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+
+    .score-ring {
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      background: var(--primary-soft);
+      border: 6px solid var(--primary);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .score-ring.high { border-color: var(--success); background: var(--success-soft); color: var(--success); }
+    .score-ring.mid { border-color: #d97706; background: var(--warn-soft); color: var(--warn); }
+    .score-ring.low { border-color: var(--danger); background: var(--danger-soft); color: var(--danger); }
+
+    .score-ring .big {
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1.1;
+    }
+
+    .score-ring .small {
+      font-size: 11px;
+      font-weight: 700;
+      opacity: 0.85;
+    }
+
+    .overall-info h4 {
+      margin: 0 0 4px;
+      font-size: 17px;
+      font-weight: 800;
+    }
+
+    .overall-info p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+      gap: 8px;
+    }
+
+    .sum-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 11px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: #fff;
+      cursor: pointer;
+      transition: all 0.15s;
+      text-align: left;
+    }
+
+    .sum-item:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .sum-item .s-name {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .sum-item .s-score {
+      flex-shrink: 0;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    .modal-footer {
+      padding: 14px 24px 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: #0f172a;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.25);
+      z-index: 120;
+      opacity: 0;
+      transition: all 0.25s ease;
+      pointer-events: none;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    /* Floating Theory Button (FAB) */
+    .theory-fab {
+      position: fixed;
+      right: 24px;
+      bottom: calc(24px + env(safe-area-inset-bottom));
+      z-index: 60;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: linear-gradient(135deg, #3b5bdb, #4c6ef5);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      box-shadow: 0 8px 24px rgba(59, 91, 219, 0.38);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .theory-fab:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(59, 91, 219, 0.45);
+    }
+
+    .theory-fab:active {
+      transform: scale(0.96);
+    }
+
+    .fab-sec-pill {
+      background: rgba(255, 255, 255, 0.22);
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    /* Floating Theory Drawer / Bottom Sheet */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.46);
+      backdrop-filter: blur(2px);
+      z-index: 110;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .drawer-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .theory-drawer {
+      width: min(500px, 94vw);
+      height: 100%;
+      background: #fff;
+      box-shadow: -8px 0 32px rgba(15, 23, 42, 0.18);
+      display: flex;
+      flex-direction: column;
+      transform: translateX(100%);
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .drawer-backdrop.open .theory-drawer {
+      transform: translateX(0);
+    }
+
+    .drawer-handle {
+      display: none;
+      width: 42px;
+      height: 4px;
+      border-radius: 999px;
+      background: #cbd5e1;
+      margin: 9px auto 2px;
+      flex-shrink: 0;
+    }
+
+    .drawer-header {
+      padding: 16px 18px 10px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .drawer-header h3 {
+      margin: 0;
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .drawer-header p {
+      margin: 2px 0 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .drawer-tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scroll-snap-type: x proximity;
+      padding: 10px 14px;
+      background: var(--surface-soft);
+      border-bottom: 1px solid var(--border);
+      flex-shrink: 0;
+      scrollbar-width: thin;
+    }
+
+    .drawer-tab {
+      flex-shrink: 0;
+      scroll-snap-align: start;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: #fff;
+      color: var(--text-secondary);
+      font-size: 12.5px;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: all 0.14s ease;
+    }
+
+    .drawer-tab:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .drawer-tab.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .drawer-tab .tab-dot {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 19px;
+      height: 19px;
+      border-radius: 50%;
+      background: #e2e8f0;
+      color: var(--text);
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    .drawer-tab.active .tab-dot {
+      background: rgba(255, 255, 255, 0.25);
+      color: #fff;
+    }
+
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 16px 18px 20px;
+      background: #fbfcff;
+    }
+
+    .drawer-sec-title {
+      margin: 0 0 6px;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.35;
+    }
+
+    .drawer-sec-page {
+      display: inline-block;
+      margin-bottom: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--primary);
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    .drawer-footer {
+      padding: 12px 18px calc(12px + env(safe-area-inset-bottom));
+      border-top: 1px solid var(--border);
+      background: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .layout {
+        grid-template-columns: 1fr;
+        padding: 14px;
+      }
+
+      .sidebar {
+        position: static;
+        max-height: none;
+      }
+
+      .sidebar-nav {
+        flex-direction: row;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scroll-snap-type: x proximity;
+        padding: 8px;
+        gap: 6px;
+        scrollbar-width: thin;
+      }
+
+      .nav-item {
+        flex-shrink: 0;
+        min-width: 158px;
+        max-width: 210px;
+        scroll-snap-align: start;
+      }
+
+      .sidebar-footer {
+        justify-content: flex-end;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .topbar-inner {
+        padding: 8px 12px;
+        gap: 7px;
+      }
+
+      .brand {
+        gap: 9px;
+        width: 100%;
+      }
+
+      .brand-badge {
+        padding: 6px 9px;
+        font-size: 11px;
+        border-radius: 8px;
+      }
+
+      .brand-badge span {
+        font-size: 14px;
+      }
+
+      .brand-text h1 {
+        font-size: 14.5px;
+      }
+
+      .brand-text p {
+        display: none;
+      }
+
+      .topbar-stats {
+        gap: 5px;
+        width: 100%;
+      }
+
+      .stat-pill {
+        padding: 3px 8px;
+        font-size: 11.5px;
+      }
+
+      .topbar-actions {
+        width: 100%;
+        gap: 6px;
+      }
+
+      .topbar-actions .btn-sm {
+        flex: 1 1 auto;
+        padding: 6px 8px;
+        font-size: 11.5px;
+        min-height: 36px;
+      }
+
+      .layout {
+        padding: 10px 10px calc(86px + env(safe-area-inset-bottom));
+        gap: 14px;
+      }
+
+      .main {
+        gap: 16px;
+      }
+
+      .intro-card {
+        padding: 15px 16px;
+        gap: 12px;
+      }
+
+      .intro-card h2 {
+        font-size: 17px;
+      }
+
+      .intro-card p {
+        font-size: 13px;
+      }
+
+      .intro-chip {
+        padding: 4px 10px;
+        font-size: 11.5px;
+      }
+
+      .section-header,
+      .theory-wrap,
+      .quiz-wrap,
+      .section-footer {
+        padding-left: 12px;
+        padding-right: 12px;
+      }
+
+      .section-header {
+        padding-top: 13px;
+        padding-bottom: 13px;
+        gap: 10px;
+      }
+
+      .sec-number {
+        width: 32px;
+        height: 32px;
+        font-size: 15px;
+      }
+
+      .section-title-group h2 {
+        font-size: 15px;
+      }
+
+      .section-header-right {
+        width: 100%;
+      }
+
+      .section-header-right .btn {
+        width: 100%;
+        min-height: 38px;
+      }
+
+      .formula {
+        font-size: 13.5px;
+        padding: 8px 11px;
+      }
+
+      .example-box,
+      .note-box {
+        font-size: 13px;
+        padding: 8px 11px;
+      }
+
+      .osascomp-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .theory-table {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        font-size: 12.5px;
+      }
+
+      .theory-table th,
+      .theory-table td {
+        padding: 7px 9px;
+      }
+
+      .question-card {
+        padding: 12px;
+        margin-bottom: 11px;
+      }
+
+      .q-stem {
+        font-size: 14px;
+      }
+
+      .options-grid {
+        grid-template-columns: 1fr;
+        gap: 7px;
+      }
+
+      .opt-btn {
+        min-height: 46px;
+        padding: 10px 11px;
+        font-size: 13.5px;
+      }
+
+      .explain-box {
+        font-size: 13px;
+        padding: 9px 11px;
+      }
+
+      .retry-banner {
+        flex-direction: column;
+        align-items: stretch;
+        font-size: 12.5px;
+      }
+
+      .section-footer {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+      }
+
+      .sec-actions {
+        width: 100%;
+      }
+
+      .sec-actions .btn-sm {
+        flex: 1 1 auto;
+        min-height: 40px;
+        font-size: 12.5px;
+      }
+
+      .modal-backdrop {
+        padding: 10px;
+        align-items: flex-end;
+      }
+
+      .modal {
+        max-height: 88vh;
+        border-radius: 16px 16px 12px 12px;
+      }
+
+      .modal-header,
+      .modal-body,
+      .modal-footer {
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+
+      .overall-hero {
+        justify-content: center;
+        text-align: center;
+        padding: 14px;
+        gap: 12px;
+      }
+
+      .summary-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .modal-footer {
+        flex-direction: column-reverse;
+        padding-bottom: calc(16px + env(safe-area-inset-bottom));
+      }
+
+      .modal-footer .btn {
+        width: 100%;
+        min-height: 44px;
+      }
+
+      .toast {
+        bottom: calc(74px + env(safe-area-inset-bottom));
+        max-width: calc(100vw - 24px);
+        text-align: center;
+        border-radius: 12px;
+        font-size: 12.5px;
+      }
+
+      .theory-fab {
+        right: 14px;
+        bottom: calc(16px + env(safe-area-inset-bottom));
+        padding: 11px 15px;
+        font-size: 13.5px;
+      }
+
+      .drawer-backdrop {
+        align-items: flex-end;
+        justify-content: center;
+      }
+
+      .theory-drawer {
+        width: 100%;
+        height: auto;
+        max-height: 84vh;
+        border-radius: 18px 18px 0 0;
+        transform: translateY(100%);
+      }
+
+      .drawer-backdrop.open .theory-drawer {
+        transform: translateY(0);
+      }
+
+      .drawer-handle {
+        display: block;
+      }
+
+      .drawer-header {
+        padding: 8px 14px 10px;
+      }
+
+      .drawer-body {
+        padding: 14px 14px 18px;
+      }
+
+      .drawer-footer {
+        padding: 10px 14px calc(12px + env(safe-area-inset-bottom));
+      }
+
+      .drawer-footer .btn {
+        flex: 1 1 auto;
+        min-height: 42px;
+      }
+    }
+
+    @media print {
+      .topbar, .sidebar, .section-header-right, .section-footer, .modal-backdrop, .toast, .theory-fab, .drawer-backdrop {
+        display: none !important;
+      }
+      .layout {
+        display: block;
+        padding: 0;
+      }
+      .section-card {
+        box-shadow: none;
+        break-inside: avoid-page;
+        margin-bottom: 18px;
+      }
+      .theory-wrap.collapsed {
+        display: block !important;
+      }
+    }
+
+    .back-home {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--primary);
+      background: #edf2ff;
+      border: 1px solid #c7d2fe;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .back-home:hover { background: #e0e7ff; }
+    @media (max-width: 680px) {
+      .back-home span.bh-text { display: none; }
+      .back-home { padding: 5px 9px; font-size: 12px; }
+    }
+    @media print { .back-home { display: none !important; } }
+  </style>
+</head>
+<body>
+
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a class="back-home" href="./index.html" title="Quay về trang chủ 16 chuyên đề">← <span class="bh-text">Trang chủ</span></a>
+      <div class="brand">
+        <div class="brand-badge">CĐ<span>11</span></div>
+        <div class="brand-text">
+          <h1>Tính từ, Trạng từ & Câu so sánh</h1>
+          <p>Câu so sánh.docx · 8 mục · 80 câu trắc nghiệm</p>
+        </div>
+      </div>
+
+      <div class="topbar-stats" id="globalStats">
+        <span class="stat-pill" id="statAnswered">Đã chọn: 0/80</span>
+        <span class="stat-pill good" id="statCorrect">Đúng: 0</span>
+        <span class="stat-pill bad" id="statWrong">Sai: 0</span>
+      </div>
+
+      <div class="topbar-actions">
+        <button class="btn btn-sm" id="btnToggleAllTheory" type="button">Thu gọn lí thuyết</button>
+        <button class="btn btn-sm btn-retry" id="btnRetryAllWrong" type="button" disabled>Làm lại câu sai (0)</button>
+        <button class="btn btn-sm btn-primary" id="btnSubmitAll" type="button">Nộp tất cả</button>
+      </div>
+    </div>
+    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Mục lục 8 mục">
+      <div class="sidebar-header">
+        <h2>Mục lục chuyên đề (8 phần)</h2>
+      </div>
+      <nav class="sidebar-nav" id="sidebarNav"></nav>
+      <div class="sidebar-footer">
+        <button class="btn btn-sm btn-danger-ghost" id="btnResetAll" type="button">Xóa toàn bộ tiến độ</button>
+      </div>
+    </aside>
+
+    <main class="main" id="mainContent">
+      <section class="intro-card">
+        <div>
+          <h2>Tính từ, Trạng từ & Câu so sánh</h2>
+          <p>Mỗi phần gồm <strong>tóm tắt lí thuyết, công thức, ví dụ và lưu ý</strong> trích từ <em>Câu so sánh.docx</em> kèm <strong>10 câu trắc nghiệm</strong> ngay bên dưới. Bấm <strong>📘 Lí thuyết</strong> ở góc dưới bên phải để tra cứu nhanh bất cứ lúc nào, nộp từng mục hoặc nộp cả 80 câu và làm lại riêng câu sai.</p>
+        </div>
+        <div class="intro-chips">
+          <span class="intro-chip">📘 8 phần · 80 câu</span>
+          <span class="intro-chip">✍️ 10 câu / mục</span>
+          <span class="intro-chip">🔁 Tự động lưu bài</span>
+          <span class="intro-chip">💡 Giải thích chi tiết</span>
+        </div>
+      </section>
+
+      <div id="sectionsContainer"></div>
+    </main>
+  </div>
+
+  <!-- Summary Modal -->
+  <div class="modal-backdrop" id="resultModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <h3 id="modalTitle">Kết quả tổng hợp — Chuyên đề 11: Tính từ, Trạng từ & Câu so sánh</h3>
+          <p style="margin:3px 0 0;font-size:13px;color:var(--muted);">Nhấn vào từng mục bên dưới để chuyển nhanh tới phần cần xem lại.</p>
+        </div>
+        <button class="modal-close" id="btnCloseModal" type="button" aria-label="Đóng">×</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-footer">
+        <button class="btn btn-retry" id="modalRetryWrong" type="button">Làm lại tất cả câu sai</button>
+        <button class="btn btn-primary" id="modalCloseBtn" type="button">Xem chi tiết & giải thích</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Theory Button -->
+  <button type="button" class="theory-fab" id="theoryFab" aria-haspopup="dialog" aria-controls="theoryDrawer">
+    <span>📘 Lí thuyết</span>
+    <span class="fab-sec-pill" id="fabSecPill">Mục 1</span>
+  </button>
+
+  <!-- Quick Theory Drawer / Bottom Sheet -->
+  <div class="drawer-backdrop" id="theoryDrawerBackdrop" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="theory-drawer" id="theoryDrawer">
+      <div class="drawer-handle" aria-hidden="true"></div>
+      <div class="drawer-header">
+        <div>
+          <h3 id="drawerTitle">Tra cứu lí thuyết nhanh</h3>
+          <p>Chọn mục bên dưới để xem ngay ngữ pháp không cần cuộn lên.</p>
+        </div>
+        <button class="modal-close" id="btnCloseDrawer" type="button" aria-label="Đóng">×</button>
+      </div>
+      <div class="drawer-tabs" id="drawerTabs" role="tablist" aria-label="Danh sách 8 mục ngữ pháp"></div>
+      <div class="drawer-body" id="drawerBody"></div>
+      <div class="drawer-footer">
+        <button class="btn btn-sm" id="btnDrawerJump" type="button">Nhảy tới bài tập Mục 1</button>
+        <button class="btn btn-sm btn-primary" id="btnDrawerCloseFooter" type="button">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const STORAGE_KEY = "cd11_cau_so_sanh_v1";
+
+    const SECTIONS = [
+  {
+    "id": 1,
+    "shortTitle": "Adj vs Adv & Linking verbs",
+    "title": "1. Tính từ (Adj) vs Trạng từ (Adv) & Động từ liên kết",
+    "page": "Câu so sánh.docx",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">• <strong>Adj</strong>: miêu tả danh từ (<em>Adj + N</em>) hoặc đứng sau <strong>linking verbs</strong>: <em>be, look, become, get, feel, find, taste, keep, stay</em><br/>• <strong>Adv = Adj + ly</strong>: miêu tả động từ thường, tính từ hoặc trạng từ khác</div>\n  <div class=\"note-box\">\n    <strong>★ Lưu ý với “taste”:</strong> Nghĩa “có vị” → + <strong>Adj</strong> (<em>The cake tastes good</em>). Nghĩa “nếm thử” → + <strong>Adv</strong> (<em>He tastes the cake quickly</em>).\n  </div>\n</div>\n",
+    "questions": [
+      {
+        "q": "He plays soccer very ______.",
+        "opts": [
+          "badness",
+          "badly",
+          "bad",
+          "worse than"
+        ],
+        "ans": 1,
+        "exp": "Bổ nghĩa động từ thường <em>plays</em> → dùng trạng từ <strong>badly</strong>."
+      },
+      {
+        "q": "She feels very ______ because she failed the test.",
+        "opts": [
+          "sadden",
+          "sadly",
+          "sad",
+          "sadness"
+        ],
+        "ans": 2,
+        "exp": "Sau linking verb <em>feels</em> dùng <strong>tính từ</strong> (<em>sad</em>)."
+      },
+      {
+        "q": "This soup tastes really ______!",
+        "opts": [
+          "delicious",
+          "deliciously",
+          "delicacy",
+          "more deliciously"
+        ],
+        "ans": 0,
+        "exp": "<em>taste</em> nghĩa “có vị” là linking verb → dùng tính từ <strong>delicious</strong>."
+      },
+      {
+        "q": "The chef tasted the soup ______ before serving it.",
+        "opts": [
+          "quickness",
+          "quick",
+          "quickly",
+          "quicker"
+        ],
+        "ans": 2,
+        "exp": "<em>taste</em> nghĩa “nếm thử” là động từ thường → dùng trạng từ <strong>quickly</strong>."
+      },
+      {
+        "q": "He became very ______ after working all day.",
+        "opts": [
+          "tiredly",
+          "tired",
+          "tiringly",
+          "tire"
+        ],
+        "ans": 1,
+        "exp": "Sau <em>became</em> dùng tính từ → <strong>tired</strong>."
+      },
+      {
+        "q": "Lan sings ______ at the school concert.",
+        "opts": [
+          "beauty",
+          "more beautiful",
+          "beautiful",
+          "beautifully"
+        ],
+        "ans": 3,
+        "exp": "Bổ nghĩa động từ thường <em>sings</em> → dùng trạng từ <strong>beautifully</strong>."
+      },
+      {
+        "q": "Keep ______ during the library study hours.",
+        "opts": [
+          "quiet",
+          "quietly",
+          "quiets",
+          "quietness"
+        ],
+        "ans": 0,
+        "exp": "<em>keep</em> là linking verb → <strong>keep + Adj</strong> (<em>keep quiet</em>)."
+      },
+      {
+        "q": "It is a ______ flower.",
+        "opts": [
+          "beautiful",
+          "beautifully",
+          "beautify",
+          "beauty"
+        ],
+        "ans": 0,
+        "exp": "Trước danh từ <em>flower</em> dùng tính từ → <strong>beautiful</strong>."
+      },
+      {
+        "q": "They answered the question ______.",
+        "opts": [
+          "careless",
+          "carefully",
+          "care",
+          "careful"
+        ],
+        "ans": 1,
+        "exp": "Bổ nghĩa động từ thường <em>answered</em> → trạng từ <strong>carefully</strong>."
+      },
+      {
+        "q": "Your new haircut looks ______!",
+        "opts": [
+          "greatly",
+          "more greatly",
+          "greatness",
+          "great"
+        ],
+        "ans": 3,
+        "exp": "Sau linking verb <em>looks</em> dùng tính từ → <strong>great</strong>."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "shortTitle": "Từ đặc biệt & Adj đuôi -ly",
+    "title": "2. Trạng từ đặc biệt (fast / hard / late) & Tính từ đuôi -ly",
+    "page": "Câu so sánh.docx",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    • <strong>good → well</strong> · <strong>fast → fast</strong> · <strong>hard → hard</strong> · <strong>late → late</strong><br/>\n    • <em>hardly</em> = hầu như không · <em>lately</em> = gần đây\n  </div>\n  <div class=\"note-box\">\n    <strong>★ Tính từ đuôi -ly (không phải trạng từ):</strong> <em>lonely</em> (cô đơn), <em>lovely</em> (đáng yêu), <em>friendly</em> (thân thiện), <em>likely</em> (có khả năng), <em>silly</em> (ngốc nghếch), <em>early</em> (sớm).\n  </div>\n</div>\n",
+    "questions": [
+      {
+        "q": "He works very ______ to support his family.",
+        "opts": [
+          "hard",
+          "hardly",
+          "hardness",
+          "more hard"
+        ],
+        "ans": 0,
+        "exp": "<strong>hard</strong> (chăm chỉ) vừa là tính từ vừa là trạng từ. <em>hardly</em> = hầu như không."
+      },
+      {
+        "q": "Have you seen Lan ______? She hasn’t been to class for days.",
+        "opts": [
+          "late",
+          "latest",
+          "later",
+          "lately"
+        ],
+        "ans": 3,
+        "exp": "<strong>lately</strong> = gần đây."
+      },
+      {
+        "q": "She plays the piano very ______.",
+        "opts": [
+          "better than",
+          "good",
+          "goodly",
+          "well"
+        ],
+        "ans": 3,
+        "exp": "Trạng từ của <em>good</em> là <strong>well</strong>."
+      },
+      {
+        "q": "He runs very ______.",
+        "opts": [
+          "fastly",
+          "fastness",
+          "fast",
+          "faster than"
+        ],
+        "ans": 2,
+        "exp": "<em>fast</em> không thêm <em>-ly</em> (Adj = Adv = <strong>fast</strong>)."
+      },
+      {
+        "q": "I can ______ hear you because the music is too loud.",
+        "opts": [
+          "hardly",
+          "hardness",
+          "hard",
+          "harder"
+        ],
+        "ans": 0,
+        "exp": "<strong>hardly</strong> = hầu như không."
+      },
+      {
+        "q": "She arrived ______ for the meeting this morning.",
+        "opts": [
+          "lately",
+          "lateness",
+          "late",
+          "later than"
+        ],
+        "ans": 2,
+        "exp": "<strong>late</strong> = muộn (<em>lately</em> = gần đây)."
+      },
+      {
+        "q": "Từ nào sau đây là <strong>tính từ đuôi -ly</strong>?",
+        "opts": [
+          "happily",
+          "badly",
+          "friendly",
+          "quickly"
+        ],
+        "ans": 2,
+        "exp": "<strong>friendly</strong> (cùng với <em>lonely, lovely, likely, silly, early</em>) là tính từ đuôi <em>-ly</em>."
+      },
+      {
+        "q": "He feels ______ when his parents are away.",
+        "opts": [
+          "loneliness",
+          "lonely",
+          "lone",
+          "along"
+        ],
+        "ans": 1,
+        "exp": "Sau <em>feels</em> cần tính từ → <strong>lonely</strong> (cô đơn)."
+      },
+      {
+        "q": "She is a ______ little girl.",
+        "opts": [
+          "love",
+          "loved",
+          "lovingly",
+          "lovely"
+        ],
+        "ans": 3,
+        "exp": "Trước danh từ <em>little girl</em> cần tính từ → <strong>lovely</strong>."
+      },
+      {
+        "q": "The train arrived ______ so we had extra time.",
+        "opts": [
+          "earlily",
+          "early",
+          "earliness",
+          "earlier than"
+        ],
+        "ans": 1,
+        "exp": "<em>early</em> vừa là tính từ vừa là trạng từ (sớm)."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "shortTitle": "So sánh bằng",
+    "title": "3. So sánh bằng (as … as)",
+    "page": "Câu so sánh.docx",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    • <strong>as + adj/adv + as</strong> (bằng nhau)<br/>\n    • <strong>not as / so + adj/adv + as</strong> (không bằng)<br/>\n    • Với danh từ: <strong>as many / few + N số nhiều + as</strong> · <strong>as much / little + N không đếm được + as</strong>\n  </div>\n</div>\n",
+    "questions": [
+      {
+        "q": "This box is not ______ heavy as that one.",
+        "opts": [
+          "more",
+          "than",
+          "very",
+          "so"
+        ],
+        "ans": 3,
+        "exp": "So sánh không bằng: <strong>not as / so + adj + as</strong>."
+      },
+      {
+        "q": "Nam is as ______ as his older brother.",
+        "opts": [
+          "more tall",
+          "tall",
+          "taller",
+          "tallest"
+        ],
+        "ans": 1,
+        "exp": "Giữa <em>as … as</em> giữ tính từ/trạng từ nguyên thể → <strong>tall</strong>."
+      },
+      {
+        "q": "She doesn’t have as ______ books as I do.",
+        "opts": [
+          "many",
+          "less",
+          "much",
+          "little"
+        ],
+        "ans": 0,
+        "exp": "<em>books</em> là danh từ đếm được số nhiều → <strong>as many + N + as</strong>."
+      },
+      {
+        "q": "He earns as ______ money as his sister.",
+        "opts": [
+          "more",
+          "many",
+          "few",
+          "much"
+        ],
+        "ans": 3,
+        "exp": "<em>money</em> không đếm được → <strong>as much + N + as</strong>."
+      },
+      {
+        "q": "My dog runs as ______ as yours.",
+        "opts": [
+          "fastest",
+          "faster",
+          "fast",
+          "more fast"
+        ],
+        "ans": 2,
+        "exp": "So sánh bằng với trạng từ → giữ nguyên thể <strong>fast</strong>."
+      },
+      {
+        "q": "This test is not as ______ as the last one.",
+        "opts": [
+          "easy",
+          "easiest",
+          "easier",
+          "more easy"
+        ],
+        "ans": 0,
+        "exp": "Sau <em>not as</em> dùng tính từ nguyên thể → <strong>easy</strong>."
+      },
+      {
+        "q": "Today isn’t ______ cold as yesterday.",
+        "opts": [
+          "so",
+          "more",
+          "than",
+          "most"
+        ],
+        "ans": 0,
+        "exp": "Trong câu phủ định có thể dùng <strong>not so / as + adj + as</strong>."
+      },
+      {
+        "q": "There are as ______ students in Class 9A as in Class 9B.",
+        "opts": [
+          "much",
+          "many",
+          "more",
+          "little"
+        ],
+        "ans": 1,
+        "exp": "<em>students</em> số nhiều → <strong>many</strong>."
+      },
+      {
+        "q": "She speaks English as ______ as a native speaker.",
+        "opts": [
+          "better",
+          "good",
+          "well",
+          "best"
+        ],
+        "ans": 2,
+        "exp": "Bổ nghĩa động từ thường <em>speaks</em> → dùng trạng từ <strong>well</strong>."
+      },
+      {
+        "q": "Chọn câu so sánh bằng <strong>ĐÚNG</strong>:",
+        "opts": [
+          "He is as taller as me.",
+          "He is as tall than me.",
+          "He is as tall as me.",
+          "He is so tall as me."
+        ],
+        "ans": 2,
+        "exp": "Câu khẳng định dùng <strong>as + adj + as</strong>."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "shortTitle": "So sánh hơn",
+    "title": "4. So sánh hơn (Comparative)",
+    "page": "Câu so sánh.docx",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    • Từ ngắn (1 âm tiết): <strong>adj-er + than</strong><br/>\n    • Từ dài (2 âm tiết trở lên): <strong>more + adj/adv + than</strong>\n  </div>\n  <div class=\"note-box\">\n    <strong>★ Lưu ý:</strong> Từ 2 âm tiết tận cùng là <code>y, le, ow, er</code> được coi là <strong>từ ngắn</strong>: <em>happier, simpler, yellower, cleverer, lonelier</em>.<br/>\n    Riêng <strong>trạng từ đuôi -ly</strong> (như <em>badly, slowly</em>) không tính là từ ngắn → <em>more slowly</em>.\n  </div>\n</div>\n",
+    "questions": [
+      {
+        "q": "My house is ______ than yours.",
+        "opts": [
+          "biggest",
+          "more big",
+          "big",
+          "bigger"
+        ],
+        "ans": 3,
+        "exp": "<em>big</em> là tính từ ngắn (1 âm tiết) → gấp đôi phụ âm: <strong>bigger</strong>."
+      },
+      {
+        "q": "This book is ______ than the one I read yesterday.",
+        "opts": [
+          "interestinger",
+          "the most interesting",
+          "interesting",
+          "more interesting"
+        ],
+        "ans": 3,
+        "exp": "<em>interesting</em> là tính từ dài → <strong>more interesting than</strong>."
+      },
+      {
+        "q": "She looks ______ today than she did yesterday.",
+        "opts": [
+          "happy",
+          "happier",
+          "more happy",
+          "happiest"
+        ],
+        "ans": 1,
+        "exp": "<em>happy</em> (2 âm tiết tận cùng <em>-y</em>) coi là từ ngắn → <strong>happier</strong>."
+      },
+      {
+        "q": "This exercise is ______ than the previous one.",
+        "opts": [
+          "more simple",
+          "simplest",
+          "simpler",
+          "simple"
+        ],
+        "ans": 2,
+        "exp": "<em>simple</em> tận cùng <em>-le</em> coi là từ ngắn → <strong>simpler</strong>."
+      },
+      {
+        "q": "Tom is ______ than his brother.",
+        "opts": [
+          "clever",
+          "the cleverer",
+          "more cleverest",
+          "cleverer"
+        ],
+        "ans": 3,
+        "exp": "<em>clever</em> tận cùng <em>-er</em> coi là từ ngắn → <strong>cleverer</strong>."
+      },
+      {
+        "q": "He drives ______ than his father.",
+        "opts": [
+          "slowly",
+          "most slowly",
+          "more slowly",
+          "slowlier"
+        ],
+        "ans": 2,
+        "exp": "Trạng từ đuôi <em>-ly</em> không tính là từ ngắn → <strong>more slowly</strong>."
+      },
+      {
+        "q": "Gold is ______ than silver.",
+        "opts": [
+          "more expensive",
+          "expensive",
+          "most expensive",
+          "expensiver"
+        ],
+        "ans": 0,
+        "exp": "Tính từ dài → <strong>more expensive than</strong>."
+      },
+      {
+        "q": "The street gets ______ after 6 p.m.",
+        "opts": [
+          "narrow",
+          "narrower",
+          "more narrowest",
+          "narrowest"
+        ],
+        "ans": 1,
+        "exp": "<em>narrow</em> tận cùng <em>-ow</em> coi là từ ngắn → <strong>narrower</strong>."
+      },
+      {
+        "q": "A car is ______ than a bicycle.",
+        "opts": [
+          "faster",
+          "fast",
+          "more fast",
+          "fastest"
+        ],
+        "ans": 0,
+        "exp": "Từ ngắn → <strong>faster</strong>."
+      },
+      {
+        "q": "She feels ______ at night than during the day.",
+        "opts": [
+          "lonely",
+          "lonelier",
+          "the loneliest",
+          "more lonelier"
+        ],
+        "ans": 1,
+        "exp": "<em>lonely</em> tận cùng <em>-y</em> → <strong>lonelier</strong>."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "shortTitle": "So sánh hơn nhất",
+    "title": "5. So sánh hơn nhất & Thứ tự (Superlative)",
+    "page": "Câu so sánh.docx",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    • Từ ngắn: <strong>the + adj-est</strong> · Từ dài: <strong>the most + adj/adv</strong><br/>\n    • Với số thứ tự: <strong>the second / third / fourth… + adj-est / most adj</strong> (VD: <em>Nam is the second tallest student.</em>)\n  </div>\n</div>\n",
+    "questions": [
+      {
+        "q": "Mount Everest is ______ mountain in the world.",
+        "opts": [
+          "highest",
+          "higher",
+          "the higher",
+          "the highest"
+        ],
+        "ans": 3,
+        "exp": "So sánh hơn nhất với từ ngắn → <strong>the highest</strong>."
+      },
+      {
+        "q": "She is ______ girl in our school.",
+        "opts": [
+          "most beautiful",
+          "the most beautiful",
+          "the beautifullest",
+          "more beautiful"
+        ],
+        "ans": 1,
+        "exp": "Tính từ dài → <strong>the most beautiful</strong>."
+      },
+      {
+        "q": "Nam is the ______ tallest student in my class.",
+        "opts": [
+          "twice",
+          "both",
+          "second",
+          "two"
+        ],
+        "ans": 2,
+        "exp": "Dùng số thứ tự: <strong>the second tallest</strong> (cao thứ hai)."
+      },
+      {
+        "q": "This is ______ day of my life!",
+        "opts": [
+          "the happiest",
+          "happiest",
+          "most happy",
+          "the happier"
+        ],
+        "ans": 0,
+        "exp": "<em>happy</em> (từ ngắn) → <strong>the happiest</strong>."
+      },
+      {
+        "q": "What is ______ river in Vietnam?",
+        "opts": [
+          "the longest",
+          "most long",
+          "longest",
+          "the longer"
+        ],
+        "ans": 0,
+        "exp": "So sánh hơn nhất luôn có <strong>the</strong> → <strong>the longest</strong>."
+      },
+      {
+        "q": "That was ______ movie I have ever watched.",
+        "opts": [
+          "the boringer",
+          "the most boring",
+          "more boring",
+          "most boring"
+        ],
+        "ans": 1,
+        "exp": "Tính từ dài → <strong>the most boring</strong>."
+      },
+      {
+        "q": "Lan is the ______ cleverest student in her group.",
+        "opts": [
+          "third",
+          "thrice",
+          "three",
+          "thirty"
+        ],
+        "ans": 0,
+        "exp": "Số thứ tự: <strong>the third cleverest</strong>."
+      },
+      {
+        "q": "December is usually ______ month of the year here.",
+        "opts": [
+          "the colder",
+          "coldest",
+          "the coldest",
+          "colder"
+        ],
+        "ans": 2,
+        "exp": "So sánh hơn nhất → <strong>the coldest</strong>."
+      },
+      {
+        "q": "He is ______ student in the entire class.",
+        "opts": [
+          "more hard-working",
+          "most hard-working",
+          "hard-workingest",
+          "the most hard-working"
+        ],
+        "ans": 3,
+        "exp": "Tính từ dài → <strong>the most hard-working</strong>."
+      },
+      {
+        "q": "Which planet is ______ to the Sun?",
+        "opts": [
+          "closest",
+          "the closest",
+          "the closer",
+          "closer"
+        ],
+        "ans": 1,
+        "exp": "So sánh hơn nhất → <strong>the closest</strong>."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "shortTitle": "So sánh bất quy tắc",
+    "title": "6. Các tính từ / trạng từ so sánh bất quy tắc",
+    "page": "Câu so sánh.docx",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <table class=\"theory-table\">\n    <thead><tr><th>Gốc</th><th>So sánh hơn</th><th>So sánh hơn nhất</th></tr></thead>\n    <tbody>\n      <tr><td><strong>good</strong> (adj) / <strong>well</strong> (adv)</td><td><strong>better</strong></td><td><strong>the best</strong></td></tr>\n      <tr><td><strong>bad</strong> (adj) / <strong>badly</strong> (adv)</td><td><strong>worse</strong></td><td><strong>the worst</strong></td></tr>\n      <tr><td><strong>far</strong> (xa)</td><td><strong>farther / further</strong></td><td><strong>the farthest / the furthest</strong></td></tr>\n      <tr><td><strong>little</strong> (ít)</td><td><strong>less</strong></td><td><strong>the least</strong></td></tr>\n      <tr><td><strong>many / much</strong> (nhiều)</td><td><strong>more</strong></td><td><strong>the most</strong></td></tr>\n    </tbody>\n  </table>\n</div>\n",
+    "questions": [
+      {
+        "q": "He plays badminton ______ than anyone else on the team.",
+        "opts": [
+          "badly",
+          "more badly",
+          "worst",
+          "worse"
+        ],
+        "ans": 3,
+        "exp": "Bất quy tắc: <em>bad/badly → <strong>worse</strong> → the worst</em>."
+      },
+      {
+        "q": "This is ______ cake I have ever tasted!",
+        "opts": [
+          "the best",
+          "better",
+          "the goodest",
+          "good"
+        ],
+        "ans": 0,
+        "exp": "Bất quy tắc: <em>good → better → <strong>the best</strong></em>."
+      },
+      {
+        "q": "Yesterday was ______ day of the week because of the heavy storm.",
+        "opts": [
+          "the baddest",
+          "the worst",
+          "the worse",
+          "worse"
+        ],
+        "ans": 1,
+        "exp": "So sánh hơn nhất của <em>bad</em> là <strong>the worst</strong>."
+      },
+      {
+        "q": "My house is ______ from school than yours.",
+        "opts": [
+          "far",
+          "farer",
+          "the farthest",
+          "farther"
+        ],
+        "ans": 3,
+        "exp": "Bất quy tắc: <em>far → <strong>farther / further</strong></em>."
+      },
+      {
+        "q": "I have ______ free time this week than last week.",
+        "opts": [
+          "more little",
+          "least",
+          "less",
+          "little"
+        ],
+        "ans": 2,
+        "exp": "Bất quy tắc: <em>little → <strong>less</strong> → the least</em>."
+      },
+      {
+        "q": "She sings ______ than her sister.",
+        "opts": [
+          "gooder",
+          "more well",
+          "best",
+          "better"
+        ],
+        "ans": 3,
+        "exp": "Bất quy tắc: <em>well → <strong>better</strong></em>."
+      },
+      {
+        "q": "We need ______ chairs for the guests.",
+        "opts": [
+          "mucher",
+          "most",
+          "more",
+          "many"
+        ],
+        "ans": 2,
+        "exp": "So sánh hơn của <em>many/much</em> là <strong>more</strong>."
+      },
+      {
+        "q": "Which student has ______ mistakes in the test?",
+        "opts": [
+          "less",
+          "the least",
+          "the less",
+          "little"
+        ],
+        "ans": 1,
+        "exp": "So sánh hơn nhất của <em>little</em> là <strong>the least</strong>."
+      },
+      {
+        "q": "Who got ______ points in the quiz?",
+        "opts": [
+          "many",
+          "more",
+          "the most",
+          "most of"
+        ],
+        "ans": 2,
+        "exp": "So sánh hơn nhất của <em>many</em> là <strong>the most</strong>."
+      },
+      {
+        "q": "Today’s weather is much ______ than yesterday’s.",
+        "opts": [
+          "worse",
+          "bad",
+          "badder",
+          "worst"
+        ],
+        "ans": 0,
+        "exp": "Trước <em>than</em> dùng so sánh hơn bất quy tắc → <strong>worse</strong>."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "shortTitle": "So sánh tăng tiến",
+    "title": "7. So sánh tăng tiến (Càng … càng …)",
+    "page": "Câu so sánh.docx",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    <strong>① 1 tính từ</strong> (thường đi với <em>get, become</em>):<br/>\n    • Ngắn: <strong>adj-er and adj-er</strong> (<em>It is getting hotter and hotter.</em>)<br/>\n    • Dài: <strong>more and more + adj</strong> (<em>He becomes more and more handsome.</em>)\n  </div>\n  <div class=\"formula\">\n    <strong>② 2 tính từ (so sánh kép):</strong><br/>\n    <strong>The + SS hơn + S + V, the + SS hơn + S + V</strong><br/>\n    <em>→ The more I eat, the fatter I am.</em>\n  </div>\n</div>\n",
+    "questions": [
+      {
+        "q": "The weather is getting ______ as summer approaches.",
+        "opts": [
+          "more and more hot",
+          "hot and hot",
+          "the hottest",
+          "hotter and hotter"
+        ],
+        "ans": 3,
+        "exp": "Tăng tiến 1 tính từ ngắn: <strong>adj-er and adj-er</strong>."
+      },
+      {
+        "q": "She is becoming ______.",
+        "opts": [
+          "the more beautiful",
+          "most and most beautiful",
+          "more and more beautiful",
+          "beautifuler and beautifuler"
+        ],
+        "ans": 2,
+        "exp": "Tăng tiến 1 tính từ dài: <strong>more and more + adj</strong>."
+      },
+      {
+        "q": "______ you practice, ______ you will speak English.",
+        "opts": [
+          "More / better",
+          "The more / the better",
+          "More / the better",
+          "The most / the best"
+        ],
+        "ans": 1,
+        "exp": "So sánh kép: <strong>The + SS hơn + S + V, the + SS hơn + S + V</strong>."
+      },
+      {
+        "q": "The ______ she eats, the ______ she feels.",
+        "opts": [
+          "much / fatter",
+          "more / fat",
+          "most / fattest",
+          "more / fatter"
+        ],
+        "ans": 3,
+        "exp": "Cả 2 vế đều dùng so sánh hơn → <strong>more / fatter</strong>."
+      },
+      {
+        "q": "The ______ I read, the ______ I understand.",
+        "opts": [
+          "more / more",
+          "many / many",
+          "most / most",
+          "much / much"
+        ],
+        "ans": 0,
+        "exp": "Càng đọc nhiều càng hiểu nhiều → <strong>The more…, the more…</strong>"
+      },
+      {
+        "q": "The days are getting ______ in autumn.",
+        "opts": [
+          "more and more short",
+          "the shortest",
+          "shorter and shorter",
+          "short and short"
+        ],
+        "ans": 2,
+        "exp": "<em>short</em> là tính từ ngắn → <strong>shorter and shorter</strong>."
+      },
+      {
+        "q": "The ______ you study, the ______ your grades will be.",
+        "opts": [
+          "harder / better",
+          "hard / good",
+          "more hard / better",
+          "hardest / best"
+        ],
+        "ans": 0,
+        "exp": "So sánh kép: <strong>harder / better</strong>."
+      },
+      {
+        "q": "Cities are becoming ______ every year.",
+        "opts": [
+          "the most crowded",
+          "more and more crowded",
+          "crowdeder and crowdeder",
+          "crowded and crowded"
+        ],
+        "ans": 1,
+        "exp": "<em>crowded</em> (tính từ dài) → <strong>more and more crowded</strong>."
+      },
+      {
+        "q": "The ______ the test is, the ______ students feel.",
+        "opts": [
+          "hard / nervous",
+          "more hard / more nervous",
+          "harder / more nervous",
+          "hardest / most nervous"
+        ],
+        "ans": 2,
+        "exp": "Vế 1 từ ngắn (<em>harder</em>), vế 2 từ dài (<em>more nervous</em>)."
+      },
+      {
+        "q": "The ______ he sings, the ______ he becomes.",
+        "opts": [
+          "more beautifully / more famous",
+          "most beautifully / most famous",
+          "beautifuller / famouser",
+          "beautifully / famous"
+        ],
+        "ans": 0,
+        "exp": "Cả hai vế đều là từ dài → <strong>more beautifully / more famous</strong>."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "shortTitle": "Gấp lần & Nhấn mạnh",
+    "title": "8. So sánh gấp lần & Từ nhấn mạnh (much / a bit / a little)",
+    "page": "Câu so sánh.docx",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    <strong>So sánh gấp lần:</strong> <strong>số lần + as + adj + as</strong><br/>\n    <em>once</em> (1 lần) · <em>twice</em> (2 lần) · <em>three times</em> (3 lần) · <em>ten times</em> (10 lần)…<br/>\n    <em>→ I am twice as tall as Nam.</em>\n  </div>\n  <div class=\"formula\">\n    <strong>Nhấn mạnh trước so sánh hơn:</strong><br/>\n    • <strong>much</strong> (nhiều hơn hẳn) · <strong>a bit / a little</strong> (ít, một chút)<br/>\n    <em>→ She is much taller than me. · This bag is a little more expensive.</em>\n  </div>\n</div>\n",
+    "questions": [
+      {
+        "q": "My house is ______ as big as yours.",
+        "opts": [
+          "second",
+          "twice",
+          "double than",
+          "two"
+        ],
+        "ans": 1,
+        "exp": "So sánh gấp lần: <strong>twice + as + adj + as</strong>."
+      },
+      {
+        "q": "This new phone is ______ more expensive than my old one.",
+        "opts": [
+          "much",
+          "many",
+          "so",
+          "very"
+        ],
+        "ans": 0,
+        "exp": "Nhấn mạnh trước so sánh hơn dùng <strong>much</strong> (không dùng <em>very</em>)."
+      },
+      {
+        "q": "He is ______ taller than his younger brother.",
+        "opts": [
+          "so",
+          "too",
+          "a little",
+          "very"
+        ],
+        "ans": 2,
+        "exp": "Nhấn mạnh mức độ nhẹ trước so sánh hơn: <strong>a little / a bit</strong>."
+      },
+      {
+        "q": "A car is ______ times as fast as a bicycle.",
+        "opts": [
+          "fives",
+          "fifth",
+          "fifteen than",
+          "five"
+        ],
+        "ans": 3,
+        "exp": "Công thức gấp lần: <strong>số đếm + times + as + adj + as</strong>."
+      },
+      {
+        "q": "She feels ______ better today.",
+        "opts": [
+          "too",
+          "so",
+          "very",
+          "a bit"
+        ],
+        "ans": 3,
+        "exp": "<strong>a bit + SS hơn</strong> (đỡ hơn một chút)."
+      },
+      {
+        "q": "This dictionary is ______ times as thick as my notebook.",
+        "opts": [
+          "three",
+          "third",
+          "thrice than",
+          "more three"
+        ],
+        "ans": 0,
+        "exp": "<strong>three times as + adj + as</strong>."
+      },
+      {
+        "q": "He is ______ more intelligent than me.",
+        "opts": [
+          "too",
+          "many",
+          "much",
+          "very"
+        ],
+        "ans": 2,
+        "exp": "<strong>much + SS hơn</strong> (thông minh hơn nhiều)."
+      },
+      {
+        "q": "Chọn câu nhấn mạnh so sánh hơn <strong>ĐÚNG</strong>:",
+        "opts": [
+          "She is very taller than me.",
+          "She is much taller than me.",
+          "She is so taller than me.",
+          "She is too taller than me."
+        ],
+        "ans": 1,
+        "exp": "Chỉ dùng <strong>much / a bit / a little</strong> trước so sánh hơn."
+      },
+      {
+        "q": "This box is twice as ______ as that one.",
+        "opts": [
+          "more heavy",
+          "heavy",
+          "heaviest",
+          "heavier"
+        ],
+        "ans": 1,
+        "exp": "Giữa <em>as … as</em> luôn giữ tính từ nguyên thể → <strong>heavy</strong>."
+      },
+      {
+        "q": "Today is a ______ colder than yesterday.",
+        "opts": [
+          "many",
+          "very",
+          "lot of",
+          "bit"
+        ],
+        "ans": 3,
+        "exp": "Cụm nhấn mạnh nhẹ: <strong>a bit colder</strong>."
+      }
+    ]
+  }
+];
+
+    const OPT_KEYS = ["A", "B", "C", "D"];
+    const TOTAL_QUESTIONS = SECTIONS.reduce((sum, s) => sum + s.questions.length, 0);
+
+    // State
+    function createEmptyState() {
+      const answers = {};
+      const submitted = {};
+      const retryMode = {};
+      const retryPool = {};
+      const theoryCollapsed = {};
+      SECTIONS.forEach(s => {
+        answers[s.id] = Array(s.questions.length).fill(null);
+        submitted[s.id] = false;
+        retryMode[s.id] = false;
+        retryPool[s.id] = [];
+        theoryCollapsed[s.id] = false;
+      });
+      return { answers, submitted, retryMode, retryPool, theoryCollapsed };
+    }
+
+    function loadState() {
+      const fallback = createEmptyState();
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return fallback;
+        const parsed = JSON.parse(raw);
+        SECTIONS.forEach(s => {
+          if (!Array.isArray(parsed.answers?.[s.id]) || parsed.answers[s.id].length !== s.questions.length) {
+            parsed.answers = parsed.answers || {};
+            parsed.answers[s.id] = fallback.answers[s.id];
+          }
+          parsed.submitted = parsed.submitted || {};
+          if (typeof parsed.submitted[s.id] !== "boolean") parsed.submitted[s.id] = false;
+          parsed.retryMode = parsed.retryMode || {};
+          if (typeof parsed.retryMode[s.id] !== "boolean") parsed.retryMode[s.id] = false;
+          parsed.retryPool = parsed.retryPool || {};
+          if (!Array.isArray(parsed.retryPool[s.id])) parsed.retryPool[s.id] = [];
+          parsed.theoryCollapsed = parsed.theoryCollapsed || {};
+          if (typeof parsed.theoryCollapsed[s.id] !== "boolean") parsed.theoryCollapsed[s.id] = false;
+        });
+        return parsed;
+      } catch {
+        return fallback;
+      }
+    }
+
+    let state = loadState();
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch {
+        // ignore storage errors
+      }
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+
+    // Helpers to compute section stats
+    function getSectionStats(sec) {
+      const ans = state.answers[sec.id];
+      let answered = 0, correct = 0, wrong = 0, skipped = 0;
+      const wrongIndices = [];
+      sec.questions.forEach((q, idx) => {
+        const picked = ans[idx];
+        if (picked === null) {
+          skipped++;
+          wrongIndices.push(idx);
+        } else {
+          answered++;
+          if (picked === q.ans) {
+            correct++;
+          } else {
+            wrong++;
+            wrongIndices.push(idx);
+          }
+        }
+      });
+      return {
+        total: sec.questions.length,
+        answered,
+        correct,
+        wrong,
+        skipped,
+        wrongIndices,
+        pct: Math.round((correct / sec.questions.length) * 100)
+      };
+    }
+
+    function getGlobalStats() {
+      let answered = 0, correct = 0, wrong = 0, skippedSubmitted = 0, submittedSections = 0;
+      SECTIONS.forEach(sec => {
+        const st = getSectionStats(sec);
+        answered += st.answered;
+        if (state.submitted[sec.id]) {
+          submittedSections++;
+          correct += st.correct;
+          wrong += st.wrong;
+          skippedSubmitted += st.skipped;
+        }
+      });
+      return {
+        total: TOTAL_QUESTIONS,
+        answered,
+        correct,
+        wrong,
+        skippedSubmitted,
+        needRetry: wrong + skippedSubmitted,
+        submittedSections,
+        pct: Math.round((correct / TOTAL_QUESTIONS) * 100)
+      };
+    }
+
+    function scoreBandClass(pct) {
+      if (pct >= 80) return "high";
+      if (pct >= 50) return "mid";
+      return "low";
+    }
+
+    // Render Sidebar
+    function renderSidebar() {
+      const nav = document.getElementById("sidebarNav");
+      nav.innerHTML = SECTIONS.map(sec => {
+        const st = getSectionStats(sec);
+        const isSub = state.submitted[sec.id];
+        let badgeText = `${st.answered}/${st.total}`;
+        let badgeCls = st.answered > 0 ? "progress" : "";
+        if (isSub) {
+          if (st.correct === st.total) {
+            badgeText = `${st.correct}/${st.total} ✓`;
+            badgeCls = "perfect";
+          } else {
+            badgeText = `${st.correct}/${st.total}`;
+            badgeCls = "has-wrong";
+          }
+        }
+        return `
+          <a href="#section-${sec.id}" class="nav-item" data-nav-sec="${sec.id}">
+            <span class="nav-num">${sec.id}</span>
+            <span class="nav-meta">
+              <span class="nav-title">${sec.shortTitle}</span>
+              <span class="nav-page">${sec.page}</span>
+            </span>
+            <span class="nav-badge ${badgeCls}">${badgeText}</span>
+          </a>
+        `;
+      }).join("");
+    }
+
+    // Update global header bar
+    function updateGlobalUI() {
+      const g = getGlobalStats();
+      document.getElementById("statAnswered").textContent = `Đã chọn: ${g.answered}/${g.total}`;
+      document.getElementById("statCorrect").textContent = `Đúng: ${g.correct}`;
+      document.getElementById("statWrong").textContent = `Sai: ${g.wrong}${g.skippedSubmitted ? ` (+${g.skippedSubmitted} bỏ)` : ""}`;
+      document.getElementById("progressFill").style.width = `${Math.round((g.answered / g.total) * 100)}%`;
+
+      const retryAllBtn = document.getElementById("btnRetryAllWrong");
+      retryAllBtn.textContent = `Làm lại câu sai (${g.needRetry})`;
+      retryAllBtn.disabled = g.needRetry === 0;
+
+      const allCollapsed = SECTIONS.every(s => state.theoryCollapsed[s.id]);
+      document.getElementById("btnToggleAllTheory").textContent = allCollapsed ? "Mở hết lí thuyết" : "Thu gọn lí thuyết";
+
+      renderSidebar();
+    }
+
+    // Render single section card HTML
+    function buildSectionHTML(sec) {
+      const st = getSectionStats(sec);
+      const isSub = state.submitted[sec.id];
+      const isRetry = state.retryMode[sec.id];
+      const pool = state.retryPool[sec.id];
+      const collapsed = state.theoryCollapsed[sec.id];
+
+      const visibleIndices = isRetry && pool.length > 0
+        ? pool
+        : sec.questions.map((_, i) => i);
+
+      const retryBannerHTML = isRetry && pool.length > 0 ? `
+        <div class="retry-banner">
+          <span>🔁 Đang làm lại ${pool.length} câu sai / chưa làm của Mục ${sec.id}. Chọn xong bấm “Nộp bài Mục ${sec.id}”.</span>
+          <button class="btn btn-sm" type="button" data-action="show-all" data-sec="${sec.id}">Hiện lại cả 10 câu</button>
+        </div>
+      ` : "";
+
+      const questionsHTML = visibleIndices.map(qIdx => {
+        const q = sec.questions[qIdx];
+        const picked = state.answers[sec.id][qIdx];
+        const isCorrect = isSub && picked === q.ans;
+        const isWrong = isSub && picked !== null && picked !== q.ans;
+        const isSkip = isSub && picked === null;
+
+        let cardCls = "question-card";
+        let badgeHTML = "";
+        if (isCorrect) {
+          cardCls += " state-correct";
+          badgeHTML = `<span class="q-status-badge ok">✓ Đúng</span>`;
+        } else if (isWrong) {
+          cardCls += " state-wrong";
+          badgeHTML = `<span class="q-status-badge err">✗ Sai</span>`;
+        } else if (isSkip) {
+          cardCls += " state-unanswered";
+          badgeHTML = `<span class="q-status-badge skip">○ Chưa làm</span>`;
+        }
+
+        const optsHTML = q.opts.map((opt, optIdx) => {
+          let optCls = "opt-btn";
+          if (!isSub && picked === optIdx) {
+            optCls += " selected";
+          } else if (isSub) {
+            if (optIdx === q.ans) optCls += " correct-reveal";
+            else if (picked === optIdx && optIdx !== q.ans) optCls += " wrong-reveal";
+          }
+          return `
+            <button
+              type="button"
+              class="${optCls}"
+              data-action="pick"
+              data-sec="${sec.id}"
+              data-q="${qIdx}"
+              data-opt="${optIdx}"
+              ${isSub ? "disabled" : ""}
+              aria-pressed="${picked === optIdx}"
+            >
+              <span class="opt-key">${OPT_KEYS[optIdx]}</span>
+              <span>${opt}</span>
+            </button>
+          `;
+        }).join("");
+
+        const explainHTML = isSub ? `
+          <div class="explain-box ${isCorrect ? "is-correct" : "is-wrong"}">
+            <strong class="exp-title">💡 Giải thích (Đáp án ${OPT_KEYS[q.ans]}):</strong> ${q.exp}
+          </div>
+        ` : "";
+
+        return `
+          <div class="${cardCls}" id="q-${sec.id}-${qIdx}">
+            <div class="q-top">
+              <p class="q-stem"><span class="q-num">Câu ${qIdx + 1}.</span>${q.q}</p>
+              ${badgeHTML}
+            </div>
+            <div class="options-grid">${optsHTML}</div>
+            ${explainHTML}
+          </div>
+        `;
+      }).join("");
+
+      const needRetryCount = st.wrong + st.skipped;
+      let resultHTML = `<span>Đã chọn <strong>${st.answered}/${st.total}</strong> câu</span>`;
+      if (isSub) {
+        const band = scoreBandClass(st.pct);
+        resultHTML = `
+          <span class="score-chip ${band}">Điểm: ${st.correct}/${st.total} (${st.pct}%)</span>
+          <span>Đúng: <strong style="color:var(--success)">${st.correct}</strong></span>
+          <span>Sai: <strong style="color:var(--danger)">${st.wrong}</strong></span>
+          ${st.skipped ? `<span>Bỏ trống: <strong style="color:var(--warn)">${st.skipped}</strong></span>` : ""}
+        `;
+      }
+
+      const retryBtnHTML = isSub && needRetryCount > 0 ? `
+        <button class="btn btn-sm btn-retry" type="button" data-action="retry-sec" data-sec="${sec.id}">
+          Làm lại câu sai (${needRetryCount})
+        </button>
+      ` : "";
+
+      return `
+        <section class="section-card" id="section-${sec.id}" data-sec-card="${sec.id}">
+          <div class="section-header">
+            <div class="section-title-group">
+              <span class="sec-number">${sec.id}</span>
+              <div>
+                <h2>${sec.title}</h2>
+                <span class="page-tag">${sec.page} · 10 câu trắc nghiệm</span>
+              </div>
+            </div>
+            <div class="section-header-right">
+              <button class="btn btn-sm" type="button" data-action="toggle-theory" data-sec="${sec.id}">
+                ${collapsed ? "Xem lí thuyết" : "Ẩn lí thuyết"}
+              </button>
+            </div>
+          </div>
+
+          <div class="theory-wrap ${collapsed ? "collapsed" : ""}">
+            <div class="theory-label">📘 Tóm tắt lí thuyết trọng tâm</div>
+            ${sec.theoryHTML}
+          </div>
+
+          <div class="quiz-wrap">
+            <div class="quiz-header-bar">
+              <span class="quiz-label">✍️ Bài tập trắc nghiệm — Mục ${sec.id} (${visibleIndices.length === 10 ? "10 câu" : `${visibleIndices.length}/10 câu cần làm lại`})</span>
+              ${isSub && st.correct === st.total ? `<span class="q-status-badge ok">🎉 Xuất sắc! Đúng 10/10</span>` : ""}
+            </div>
+            ${retryBannerHTML}
+            ${questionsHTML}
+          </div>
+
+          <div class="section-footer">
+            <div class="sec-result">${resultHTML}</div>
+            <div class="sec-actions">
+              <button class="btn btn-sm" type="button" data-action="reset-sec" data-sec="${sec.id}">Làm lại cả mục</button>
+              ${retryBtnHTML}
+              <button class="btn btn-sm btn-primary" type="button" data-action="submit-sec" data-sec="${sec.id}">
+                ${isSub ? "Đã nộp bài" : `Nộp bài Mục ${sec.id}`}
+              </button>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderSection(secId) {
+      const sec = SECTIONS.find(s => s.id === secId);
+      const oldEl = document.getElementById(`section-${secId}`);
+      if (!sec || !oldEl) return;
+      oldEl.outerHTML = buildSectionHTML(sec);
+      updateGlobalUI();
+      observeSections();
+    }
+
+    function renderAllSections() {
+      const container = document.getElementById("sectionsContainer");
+      container.innerHTML = SECTIONS.map(buildSectionHTML).join("");
+      updateGlobalUI();
+      observeSections();
+    }
+
+    // Event Delegation for Sections
+    document.getElementById("sectionsContainer").addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-action]");
+      if (!btn) return;
+      const action = btn.dataset.action;
+      const secId = Number(btn.dataset.sec);
+      const sec = SECTIONS.find(s => s.id === secId);
+      if (!sec) return;
+
+      if (action === "pick") {
+        if (state.submitted[secId]) return;
+        const qIdx = Number(btn.dataset.q);
+        const optIdx = Number(btn.dataset.opt);
+        state.answers[secId][qIdx] = optIdx;
+        saveState();
+        renderSection(secId);
+      } else if (action === "toggle-theory") {
+        state.theoryCollapsed[secId] = !state.theoryCollapsed[secId];
+        saveState();
+        renderSection(secId);
+      } else if (action === "submit-sec") {
+        if (state.submitted[secId]) {
+          showToast(`Mục ${secId} đã được nộp rồi!`);
+          return;
+        }
+        state.submitted[secId] = true;
+        saveState();
+        renderSection(secId);
+        const st = getSectionStats(sec);
+        showToast(`Mục ${secId}: Đúng ${st.correct}/${st.total} (${st.pct}%)`);
+      } else if (action === "retry-sec") {
+        const st = getSectionStats(sec);
+        if (st.wrongIndices.length === 0) {
+          showToast(`Mục ${secId} đã đúng hết 10/10!`);
+          return;
+        }
+        state.retryPool[secId] = [...st.wrongIndices];
+        st.wrongIndices.forEach(idx => { state.answers[secId][idx] = null; });
+        state.submitted[secId] = false;
+        state.retryMode[secId] = true;
+        saveState();
+        renderSection(secId);
+        document.getElementById(`section-${secId}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+        showToast(`Đang làm lại ${st.wrongIndices.length} câu chưa đúng ở Mục ${secId}`);
+      } else if (action === "show-all") {
+        state.retryMode[secId] = false;
+        saveState();
+        renderSection(secId);
+      } else if (action === "reset-sec") {
+        if (!confirm(`Bạn muốn xóa toàn bộ đáp án của Mục ${secId} để làm lại từ đầu?`)) return;
+        state.answers[secId] = Array(sec.questions.length).fill(null);
+        state.submitted[secId] = false;
+        state.retryMode[secId] = false;
+        state.retryPool[secId] = [];
+        saveState();
+        renderSection(secId);
+        showToast(`Đã làm mới Mục ${secId}`);
+      }
+    });
+
+    // Global Actions
+    document.getElementById("btnToggleAllTheory").addEventListener("click", () => {
+      const allCollapsed = SECTIONS.every(s => state.theoryCollapsed[s.id]);
+      SECTIONS.forEach(s => { state.theoryCollapsed[s.id] = !allCollapsed; });
+      saveState();
+      renderAllSections();
+    });
+
+    function openResultModal() {
+      const g = getGlobalStats();
+      const band = scoreBandClass(g.pct);
+      let praise = "Hãy xem lại lí thuyết các mục còn sai rồi bấm “Làm lại câu sai” nhé!";
+      if (g.pct >= 90) praise = "Xuất sắc! Bạn đã nắm rất vững toàn bộ Chuyên đề 15.";
+      else if (g.pct >= 80) praise = "Rất tốt! Chỉ cần ôn thêm vài câu sai nhỏ là hoàn hảo.";
+      else if (g.pct >= 60) praise = "Khá ổn! Hãy rà soát lại các mục điểm chưa cao nhé.";
+
+      const gridHTML = SECTIONS.map(sec => {
+        const st = getSectionStats(sec);
+        const cls = scoreBandClass(st.pct);
+        const chipBg = cls === "high" ? "var(--success-soft);color:var(--success)"
+          : cls === "mid" ? "var(--warn-soft);color:var(--warn)"
+          : "var(--danger-soft);color:var(--danger)";
+        return `
+          <button type="button" class="sum-item" data-jump-sec="${sec.id}">
+            <span class="s-name">${sec.id}. ${sec.shortTitle}</span>
+            <span class="s-score" style="background:${chipBg}">${st.correct}/${st.total}</span>
+          </button>
+        `;
+      }).join("");
+
+      document.getElementById("modalBody").innerHTML = `
+        <div class="overall-hero">
+          <div class="score-ring ${band}">
+            <span class="big">${g.correct}/${g.total}</span>
+            <span class="small">${g.pct}%</span>
+          </div>
+          <div class="overall-info">
+            <h4>Đúng ${g.correct} · Sai ${g.wrong}${g.skippedSubmitted ? ` · Bỏ trống ${g.skippedSubmitted}` : ""}</h4>
+            <p>${praise}</p>
+          </div>
+        </div>
+        <div class="summary-grid">${gridHTML}</div>
+      `;
+
+      const modalRetry = document.getElementById("modalRetryWrong");
+      modalRetry.disabled = g.needRetry === 0;
+      modalRetry.textContent = g.needRetry > 0 ? `Làm lại tất cả câu sai (${g.needRetry})` : "Không còn câu sai ✓";
+
+      document.getElementById("resultModal").classList.add("open");
+    }
+
+    function closeResultModal() {
+      document.getElementById("resultModal").classList.remove("open");
+    }
+
+    document.getElementById("btnSubmitAll").addEventListener("click", () => {
+      SECTIONS.forEach(s => { state.submitted[s.id] = true; });
+      saveState();
+      renderAllSections();
+      openResultModal();
+    });
+
+    function retryAllWrong() {
+      let firstSec = null;
+      let totalRetried = 0;
+      SECTIONS.forEach(sec => {
+        if (!state.submitted[sec.id]) return;
+        const st = getSectionStats(sec);
+        if (st.wrongIndices.length > 0) {
+          if (firstSec === null) firstSec = sec.id;
+          totalRetried += st.wrongIndices.length;
+          state.retryPool[sec.id] = [...st.wrongIndices];
+          st.wrongIndices.forEach(idx => { state.answers[sec.id][idx] = null; });
+          state.submitted[sec.id] = false;
+          state.retryMode[sec.id] = true;
+        }
+      });
+      if (totalRetried === 0) {
+        showToast("Không có câu sai nào để làm lại!");
+        return;
+      }
+      saveState();
+      renderAllSections();
+      closeResultModal();
+      if (firstSec !== null) {
+        document.getElementById(`section-${firstSec}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+      showToast(`Đã mở chế độ làm lại ${totalRetried} câu sai / chưa làm`);
+    }
+
+    document.getElementById("btnRetryAllWrong").addEventListener("click", retryAllWrong);
+    document.getElementById("modalRetryWrong").addEventListener("click", retryAllWrong);
+
+    document.getElementById("btnCloseModal").addEventListener("click", closeResultModal);
+    document.getElementById("modalCloseBtn").addEventListener("click", closeResultModal);
+    document.getElementById("resultModal").addEventListener("click", (e) => {
+      if (e.target.id === "resultModal") closeResultModal();
+      const jumpBtn = e.target.closest("button[data-jump-sec]");
+      if (jumpBtn) {
+        const secId = jumpBtn.dataset.jumpSec;
+        closeResultModal();
+        document.getElementById(`section-${secId}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    });
+
+    document.getElementById("btnResetAll").addEventListener("click", () => {
+      if (!confirm("Bạn có chắc muốn xóa toàn bộ đáp án và kết quả của cả 11 mục?")) return;
+      state = createEmptyState();
+      saveState();
+      renderAllSections();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      showToast("Đã xóa toàn bộ tiến độ");
+    });
+
+    // Active section highlight on scroll + sync floating theory button
+    let currentActiveSecId = 1;
+    let drawerSelectedSecId = 1;
+
+    function updateFabLabel(secId) {
+      currentActiveSecId = Number(secId) || 1;
+      const pill = document.getElementById("fabSecPill");
+      if (pill) pill.textContent = `Mục ${currentActiveSecId}`;
+    }
+
+    function renderDrawerTabs() {
+      const tabsEl = document.getElementById("drawerTabs");
+      tabsEl.innerHTML = SECTIONS.map(sec => `
+        <button
+          type="button"
+          role="tab"
+          aria-selected="${sec.id === drawerSelectedSecId}"
+          class="drawer-tab ${sec.id === drawerSelectedSecId ? "active" : ""}"
+          data-drawer-sec="${sec.id}"
+        >
+          <span class="tab-dot">${sec.id}</span>
+          <span>${sec.shortTitle}</span>
+        </button>
+      `).join("");
+      const activeTab = tabsEl.querySelector(".drawer-tab.active");
+      if (activeTab) {
+        activeTab.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+      }
+    }
+
+    function renderDrawerContent(secId) {
+      drawerSelectedSecId = Number(secId) || 1;
+      const sec = SECTIONS.find(s => s.id === drawerSelectedSecId) || SECTIONS[0];
+      renderDrawerTabs();
+      const body = document.getElementById("drawerBody");
+      body.innerHTML = `
+        <h4 class="drawer-sec-title">Mục ${sec.id}. ${sec.title}</h4>
+        <span class="drawer-sec-page">${sec.page}</span>
+        ${sec.theoryHTML}
+      `;
+      body.scrollTop = 0;
+      document.getElementById("btnDrawerJump").textContent = `Nhảy tới bài tập Mục ${sec.id}`;
+    }
+
+    function openTheoryDrawer(secId) {
+      renderDrawerContent(secId || currentActiveSecId);
+      document.getElementById("theoryDrawerBackdrop").classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeTheoryDrawer() {
+      document.getElementById("theoryDrawerBackdrop").classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    document.getElementById("theoryFab").addEventListener("click", () => openTheoryDrawer(currentActiveSecId));
+    document.getElementById("btnCloseDrawer").addEventListener("click", closeTheoryDrawer);
+    document.getElementById("btnDrawerCloseFooter").addEventListener("click", closeTheoryDrawer);
+    document.getElementById("theoryDrawerBackdrop").addEventListener("click", (e) => {
+      if (e.target.id === "theoryDrawerBackdrop") closeTheoryDrawer();
+    });
+    document.getElementById("drawerTabs").addEventListener("click", (e) => {
+      const tab = e.target.closest("button[data-drawer-sec]");
+      if (!tab) return;
+      renderDrawerContent(Number(tab.dataset.drawerSec));
+    });
+    document.getElementById("btnDrawerJump").addEventListener("click", () => {
+      const targetId = drawerSelectedSecId;
+      closeTheoryDrawer();
+      document.getElementById(`section-${targetId}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
+    let sectionObserver = null;
+    function observeSections() {
+      if (sectionObserver) sectionObserver.disconnect();
+      const cards = document.querySelectorAll("[data-sec-card]");
+      sectionObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const id = entry.target.dataset.secCard;
+            updateFabLabel(id);
+            document.querySelectorAll(".nav-item").forEach(a => {
+              a.classList.toggle("active", a.dataset.navSec === id);
+            });
+          }
+        });
+      }, { rootMargin: "-20% 0px -65% 0px" });
+      cards.forEach(c => sectionObserver.observe(c));
+    }
+
+    // Measure sticky header height for accurate scroll padding
+    function syncHeaderHeight() {
+      const h = document.getElementById("topbar").offsetHeight;
+      document.documentElement.style.setProperty("--header-h", `${h}px`);
+    }
+    window.addEventListener("resize", syncHeaderHeight);
+
+    // Keyboard escape closes modal / drawer
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeResultModal();
+        closeTheoryDrawer();
+      }
+    });
+
+    // Init
+    renderAllSections();
+    syncHeaderHeight();
+  </script>
+</body>
+</html>
