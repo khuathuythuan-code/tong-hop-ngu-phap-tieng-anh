@@ -1,0 +1,3064 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Chuyên đề 12: Câu điều kiện & Câu ước — Lí thuyết & Trắc nghiệm</title>
+  <style>
+    :root {
+      --bg: #f3f5fa;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text: #0f172a;
+      --text-secondary: #334155;
+      --muted: #64748b;
+
+      --primary: #3b5bdb;
+      --primary-hover: #2f4ac7;
+      --primary-soft: #edf2ff;
+      --primary-border: #bac8ff;
+
+      --success: #0b875b;
+      --success-soft: #e6f7ef;
+      --success-border: #8ed5b5;
+
+      --danger: #d93025;
+      --danger-soft: #fdecec;
+      --danger-border: #f5b4ae;
+
+      --warn: #b45309;
+      --warn-soft: #fff7e6;
+      --warn-border: #fcd38a;
+
+      --radius: 14px;
+      --radius-sm: 10px;
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+      --shadow-lg: 0 12px 32px rgba(15, 23, 42, 0.14);
+      --header-h: 74px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-h) + 18px);
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button,
+    a {
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    /* Sticky Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 1px 6px rgba(15, 23, 42, 0.04);
+    }
+
+    .topbar-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-badge {
+      flex-shrink: 0;
+      background: linear-gradient(135deg, #3b5bdb, #5c7cfa);
+      color: #fff;
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 0.03em;
+      padding: 8px 11px;
+      border-radius: 10px;
+      line-height: 1;
+      text-align: center;
+    }
+
+    .brand-badge span {
+      display: block;
+      font-size: 16px;
+      margin-top: 2px;
+    }
+
+    .brand-text h1 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-text p {
+      margin: 1px 0 0;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .topbar-stats {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .stat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+    }
+
+    .stat-pill.good {
+      background: var(--success-soft);
+      border-color: var(--success-border);
+      color: var(--success);
+    }
+
+    .stat-pill.bad {
+      background: var(--danger-soft);
+      border-color: var(--danger-border);
+      color: var(--danger);
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .progress-track {
+      height: 4px;
+      background: #e9eef7;
+      width: 100%;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #3b5bdb, #0ca678);
+      transition: width 0.25s ease;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 9px;
+      font-size: 13.5px;
+      font-weight: 600;
+      border: 1px solid var(--border-strong);
+      background: #fff;
+      color: var(--text);
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn:hover:not(:disabled) {
+      background: var(--surface-soft);
+      border-color: #94a3b8;
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-sm {
+      padding: 6px 11px;
+      font-size: 12.5px;
+      border-radius: 8px;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: var(--primary-hover);
+      border-color: var(--primary-hover);
+    }
+
+    .btn-retry {
+      background: var(--warn-soft);
+      border-color: var(--warn-border);
+      color: var(--warn);
+    }
+
+    .btn-retry:hover:not(:disabled) {
+      background: #ffedd5;
+      border-color: #f59e0b;
+    }
+
+    .btn-danger-ghost {
+      background: transparent;
+      border-color: transparent;
+      color: var(--muted);
+    }
+
+    .btn-danger-ghost:hover:not(:disabled) {
+      background: var(--danger-soft);
+      color: var(--danger);
+      border-color: var(--danger-border);
+    }
+
+    /* Layout */
+    .layout {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 270px minmax(0, 1fr);
+      gap: 22px;
+      align-items: start;
+    }
+
+    /* Sidebar Navigation */
+    .sidebar {
+      position: sticky;
+      top: calc(var(--header-h) + 18px);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      max-height: calc(100vh - var(--header-h) - 36px);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sidebar-header {
+      padding: 14px 16px 10px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-soft);
+    }
+
+    .sidebar-header h2 {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    .sidebar-nav {
+      overflow-y: auto;
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 10px;
+      border-radius: 9px;
+      text-decoration: none;
+      color: var(--text-secondary);
+      font-size: 13px;
+      font-weight: 500;
+      transition: all 0.15s ease;
+      border: 1px solid transparent;
+    }
+
+    .nav-item:hover {
+      background: var(--surface-soft);
+      color: var(--text);
+    }
+
+    .nav-item.active {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: var(--primary-border);
+      font-weight: 600;
+    }
+
+    .nav-num {
+      flex-shrink: 0;
+      width: 23px;
+      height: 23px;
+      border-radius: 7px;
+      background: #e2e8f0;
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .nav-item.active .nav-num {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .nav-meta {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .nav-title {
+      display: block;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      line-height: 1.3;
+    }
+
+    .nav-page {
+      display: block;
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 400;
+    }
+
+    .nav-badge {
+      flex-shrink: 0;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: #eef2f6;
+      color: var(--muted);
+    }
+
+    .nav-badge.progress {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .nav-badge.perfect {
+      background: var(--success-soft);
+      color: var(--success);
+    }
+
+    .nav-badge.has-wrong {
+      background: var(--danger-soft);
+      color: var(--danger);
+    }
+
+    .sidebar-footer {
+      padding: 10px 12px;
+      border-top: 1px solid var(--border);
+      background: var(--surface-soft);
+      display: flex;
+      justify-content: center;
+    }
+
+    /* Main Content */
+    .main {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      min-width: 0;
+    }
+
+    .intro-card {
+      background: linear-gradient(135deg, #3b5bdb 0%, #4c6ef5 60%, #5c7cfa 100%);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 22px 26px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .intro-card h2 {
+      margin: 0 0 6px;
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .intro-card p {
+      margin: 0;
+      font-size: 14px;
+      opacity: 0.94;
+      max-width: 680px;
+    }
+
+    .intro-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .intro-chip {
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+
+    /* Section Card */
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .section-header {
+      padding: 16px 22px;
+      background: linear-gradient(to right, #f8fafc, #ffffff);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .section-title-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .sec-number {
+      flex-shrink: 0;
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 17px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 3px 8px rgba(59, 91, 219, 0.25);
+    }
+
+    .section-title-group h2 {
+      margin: 0;
+      font-size: 17.5px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    .page-tag {
+      display: inline-block;
+      margin-top: 3px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--primary);
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      padding: 1px 8px;
+      border-radius: 999px;
+    }
+
+    .section-header-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    /* Theory Box */
+    .theory-wrap {
+      padding: 18px 22px;
+      background: #fbfcff;
+      border-bottom: 2px dashed #dbe4ff;
+    }
+
+    .theory-wrap.collapsed {
+      display: none;
+    }
+
+    .theory-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #2b45a8;
+      margin-bottom: 12px;
+    }
+
+    .theory-block {
+      margin-bottom: 12px;
+    }
+
+    .theory-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .formula {
+      display: block;
+      background: #eef2ff;
+      border-left: 4px solid var(--primary);
+      padding: 9px 13px;
+      border-radius: 0 8px 8px 0;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #1e293b;
+      margin: 6px 0;
+      overflow-wrap: break-word;
+    }
+
+    .formula .meaning {
+      font-weight: 500;
+      color: #334155;
+    }
+
+    .formula-sub {
+      display: inline-block;
+      margin-top: 4px;
+      font-weight: 600;
+      color: #334155;
+    }
+
+    .theory-subtitle {
+      margin: 12px 0 6px;
+      font-size: 14px;
+      font-weight: 700;
+      color: #1e3a8a;
+    }
+
+    .theory-desc {
+      margin: 4px 0 8px;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .example-box {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 9px;
+      padding: 9px 13px;
+      margin: 6px 0 10px;
+      font-size: 13.5px;
+    }
+
+    .example-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: #475569;
+      background: #f1f5f9;
+      padding: 2px 7px;
+      border-radius: 5px;
+      margin-bottom: 4px;
+    }
+
+    .example-box p {
+      margin: 3px 0;
+      color: #1e293b;
+    }
+
+    .example-box em {
+      color: #64748b;
+      font-style: italic;
+    }
+
+    .ex-bad {
+      color: var(--danger);
+      font-weight: 700;
+    }
+
+    .ex-good {
+      color: var(--success);
+      font-weight: 700;
+    }
+
+    .note-box {
+      background: var(--warn-soft);
+      border: 1px solid var(--warn-border);
+      border-left: 4px solid #d97706;
+      border-radius: 0 9px 9px 0;
+      padding: 9px 13px;
+      margin: 8px 0;
+      font-size: 13.5px;
+      color: #78350f;
+    }
+
+    .note-box strong {
+      color: #92400e;
+    }
+
+    /* OSASCOMP Grid */
+    .osascomp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .osas-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: #fff;
+      border: 1px solid #dbe4ff;
+      border-radius: 9px;
+      padding: 9px 11px;
+      font-size: 13px;
+    }
+
+    .osas-letter {
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      background: var(--primary);
+      color: #fff;
+      font-weight: 800;
+      font-size: 15px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .osas-item strong {
+      display: block;
+      color: var(--text);
+      font-size: 13px;
+    }
+
+    .osas-item span {
+      color: var(--muted);
+      font-size: 12.5px;
+    }
+
+    /* Table for Mục 11 */
+    .theory-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 13.5px;
+      background: #fff;
+      border-radius: 9px;
+      overflow: hidden;
+      border: 1px solid #dbe4ff;
+    }
+
+    .theory-table th,
+    .theory-table td {
+      padding: 9px 12px;
+      border: 1px solid #e2e8f0;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .theory-table th {
+      background: #eef2ff;
+      color: #1e3a8a;
+      font-weight: 700;
+    }
+
+    /* Quiz Section */
+    .quiz-wrap {
+      padding: 18px 22px 6px;
+    }
+
+    .quiz-header-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .quiz-label {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+
+    .retry-banner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--warn-soft);
+      border: 1px solid var(--warn-border);
+      color: #92400e;
+      padding: 10px 14px;
+      border-radius: 10px;
+      margin-bottom: 14px;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .question-card {
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 14px 16px;
+      margin-bottom: 13px;
+      background: #fff;
+      transition: border-color 0.2s, background-color 0.2s;
+    }
+
+    .question-card.state-correct {
+      border-color: var(--success-border);
+      background: #f6fdf9;
+    }
+
+    .question-card.state-wrong {
+      border-color: var(--danger-border);
+      background: #fff9f9;
+    }
+
+    .question-card.state-unanswered {
+      border-color: var(--warn-border);
+      background: #fffdf7;
+    }
+
+    .q-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .q-stem {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0;
+    }
+
+    .q-num {
+      color: var(--primary);
+      font-weight: 800;
+      margin-right: 4px;
+    }
+
+    .q-status-badge {
+      flex-shrink: 0;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .q-status-badge.ok {
+      background: var(--success-soft);
+      color: var(--success);
+      border: 1px solid var(--success-border);
+    }
+
+    .q-status-badge.err {
+      background: var(--danger-soft);
+      color: var(--danger);
+      border: 1px solid var(--danger-border);
+    }
+
+    .q-status-badge.skip {
+      background: var(--warn-soft);
+      color: var(--warn);
+      border: 1px solid var(--warn-border);
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .opt-btn {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      text-align: left;
+      padding: 9px 12px;
+      border-radius: 9px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-soft);
+      color: var(--text);
+      font-size: 13.8px;
+      line-height: 1.38;
+      transition: all 0.14s ease;
+      width: 100%;
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .opt-btn:disabled {
+      cursor: default;
+    }
+
+    .opt-key {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      background: #fff;
+      border: 1px solid var(--border-strong);
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-secondary);
+    }
+
+    .opt-btn.selected {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      font-weight: 600;
+    }
+
+    .opt-btn.selected .opt-key {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .opt-btn.correct-reveal {
+      border-color: var(--success);
+      background: var(--success-soft);
+      color: #065f46;
+      font-weight: 600;
+    }
+
+    .opt-btn.correct-reveal .opt-key {
+      background: var(--success);
+      border-color: var(--success);
+      color: #fff;
+    }
+
+    .opt-btn.wrong-reveal {
+      border-color: var(--danger);
+      background: var(--danger-soft);
+      color: #991b1b;
+      font-weight: 600;
+    }
+
+    .opt-btn.wrong-reveal .opt-key {
+      background: var(--danger);
+      border-color: var(--danger);
+      color: #fff;
+    }
+
+    /* Explanation Box */
+    .explain-box {
+      margin-top: 10px;
+      padding: 10px 13px;
+      border-radius: 9px;
+      background: #f1f5f9;
+      border-left: 4px solid var(--primary);
+      font-size: 13.5px;
+      color: #1e293b;
+      line-height: 1.5;
+    }
+
+    .explain-box.is-correct {
+      background: #ecfdf5;
+      border-left-color: var(--success);
+    }
+
+    .explain-box.is-wrong {
+      background: #fef2f2;
+      border-left-color: var(--danger);
+    }
+
+    .explain-box strong.exp-title {
+      display: inline-block;
+      margin-right: 4px;
+      font-weight: 700;
+    }
+
+    /* Section Footer Bar */
+    .section-footer {
+      padding: 14px 22px;
+      background: var(--surface-soft);
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .sec-result {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .score-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .score-chip.high {
+      background: var(--success-soft);
+      color: var(--success);
+    }
+
+    .score-chip.mid {
+      background: var(--warn-soft);
+      color: var(--warn);
+    }
+
+    .score-chip.low {
+      background: var(--danger-soft);
+      color: var(--danger);
+    }
+
+    .sec-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.5);
+      backdrop-filter: blur(3px);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: #fff;
+      border-radius: 16px;
+      max-width: 680px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: var(--shadow-lg);
+      animation: modalIn 0.2s ease;
+    }
+
+    @keyframes modalIn {
+      from { transform: translateY(12px) scale(0.98); opacity: 0; }
+      to { transform: translateY(0) scale(1); opacity: 1; }
+    }
+
+    .modal-header {
+      padding: 20px 24px 14px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .modal-header h3 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .modal-close {
+      background: #f1f5f9;
+      border: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      font-size: 18px;
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-close:hover {
+      background: #e2e8f0;
+    }
+
+    .modal-body {
+      padding: 18px 24px;
+    }
+
+    .overall-hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 20px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+
+    .score-ring {
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      background: var(--primary-soft);
+      border: 6px solid var(--primary);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .score-ring.high { border-color: var(--success); background: var(--success-soft); color: var(--success); }
+    .score-ring.mid { border-color: #d97706; background: var(--warn-soft); color: var(--warn); }
+    .score-ring.low { border-color: var(--danger); background: var(--danger-soft); color: var(--danger); }
+
+    .score-ring .big {
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1.1;
+    }
+
+    .score-ring .small {
+      font-size: 11px;
+      font-weight: 700;
+      opacity: 0.85;
+    }
+
+    .overall-info h4 {
+      margin: 0 0 4px;
+      font-size: 17px;
+      font-weight: 800;
+    }
+
+    .overall-info p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+      gap: 8px;
+    }
+
+    .sum-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 11px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: #fff;
+      cursor: pointer;
+      transition: all 0.15s;
+      text-align: left;
+    }
+
+    .sum-item:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .sum-item .s-name {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .sum-item .s-score {
+      flex-shrink: 0;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    .modal-footer {
+      padding: 14px 24px 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: #0f172a;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.25);
+      z-index: 120;
+      opacity: 0;
+      transition: all 0.25s ease;
+      pointer-events: none;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    /* Floating Theory Button (FAB) */
+    .theory-fab {
+      position: fixed;
+      right: 24px;
+      bottom: calc(24px + env(safe-area-inset-bottom));
+      z-index: 60;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: linear-gradient(135deg, #3b5bdb, #4c6ef5);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      box-shadow: 0 8px 24px rgba(59, 91, 219, 0.38);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .theory-fab:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(59, 91, 219, 0.45);
+    }
+
+    .theory-fab:active {
+      transform: scale(0.96);
+    }
+
+    .fab-sec-pill {
+      background: rgba(255, 255, 255, 0.22);
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    /* Floating Theory Drawer / Bottom Sheet */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.46);
+      backdrop-filter: blur(2px);
+      z-index: 110;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .drawer-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .theory-drawer {
+      width: min(500px, 94vw);
+      height: 100%;
+      background: #fff;
+      box-shadow: -8px 0 32px rgba(15, 23, 42, 0.18);
+      display: flex;
+      flex-direction: column;
+      transform: translateX(100%);
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .drawer-backdrop.open .theory-drawer {
+      transform: translateX(0);
+    }
+
+    .drawer-handle {
+      display: none;
+      width: 42px;
+      height: 4px;
+      border-radius: 999px;
+      background: #cbd5e1;
+      margin: 9px auto 2px;
+      flex-shrink: 0;
+    }
+
+    .drawer-header {
+      padding: 16px 18px 10px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .drawer-header h3 {
+      margin: 0;
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .drawer-header p {
+      margin: 2px 0 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .drawer-tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scroll-snap-type: x proximity;
+      padding: 10px 14px;
+      background: var(--surface-soft);
+      border-bottom: 1px solid var(--border);
+      flex-shrink: 0;
+      scrollbar-width: thin;
+    }
+
+    .drawer-tab {
+      flex-shrink: 0;
+      scroll-snap-align: start;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: #fff;
+      color: var(--text-secondary);
+      font-size: 12.5px;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: all 0.14s ease;
+    }
+
+    .drawer-tab:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .drawer-tab.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .drawer-tab .tab-dot {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 19px;
+      height: 19px;
+      border-radius: 50%;
+      background: #e2e8f0;
+      color: var(--text);
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    .drawer-tab.active .tab-dot {
+      background: rgba(255, 255, 255, 0.25);
+      color: #fff;
+    }
+
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 16px 18px 20px;
+      background: #fbfcff;
+    }
+
+    .drawer-sec-title {
+      margin: 0 0 6px;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.35;
+    }
+
+    .drawer-sec-page {
+      display: inline-block;
+      margin-bottom: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--primary);
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    .drawer-footer {
+      padding: 12px 18px calc(12px + env(safe-area-inset-bottom));
+      border-top: 1px solid var(--border);
+      background: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .layout {
+        grid-template-columns: 1fr;
+        padding: 14px;
+      }
+
+      .sidebar {
+        position: static;
+        max-height: none;
+      }
+
+      .sidebar-nav {
+        flex-direction: row;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scroll-snap-type: x proximity;
+        padding: 8px;
+        gap: 6px;
+        scrollbar-width: thin;
+      }
+
+      .nav-item {
+        flex-shrink: 0;
+        min-width: 158px;
+        max-width: 210px;
+        scroll-snap-align: start;
+      }
+
+      .sidebar-footer {
+        justify-content: flex-end;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .topbar-inner {
+        padding: 8px 12px;
+        gap: 7px;
+      }
+
+      .brand {
+        gap: 9px;
+        width: 100%;
+      }
+
+      .brand-badge {
+        padding: 6px 9px;
+        font-size: 11px;
+        border-radius: 8px;
+      }
+
+      .brand-badge span {
+        font-size: 14px;
+      }
+
+      .brand-text h1 {
+        font-size: 14.5px;
+      }
+
+      .brand-text p {
+        display: none;
+      }
+
+      .topbar-stats {
+        gap: 5px;
+        width: 100%;
+      }
+
+      .stat-pill {
+        padding: 3px 8px;
+        font-size: 11.5px;
+      }
+
+      .topbar-actions {
+        width: 100%;
+        gap: 6px;
+      }
+
+      .topbar-actions .btn-sm {
+        flex: 1 1 auto;
+        padding: 6px 8px;
+        font-size: 11.5px;
+        min-height: 36px;
+      }
+
+      .layout {
+        padding: 10px 10px calc(86px + env(safe-area-inset-bottom));
+        gap: 14px;
+      }
+
+      .main {
+        gap: 16px;
+      }
+
+      .intro-card {
+        padding: 15px 16px;
+        gap: 12px;
+      }
+
+      .intro-card h2 {
+        font-size: 17px;
+      }
+
+      .intro-card p {
+        font-size: 13px;
+      }
+
+      .intro-chip {
+        padding: 4px 10px;
+        font-size: 11.5px;
+      }
+
+      .section-header,
+      .theory-wrap,
+      .quiz-wrap,
+      .section-footer {
+        padding-left: 12px;
+        padding-right: 12px;
+      }
+
+      .section-header {
+        padding-top: 13px;
+        padding-bottom: 13px;
+        gap: 10px;
+      }
+
+      .sec-number {
+        width: 32px;
+        height: 32px;
+        font-size: 15px;
+      }
+
+      .section-title-group h2 {
+        font-size: 15px;
+      }
+
+      .section-header-right {
+        width: 100%;
+      }
+
+      .section-header-right .btn {
+        width: 100%;
+        min-height: 38px;
+      }
+
+      .formula {
+        font-size: 13.5px;
+        padding: 8px 11px;
+      }
+
+      .example-box,
+      .note-box {
+        font-size: 13px;
+        padding: 8px 11px;
+      }
+
+      .osascomp-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .theory-table {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        font-size: 12.5px;
+      }
+
+      .theory-table th,
+      .theory-table td {
+        padding: 7px 9px;
+      }
+
+      .question-card {
+        padding: 12px;
+        margin-bottom: 11px;
+      }
+
+      .q-stem {
+        font-size: 14px;
+      }
+
+      .options-grid {
+        grid-template-columns: 1fr;
+        gap: 7px;
+      }
+
+      .opt-btn {
+        min-height: 46px;
+        padding: 10px 11px;
+        font-size: 13.5px;
+      }
+
+      .explain-box {
+        font-size: 13px;
+        padding: 9px 11px;
+      }
+
+      .retry-banner {
+        flex-direction: column;
+        align-items: stretch;
+        font-size: 12.5px;
+      }
+
+      .section-footer {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+      }
+
+      .sec-actions {
+        width: 100%;
+      }
+
+      .sec-actions .btn-sm {
+        flex: 1 1 auto;
+        min-height: 40px;
+        font-size: 12.5px;
+      }
+
+      .modal-backdrop {
+        padding: 10px;
+        align-items: flex-end;
+      }
+
+      .modal {
+        max-height: 88vh;
+        border-radius: 16px 16px 12px 12px;
+      }
+
+      .modal-header,
+      .modal-body,
+      .modal-footer {
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+
+      .overall-hero {
+        justify-content: center;
+        text-align: center;
+        padding: 14px;
+        gap: 12px;
+      }
+
+      .summary-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .modal-footer {
+        flex-direction: column-reverse;
+        padding-bottom: calc(16px + env(safe-area-inset-bottom));
+      }
+
+      .modal-footer .btn {
+        width: 100%;
+        min-height: 44px;
+      }
+
+      .toast {
+        bottom: calc(74px + env(safe-area-inset-bottom));
+        max-width: calc(100vw - 24px);
+        text-align: center;
+        border-radius: 12px;
+        font-size: 12.5px;
+      }
+
+      .theory-fab {
+        right: 14px;
+        bottom: calc(16px + env(safe-area-inset-bottom));
+        padding: 11px 15px;
+        font-size: 13.5px;
+      }
+
+      .drawer-backdrop {
+        align-items: flex-end;
+        justify-content: center;
+      }
+
+      .theory-drawer {
+        width: 100%;
+        height: auto;
+        max-height: 84vh;
+        border-radius: 18px 18px 0 0;
+        transform: translateY(100%);
+      }
+
+      .drawer-backdrop.open .theory-drawer {
+        transform: translateY(0);
+      }
+
+      .drawer-handle {
+        display: block;
+      }
+
+      .drawer-header {
+        padding: 8px 14px 10px;
+      }
+
+      .drawer-body {
+        padding: 14px 14px 18px;
+      }
+
+      .drawer-footer {
+        padding: 10px 14px calc(12px + env(safe-area-inset-bottom));
+      }
+
+      .drawer-footer .btn {
+        flex: 1 1 auto;
+        min-height: 42px;
+      }
+    }
+
+    @media print {
+      .topbar, .sidebar, .section-header-right, .section-footer, .modal-backdrop, .toast, .theory-fab, .drawer-backdrop {
+        display: none !important;
+      }
+      .layout {
+        display: block;
+        padding: 0;
+      }
+      .section-card {
+        box-shadow: none;
+        break-inside: avoid-page;
+        margin-bottom: 18px;
+      }
+      .theory-wrap.collapsed {
+        display: block !important;
+      }
+    }
+
+    .back-home {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--primary);
+      background: #edf2ff;
+      border: 1px solid #c7d2fe;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .back-home:hover { background: #e0e7ff; }
+    @media (max-width: 680px) {
+      .back-home span.bh-text { display: none; }
+      .back-home { padding: 5px 9px; font-size: 12px; }
+    }
+    @media print { .back-home { display: none !important; } }
+  </style>
+</head>
+<body>
+
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a class="back-home" href="./index.html" title="Quay về trang chủ 16 chuyên đề">← <span class="bh-text">Trang chủ</span></a>
+      <div class="brand">
+        <div class="brand-badge">CĐ<span>12</span></div>
+        <div class="brand-text">
+          <h1>Câu điều kiện & Câu ước</h1>
+          <p>câu điều kiện- Câu ước.docx · 5 mục · 50 câu trắc nghiệm</p>
+        </div>
+      </div>
+
+      <div class="topbar-stats" id="globalStats">
+        <span class="stat-pill" id="statAnswered">Đã chọn: 0/50</span>
+        <span class="stat-pill good" id="statCorrect">Đúng: 0</span>
+        <span class="stat-pill bad" id="statWrong">Sai: 0</span>
+      </div>
+
+      <div class="topbar-actions">
+        <button class="btn btn-sm" id="btnToggleAllTheory" type="button">Thu gọn lí thuyết</button>
+        <button class="btn btn-sm btn-retry" id="btnRetryAllWrong" type="button" disabled>Làm lại câu sai (0)</button>
+        <button class="btn btn-sm btn-primary" id="btnSubmitAll" type="button">Nộp tất cả</button>
+      </div>
+    </div>
+    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Mục lục 5 mục">
+      <div class="sidebar-header">
+        <h2>Mục lục chuyên đề (5 phần)</h2>
+      </div>
+      <nav class="sidebar-nav" id="sidebarNav"></nav>
+      <div class="sidebar-footer">
+        <button class="btn btn-sm btn-danger-ghost" id="btnResetAll" type="button">Xóa toàn bộ tiến độ</button>
+      </div>
+    </aside>
+
+    <main class="main" id="mainContent">
+      <section class="intro-card">
+        <div>
+          <h2>Câu điều kiện & Câu ước</h2>
+          <p>Mỗi phần gồm <strong>tóm tắt lí thuyết, công thức, ví dụ và lưu ý</strong> trích từ <em>câu điều kiện- Câu ước.docx</em> kèm <strong>10 câu trắc nghiệm</strong> ngay bên dưới. Bấm <strong>📘 Lí thuyết</strong> ở góc dưới bên phải để tra cứu nhanh bất cứ lúc nào, nộp từng mục hoặc nộp cả 50 câu và làm lại riêng câu sai.</p>
+        </div>
+        <div class="intro-chips">
+          <span class="intro-chip">📘 5 phần · 50 câu</span>
+          <span class="intro-chip">✍️ 10 câu / mục</span>
+          <span class="intro-chip">🔁 Tự động lưu bài</span>
+          <span class="intro-chip">💡 Giải thích chi tiết</span>
+        </div>
+      </section>
+
+      <div id="sectionsContainer"></div>
+    </main>
+  </div>
+
+  <!-- Summary Modal -->
+  <div class="modal-backdrop" id="resultModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <h3 id="modalTitle">Kết quả tổng hợp — Chuyên đề 12: Câu điều kiện & Câu ước</h3>
+          <p style="margin:3px 0 0;font-size:13px;color:var(--muted);">Nhấn vào từng mục bên dưới để chuyển nhanh tới phần cần xem lại.</p>
+        </div>
+        <button class="modal-close" id="btnCloseModal" type="button" aria-label="Đóng">×</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-footer">
+        <button class="btn btn-retry" id="modalRetryWrong" type="button">Làm lại tất cả câu sai</button>
+        <button class="btn btn-primary" id="modalCloseBtn" type="button">Xem chi tiết & giải thích</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Theory Button -->
+  <button type="button" class="theory-fab" id="theoryFab" aria-haspopup="dialog" aria-controls="theoryDrawer">
+    <span>📘 Lí thuyết</span>
+    <span class="fab-sec-pill" id="fabSecPill">Mục 1</span>
+  </button>
+
+  <!-- Quick Theory Drawer / Bottom Sheet -->
+  <div class="drawer-backdrop" id="theoryDrawerBackdrop" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="theory-drawer" id="theoryDrawer">
+      <div class="drawer-handle" aria-hidden="true"></div>
+      <div class="drawer-header">
+        <div>
+          <h3 id="drawerTitle">Tra cứu lí thuyết nhanh</h3>
+          <p>Chọn mục bên dưới để xem ngay ngữ pháp không cần cuộn lên.</p>
+        </div>
+        <button class="modal-close" id="btnCloseDrawer" type="button" aria-label="Đóng">×</button>
+      </div>
+      <div class="drawer-tabs" id="drawerTabs" role="tablist" aria-label="Danh sách 5 mục ngữ pháp"></div>
+      <div class="drawer-body" id="drawerBody"></div>
+      <div class="drawer-footer">
+        <button class="btn btn-sm" id="btnDrawerJump" type="button">Nhảy tới bài tập Mục 1</button>
+        <button class="btn btn-sm btn-primary" id="btnDrawerCloseFooter" type="button">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const STORAGE_KEY = "cd12_dieu_kien_uoc_v1";
+
+    const SECTIONS = [
+  {
+    "id": 1,
+    "shortTitle": "Unless & Mệnh lệnh",
+    "title": "1. Unless (= if … not) & Điều kiện của câu mệnh lệnh",
+    "page": "câu điều kiện- Câu ước.docx",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    • <strong>if … not = unless</strong> (nếu… không)<br/>\n    • <strong>Câu mệnh lệnh khẳng định:</strong> <em>If + S + Vo/Vs, Vo</em> (vế sau không có chủ ngữ)<br/>\n    • <strong>Câu mệnh lệnh phủ định:</strong> <em>If + S + Vo/Vs, don’t + Vo</em> (vế sau không có chủ ngữ)\n  </div>\n</div>\n",
+    "questions": [
+      {
+        "q": "______ you study harder, you will fail the exam.",
+        "opts": [
+          "If",
+          "Because",
+          "Unless",
+          "Wish"
+        ],
+        "ans": 2,
+        "exp": "<strong>Unless = if … not</strong> (nếu bạn không học chăm hơn…)."
+      },
+      {
+        "q": "If you feel cold, ______ the window.",
+        "opts": [
+          "will close",
+          "close",
+          "closing",
+          "closes"
+        ],
+        "ans": 1,
+        "exp": "Điều kiện của câu mệnh lệnh: <strong>If + S + Vo/Vs, Vo</strong>."
+      },
+      {
+        "q": "If it rains heavily, ______ outside.",
+        "opts": [
+          "not go",
+          "won’t go",
+          "didn’t go",
+          "don’t go"
+        ],
+        "ans": 3,
+        "exp": "Câu mệnh lệnh phủ định: <strong>If + S + Vo/Vs, don’t + Vo</strong>."
+      },
+      {
+        "q": "<em>“If you don’t hurry, you’ll miss the bus.”</em> đồng nghĩa với:",
+        "opts": [
+          "If you hurry, you’ll miss the bus.",
+          "Unless you don’t hurry, you’ll miss the bus.",
+          "Unless you will hurry, you’ll miss the bus.",
+          "Unless you hurry, you’ll miss the bus."
+        ],
+        "ans": 3,
+        "exp": "Thay <em>If you don’t</em> bằng <strong>Unless you</strong> (không giữ <em>don’t</em> sau <em>unless</em>)."
+      },
+      {
+        "q": "______ me if you need any help with your homework.",
+        "opts": [
+          "Calling",
+          "Call",
+          "Calls",
+          "Called"
+        ],
+        "ans": 1,
+        "exp": "Vế mệnh lệnh đứng đầu câu dùng <strong>Vo</strong> (<em>Call</em>)."
+      },
+      {
+        "q": "Unless she ______ now, she will be late for school.",
+        "opts": [
+          "leaves",
+          "doesn’t leave",
+          "will leave",
+          "left"
+        ],
+        "ans": 0,
+        "exp": "Sau <em>Unless</em> chia khẳng định (vì <em>unless</em> đã mang nghĩa phủ định) → <strong>leaves</strong>."
+      },
+      {
+        "q": "If you see Lan, ______ her I said hello.",
+        "opts": [
+          "tell",
+          "tells",
+          "to tell",
+          "telling"
+        ],
+        "ans": 0,
+        "exp": "Vế sau là câu mệnh lệnh → dùng <strong>Vo</strong> (<em>tell</em>)."
+      },
+      {
+        "q": "If you are tired, ______ stay up too late tonight.",
+        "opts": [
+          "don’t",
+          "not",
+          "won’t",
+          "doesn’t"
+        ],
+        "ans": 0,
+        "exp": "Phủ định mệnh lệnh dùng <strong>don’t + Vo</strong>."
+      },
+      {
+        "q": "We won’t go camping unless the weather ______ nice.",
+        "opts": [
+          "will be",
+          "is",
+          "isn’t",
+          "was"
+        ],
+        "ans": 1,
+        "exp": "<em>unless</em> = if … not → sau <em>unless</em> chia HTĐ khẳng định (<strong>is</strong>)."
+      },
+      {
+        "q": "Chọn câu <strong>SAI</strong> ngữ pháp:",
+        "opts": [
+          "If you don’t work hard, you won’t succeed.",
+          "If you feel sleepy, go to bed.",
+          "Unless you don’t work hard, you won’t succeed.",
+          "Unless you work hard, you won’t succeed."
+        ],
+        "ans": 2,
+        "exp": "Không dùng phủ định <em>don’t</em> ngay sau <em>Unless</em>."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "shortTitle": "Điều kiện loại 0 & 1",
+    "title": "2. Câu điều kiện loại 0 & Loại 1",
+    "page": "câu điều kiện- Câu ước.docx",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    • <strong>ĐK loại 0</strong> (sự thật hiển nhiên): <strong>If + S + Vo/Vs, S + Vo/Vs</strong><br/>\n    • <strong>ĐK loại 1</strong> (có thể xảy ra ở HT/TL): <strong>If + S + Vo/Vs, S + will/can/may/must/should + Vo</strong>\n  </div>\n</div>\n",
+    "questions": [
+      {
+        "q": "If you heat ice, it ______ into water.",
+        "opts": [
+          "melted",
+          "melts",
+          "would melt",
+          "will melt"
+        ],
+        "ans": 1,
+        "exp": "Sự thật hiển nhiên → <strong>ĐK loại 0</strong>: <em>If + HTĐ, HTĐ</em>."
+      },
+      {
+        "q": "If it rains tomorrow, we ______ the football match.",
+        "opts": [
+          "would cancel",
+          "will cancel",
+          "cancel",
+          "cancelled"
+        ],
+        "ans": 1,
+        "exp": "Có thể xảy ra ở tương lai → <strong>ĐK loại 1</strong>: <em>If + HTĐ, will + Vo</em>."
+      },
+      {
+        "q": "If plants don’t get enough water, they ______.",
+        "opts": [
+          "die",
+          "had died",
+          "would die",
+          "died"
+        ],
+        "ans": 0,
+        "exp": "Sự thật hiển nhiên → ĐK loại 0 (<strong>die</strong>)."
+      },
+      {
+        "q": "If she ______ early, she can catch the first bus.",
+        "opts": [
+          "will get up",
+          "had got up",
+          "gets up",
+          "got up"
+        ],
+        "ans": 2,
+        "exp": "ĐK loại 1: mệnh đề <em>If</em> luôn chia <strong>HTĐ</strong> (<em>gets up</em>)."
+      },
+      {
+        "q": "You should see a doctor if you ______ well tomorrow.",
+        "opts": [
+          "didn’t feel",
+          "won’t feel",
+          "hadn’t felt",
+          "don’t feel"
+        ],
+        "ans": 3,
+        "exp": "ĐK loại 1 với <em>should + Vo</em> → vế <em>If</em> chia HTĐ (<em>don’t feel</em>)."
+      },
+      {
+        "q": "If I have free time this weekend, I ______ you.",
+        "opts": [
+          "would visit",
+          "visit",
+          "visited",
+          "will visit"
+        ],
+        "ans": 3,
+        "exp": "ĐK loại 1 → <strong>will visit</strong>."
+      },
+      {
+        "q": "If you mix red and yellow, you ______ orange.",
+        "opts": [
+          "had got",
+          "got",
+          "get",
+          "would get"
+        ],
+        "ans": 2,
+        "exp": "Sự thật hiển nhiên (ĐK loại 0) → <strong>get</strong>."
+      },
+      {
+        "q": "We may go to the beach if the weather ______ sunny.",
+        "opts": [
+          "will be",
+          "were",
+          "was",
+          "is"
+        ],
+        "ans": 3,
+        "exp": "ĐK loại 1 với <em>may + Vo</em> → vế <em>If</em> chia HTĐ (<strong>is</strong>)."
+      },
+      {
+        "q": "If you eat too much candy, you ______ a toothache.",
+        "opts": [
+          "got",
+          "had got",
+          "will get",
+          "would get"
+        ],
+        "ans": 2,
+        "exp": "ĐK loại 1 → <strong>will get</strong>."
+      },
+      {
+        "q": "If he studies hard, he ______ pass the test easily.",
+        "opts": [
+          "can",
+          "would",
+          "could",
+          "might have"
+        ],
+        "ans": 0,
+        "exp": "ĐK loại 1 dùng <em>will/can/may/must/should + Vo</em> → <strong>can</strong>."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "shortTitle": "Điều kiện loại 2",
+    "title": "3. Câu điều kiện loại 2 (Không có thật ở hiện tại)",
+    "page": "câu điều kiện- Câu ước.docx",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><strong>If + S + V2/Ved (to be: <u>were</u>), S + would/could/might + Vo</strong></div>\n  <div class=\"note-box\">\n    <strong>★ Lưu ý:</strong> Diễn tả điều <strong>không có thật ở hiện tại</strong> (giả định). Động từ <em>to be</em> luôn chia <strong>were</strong> cho mọi chủ ngữ.\n  </div>\n</div>\n",
+    "questions": [
+      {
+        "q": "If I ______ you, I would accept that offer.",
+        "opts": [
+          "am",
+          "had been",
+          "was",
+          "were"
+        ],
+        "ans": 3,
+        "exp": "ĐK loại 2: <em>to be</em> luôn là <strong>were</strong> cho mọi chủ ngữ."
+      },
+      {
+        "q": "If she ______ a car, she would drive to work.",
+        "opts": [
+          "had had",
+          "has",
+          "had",
+          "will have"
+        ],
+        "ans": 2,
+        "exp": "ĐK loại 2: vế <em>If</em> chia <strong>V2/Ved</strong> (<em>had</em>)."
+      },
+      {
+        "q": "If we lived near the sea, we ______ swimming every day.",
+        "opts": [
+          "went",
+          "go",
+          "will go",
+          "would go"
+        ],
+        "ans": 3,
+        "exp": "ĐK loại 2: vế chính dùng <strong>would + Vo</strong>."
+      },
+      {
+        "q": "He could buy a new bike if he ______ enough money.",
+        "opts": [
+          "had saved",
+          "will save",
+          "saved",
+          "saves"
+        ],
+        "ans": 2,
+        "exp": "Vế chính có <em>could buy</em> → vế <em>If</em> chia QKĐ (<strong>saved</strong>)."
+      },
+      {
+        "q": "If I knew her phone number, I ______ her right now.",
+        "opts": [
+          "would call",
+          "had called",
+          "will call",
+          "call"
+        ],
+        "ans": 0,
+        "exp": "ĐK loại 2 → <strong>would call</strong>."
+      },
+      {
+        "q": "What ______ you do if you won a million dollars?",
+        "opts": [
+          "do",
+          "would",
+          "did",
+          "will"
+        ],
+        "ans": 1,
+        "exp": "Câu hỏi ĐK loại 2: <strong>would + S + Vo</strong>."
+      },
+      {
+        "q": "If it ______ so cold today, we would go for a picnic.",
+        "opts": [
+          "weren’t",
+          "isn’t",
+          "hadn’t been",
+          "won’t be"
+        ],
+        "ans": 0,
+        "exp": "Giả định trái với hiện tại (<em>today</em>) → <strong>weren’t</strong>."
+      },
+      {
+        "q": "If Nam studied harder, he ______ better grades.",
+        "opts": [
+          "could get",
+          "gets",
+          "got",
+          "will get"
+        ],
+        "ans": 0,
+        "exp": "ĐK loại 2 → <strong>could get</strong>."
+      },
+      {
+        "q": "If I had wings, I ______ around the world.",
+        "opts": [
+          "will fly",
+          "flew",
+          "might fly",
+          "fly"
+        ],
+        "ans": 2,
+        "exp": "ĐK loại 2 dùng <em>would / could / might + Vo</em> → <strong>might fly</strong>."
+      },
+      {
+        "q": "Chọn câu <strong>ĐK loại 2</strong> đúng:",
+        "opts": [
+          "If I have time, I will help you.",
+          "If I had time, I would help you.",
+          "If I had had time, I would have helped you.",
+          "If I had time, I will help you."
+        ],
+        "ans": 1,
+        "exp": "Cấu trúc chuẩn: <strong>If + S + V2/were, S + would + Vo</strong>."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "shortTitle": "Điều kiện loại 3",
+    "title": "4. Câu điều kiện loại 3 (Không có thật ở quá khứ)",
+    "page": "câu điều kiện- Câu ước.docx",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><strong>If + S + had + V3/Ved, S + would/could/might + have + V3/Ved</strong></div>\n  <div class=\"note-box\">\n    <strong>★ Ý nghĩa:</strong> Diễn tả điều <strong>không có thật ở quá khứ</strong> (thường bày tỏ sự tiếc nuối).\n  </div>\n</div>\n",
+    "questions": [
+      {
+        "q": "If she had set the alarm clock, she ______ late yesterday.",
+        "opts": [
+          "wouldn’t have been",
+          "won’t be",
+          "wouldn’t be",
+          "hadn’t been"
+        ],
+        "ans": 0,
+        "exp": "ĐK loại 3: <strong>would/could/might + have + V3</strong>."
+      },
+      {
+        "q": "If they ______ earlier, they wouldn’t have missed the train.",
+        "opts": [
+          "left",
+          "leave",
+          "have left",
+          "had left"
+        ],
+        "ans": 3,
+        "exp": "ĐK loại 3: vế <em>If</em> chia <strong>had + V3</strong> (<em>had left</em>)."
+      },
+      {
+        "q": "I ______ you if I had known you were in the hospital.",
+        "opts": [
+          "would visit",
+          "would have visited",
+          "will visit",
+          "visited"
+        ],
+        "ans": 1,
+        "exp": "ĐK loại 3 → <strong>would have visited</strong>."
+      },
+      {
+        "q": "If he had studied harder, he ______ the exam last year.",
+        "opts": [
+          "passed",
+          "will pass",
+          "could pass",
+          "could have passed"
+        ],
+        "ans": 3,
+        "exp": "ĐK loại 3 với <em>could</em> → <strong>could have passed</strong>."
+      },
+      {
+        "q": "We wouldn’t have got lost if we ______ a map.",
+        "opts": [
+          "bring",
+          "brought",
+          "had brought",
+          "have brought"
+        ],
+        "ans": 2,
+        "exp": "Vế <em>If</em> chia <strong>had + V3</strong> (<em>had brought</em>)."
+      },
+      {
+        "q": "If the weather had been nice, we ______ hiking.",
+        "opts": [
+          "might have gone",
+          "went",
+          "would go",
+          "will go"
+        ],
+        "ans": 0,
+        "exp": "ĐK loại 3 với <em>might</em> → <strong>might have gone</strong>."
+      },
+      {
+        "q": "If you ______ me, I would have helped you.",
+        "opts": [
+          "told",
+          "tell",
+          "had told",
+          "have told"
+        ],
+        "ans": 2,
+        "exp": "Vế <em>If</em> chia <strong>had + V3</strong> (<em>had told</em>)."
+      },
+      {
+        "q": "She ______ her leg if she hadn’t slipped on the ice.",
+        "opts": [
+          "wouldn’t break",
+          "won’t break",
+          "didn’t break",
+          "wouldn’t have broken"
+        ],
+        "ans": 3,
+        "exp": "ĐK loại 3 → <strong>wouldn’t have broken</strong>."
+      },
+      {
+        "q": "If I hadn’t stayed up late, I ______ so tired this morning.",
+        "opts": [
+          "didn’t feel",
+          "wouldn’t have felt",
+          "wouldn’t feel",
+          "won’t feel"
+        ],
+        "ans": 1,
+        "exp": "ĐK loại 3 → <strong>wouldn’t have felt</strong>."
+      },
+      {
+        "q": "Công thức đúng của <strong>câu điều kiện loại 3</strong> là:",
+        "opts": [
+          "If + S + had + V3, S + would + Vo",
+          "If + S + had + V3, S + would + have + V3",
+          "If + S + V2, S + would + Vo",
+          "If + S + Vo/Vs, S + will + Vo"
+        ],
+        "ans": 1,
+        "exp": "ĐK loại 3: <strong>If + S + had + V3, S + would/could/might + have + V3</strong>."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "shortTitle": "Câu ước (Wish)",
+    "title": "5. Câu ước (S + wish = If only)",
+    "page": "câu điều kiện- Câu ước.docx",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <table class=\"theory-table\">\n    <thead><tr><th>Loại ước</th><th>Công thức</th><th>Ví dụ</th></tr></thead>\n    <tbody>\n      <tr><td><strong>Ước ở hiện tại</strong></td><td>S + wish + S + <strong>V2 / were / could + Vo</strong> (to be luôn là <em>were</em>)</td><td><em>I wish I were taller.</em></td></tr>\n      <tr><td><strong>Ước ở quá khứ</strong></td><td>S + wish + S + <strong>had + V3</strong></td><td><em>I wish I had studied harder.</em></td></tr>\n      <tr><td><strong>Ước ở tương lai</strong></td><td>S + wish + S + <strong>would + Vo</strong></td><td><em>I wish it would stop raining.</em></td></tr>\n    </tbody>\n  </table>\n</div>\n",
+    "questions": [
+      {
+        "q": "I wish I ______ taller so I could play basketball better.",
+        "opts": [
+          "had been",
+          "were",
+          "am",
+          "will be"
+        ],
+        "ans": 1,
+        "exp": "Ước ở hiện tại: <em>to be</em> luôn là <strong>were</strong>."
+      },
+      {
+        "q": "She wishes she ______ more carefully before buying that phone yesterday.",
+        "opts": [
+          "had checked",
+          "checks",
+          "checked",
+          "would check"
+        ],
+        "ans": 0,
+        "exp": "Có <em>yesterday</em> (ước ở quá khứ) → <strong>had + V3</strong> (<em>had checked</em>)."
+      },
+      {
+        "q": "I wish it ______ stop raining tomorrow so we can go camping.",
+        "opts": [
+          "had",
+          "will",
+          "can",
+          "would"
+        ],
+        "ans": 3,
+        "exp": "Ước ở tương lai (<em>tomorrow</em>) → <strong>would + Vo</strong>."
+      },
+      {
+        "q": "If only I ______ speak English fluently!",
+        "opts": [
+          "can",
+          "will",
+          "have",
+          "could"
+        ],
+        "ans": 3,
+        "exp": "<em>If only = I wish</em>, ước ở hiện tại → <strong>could + Vo</strong>."
+      },
+      {
+        "q": "He wishes he ______ a new laptop now.",
+        "opts": [
+          "had",
+          "has",
+          "will have",
+          "had had"
+        ],
+        "ans": 0,
+        "exp": "Ước ở hiện tại (<em>now</em>) → chia V2 (<strong>had</strong>)."
+      },
+      {
+        "q": "We wish we ______ to the party last night.",
+        "opts": [
+          "go",
+          "went",
+          "had gone",
+          "would go"
+        ],
+        "ans": 2,
+        "exp": "Có <em>last night</em> (ước ở quá khứ) → <strong>had + V3</strong> (<em>had gone</em>)."
+      },
+      {
+        "q": "They wish their neighbors ______ making so much noise tonight.",
+        "opts": [
+          "had stopped",
+          "will stop",
+          "would stop",
+          "stop"
+        ],
+        "ans": 2,
+        "exp": "Ước sự thay đổi ở tương lai → <strong>would + Vo</strong>."
+      },
+      {
+        "q": "I wish I ______ at the beach right now.",
+        "opts": [
+          "were",
+          "had been",
+          "am",
+          "will be"
+        ],
+        "ans": 0,
+        "exp": "Ước ở hiện tại → <strong>were</strong>."
+      },
+      {
+        "q": "Lan wishes she ______ her umbrella yesterday morning.",
+        "opts": [
+          "didn’t forget",
+          "hadn’t forgotten",
+          "wouldn’t forget",
+          "doesn’t forget"
+        ],
+        "ans": 1,
+        "exp": "Có <em>yesterday morning</em> → <strong>hadn’t forgotten</strong>."
+      },
+      {
+        "q": "Cụm từ nào đồng nghĩa với <strong>I wish</strong>?",
+        "opts": [
+          "Because",
+          "If only",
+          "Although",
+          "Unless"
+        ],
+        "ans": 1,
+        "exp": "<strong>S + wish = If only</strong>."
+      }
+    ]
+  }
+];
+
+    const OPT_KEYS = ["A", "B", "C", "D"];
+    const TOTAL_QUESTIONS = SECTIONS.reduce((sum, s) => sum + s.questions.length, 0);
+
+    // State
+    function createEmptyState() {
+      const answers = {};
+      const submitted = {};
+      const retryMode = {};
+      const retryPool = {};
+      const theoryCollapsed = {};
+      SECTIONS.forEach(s => {
+        answers[s.id] = Array(s.questions.length).fill(null);
+        submitted[s.id] = false;
+        retryMode[s.id] = false;
+        retryPool[s.id] = [];
+        theoryCollapsed[s.id] = false;
+      });
+      return { answers, submitted, retryMode, retryPool, theoryCollapsed };
+    }
+
+    function loadState() {
+      const fallback = createEmptyState();
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return fallback;
+        const parsed = JSON.parse(raw);
+        SECTIONS.forEach(s => {
+          if (!Array.isArray(parsed.answers?.[s.id]) || parsed.answers[s.id].length !== s.questions.length) {
+            parsed.answers = parsed.answers || {};
+            parsed.answers[s.id] = fallback.answers[s.id];
+          }
+          parsed.submitted = parsed.submitted || {};
+          if (typeof parsed.submitted[s.id] !== "boolean") parsed.submitted[s.id] = false;
+          parsed.retryMode = parsed.retryMode || {};
+          if (typeof parsed.retryMode[s.id] !== "boolean") parsed.retryMode[s.id] = false;
+          parsed.retryPool = parsed.retryPool || {};
+          if (!Array.isArray(parsed.retryPool[s.id])) parsed.retryPool[s.id] = [];
+          parsed.theoryCollapsed = parsed.theoryCollapsed || {};
+          if (typeof parsed.theoryCollapsed[s.id] !== "boolean") parsed.theoryCollapsed[s.id] = false;
+        });
+        return parsed;
+      } catch {
+        return fallback;
+      }
+    }
+
+    let state = loadState();
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch {
+        // ignore storage errors
+      }
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+
+    // Helpers to compute section stats
+    function getSectionStats(sec) {
+      const ans = state.answers[sec.id];
+      let answered = 0, correct = 0, wrong = 0, skipped = 0;
+      const wrongIndices = [];
+      sec.questions.forEach((q, idx) => {
+        const picked = ans[idx];
+        if (picked === null) {
+          skipped++;
+          wrongIndices.push(idx);
+        } else {
+          answered++;
+          if (picked === q.ans) {
+            correct++;
+          } else {
+            wrong++;
+            wrongIndices.push(idx);
+          }
+        }
+      });
+      return {
+        total: sec.questions.length,
+        answered,
+        correct,
+        wrong,
+        skipped,
+        wrongIndices,
+        pct: Math.round((correct / sec.questions.length) * 100)
+      };
+    }
+
+    function getGlobalStats() {
+      let answered = 0, correct = 0, wrong = 0, skippedSubmitted = 0, submittedSections = 0;
+      SECTIONS.forEach(sec => {
+        const st = getSectionStats(sec);
+        answered += st.answered;
+        if (state.submitted[sec.id]) {
+          submittedSections++;
+          correct += st.correct;
+          wrong += st.wrong;
+          skippedSubmitted += st.skipped;
+        }
+      });
+      return {
+        total: TOTAL_QUESTIONS,
+        answered,
+        correct,
+        wrong,
+        skippedSubmitted,
+        needRetry: wrong + skippedSubmitted,
+        submittedSections,
+        pct: Math.round((correct / TOTAL_QUESTIONS) * 100)
+      };
+    }
+
+    function scoreBandClass(pct) {
+      if (pct >= 80) return "high";
+      if (pct >= 50) return "mid";
+      return "low";
+    }
+
+    // Render Sidebar
+    function renderSidebar() {
+      const nav = document.getElementById("sidebarNav");
+      nav.innerHTML = SECTIONS.map(sec => {
+        const st = getSectionStats(sec);
+        const isSub = state.submitted[sec.id];
+        let badgeText = `${st.answered}/${st.total}`;
+        let badgeCls = st.answered > 0 ? "progress" : "";
+        if (isSub) {
+          if (st.correct === st.total) {
+            badgeText = `${st.correct}/${st.total} ✓`;
+            badgeCls = "perfect";
+          } else {
+            badgeText = `${st.correct}/${st.total}`;
+            badgeCls = "has-wrong";
+          }
+        }
+        return `
+          <a href="#section-${sec.id}" class="nav-item" data-nav-sec="${sec.id}">
+            <span class="nav-num">${sec.id}</span>
+            <span class="nav-meta">
+              <span class="nav-title">${sec.shortTitle}</span>
+              <span class="nav-page">${sec.page}</span>
+            </span>
+            <span class="nav-badge ${badgeCls}">${badgeText}</span>
+          </a>
+        `;
+      }).join("");
+    }
+
+    // Update global header bar
+    function updateGlobalUI() {
+      const g = getGlobalStats();
+      document.getElementById("statAnswered").textContent = `Đã chọn: ${g.answered}/${g.total}`;
+      document.getElementById("statCorrect").textContent = `Đúng: ${g.correct}`;
+      document.getElementById("statWrong").textContent = `Sai: ${g.wrong}${g.skippedSubmitted ? ` (+${g.skippedSubmitted} bỏ)` : ""}`;
+      document.getElementById("progressFill").style.width = `${Math.round((g.answered / g.total) * 100)}%`;
+
+      const retryAllBtn = document.getElementById("btnRetryAllWrong");
+      retryAllBtn.textContent = `Làm lại câu sai (${g.needRetry})`;
+      retryAllBtn.disabled = g.needRetry === 0;
+
+      const allCollapsed = SECTIONS.every(s => state.theoryCollapsed[s.id]);
+      document.getElementById("btnToggleAllTheory").textContent = allCollapsed ? "Mở hết lí thuyết" : "Thu gọn lí thuyết";
+
+      renderSidebar();
+    }
+
+    // Render single section card HTML
+    function buildSectionHTML(sec) {
+      const st = getSectionStats(sec);
+      const isSub = state.submitted[sec.id];
+      const isRetry = state.retryMode[sec.id];
+      const pool = state.retryPool[sec.id];
+      const collapsed = state.theoryCollapsed[sec.id];
+
+      const visibleIndices = isRetry && pool.length > 0
+        ? pool
+        : sec.questions.map((_, i) => i);
+
+      const retryBannerHTML = isRetry && pool.length > 0 ? `
+        <div class="retry-banner">
+          <span>🔁 Đang làm lại ${pool.length} câu sai / chưa làm của Mục ${sec.id}. Chọn xong bấm “Nộp bài Mục ${sec.id}”.</span>
+          <button class="btn btn-sm" type="button" data-action="show-all" data-sec="${sec.id}">Hiện lại cả 10 câu</button>
+        </div>
+      ` : "";
+
+      const questionsHTML = visibleIndices.map(qIdx => {
+        const q = sec.questions[qIdx];
+        const picked = state.answers[sec.id][qIdx];
+        const isCorrect = isSub && picked === q.ans;
+        const isWrong = isSub && picked !== null && picked !== q.ans;
+        const isSkip = isSub && picked === null;
+
+        let cardCls = "question-card";
+        let badgeHTML = "";
+        if (isCorrect) {
+          cardCls += " state-correct";
+          badgeHTML = `<span class="q-status-badge ok">✓ Đúng</span>`;
+        } else if (isWrong) {
+          cardCls += " state-wrong";
+          badgeHTML = `<span class="q-status-badge err">✗ Sai</span>`;
+        } else if (isSkip) {
+          cardCls += " state-unanswered";
+          badgeHTML = `<span class="q-status-badge skip">○ Chưa làm</span>`;
+        }
+
+        const optsHTML = q.opts.map((opt, optIdx) => {
+          let optCls = "opt-btn";
+          if (!isSub && picked === optIdx) {
+            optCls += " selected";
+          } else if (isSub) {
+            if (optIdx === q.ans) optCls += " correct-reveal";
+            else if (picked === optIdx && optIdx !== q.ans) optCls += " wrong-reveal";
+          }
+          return `
+            <button
+              type="button"
+              class="${optCls}"
+              data-action="pick"
+              data-sec="${sec.id}"
+              data-q="${qIdx}"
+              data-opt="${optIdx}"
+              ${isSub ? "disabled" : ""}
+              aria-pressed="${picked === optIdx}"
+            >
+              <span class="opt-key">${OPT_KEYS[optIdx]}</span>
+              <span>${opt}</span>
+            </button>
+          `;
+        }).join("");
+
+        const explainHTML = isSub ? `
+          <div class="explain-box ${isCorrect ? "is-correct" : "is-wrong"}">
+            <strong class="exp-title">💡 Giải thích (Đáp án ${OPT_KEYS[q.ans]}):</strong> ${q.exp}
+          </div>
+        ` : "";
+
+        return `
+          <div class="${cardCls}" id="q-${sec.id}-${qIdx}">
+            <div class="q-top">
+              <p class="q-stem"><span class="q-num">Câu ${qIdx + 1}.</span>${q.q}</p>
+              ${badgeHTML}
+            </div>
+            <div class="options-grid">${optsHTML}</div>
+            ${explainHTML}
+          </div>
+        `;
+      }).join("");
+
+      const needRetryCount = st.wrong + st.skipped;
+      let resultHTML = `<span>Đã chọn <strong>${st.answered}/${st.total}</strong> câu</span>`;
+      if (isSub) {
+        const band = scoreBandClass(st.pct);
+        resultHTML = `
+          <span class="score-chip ${band}">Điểm: ${st.correct}/${st.total} (${st.pct}%)</span>
+          <span>Đúng: <strong style="color:var(--success)">${st.correct}</strong></span>
+          <span>Sai: <strong style="color:var(--danger)">${st.wrong}</strong></span>
+          ${st.skipped ? `<span>Bỏ trống: <strong style="color:var(--warn)">${st.skipped}</strong></span>` : ""}
+        `;
+      }
+
+      const retryBtnHTML = isSub && needRetryCount > 0 ? `
+        <button class="btn btn-sm btn-retry" type="button" data-action="retry-sec" data-sec="${sec.id}">
+          Làm lại câu sai (${needRetryCount})
+        </button>
+      ` : "";
+
+      return `
+        <section class="section-card" id="section-${sec.id}" data-sec-card="${sec.id}">
+          <div class="section-header">
+            <div class="section-title-group">
+              <span class="sec-number">${sec.id}</span>
+              <div>
+                <h2>${sec.title}</h2>
+                <span class="page-tag">${sec.page} · 10 câu trắc nghiệm</span>
+              </div>
+            </div>
+            <div class="section-header-right">
+              <button class="btn btn-sm" type="button" data-action="toggle-theory" data-sec="${sec.id}">
+                ${collapsed ? "Xem lí thuyết" : "Ẩn lí thuyết"}
+              </button>
+            </div>
+          </div>
+
+          <div class="theory-wrap ${collapsed ? "collapsed" : ""}">
+            <div class="theory-label">📘 Tóm tắt lí thuyết trọng tâm</div>
+            ${sec.theoryHTML}
+          </div>
+
+          <div class="quiz-wrap">
+            <div class="quiz-header-bar">
+              <span class="quiz-label">✍️ Bài tập trắc nghiệm — Mục ${sec.id} (${visibleIndices.length === 10 ? "10 câu" : `${visibleIndices.length}/10 câu cần làm lại`})</span>
+              ${isSub && st.correct === st.total ? `<span class="q-status-badge ok">🎉 Xuất sắc! Đúng 10/10</span>` : ""}
+            </div>
+            ${retryBannerHTML}
+            ${questionsHTML}
+          </div>
+
+          <div class="section-footer">
+            <div class="sec-result">${resultHTML}</div>
+            <div class="sec-actions">
+              <button class="btn btn-sm" type="button" data-action="reset-sec" data-sec="${sec.id}">Làm lại cả mục</button>
+              ${retryBtnHTML}
+              <button class="btn btn-sm btn-primary" type="button" data-action="submit-sec" data-sec="${sec.id}">
+                ${isSub ? "Đã nộp bài" : `Nộp bài Mục ${sec.id}`}
+              </button>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderSection(secId) {
+      const sec = SECTIONS.find(s => s.id === secId);
+      const oldEl = document.getElementById(`section-${secId}`);
+      if (!sec || !oldEl) return;
+      oldEl.outerHTML = buildSectionHTML(sec);
+      updateGlobalUI();
+      observeSections();
+    }
+
+    function renderAllSections() {
+      const container = document.getElementById("sectionsContainer");
+      container.innerHTML = SECTIONS.map(buildSectionHTML).join("");
+      updateGlobalUI();
+      observeSections();
+    }
+
+    // Event Delegation for Sections
+    document.getElementById("sectionsContainer").addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-action]");
+      if (!btn) return;
+      const action = btn.dataset.action;
+      const secId = Number(btn.dataset.sec);
+      const sec = SECTIONS.find(s => s.id === secId);
+      if (!sec) return;
+
+      if (action === "pick") {
+        if (state.submitted[secId]) return;
+        const qIdx = Number(btn.dataset.q);
+        const optIdx = Number(btn.dataset.opt);
+        state.answers[secId][qIdx] = optIdx;
+        saveState();
+        renderSection(secId);
+      } else if (action === "toggle-theory") {
+        state.theoryCollapsed[secId] = !state.theoryCollapsed[secId];
+        saveState();
+        renderSection(secId);
+      } else if (action === "submit-sec") {
+        if (state.submitted[secId]) {
+          showToast(`Mục ${secId} đã được nộp rồi!`);
+          return;
+        }
+        state.submitted[secId] = true;
+        saveState();
+        renderSection(secId);
+        const st = getSectionStats(sec);
+        showToast(`Mục ${secId}: Đúng ${st.correct}/${st.total} (${st.pct}%)`);
+      } else if (action === "retry-sec") {
+        const st = getSectionStats(sec);
+        if (st.wrongIndices.length === 0) {
+          showToast(`Mục ${secId} đã đúng hết 10/10!`);
+          return;
+        }
+        state.retryPool[secId] = [...st.wrongIndices];
+        st.wrongIndices.forEach(idx => { state.answers[secId][idx] = null; });
+        state.submitted[secId] = false;
+        state.retryMode[secId] = true;
+        saveState();
+        renderSection(secId);
+        document.getElementById(`section-${secId}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+        showToast(`Đang làm lại ${st.wrongIndices.length} câu chưa đúng ở Mục ${secId}`);
+      } else if (action === "show-all") {
+        state.retryMode[secId] = false;
+        saveState();
+        renderSection(secId);
+      } else if (action === "reset-sec") {
+        if (!confirm(`Bạn muốn xóa toàn bộ đáp án của Mục ${secId} để làm lại từ đầu?`)) return;
+        state.answers[secId] = Array(sec.questions.length).fill(null);
+        state.submitted[secId] = false;
+        state.retryMode[secId] = false;
+        state.retryPool[secId] = [];
+        saveState();
+        renderSection(secId);
+        showToast(`Đã làm mới Mục ${secId}`);
+      }
+    });
+
+    // Global Actions
+    document.getElementById("btnToggleAllTheory").addEventListener("click", () => {
+      const allCollapsed = SECTIONS.every(s => state.theoryCollapsed[s.id]);
+      SECTIONS.forEach(s => { state.theoryCollapsed[s.id] = !allCollapsed; });
+      saveState();
+      renderAllSections();
+    });
+
+    function openResultModal() {
+      const g = getGlobalStats();
+      const band = scoreBandClass(g.pct);
+      let praise = "Hãy xem lại lí thuyết các mục còn sai rồi bấm “Làm lại câu sai” nhé!";
+      if (g.pct >= 90) praise = "Xuất sắc! Bạn đã nắm rất vững toàn bộ Chuyên đề 15.";
+      else if (g.pct >= 80) praise = "Rất tốt! Chỉ cần ôn thêm vài câu sai nhỏ là hoàn hảo.";
+      else if (g.pct >= 60) praise = "Khá ổn! Hãy rà soát lại các mục điểm chưa cao nhé.";
+
+      const gridHTML = SECTIONS.map(sec => {
+        const st = getSectionStats(sec);
+        const cls = scoreBandClass(st.pct);
+        const chipBg = cls === "high" ? "var(--success-soft);color:var(--success)"
+          : cls === "mid" ? "var(--warn-soft);color:var(--warn)"
+          : "var(--danger-soft);color:var(--danger)";
+        return `
+          <button type="button" class="sum-item" data-jump-sec="${sec.id}">
+            <span class="s-name">${sec.id}. ${sec.shortTitle}</span>
+            <span class="s-score" style="background:${chipBg}">${st.correct}/${st.total}</span>
+          </button>
+        `;
+      }).join("");
+
+      document.getElementById("modalBody").innerHTML = `
+        <div class="overall-hero">
+          <div class="score-ring ${band}">
+            <span class="big">${g.correct}/${g.total}</span>
+            <span class="small">${g.pct}%</span>
+          </div>
+          <div class="overall-info">
+            <h4>Đúng ${g.correct} · Sai ${g.wrong}${g.skippedSubmitted ? ` · Bỏ trống ${g.skippedSubmitted}` : ""}</h4>
+            <p>${praise}</p>
+          </div>
+        </div>
+        <div class="summary-grid">${gridHTML}</div>
+      `;
+
+      const modalRetry = document.getElementById("modalRetryWrong");
+      modalRetry.disabled = g.needRetry === 0;
+      modalRetry.textContent = g.needRetry > 0 ? `Làm lại tất cả câu sai (${g.needRetry})` : "Không còn câu sai ✓";
+
+      document.getElementById("resultModal").classList.add("open");
+    }
+
+    function closeResultModal() {
+      document.getElementById("resultModal").classList.remove("open");
+    }
+
+    document.getElementById("btnSubmitAll").addEventListener("click", () => {
+      SECTIONS.forEach(s => { state.submitted[s.id] = true; });
+      saveState();
+      renderAllSections();
+      openResultModal();
+    });
+
+    function retryAllWrong() {
+      let firstSec = null;
+      let totalRetried = 0;
+      SECTIONS.forEach(sec => {
+        if (!state.submitted[sec.id]) return;
+        const st = getSectionStats(sec);
+        if (st.wrongIndices.length > 0) {
+          if (firstSec === null) firstSec = sec.id;
+          totalRetried += st.wrongIndices.length;
+          state.retryPool[sec.id] = [...st.wrongIndices];
+          st.wrongIndices.forEach(idx => { state.answers[sec.id][idx] = null; });
+          state.submitted[sec.id] = false;
+          state.retryMode[sec.id] = true;
+        }
+      });
+      if (totalRetried === 0) {
+        showToast("Không có câu sai nào để làm lại!");
+        return;
+      }
+      saveState();
+      renderAllSections();
+      closeResultModal();
+      if (firstSec !== null) {
+        document.getElementById(`section-${firstSec}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+      showToast(`Đã mở chế độ làm lại ${totalRetried} câu sai / chưa làm`);
+    }
+
+    document.getElementById("btnRetryAllWrong").addEventListener("click", retryAllWrong);
+    document.getElementById("modalRetryWrong").addEventListener("click", retryAllWrong);
+
+    document.getElementById("btnCloseModal").addEventListener("click", closeResultModal);
+    document.getElementById("modalCloseBtn").addEventListener("click", closeResultModal);
+    document.getElementById("resultModal").addEventListener("click", (e) => {
+      if (e.target.id === "resultModal") closeResultModal();
+      const jumpBtn = e.target.closest("button[data-jump-sec]");
+      if (jumpBtn) {
+        const secId = jumpBtn.dataset.jumpSec;
+        closeResultModal();
+        document.getElementById(`section-${secId}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    });
+
+    document.getElementById("btnResetAll").addEventListener("click", () => {
+      if (!confirm("Bạn có chắc muốn xóa toàn bộ đáp án và kết quả của cả 11 mục?")) return;
+      state = createEmptyState();
+      saveState();
+      renderAllSections();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      showToast("Đã xóa toàn bộ tiến độ");
+    });
+
+    // Active section highlight on scroll + sync floating theory button
+    let currentActiveSecId = 1;
+    let drawerSelectedSecId = 1;
+
+    function updateFabLabel(secId) {
+      currentActiveSecId = Number(secId) || 1;
+      const pill = document.getElementById("fabSecPill");
+      if (pill) pill.textContent = `Mục ${currentActiveSecId}`;
+    }
+
+    function renderDrawerTabs() {
+      const tabsEl = document.getElementById("drawerTabs");
+      tabsEl.innerHTML = SECTIONS.map(sec => `
+        <button
+          type="button"
+          role="tab"
+          aria-selected="${sec.id === drawerSelectedSecId}"
+          class="drawer-tab ${sec.id === drawerSelectedSecId ? "active" : ""}"
+          data-drawer-sec="${sec.id}"
+        >
+          <span class="tab-dot">${sec.id}</span>
+          <span>${sec.shortTitle}</span>
+        </button>
+      `).join("");
+      const activeTab = tabsEl.querySelector(".drawer-tab.active");
+      if (activeTab) {
+        activeTab.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+      }
+    }
+
+    function renderDrawerContent(secId) {
+      drawerSelectedSecId = Number(secId) || 1;
+      const sec = SECTIONS.find(s => s.id === drawerSelectedSecId) || SECTIONS[0];
+      renderDrawerTabs();
+      const body = document.getElementById("drawerBody");
+      body.innerHTML = `
+        <h4 class="drawer-sec-title">Mục ${sec.id}. ${sec.title}</h4>
+        <span class="drawer-sec-page">${sec.page}</span>
+        ${sec.theoryHTML}
+      `;
+      body.scrollTop = 0;
+      document.getElementById("btnDrawerJump").textContent = `Nhảy tới bài tập Mục ${sec.id}`;
+    }
+
+    function openTheoryDrawer(secId) {
+      renderDrawerContent(secId || currentActiveSecId);
+      document.getElementById("theoryDrawerBackdrop").classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeTheoryDrawer() {
+      document.getElementById("theoryDrawerBackdrop").classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    document.getElementById("theoryFab").addEventListener("click", () => openTheoryDrawer(currentActiveSecId));
+    document.getElementById("btnCloseDrawer").addEventListener("click", closeTheoryDrawer);
+    document.getElementById("btnDrawerCloseFooter").addEventListener("click", closeTheoryDrawer);
+    document.getElementById("theoryDrawerBackdrop").addEventListener("click", (e) => {
+      if (e.target.id === "theoryDrawerBackdrop") closeTheoryDrawer();
+    });
+    document.getElementById("drawerTabs").addEventListener("click", (e) => {
+      const tab = e.target.closest("button[data-drawer-sec]");
+      if (!tab) return;
+      renderDrawerContent(Number(tab.dataset.drawerSec));
+    });
+    document.getElementById("btnDrawerJump").addEventListener("click", () => {
+      const targetId = drawerSelectedSecId;
+      closeTheoryDrawer();
+      document.getElementById(`section-${targetId}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
+    let sectionObserver = null;
+    function observeSections() {
+      if (sectionObserver) sectionObserver.disconnect();
+      const cards = document.querySelectorAll("[data-sec-card]");
+      sectionObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const id = entry.target.dataset.secCard;
+            updateFabLabel(id);
+            document.querySelectorAll(".nav-item").forEach(a => {
+              a.classList.toggle("active", a.dataset.navSec === id);
+            });
+          }
+        });
+      }, { rootMargin: "-20% 0px -65% 0px" });
+      cards.forEach(c => sectionObserver.observe(c));
+    }
+
+    // Measure sticky header height for accurate scroll padding
+    function syncHeaderHeight() {
+      const h = document.getElementById("topbar").offsetHeight;
+      document.documentElement.style.setProperty("--header-h", `${h}px`);
+    }
+    window.addEventListener("resize", syncHeaderHeight);
+
+    // Keyboard escape closes modal / drawer
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeResultModal();
+        closeTheoryDrawer();
+      }
+    });
+
+    // Init
+    renderAllSections();
+    syncHeaderHeight();
+  </script>
+</body>
+</html>
