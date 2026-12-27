@@ -1731,6 +1731,47 @@
       flex-shrink: 0;
     }
     .back-home:hover { background: #e0e7ff; }
+    .formula-head {
+      font-size: 13.5px;
+      color: #1e3a8a;
+      margin-bottom: 5px;
+      padding-bottom: 4px;
+      border-bottom: 1px dashed #c7d2fe;
+    }
+    .formula-line {
+      display: block;
+      padding: 4px 0;
+      line-height: 1.65;
+    }
+    .formula-line + .formula-line {
+      border-top: 1px dashed rgba(59, 91, 219, 0.16);
+      margin-top: 2px;
+      padding-top: 6px;
+    }
+    .suffix-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+    .suffix-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 8px;
+      background: #ffffff;
+      border: 1px solid #c7d2fe;
+      color: #1e3a8a;
+      font-size: 13.5px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+    .suffix-chip code {
+      background: transparent;
+      padding: 0;
+      color: inherit;
+      font-weight: 700;
+    }
     @media (max-width: 680px) {
       .back-home span.bh-text { display: none; }
       .back-home { padding: 5px 9px; font-size: 12px; }
@@ -1850,7 +1891,7 @@
     "shortTitle": "Đuôi Danh từ",
     "title": "1. Đuôi Danh từ (Noun – N)",
     "page": "cấu tạo từ.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"theory-subtitle\">Tạo danh từ chỉ vật / khái niệm</div>\n  <div class=\"formula\"><code>-ion</code> · <code>-ment</code> · <code>-ness</code> · <code>-ce</code> · <code>-ty</code> · <code>-dom</code> · <code>-hood</code> · <code>-ship</code> · <code>-age</code> · <code>-ure</code></div>\n  <div class=\"example-box\">\n    <span class=\"example-tag\">Ví dụ</span>\n    <p><em>decision, development, happiness, difference, safety, freedom, childhood, friendship, marriage, failure</em></p>\n  </div>\n</div>\n<div class=\"theory-block\">\n  <div class=\"theory-subtitle\">Tạo danh từ chỉ người</div>\n  <div class=\"formula\"><code>-er</code> / <code>-or</code> / <code>-ist</code> / <code>-ian</code></div>\n  <div class=\"example-box\">\n    <span class=\"example-tag\">Ví dụ</span>\n    <p><em>teacher, worker · actor, visitor · artist, scientist · musician, historian</em></p>\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"theory-subtitle\">Tạo danh từ chỉ vật / khái niệm</div>\n  <div class=\"formula\"><div class=\"suffix-chips\"><span class=\"suffix-chip\"><code>-ion</code></span><span class=\"suffix-chip\"><code>-ment</code></span><span class=\"suffix-chip\"><code>-ness</code></span><span class=\"suffix-chip\"><code>-ce</code></span><span class=\"suffix-chip\"><code>-ty</code></span><span class=\"suffix-chip\"><code>-dom</code></span><span class=\"suffix-chip\"><code>-hood</code></span><span class=\"suffix-chip\"><code>-ship</code></span><span class=\"suffix-chip\"><code>-age</code></span><span class=\"suffix-chip\"><code>-ure</code></span></div></div>\n  <div class=\"example-box\">\n    <span class=\"example-tag\">Ví dụ</span>\n    <p><em>decision, development, happiness, difference, safety, freedom, childhood, friendship, marriage, failure</em></p>\n  </div>\n</div>\n<div class=\"theory-block\">\n  <div class=\"theory-subtitle\">Tạo danh từ chỉ người</div>\n  <div class=\"formula\"><div class=\"formula-line\"><code>-er</code> / <code>-or</code> / <code>-ist</code> / <code>-ian</code></div></div>\n  <div class=\"example-box\">\n    <span class=\"example-tag\">Ví dụ</span>\n    <p><em>teacher, worker · actor, visitor · artist, scientist · musician, historian</em></p>\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "Nhóm hậu tố nào sau đây tạo thành <strong>danh từ chỉ vật hoặc khái niệm</strong>?",
@@ -1969,7 +2010,7 @@
     "shortTitle": "Đuôi Tính từ & -ing/-ed",
     "title": "2. Đuôi Tính từ & Phân biệt -ing / -ed",
     "page": "cấu tạo từ.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"theory-subtitle\">Các đuôi tính từ phổ biến</div>\n  <div class=\"formula\"><code>-ful</code> (chứa đựng, đầy) · <code>-less</code> (không có) · <code>-able / -ible</code> (có thể) · <code>-tive / -sive</code> · <code>-ous</code> · <code>-ic</code> · <code>-al</code></div>\n</div>\n<div class=\"theory-block\">\n  <div class=\"theory-subtitle\">Phân biệt tính từ đuôi -ing và -ed</div>\n  <table class=\"theory-table\">\n    <thead><tr><th>Đuôi</th><th>Cách dùng</th><th>Ví dụ</th></tr></thead>\n    <tbody>\n      <tr><td><strong>-ing</strong></td><td>Bản chất, đặc điểm của sự vật / hiện tượng</td><td><em>an interesting book</em> (cuốn sách thú vị)</td></tr>\n      <tr><td><strong>-ed</strong></td><td>Cảm xúc, cảm nhận của con người</td><td><em>I am interested in history.</em> (tôi hứng thú với lịch sử)</td></tr>\n    </tbody>\n  </table>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"theory-subtitle\">Các đuôi tính từ phổ biến</div>\n  <div class=\"formula\"><div class=\"suffix-chips\"><span class=\"suffix-chip\"><code>-ful</code> (chứa đựng, đầy)</span><span class=\"suffix-chip\"><code>-less</code> (không có)</span><span class=\"suffix-chip\"><code>-able / -ible</code> (có thể)</span><span class=\"suffix-chip\"><code>-tive / -sive</code></span><span class=\"suffix-chip\"><code>-ous</code></span><span class=\"suffix-chip\"><code>-ic</code></span><span class=\"suffix-chip\"><code>-al</code></span></div></div>\n</div>\n<div class=\"theory-block\">\n  <div class=\"theory-subtitle\">Phân biệt tính từ đuôi -ing và -ed</div>\n  <table class=\"theory-table\">\n    <thead><tr><th>Đuôi</th><th>Cách dùng</th><th>Ví dụ</th></tr></thead>\n    <tbody>\n      <tr><td><strong>-ing</strong></td><td>Bản chất, đặc điểm của sự vật / hiện tượng</td><td><em>an interesting book</em> (cuốn sách thú vị)</td></tr>\n      <tr><td><strong>-ed</strong></td><td>Cảm xúc, cảm nhận của con người</td><td><em>I am interested in history.</em> (tôi hứng thú với lịch sử)</td></tr>\n    </tbody>\n  </table>\n</div>\n",
     "questions": [
       {
         "q": "The film was so ______ that everyone fell asleep.",
@@ -2088,7 +2129,7 @@
     "shortTitle": "Đuôi Trạng từ",
     "title": "3. Đuôi Trạng từ (Adverb – Adv) & Ngoại lệ đuôi -ly",
     "page": "cấu tạo từ.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">Công thức chính: <strong>Trạng từ = Tính từ + ly</strong></div>\n  <div class=\"example-box\">\n    <span class=\"example-tag\">Ví dụ</span>\n    <p><em>careful → carefully</em> · <em>quick → quickly</em> · <em>happy → happily</em> · <em>easy → easily</em></p>\n  </div>\n  <div class=\"note-box\">\n    <strong>★ Lưu ý ngoại lệ:</strong> Một số từ có đuôi <code>-ly</code> nhưng lại là <strong>tính từ (Adj)</strong>, không phải trạng từ:<br/>\n    <em>friendly</em> (thân thiện) · <em>costly</em> (đắt đỏ) · <em>daily</em> (hằng ngày) · <em>lovely</em> (đáng yêu).\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\">Công thức chính: <strong>Trạng từ = Tính từ + ly</strong></div></div>\n  <div class=\"example-box\">\n    <span class=\"example-tag\">Ví dụ</span>\n    <p><em>careful → carefully</em> · <em>quick → quickly</em> · <em>happy → happily</em> · <em>easy → easily</em></p>\n  </div>\n  <div class=\"note-box\">\n    <strong>★ Lưu ý ngoại lệ:</strong> Một số từ có đuôi <code>-ly</code> nhưng lại là <strong>tính từ (Adj)</strong>, không phải trạng từ:<br/>\n    <em>friendly</em> (thân thiện) · <em>costly</em> (đắt đỏ) · <em>daily</em> (hằng ngày) · <em>lovely</em> (đáng yêu).\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "Từ nào sau đây có đuôi <strong>-ly</strong> nhưng là <strong>TÍNH TỪ</strong>?",
@@ -2207,7 +2248,7 @@
     "shortTitle": "Đuôi Động từ",
     "title": "4. Đuôi Động từ (Verb – V)",
     "page": "cấu tạo từ.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"theory-subtitle\">Các đuôi động từ thường gặp</div>\n  <div class=\"formula\"><code>-ate</code> · <code>-ize / -ise</code> · <code>-en</code> · <code>-fy</code></div>\n  <div class=\"example-box\">\n    <span class=\"example-tag\">Ví dụ</span>\n    <p><em>educate, celebrate, decorate · realize, modernize, organize · widen, shorten, strengthen · beautify, simplify, purify</em></p>\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"theory-subtitle\">Các đuôi động từ thường gặp</div>\n  <div class=\"formula\"><div class=\"suffix-chips\"><span class=\"suffix-chip\"><code>-ate</code></span><span class=\"suffix-chip\"><code>-ize / -ise</code></span><span class=\"suffix-chip\"><code>-en</code></span><span class=\"suffix-chip\"><code>-fy</code></span></div></div>\n  <div class=\"example-box\">\n    <span class=\"example-tag\">Ví dụ</span>\n    <p><em>educate, celebrate, decorate · realize, modernize, organize · widen, shorten, strengthen · beautify, simplify, purify</em></p>\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "Nhóm hậu tố nào sau đây thường tạo thành <strong>động từ</strong>?",

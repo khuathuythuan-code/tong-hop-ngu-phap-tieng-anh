@@ -1731,6 +1731,47 @@
       flex-shrink: 0;
     }
     .back-home:hover { background: #e0e7ff; }
+    .formula-head {
+      font-size: 13.5px;
+      color: #1e3a8a;
+      margin-bottom: 5px;
+      padding-bottom: 4px;
+      border-bottom: 1px dashed #c7d2fe;
+    }
+    .formula-line {
+      display: block;
+      padding: 4px 0;
+      line-height: 1.65;
+    }
+    .formula-line + .formula-line {
+      border-top: 1px dashed rgba(59, 91, 219, 0.16);
+      margin-top: 2px;
+      padding-top: 6px;
+    }
+    .suffix-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+    .suffix-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 8px;
+      background: #ffffff;
+      border: 1px solid #c7d2fe;
+      color: #1e3a8a;
+      font-size: 13.5px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+    .suffix-chip code {
+      background: transparent;
+      padding: 0;
+      color: inherit;
+      font-weight: 700;
+    }
     @media (max-width: 680px) {
       .back-home span.bh-text { display: none; }
       .back-home { padding: 5px 9px; font-size: 12px; }
@@ -1850,7 +1891,7 @@
     "shortTitle": "Hiện tại đơn",
     "title": "1. Thì Hiện tại đơn (Present Simple)",
     "page": "thì.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><strong>Động từ thường:</strong> KĐ: S số nhiều + Vo / S số ít + Vs(es) · PĐ: S + don’t/doesn’t + Vo · NV: Do/Does + S + Vo?</div>\n  <div class=\"formula\"><strong>Động từ to be:</strong> KĐ: S + am/is/are + adj/N · PĐ: S + am/is/are + not · NV: Am/Is/Are + S…?</div>\n  <div class=\"note-box\">\n    <strong>★ Dấu hiệu &amp; Cách dùng:</strong> lặp lại (<em>always, usually = often, sometimes, seldom, never</em>), <em>every/each + thời gian</em>, <em>Mondays, weekends, twice a week, three times a month</em>, sự thật hiển nhiên, lịch trình cố định.\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-head\"><strong>Động từ thường:</strong></div><div class=\"formula-line\"><strong>(+) Khẳng định:</strong> S số nhiều + Vo / S số ít + Vs(es)</div><div class=\"formula-line\"><strong>(−) Phủ định:</strong> S + don’t/doesn’t + Vo</div><div class=\"formula-line\"><strong>(?) Nghi vấn:</strong> Do/Does + S + Vo?</div></div>\n  <div class=\"formula\"><div class=\"formula-head\"><strong>Động từ to be:</strong></div><div class=\"formula-line\"><strong>(+) Khẳng định:</strong> S + am/is/are + adj/N</div><div class=\"formula-line\"><strong>(−) Phủ định:</strong> S + am/is/are + not</div><div class=\"formula-line\"><strong>(?) Nghi vấn:</strong> Am/Is/Are + S…?</div></div>\n  <div class=\"note-box\">\n    <strong>★ Dấu hiệu &amp; Cách dùng:</strong> lặp lại (<em>always, usually = often, sometimes, seldom, never</em>), <em>every/each + thời gian</em>, <em>Mondays, weekends, twice a week, three times a month</em>, sự thật hiển nhiên, lịch trình cố định.\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "My sister usually ______ to school by bike.",
@@ -1969,7 +2010,7 @@
     "shortTitle": "Quá khứ đơn",
     "title": "2. Thì Quá khứ đơn (Past Simple)",
     "page": "thì.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><strong>Động từ thường:</strong> KĐ: S + V2/Ved · PĐ: S + didn’t + Vo · NV: Did + S + Vo?</div>\n  <div class=\"formula\"><strong>To be:</strong> KĐ: S + was/were · PĐ: S + was/were + not · NV: Was/Were + S…?</div>\n  <div class=\"note-box\">\n    <strong>★ Dấu hiệu:</strong> <em>last + thời gian, … + ago, yesterday, in the past, in 2000…</em>\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-head\"><strong>Động từ thường:</strong></div><div class=\"formula-line\"><strong>(+) Khẳng định:</strong> S + V2/Ved</div><div class=\"formula-line\"><strong>(−) Phủ định:</strong> S + didn’t + Vo</div><div class=\"formula-line\"><strong>(?) Nghi vấn:</strong> Did + S + Vo?</div></div>\n  <div class=\"formula\"><div class=\"formula-head\"><strong>To be:</strong></div><div class=\"formula-line\"><strong>(+) Khẳng định:</strong> S + was/were</div><div class=\"formula-line\"><strong>(−) Phủ định:</strong> S + was/were + not</div><div class=\"formula-line\"><strong>(?) Nghi vấn:</strong> Was/Were + S…?</div></div>\n  <div class=\"note-box\">\n    <strong>★ Dấu hiệu:</strong> <em>last + thời gian, … + ago, yesterday, in the past, in 2000…</em>\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "We ______ our grandparents last weekend.",
@@ -2088,7 +2129,7 @@
     "shortTitle": "Tương lai đơn & gần",
     "title": "3. Tương lai đơn (will) & Tương lai gần (be going to)",
     "page": "thì.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><strong>Tương lai đơn (không chắc):</strong> S + will + Vo · PĐ: won’t + Vo · NV: Will + S + Vo?</div>\n  <div class=\"formula\"><strong>Tương lai gần (chắc chắn):</strong> S + am/is/are + going to + Vo (có thể thay bằng HTTD hoặc <em>be about to</em>)</div>\n  <div class=\"note-box\">\n    <strong>★ Phân biệt nhanh:</strong><br/>\n    • <strong>will:</strong> quyết định đột xuất, dự đoán ý kiến cá nhân (<em>think, guess, promise</em>), lời mời/đề nghị.<br/>\n    • <strong>be going to:</strong> kế hoạch đã lên từ trước, dự đoán <strong>có bằng chứng rõ ràng</strong> (<em>Look at the dark clouds!</em>).<br/>\n    • Dấu hiệu chung: <em>next…, tomorrow, in the future</em>.\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-head\"><strong>Tương lai đơn (không chắc):</strong></div><div class=\"formula-line\">S + will + Vo</div><div class=\"formula-line\"><strong>(−) Phủ định:</strong> won’t + Vo</div><div class=\"formula-line\"><strong>(?) Nghi vấn:</strong> Will + S + Vo?</div></div>\n  <div class=\"formula\"><div class=\"formula-line\"><strong>Tương lai gần (chắc chắn):</strong> S + am/is/are + going to + Vo (có thể thay bằng HTTD hoặc <em>be about to</em>)</div></div>\n  <div class=\"note-box\">\n    <strong>★ Phân biệt nhanh:</strong><br/>\n    • <strong>will:</strong> quyết định đột xuất, dự đoán ý kiến cá nhân (<em>think, guess, promise</em>), lời mời/đề nghị.<br/>\n    • <strong>be going to:</strong> kế hoạch đã lên từ trước, dự đoán <strong>có bằng chứng rõ ràng</strong> (<em>Look at the dark clouds!</em>).<br/>\n    • Dấu hiệu chung: <em>next…, tomorrow, in the future</em>.\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "Look at those dark clouds! It ______ rain soon.",
@@ -2207,7 +2248,7 @@
     "shortTitle": "Hiện tại tiếp diễn",
     "title": "4. Thì Hiện tại tiếp diễn (Present Continuous)",
     "page": "thì.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">KĐ: S + am/is/are + V-ing · PĐ: S + am/is/are + not + V-ing · NV: Am/Is/Are + S + V-ing?</div>\n  <div class=\"note-box\">\n    <strong>★ Dấu hiệu:</strong> <em>now, at present, at the moment, Listen!, Look!, Watch out!</em>\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>(+) Khẳng định:</strong> S + am/is/are + V-ing</div><div class=\"formula-line\"><strong>(−) Phủ định:</strong> S + am/is/are + not + V-ing</div><div class=\"formula-line\"><strong>(?) Nghi vấn:</strong> Am/Is/Are + S + V-ing?</div></div>\n  <div class=\"note-box\">\n    <strong>★ Dấu hiệu:</strong> <em>now, at present, at the moment, Listen!, Look!, Watch out!</em>\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "Listen! Someone ______ at the door.",
@@ -2326,7 +2367,7 @@
     "shortTitle": "Quá khứ tiếp diễn",
     "title": "5. Thì Quá khứ tiếp diễn (Past Continuous)",
     "page": "thì.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">KĐ: S + was/were + V-ing · PĐ: S + was/were + not + V-ing · NV: Was/Were + S + V-ing?</div>\n  <div class=\"note-box\">\n    <strong>★ Dấu hiệu:</strong> <em>While + QKTD</em> · giờ / <em>this time + thời gian ở quá khứ</em> (VD: <em>at 11 o’clock last Monday, this time yesterday</em>).\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>(+) Khẳng định:</strong> S + was/were + V-ing</div><div class=\"formula-line\"><strong>(−) Phủ định:</strong> S + was/were + not + V-ing</div><div class=\"formula-line\"><strong>(?) Nghi vấn:</strong> Was/Were + S + V-ing?</div></div>\n  <div class=\"note-box\">\n    <strong>★ Dấu hiệu:</strong> <em>While + QKTD</em> · giờ / <em>this time + thời gian ở quá khứ</em> (VD: <em>at 11 o’clock last Monday, this time yesterday</em>).\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "At 8 o’clock yesterday evening, I ______ my homework.",
@@ -2445,7 +2486,7 @@
     "shortTitle": "Tương lai tiếp diễn",
     "title": "6. Thì Tương lai tiếp diễn (Future Continuous)",
     "page": "thì.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">KĐ: S + will be + V-ing · PĐ: S + will not (won’t) be + V-ing · NV: Will + S + be + V-ing?</div>\n  <div class=\"note-box\">\n    <strong>★ Dấu hiệu:</strong> giờ / <em>this time + thời gian ở tương lai</em> (VD: <em>at 11 o’clock next Monday, this time tomorrow</em>).\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>(+) Khẳng định:</strong> S + will be + V-ing</div><div class=\"formula-line\"><strong>(−) Phủ định:</strong> S + will not (won’t) be + V-ing</div><div class=\"formula-line\"><strong>(?) Nghi vấn:</strong> Will + S + be + V-ing?</div></div>\n  <div class=\"note-box\">\n    <strong>★ Dấu hiệu:</strong> giờ / <em>this time + thời gian ở tương lai</em> (VD: <em>at 11 o’clock next Monday, this time tomorrow</em>).\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "This time tomorrow, we ______ on the beach.",
@@ -2564,7 +2605,7 @@
     "shortTitle": "Hiện tại hoàn thành",
     "title": "7. Thì Hiện tại hoàn thành (Present Perfect)",
     "page": "thì.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">KĐ: S + have/has + V3/Ved · PĐ: S + haven’t/hasn’t + V3/Ved · NV: Have/Has + S + V3/Ved?</div>\n  <div class=\"note-box\">\n    <strong>★ Dấu hiệu:</strong> <em>since</em> (+ điểm thời gian), <em>for</em> (+ khoảng thời gian), <em>just, already, recently, so far, lately, up to now, yet</em> (phủ định/nghi vấn), <em>ever, never, once/twice/three times…, before</em> (cuối câu), <em>first/second/third time…</em>\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>(+) Khẳng định:</strong> S + have/has + V3/Ved</div><div class=\"formula-line\"><strong>(−) Phủ định:</strong> S + haven’t/hasn’t + V3/Ved</div><div class=\"formula-line\"><strong>(?) Nghi vấn:</strong> Have/Has + S + V3/Ved?</div></div>\n  <div class=\"note-box\">\n    <strong>★ Dấu hiệu:</strong> <em>since</em> (+ điểm thời gian), <em>for</em> (+ khoảng thời gian), <em>just, already, recently, so far, lately, up to now, yet</em> (phủ định/nghi vấn), <em>ever, never, once/twice/three times…, before</em> (cuối câu), <em>first/second/third time…</em>\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "She ______ in Hanoi since 2018.",
@@ -2683,7 +2724,7 @@
     "shortTitle": "Quá khứ hoàn thành",
     "title": "8. Thì Quá khứ hoàn thành (Past Perfect)",
     "page": "thì.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">KĐ: S + had + V3/Ved · PĐ: S + hadn’t + V3/Ved · NV: Had + S + V3/Ved?</div>\n  <div class=\"note-box\">\n    <strong>★ Cách dùng &amp; Dấu hiệu:</strong> Xảy ra <strong>trước 1 hành động khác ở quá khứ</strong>.<br/>\n    <em>Before = by = by the time</em> (trước khi) · <em>After</em> (sau khi).\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>(+) Khẳng định:</strong> S + had + V3/Ved</div><div class=\"formula-line\"><strong>(−) Phủ định:</strong> S + hadn’t + V3/Ved</div><div class=\"formula-line\"><strong>(?) Nghi vấn:</strong> Had + S + V3/Ved?</div></div>\n  <div class=\"note-box\">\n    <strong>★ Cách dùng &amp; Dấu hiệu:</strong> Xảy ra <strong>trước 1 hành động khác ở quá khứ</strong>.<br/>\n    <em>Before = by = by the time</em> (trước khi) · <em>After</em> (sau khi).\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "Before I arrived, the movie ______.",
@@ -2802,7 +2843,7 @@
     "shortTitle": "Tương lai hoàn thành",
     "title": "9. Thì Tương lai hoàn thành (Future Perfect)",
     "page": "thì.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">KĐ: S + will have + V3/Ved · PĐ: S + won’t have + V3/Ved · NV: Will + S + have + V3/Ved?</div>\n  <div class=\"note-box\">\n    <strong>★ Cách dùng &amp; Dấu hiệu:</strong> Xảy ra <strong>trước 1 hành động / mốc thời gian trong tương lai</strong>.<br/>\n    <em>Before = by = by the time</em> (trước khi) · <em>After</em> (sau khi).\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>(+) Khẳng định:</strong> S + will have + V3/Ved</div><div class=\"formula-line\"><strong>(−) Phủ định:</strong> S + won’t have + V3/Ved</div><div class=\"formula-line\"><strong>(?) Nghi vấn:</strong> Will + S + have + V3/Ved?</div></div>\n  <div class=\"note-box\">\n    <strong>★ Cách dùng &amp; Dấu hiệu:</strong> Xảy ra <strong>trước 1 hành động / mốc thời gian trong tương lai</strong>.<br/>\n    <em>Before = by = by the time</em> (trước khi) · <em>After</em> (sau khi).\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "By the time you arrive tonight, I ______ cooking dinner.",

@@ -1731,6 +1731,47 @@
       flex-shrink: 0;
     }
     .back-home:hover { background: #e0e7ff; }
+    .formula-head {
+      font-size: 13.5px;
+      color: #1e3a8a;
+      margin-bottom: 5px;
+      padding-bottom: 4px;
+      border-bottom: 1px dashed #c7d2fe;
+    }
+    .formula-line {
+      display: block;
+      padding: 4px 0;
+      line-height: 1.65;
+    }
+    .formula-line + .formula-line {
+      border-top: 1px dashed rgba(59, 91, 219, 0.16);
+      margin-top: 2px;
+      padding-top: 6px;
+    }
+    .suffix-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+    .suffix-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 8px;
+      background: #ffffff;
+      border: 1px solid #c7d2fe;
+      color: #1e3a8a;
+      font-size: 13.5px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+    .suffix-chip code {
+      background: transparent;
+      padding: 0;
+      color: inherit;
+      font-weight: 700;
+    }
     @media (max-width: 680px) {
       .back-home span.bh-text { display: none; }
       .back-home { padding: 5px 9px; font-size: 12px; }
@@ -1850,7 +1891,7 @@
     "shortTitle": "Câu trần thuật",
     "title": "1. Câu trần thuật (Statements)",
     "page": "Câu gián tiếp.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">Dùng <strong>said (to sb) / told sb + (that) + S + V</strong><br/>3 bước bắt buộc: <strong>① Lùi thì</strong> (<em>will → would, am/is/are → was/were, HTĐ → QKĐ, QKĐ → QKHT, HTHT → QKHT, can → could</em>) · <strong>② Đổi ngôi</strong> · <strong>③ Đổi trạng từ thời gian, nơi chốn</strong> (<em>this → that, tomorrow → the next day</em>).</div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\">Dùng <strong>said (to sb) / told sb + (that) + S + V</strong></div><div class=\"formula-line\">• 3 bước bắt buộc: <strong>① Lùi thì</strong> (<em>will → would, am/is/are → was/were, HTĐ → QKĐ, QKĐ → QKHT, HTHT → QKHT, can → could</em>)</div><div class=\"formula-line\"><strong>② Đổi ngôi</strong></div><div class=\"formula-line\"><strong>③ Đổi trạng từ thời gian, nơi chốn</strong> (<em>this → that, tomorrow → the next day</em>).</div></div>\n</div>\n",
     "questions": [
       {
         "q": "Mom told me, “You will help me tomorrow.” → Mom told me that I ______ her the next day.",
@@ -1969,7 +2010,7 @@
     "shortTitle": "Câu hỏi Wh-",
     "title": "2. Câu hỏi có từ để hỏi (Wh-questions)",
     "page": "Câu gián tiếp.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><strong>S + asked sb + Wh- + S + V (khẳng định, lùi thì)</strong></div>\n  <div class=\"note-box\">\n    <strong>★ Các bước làm:</strong> ① Hạ từ để hỏi xuống → ② Biến thành câu khẳng định (bỏ <em>do/does/did</em>) → ③ Lùi thì → ④ Đổi ngôi → ⑤ Đổi trạng từ thời gian, nơi chốn.\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>S + asked sb + Wh- + S + V (khẳng định, lùi thì)</strong></div></div>\n  <div class=\"note-box\">\n    <strong>★ Các bước làm:</strong> ① Hạ từ để hỏi xuống → ② Biến thành câu khẳng định (bỏ <em>do/does/did</em>) → ③ Lùi thì → ④ Đổi ngôi → ⑤ Đổi trạng từ thời gian, nơi chốn.\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "Mom asked me, “Why do you like games?” → Mom asked me ______.",
@@ -2088,7 +2129,7 @@
     "shortTitle": "Câu hỏi Yes / No",
     "title": "3. Câu hỏi không có từ để hỏi (Yes / No → if / whether)",
     "page": "Câu gián tiếp.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><strong>S + asked sb + if / whether + S + V (khẳng định, lùi thì)</strong></div>\n  <div class=\"example-box\">\n    <span class=\"example-tag\">Ví dụ</span>\n    <p><em>Mom asked me: “Are you ok?”</em><br/>→ <em>Mom asked me <strong>if / whether I was ok</strong>.</em></p>\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>S + asked sb + if / whether + S + V (khẳng định, lùi thì)</strong></div></div>\n  <div class=\"example-box\">\n    <span class=\"example-tag\">Ví dụ</span>\n    <p><em>Mom asked me: “Are you ok?”</em><br/>→ <em>Mom asked me <strong>if / whether I was ok</strong>.</em></p>\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "Mom asked me, “Are you ok?” → Mom asked me ______.",
@@ -2207,7 +2248,7 @@
     "shortTitle": "Câu mệnh lệnh & Đặc biệt",
     "title": "4. Câu mệnh lệnh & Động từ tường thuật đặc biệt",
     "page": "Câu gián tiếp.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    <strong>Câu mệnh lệnh (không có chủ ngữ, dùng asked / told):</strong><br/>\n    • Khẳng định: <strong>told / asked + O + to Vo</strong> (<em>→ Mom told me to go home.</em>)<br/>\n    • Phủ định: đổi <em>don’t</em> thành <strong>not to Vo</strong> (<em>→ Mom told me not to go home late.</em>)\n  </div>\n  <div class=\"note-box\">\n    <strong>★ Động từ tường thuật đặc biệt:</strong> <em>advise sb (not) to Vo</em> (khuyên) · <em>warn sb (not) to Vo</em> (cảnh báo) · <em>suggest + V-ing</em> (gợi ý).\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>Câu mệnh lệnh (không có chủ ngữ, dùng asked / told):</strong></div><div class=\"formula-line\">• Khẳng định: <strong>told / asked + O + to Vo</strong> (<em>→ Mom told me to go home.</em>)</div><div class=\"formula-line\">• Phủ định: đổi <em>don’t</em> thành <strong>not to Vo</strong> (<em>→ Mom told me not to go home late.</em>)</div></div>\n  <div class=\"note-box\">\n    <strong>★ Động từ tường thuật đặc biệt:</strong> <em>advise sb (not) to Vo</em> (khuyên) · <em>warn sb (not) to Vo</em> (cảnh báo) · <em>suggest + V-ing</em> (gợi ý).\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "Mom told me, “Go home.” → Mom told me ______ home.",

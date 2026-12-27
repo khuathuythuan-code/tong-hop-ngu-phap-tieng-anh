@@ -1731,6 +1731,47 @@
       flex-shrink: 0;
     }
     .back-home:hover { background: #e0e7ff; }
+    .formula-head {
+      font-size: 13.5px;
+      color: #1e3a8a;
+      margin-bottom: 5px;
+      padding-bottom: 4px;
+      border-bottom: 1px dashed #c7d2fe;
+    }
+    .formula-line {
+      display: block;
+      padding: 4px 0;
+      line-height: 1.65;
+    }
+    .formula-line + .formula-line {
+      border-top: 1px dashed rgba(59, 91, 219, 0.16);
+      margin-top: 2px;
+      padding-top: 6px;
+    }
+    .suffix-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+    .suffix-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 8px;
+      background: #ffffff;
+      border: 1px solid #c7d2fe;
+      color: #1e3a8a;
+      font-size: 13.5px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+    .suffix-chip code {
+      background: transparent;
+      padding: 0;
+      color: inherit;
+      font-weight: 700;
+    }
     @media (max-width: 680px) {
       .back-home span.bh-text { display: none; }
       .back-home { padding: 5px 9px; font-size: 12px; }
@@ -1850,7 +1891,7 @@
     "shortTitle": "Adj vs Adv & Linking verbs",
     "title": "1. Tính từ (Adj) vs Trạng từ (Adv) & Động từ liên kết",
     "page": "Câu so sánh.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">• <strong>Adj</strong>: miêu tả danh từ (<em>Adj + N</em>) hoặc đứng sau <strong>linking verbs</strong>: <em>be, look, become, get, feel, find, taste, keep, stay</em><br/>• <strong>Adv = Adj + ly</strong>: miêu tả động từ thường, tính từ hoặc trạng từ khác</div>\n  <div class=\"note-box\">\n    <strong>★ Lưu ý với “taste”:</strong> Nghĩa “có vị” → + <strong>Adj</strong> (<em>The cake tastes good</em>). Nghĩa “nếm thử” → + <strong>Adv</strong> (<em>He tastes the cake quickly</em>).\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\">• <strong>Adj</strong>: miêu tả danh từ (<em>Adj + N</em>) hoặc đứng sau <strong>linking verbs</strong>: <em>be, look, become, get, feel, find, taste, keep, stay</em></div><div class=\"formula-line\">• <strong>Adv = Adj + ly</strong>: miêu tả động từ thường, tính từ hoặc trạng từ khác</div></div>\n  <div class=\"note-box\">\n    <strong>★ Lưu ý với “taste”:</strong> Nghĩa “có vị” → + <strong>Adj</strong> (<em>The cake tastes good</em>). Nghĩa “nếm thử” → + <strong>Adv</strong> (<em>He tastes the cake quickly</em>).\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "He plays soccer very ______.",
@@ -1969,7 +2010,7 @@
     "shortTitle": "Từ đặc biệt & Adj đuôi -ly",
     "title": "2. Trạng từ đặc biệt (fast / hard / late) & Tính từ đuôi -ly",
     "page": "Câu so sánh.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    • <strong>good → well</strong> · <strong>fast → fast</strong> · <strong>hard → hard</strong> · <strong>late → late</strong><br/>\n    • <em>hardly</em> = hầu như không · <em>lately</em> = gần đây\n  </div>\n  <div class=\"note-box\">\n    <strong>★ Tính từ đuôi -ly (không phải trạng từ):</strong> <em>lonely</em> (cô đơn), <em>lovely</em> (đáng yêu), <em>friendly</em> (thân thiện), <em>likely</em> (có khả năng), <em>silly</em> (ngốc nghếch), <em>early</em> (sớm).\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"suffix-chips\"><span class=\"suffix-chip\">• <strong>good → well</strong></span><span class=\"suffix-chip\"><strong>fast → fast</strong></span><span class=\"suffix-chip\"><strong>hard → hard</strong></span><span class=\"suffix-chip\"><strong>late → late</strong></span></div><div class=\"formula-line\">• <em>hardly</em> = hầu như không</div><div class=\"formula-line\"><em>lately</em> = gần đây</div></div>\n  <div class=\"note-box\">\n    <strong>★ Tính từ đuôi -ly (không phải trạng từ):</strong> <em>lonely</em> (cô đơn), <em>lovely</em> (đáng yêu), <em>friendly</em> (thân thiện), <em>likely</em> (có khả năng), <em>silly</em> (ngốc nghếch), <em>early</em> (sớm).\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "He works very ______ to support his family.",
@@ -2088,7 +2129,7 @@
     "shortTitle": "So sánh bằng",
     "title": "3. So sánh bằng (as … as)",
     "page": "Câu so sánh.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    • <strong>as + adj/adv + as</strong> (bằng nhau)<br/>\n    • <strong>not as / so + adj/adv + as</strong> (không bằng)<br/>\n    • Với danh từ: <strong>as many / few + N số nhiều + as</strong> · <strong>as much / little + N không đếm được + as</strong>\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\">• <strong>as + adj/adv + as</strong> (bằng nhau)</div><div class=\"formula-line\">• <strong>not as / so + adj/adv + as</strong> (không bằng)</div><div class=\"formula-line\">• Với danh từ: <strong>as many / few + N số nhiều + as</strong></div><div class=\"formula-line\"><strong>as much / little + N không đếm được + as</strong></div></div>\n</div>\n",
     "questions": [
       {
         "q": "This box is not ______ heavy as that one.",
@@ -2207,7 +2248,7 @@
     "shortTitle": "So sánh hơn",
     "title": "4. So sánh hơn (Comparative)",
     "page": "Câu so sánh.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    • Từ ngắn (1 âm tiết): <strong>adj-er + than</strong><br/>\n    • Từ dài (2 âm tiết trở lên): <strong>more + adj/adv + than</strong>\n  </div>\n  <div class=\"note-box\">\n    <strong>★ Lưu ý:</strong> Từ 2 âm tiết tận cùng là <code>y, le, ow, er</code> được coi là <strong>từ ngắn</strong>: <em>happier, simpler, yellower, cleverer, lonelier</em>.<br/>\n    Riêng <strong>trạng từ đuôi -ly</strong> (như <em>badly, slowly</em>) không tính là từ ngắn → <em>more slowly</em>.\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\">• Từ ngắn (1 âm tiết): <strong>adj-er + than</strong></div><div class=\"formula-line\">• Từ dài (2 âm tiết trở lên): <strong>more + adj/adv + than</strong></div></div>\n  <div class=\"note-box\">\n    <strong>★ Lưu ý:</strong> Từ 2 âm tiết tận cùng là <code>y, le, ow, er</code> được coi là <strong>từ ngắn</strong>: <em>happier, simpler, yellower, cleverer, lonelier</em>.<br/>\n    Riêng <strong>trạng từ đuôi -ly</strong> (như <em>badly, slowly</em>) không tính là từ ngắn → <em>more slowly</em>.\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "My house is ______ than yours.",
@@ -2326,7 +2367,7 @@
     "shortTitle": "So sánh hơn nhất",
     "title": "5. So sánh hơn nhất & Thứ tự (Superlative)",
     "page": "Câu so sánh.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    • Từ ngắn: <strong>the + adj-est</strong> · Từ dài: <strong>the most + adj/adv</strong><br/>\n    • Với số thứ tự: <strong>the second / third / fourth… + adj-est / most adj</strong> (VD: <em>Nam is the second tallest student.</em>)\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\">• Từ ngắn: <strong>the + adj-est</strong></div><div class=\"formula-line\">• Từ dài: <strong>the most + adj/adv</strong></div><div class=\"formula-line\">• Với số thứ tự: <strong>the second / third / fourth… + adj-est / most adj</strong> (VD: <em>Nam is the second tallest student.</em>)</div></div>\n</div>\n",
     "questions": [
       {
         "q": "Mount Everest is ______ mountain in the world.",
@@ -2564,7 +2605,7 @@
     "shortTitle": "So sánh tăng tiến",
     "title": "7. So sánh tăng tiến (Càng … càng …)",
     "page": "Câu so sánh.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    <strong>① 1 tính từ</strong> (thường đi với <em>get, become</em>):<br/>\n    • Ngắn: <strong>adj-er and adj-er</strong> (<em>It is getting hotter and hotter.</em>)<br/>\n    • Dài: <strong>more and more + adj</strong> (<em>He becomes more and more handsome.</em>)\n  </div>\n  <div class=\"formula\">\n    <strong>② 2 tính từ (so sánh kép):</strong><br/>\n    <strong>The + SS hơn + S + V, the + SS hơn + S + V</strong><br/>\n    <em>→ The more I eat, the fatter I am.</em>\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>① 1 tính từ</strong> (thường đi với <em>get, become</em>):</div><div class=\"formula-line\">• Ngắn: <strong>adj-er and adj-er</strong> (<em>It is getting hotter and hotter.</em>)</div><div class=\"formula-line\">• Dài: <strong>more and more + adj</strong> (<em>He becomes more and more handsome.</em>)</div></div>\n  <div class=\"formula\"><div class=\"formula-line\"><strong>② 2 tính từ (so sánh kép):</strong></div><div class=\"formula-line\"><strong>The + SS hơn + S + V, the + SS hơn + S + V</strong></div><div class=\"formula-line\"><em>→ The more I eat, the fatter I am.</em></div></div>\n</div>\n",
     "questions": [
       {
         "q": "The weather is getting ______ as summer approaches.",
@@ -2683,7 +2724,7 @@
     "shortTitle": "Gấp lần & Nhấn mạnh",
     "title": "8. So sánh gấp lần & Từ nhấn mạnh (much / a bit / a little)",
     "page": "Câu so sánh.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    <strong>So sánh gấp lần:</strong> <strong>số lần + as + adj + as</strong><br/>\n    <em>once</em> (1 lần) · <em>twice</em> (2 lần) · <em>three times</em> (3 lần) · <em>ten times</em> (10 lần)…<br/>\n    <em>→ I am twice as tall as Nam.</em>\n  </div>\n  <div class=\"formula\">\n    <strong>Nhấn mạnh trước so sánh hơn:</strong><br/>\n    • <strong>much</strong> (nhiều hơn hẳn) · <strong>a bit / a little</strong> (ít, một chút)<br/>\n    <em>→ She is much taller than me. · This bag is a little more expensive.</em>\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>So sánh gấp lần:</strong> <strong>số lần + as + adj + as</strong></div><div class=\"formula-line\"><em>once</em> (1 lần)</div><div class=\"formula-line\"><em>twice</em> (2 lần)</div><div class=\"formula-line\"><em>three times</em> (3 lần)</div><div class=\"formula-line\"><em>ten times</em> (10 lần)…</div><div class=\"formula-line\"><em>→ I am twice as tall as Nam.</em></div></div>\n  <div class=\"formula\"><div class=\"formula-line\"><strong>Nhấn mạnh trước so sánh hơn:</strong></div><div class=\"formula-line\">• <strong>much</strong> (nhiều hơn hẳn)</div><div class=\"formula-line\"><strong>a bit / a little</strong> (ít, một chút)</div><div class=\"formula-line\"><em>→ She is much taller than me.</div><div class=\"formula-line\">• This bag is a little more expensive.</em></div></div>\n</div>\n",
     "questions": [
       {
         "q": "My house is ______ as big as yours.",

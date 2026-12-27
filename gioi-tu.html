@@ -1731,6 +1731,47 @@
       flex-shrink: 0;
     }
     .back-home:hover { background: #e0e7ff; }
+    .formula-head {
+      font-size: 13.5px;
+      color: #1e3a8a;
+      margin-bottom: 5px;
+      padding-bottom: 4px;
+      border-bottom: 1px dashed #c7d2fe;
+    }
+    .formula-line {
+      display: block;
+      padding: 4px 0;
+      line-height: 1.65;
+    }
+    .formula-line + .formula-line {
+      border-top: 1px dashed rgba(59, 91, 219, 0.16);
+      margin-top: 2px;
+      padding-top: 6px;
+    }
+    .suffix-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+    .suffix-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 8px;
+      background: #ffffff;
+      border: 1px solid #c7d2fe;
+      color: #1e3a8a;
+      font-size: 13.5px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+    .suffix-chip code {
+      background: transparent;
+      padding: 0;
+      color: inherit;
+      font-weight: 700;
+    }
     @media (max-width: 680px) {
       .back-home span.bh-text { display: none; }
       .back-home { padding: 5px 9px; font-size: 12px; }
@@ -1850,7 +1891,7 @@
     "shortTitle": "Thời gian (in/on/at)",
     "title": "1. Giới từ chỉ thời gian (in / on / at)",
     "page": "Giới từ(in,on,at).docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"theory-subtitle\">Bài thơ nhớ nhanh</div>\n  <div class=\"formula\"><em>“<strong>In</strong> năm, <strong>in</strong> tháng, <strong>in</strong> mùa<br/><strong>In</strong> sáng chiều tối, ngày đưa <strong>on</strong> vào<br/>Đêm, giờ, trưa tính ra sao<br/>Chỉ cần thêm <strong>at</strong> thể nào cũng xong.”</em></div>\n  <div class=\"example-box\">\n    <span class=\"example-tag\">Ví dụ</span>\n    <p><em>in 2026, in September, in summer, in the morning</em> · <em>on Monday, on May 5th</em> · <em>at 7 a.m., at noon, at night</em></p>\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"theory-subtitle\">Bài thơ nhớ nhanh</div>\n  <div class=\"formula\"><div class=\"formula-line\"><em>“<strong>In</strong> năm, <strong>in</strong> tháng, <strong>in</strong> mùa</div><div class=\"formula-line\"><strong>In</strong> sáng chiều tối, ngày đưa <strong>on</strong> vào</div><div class=\"formula-line\">Đêm, giờ, trưa tính ra sao</div><div class=\"formula-line\">Chỉ cần thêm <strong>at</strong> thể nào cũng xong.”</em></div></div>\n  <div class=\"example-box\">\n    <span class=\"example-tag\">Ví dụ</span>\n    <p><em>in 2026, in September, in summer, in the morning</em> · <em>on Monday, on May 5th</em> · <em>at 7 a.m., at noon, at night</em></p>\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "The new school year usually starts ______ September.",

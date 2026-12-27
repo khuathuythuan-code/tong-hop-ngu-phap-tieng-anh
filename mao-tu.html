@@ -1731,6 +1731,47 @@
       flex-shrink: 0;
     }
     .back-home:hover { background: #e0e7ff; }
+    .formula-head {
+      font-size: 13.5px;
+      color: #1e3a8a;
+      margin-bottom: 5px;
+      padding-bottom: 4px;
+      border-bottom: 1px dashed #c7d2fe;
+    }
+    .formula-line {
+      display: block;
+      padding: 4px 0;
+      line-height: 1.65;
+    }
+    .formula-line + .formula-line {
+      border-top: 1px dashed rgba(59, 91, 219, 0.16);
+      margin-top: 2px;
+      padding-top: 6px;
+    }
+    .suffix-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+    .suffix-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 8px;
+      background: #ffffff;
+      border: 1px solid #c7d2fe;
+      color: #1e3a8a;
+      font-size: 13.5px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+    .suffix-chip code {
+      background: transparent;
+      padding: 0;
+      color: inherit;
+      font-weight: 700;
+    }
     @media (max-width: 680px) {
       .back-home span.bh-text { display: none; }
       .back-home { padding: 5px 9px; font-size: 12px; }
@@ -1850,7 +1891,7 @@
     "shortTitle": "Mạo từ a / an",
     "title": "1. Mạo từ không xác định (a / an = “một”)",
     "page": "Mạo từ.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><strong>a / an</strong> = “một” (không xác định, cái nào cũng được) — chỉ đi với <strong>danh từ đếm được số ít</strong></div>\n  <div class=\"formula\"><strong>an</strong> + từ bắt đầu bằng nguyên âm (u, e, o, a, i) · <strong>a</strong> + còn lại</div>\n  <div class=\"example-box\">\n    <span class=\"example-tag\">Ví dụ</span>\n    <p><em>an apple, an egg, an engineer</em> · <em>a dog, a book, a doctor</em> (luôn điền trước <strong>nghề nghiệp</strong> số ít).</p>\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>a / an</strong> = “một” (không xác định, cái nào cũng được) — chỉ đi với <strong>danh từ đếm được số ít</strong></div></div>\n  <div class=\"formula\"><div class=\"formula-line\"><strong>an</strong> + từ bắt đầu bằng nguyên âm (u, e, o, a, i)</div><div class=\"formula-line\"><strong>a</strong> + còn lại</div></div>\n  <div class=\"example-box\">\n    <span class=\"example-tag\">Ví dụ</span>\n    <p><em>an apple, an egg, an engineer</em> · <em>a dog, a book, a doctor</em> (luôn điền trước <strong>nghề nghiệp</strong> số ít).</p>\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "She wants to become ______ engineer when she grows up.",
@@ -1969,7 +2010,7 @@
     "shortTitle": "Không điền mạo từ (Ø)",
     "title": "2. Các trường hợp KHÔNG điền mạo từ (Ø)",
     "page": "Mạo từ.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    • Danh từ <strong>số nhiều</strong>, <strong>khái niệm chung</strong>, <strong>danh từ không đếm được</strong> không xác định:<br/>\n    <em>Dogs like bones. · Students like games. · Water is essential.</em><br/>\n    • <strong>by + phương tiện</strong>: <em>by bus, by bike, by car, by plane</em><br/>\n    • Trước các <strong>bữa ăn chính</strong> &amp; <strong>môn thể thao</strong>: <em>have breakfast/lunch/dinner · play football</em><br/>\n    • Địa điểm công cộng khi đến <strong>đúng mục đích chính</strong>: <em>go to school</em> (đi học), <em>go to hospital</em> (nằm viện)\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\">• Danh từ <strong>số nhiều</strong>, <strong>khái niệm chung</strong>, <strong>danh từ không đếm được</strong> không xác định:</div><div class=\"formula-line\"><em>Dogs like bones.</div><div class=\"formula-line\">• Students like games.</div><div class=\"formula-line\">• Water is essential.</em></div><div class=\"formula-line\">• <strong>by + phương tiện</strong>: <em>by bus, by bike, by car, by plane</em></div><div class=\"formula-line\">• Trước các <strong>bữa ăn chính</strong> &amp; <strong>môn thể thao</strong>: <em>have breakfast/lunch/dinner</div><div class=\"formula-line\">• play football</em></div><div class=\"formula-line\">• Địa điểm công cộng khi đến <strong>đúng mục đích chính</strong>: <em>go to school</em> (đi học), <em>go to hospital</em> (nằm viện)</div></div>\n</div>\n",
     "questions": [
       {
         "q": "I usually go to school ______ bus.",
@@ -2088,7 +2129,7 @@
     "shortTitle": "Mạo từ the",
     "title": "3. Mạo từ xác định (the)",
     "page": "Mạo từ.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    • Vật <strong>đã nhắc đằng trước</strong> / cả người nói &amp; người nghe đều biết<br/>\n    • <strong>Vật duy nhất</strong> (<em>the sun, the moon</em>), phát minh, địa điểm nổi tiếng (<em>the Eiffel Tower</em>)<br/>\n    • Tập thể, công ty, tờ báo · <strong>Quốc gia số nhiều</strong> (<em>the Philippines, the United States</em>)<br/>\n    • Địa điểm công cộng (<em>the stadium</em>); riêng <em>school, hospital, prison, church</em> dùng <strong>the</strong> khi đến với <strong>mục đích khác</strong><br/>\n    • <strong>play + the + nhạc cụ</strong> (<em>play the piano</em>)<br/>\n    • <strong>the + adj</strong> = danh từ chỉ tập thể (<em>the rich, the poor</em>)<br/>\n    • <strong>Số thứ tự</strong> (<em>the first, the second</em>) · <strong>So sánh hơn nhất</strong> (<em>the tallest, the most…</em>)<br/>\n    • Sông, dãy núi, biển, đại dương, kênh (trừ hồ nhỏ, vịnh, núi nhỏ, phố, thành phố → Ø)<br/>\n    • Trước và sau cấu trúc có <strong>of</strong> (<em>the capital of Vietnam</em>)\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\">• Vật <strong>đã nhắc đằng trước</strong> / cả người nói &amp; người nghe đều biết</div><div class=\"formula-line\">• <strong>Vật duy nhất</strong> (<em>the sun, the moon</em>), phát minh, địa điểm nổi tiếng (<em>the Eiffel Tower</em>)</div><div class=\"formula-line\">• Tập thể, công ty, tờ báo</div><div class=\"formula-line\"><strong>Quốc gia số nhiều</strong> (<em>the Philippines, the United States</em>)</div><div class=\"formula-line\">• Địa điểm công cộng (<em>the stadium</em>); riêng <em>school, hospital, prison, church</em> dùng <strong>the</strong> khi đến với <strong>mục đích khác</strong></div><div class=\"formula-line\">• <strong>play + the + nhạc cụ</strong> (<em>play the piano</em>)</div><div class=\"formula-line\">• <strong>the + adj</strong> = danh từ chỉ tập thể (<em>the rich, the poor</em>)</div><div class=\"formula-line\">• <strong>Số thứ tự</strong> (<em>the first, the second</em>)</div><div class=\"formula-line\"><strong>So sánh hơn nhất</strong> (<em>the tallest, the most…</em>)</div><div class=\"formula-line\">• Sông, dãy núi, biển, đại dương, kênh (trừ hồ nhỏ, vịnh, núi nhỏ, phố, thành phố → Ø)</div><div class=\"formula-line\">• Trước và sau cấu trúc có <strong>of</strong> (<em>the capital of Vietnam</em>)</div></div>\n</div>\n",
     "questions": [
       {
         "q": "I saw a cute dog. ______ dog was chasing a ball.",

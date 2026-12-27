@@ -1731,6 +1731,47 @@
       flex-shrink: 0;
     }
     .back-home:hover { background: #e0e7ff; }
+    .formula-head {
+      font-size: 13.5px;
+      color: #1e3a8a;
+      margin-bottom: 5px;
+      padding-bottom: 4px;
+      border-bottom: 1px dashed #c7d2fe;
+    }
+    .formula-line {
+      display: block;
+      padding: 4px 0;
+      line-height: 1.65;
+    }
+    .formula-line + .formula-line {
+      border-top: 1px dashed rgba(59, 91, 219, 0.16);
+      margin-top: 2px;
+      padding-top: 6px;
+    }
+    .suffix-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+    .suffix-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 8px;
+      background: #ffffff;
+      border: 1px solid #c7d2fe;
+      color: #1e3a8a;
+      font-size: 13.5px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+    .suffix-chip code {
+      background: transparent;
+      padding: 0;
+      color: inherit;
+      font-weight: 700;
+    }
     @media (max-width: 680px) {
       .back-home span.bh-text { display: none; }
       .back-home { padding: 5px 9px; font-size: 12px; }
@@ -1850,7 +1891,7 @@
     "shortTitle": "Nghĩa vụ & Cấm đoán",
     "title": "1. Nghĩa vụ & Cấm đoán (must / have to / mustn’t / needn’t)",
     "page": "động từ khuyết thiếu.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><strong>Trợ động từ khuyết thiếu (Modal Verb) + Vo</strong></div>\n  <table class=\"theory-table\">\n    <thead><tr><th>Từ</th><th>Ý nghĩa &amp; Cách dùng</th></tr></thead>\n    <tbody>\n      <tr><td><strong>must</strong></td><td>phải (cần thiết, chủ quan)</td></tr>\n      <tr><td><strong>have to</strong></td><td>phải (do ngoại cảnh, luật lệ)</td></tr>\n      <tr><td><strong>mustn’t</strong></td><td><strong>không được phép</strong> (cấm đoán)</td></tr>\n      <tr><td><strong>don’t have to = don’t need to Vo = needn’t Vo</strong></td><td><strong>không cần thiết</strong></td></tr>\n    </tbody>\n  </table>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>Trợ động từ khuyết thiếu (Modal Verb) + Vo</strong></div></div>\n  <table class=\"theory-table\">\n    <thead><tr><th>Từ</th><th>Ý nghĩa &amp; Cách dùng</th></tr></thead>\n    <tbody>\n      <tr><td><strong>must</strong></td><td>phải (cần thiết, chủ quan)</td></tr>\n      <tr><td><strong>have to</strong></td><td>phải (do ngoại cảnh, luật lệ)</td></tr>\n      <tr><td><strong>mustn’t</strong></td><td><strong>không được phép</strong> (cấm đoán)</td></tr>\n      <tr><td><strong>don’t have to = don’t need to Vo = needn’t Vo</strong></td><td><strong>không cần thiết</strong></td></tr>\n    </tbody>\n  </table>\n</div>\n",
     "questions": [
       {
         "q": "You ______ touch that electric wire; it is very dangerous!",
@@ -2088,7 +2129,7 @@
     "shortTitle": "Đề nghị & Mời lịch sự",
     "title": "3. Đề nghị & Mời lịch sự (will / would / mind / like)",
     "page": "động từ khuyết thiếu.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    • <strong>will</strong>: sẽ, đề nghị · <strong>would</strong>: quá khứ của <em>will</em><br/>\n    • <strong>Would you mind + V-ing?</strong> — Bạn có phiền…? <br/>\n    • <strong>Would you like / love + to Vo?</strong> — Bạn có muốn…?\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\">• <strong>will</strong>: sẽ, đề nghị</div><div class=\"formula-line\"><strong>would</strong>: quá khứ của <em>will</em></div><div class=\"formula-line\">• <strong>Would you mind + V-ing?</strong> — Bạn có phiền…?</div><div class=\"formula-line\">• <strong>Would you like / love + to Vo?</strong> — Bạn có muốn…?</div></div>\n</div>\n",
     "questions": [
       {
         "q": "Would you mind ______ the window? It’s very hot in here.",

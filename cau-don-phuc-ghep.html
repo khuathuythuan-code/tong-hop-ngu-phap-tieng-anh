@@ -1731,6 +1731,47 @@
       flex-shrink: 0;
     }
     .back-home:hover { background: #e0e7ff; }
+    .formula-head {
+      font-size: 13.5px;
+      color: #1e3a8a;
+      margin-bottom: 5px;
+      padding-bottom: 4px;
+      border-bottom: 1px dashed #c7d2fe;
+    }
+    .formula-line {
+      display: block;
+      padding: 4px 0;
+      line-height: 1.65;
+    }
+    .formula-line + .formula-line {
+      border-top: 1px dashed rgba(59, 91, 219, 0.16);
+      margin-top: 2px;
+      padding-top: 6px;
+    }
+    .suffix-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+    .suffix-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 8px;
+      background: #ffffff;
+      border: 1px solid #c7d2fe;
+      color: #1e3a8a;
+      font-size: 13.5px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+    .suffix-chip code {
+      background: transparent;
+      padding: 0;
+      color: inherit;
+      font-weight: 700;
+    }
     @media (max-width: 680px) {
       .back-home span.bh-text { display: none; }
       .back-home { padding: 5px 9px; font-size: 12px; }
@@ -1850,7 +1891,7 @@
     "shortTitle": "Mệnh đề & Câu đơn",
     "title": "1. Khái niệm Mệnh đề & Câu đơn (Simple Sentence)",
     "page": "Câu đơn, phức, ghép.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    <strong>Câu = mệnh đề + mệnh đề + …</strong><br/>\n    <strong>Mệnh đề (Clause) = S + V</strong> (Chủ ngữ + Động từ)<br/>\n    <strong>Câu đơn (Simple) = 1 mệnh đề độc lập</strong>\n  </div>\n  <div class=\"example-box\">\n    <span class=\"example-tag\">Ví dụ</span>\n    <p><strong>I play games.</strong> → 1 mệnh đề → Câu đơn.</p>\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>Câu = mệnh đề + mệnh đề + …</strong></div><div class=\"formula-line\"><strong>Mệnh đề (Clause) = S + V</strong> (Chủ ngữ + Động từ)</div><div class=\"formula-line\"><strong>Câu đơn (Simple) = 1 mệnh đề độc lập</strong></div></div>\n  <div class=\"example-box\">\n    <span class=\"example-tag\">Ví dụ</span>\n    <p><strong>I play games.</strong> → 1 mệnh đề → Câu đơn.</p>\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "Một <strong>mệnh đề (clause)</strong> tối thiểu gồm những thành phần nào?",
@@ -1969,7 +2010,7 @@
     "shortTitle": "Câu ghép (Compound)",
     "title": "2. Câu ghép (Compound Sentence)",
     "page": "Câu đơn, phức, ghép.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><strong>Câu ghép (Compound)</strong> = Nhiều mệnh đề <strong>KHÔNG phụ thuộc nhau</strong> (nối bằng <em>and, but, or, so…</em>)</div>\n  <div class=\"example-box\">\n    <span class=\"example-tag\">Ví dụ</span>\n    <p><strong>I am a student and my dad is a doctor.</strong></p>\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>Câu ghép (Compound)</strong> = Nhiều mệnh đề <strong>KHÔNG phụ thuộc nhau</strong> (nối bằng <em>and, but, or, so…</em>)</div></div>\n  <div class=\"example-box\">\n    <span class=\"example-tag\">Ví dụ</span>\n    <p><strong>I am a student and my dad is a doctor.</strong></p>\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "Câu ghép gồm những mệnh đề như thế nào?",
@@ -2088,7 +2129,7 @@
     "shortTitle": "Câu phức & Phân biệt",
     "title": "3. Câu phức (Complex Sentence) & Phân biệt cả 3 loại",
     "page": "Câu đơn, phức, ghép.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><strong>Câu phức (Complex)</strong> = Nhiều mệnh đề <strong>CÓ mệnh đề phụ thuộc</strong> (mở đầu bằng <em>after, when, before, because, although, if…</em>)</div>\n  <div class=\"example-box\">\n    <span class=\"example-tag\">Ví dụ</span>\n    <p><strong>After I play games, I will do homework and my dad will go to work.</strong></p>\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>Câu phức (Complex)</strong> = Nhiều mệnh đề <strong>CÓ mệnh đề phụ thuộc</strong> (mở đầu bằng <em>after, when, before, because, although, if…</em>)</div></div>\n  <div class=\"example-box\">\n    <span class=\"example-tag\">Ví dụ</span>\n    <p><strong>After I play games, I will do homework and my dad will go to work.</strong></p>\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "Câu <em>“When I arrived home, it started to rain.”</em> là loại câu gì?",

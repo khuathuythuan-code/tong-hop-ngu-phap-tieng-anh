@@ -1731,6 +1731,47 @@
       flex-shrink: 0;
     }
     .back-home:hover { background: #e0e7ff; }
+    .formula-head {
+      font-size: 13.5px;
+      color: #1e3a8a;
+      margin-bottom: 5px;
+      padding-bottom: 4px;
+      border-bottom: 1px dashed #c7d2fe;
+    }
+    .formula-line {
+      display: block;
+      padding: 4px 0;
+      line-height: 1.65;
+    }
+    .formula-line + .formula-line {
+      border-top: 1px dashed rgba(59, 91, 219, 0.16);
+      margin-top: 2px;
+      padding-top: 6px;
+    }
+    .suffix-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+    .suffix-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 8px;
+      background: #ffffff;
+      border: 1px solid #c7d2fe;
+      color: #1e3a8a;
+      font-size: 13.5px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+    .suffix-chip code {
+      background: transparent;
+      padding: 0;
+      color: inherit;
+      font-weight: 700;
+    }
     @media (max-width: 680px) {
       .back-home span.bh-text { display: none; }
       .back-home { padding: 5px 9px; font-size: 12px; }
@@ -1850,7 +1891,7 @@
     "shortTitle": "Nhóm 1: V2 = V3",
     "title": "1. Nhóm 1: Quá khứ đơn và Quá khứ phân từ giống nhau (V2 = V3)",
     "page": "Bất Quy Tắc.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><em>sit–sat–sat · cost–cost–cost · cut–cut–cut · hit–hit–hit · hurt–hurt–hurt · let–let–let · lose–lost–lost · put–put–put · read–read–read · set–set–set · lead–led–led · have–had–had · make–made–made · meet–met–met · pay–paid–paid · say–said–said · sell–sold–sold · shoot–shot–shot · win–won–won · understand–understood–understood · tell–told–told · stick–stuck–stuck · teach–taught–taught · think–thought–thought · buy–bought–bought · catch–caught–caught · fight–fought–fought · find–found–found · stand–stood–stood</em></div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <table class=\"theory-table\">\n  <thead><tr><th>V1 (Nguyên mẫu)</th><th>V2 (Quá khứ)</th><th>V3 (Quá khứ phân từ)</th></tr></thead>\n  <tbody>\n    <tr><td><strong>sit</strong></td><td>sat</td><td>sat</td></tr>\n    <tr><td><strong>cost</strong></td><td>cost</td><td>cost</td></tr>\n    <tr><td><strong>cut</strong></td><td>cut</td><td>cut</td></tr>\n    <tr><td><strong>hit</strong></td><td>hit</td><td>hit</td></tr>\n    <tr><td><strong>hurt</strong></td><td>hurt</td><td>hurt</td></tr>\n    <tr><td><strong>let</strong></td><td>let</td><td>let</td></tr>\n    <tr><td><strong>lose</strong></td><td>lost</td><td>lost</td></tr>\n    <tr><td><strong>put</strong></td><td>put</td><td>put</td></tr>\n    <tr><td><strong>read</strong></td><td>read</td><td>read</td></tr>\n    <tr><td><strong>set</strong></td><td>set</td><td>set</td></tr>\n    <tr><td><strong>lead</strong></td><td>led</td><td>led</td></tr>\n    <tr><td><strong>have</strong></td><td>had</td><td>had</td></tr>\n    <tr><td><strong>make</strong></td><td>made</td><td>made</td></tr>\n    <tr><td><strong>meet</strong></td><td>met</td><td>met</td></tr>\n    <tr><td><strong>pay</strong></td><td>paid</td><td>paid</td></tr>\n    <tr><td><strong>say</strong></td><td>said</td><td>said</td></tr>\n    <tr><td><strong>sell</strong></td><td>sold</td><td>sold</td></tr>\n    <tr><td><strong>shoot</strong></td><td>shot</td><td>shot</td></tr>\n    <tr><td><strong>win</strong></td><td>won</td><td>won</td></tr>\n    <tr><td><strong>understand</strong></td><td>understood</td><td>understood</td></tr>\n    <tr><td><strong>tell</strong></td><td>told</td><td>told</td></tr>\n    <tr><td><strong>stick</strong></td><td>stuck</td><td>stuck</td></tr>\n    <tr><td><strong>teach</strong></td><td>taught</td><td>taught</td></tr>\n    <tr><td><strong>think</strong></td><td>thought</td><td>thought</td></tr>\n    <tr><td><strong>buy</strong></td><td>bought</td><td>bought</td></tr>\n    <tr><td><strong>catch</strong></td><td>caught</td><td>caught</td></tr>\n    <tr><td><strong>fight</strong></td><td>fought</td><td>fought</td></tr>\n    <tr><td><strong>find</strong></td><td>found</td><td>found</td></tr>\n    <tr><td><strong>stand</strong></td><td>stood</td><td>stood</td></tr>\n  </tbody>\n</table>\n</div>\n",
     "questions": [
       {
         "q": "Dạng V2 và V3 đúng của <strong>buy</strong> (mua) là:",
@@ -1969,7 +2010,7 @@
     "shortTitle": "Nhóm 2: Đuôi -t",
     "title": "2. Nhóm 2: V2 – V3 kết thúc bằng -t",
     "page": "Bất Quy Tắc.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><em>sleep–slept–slept · spend–spent–spent · feel–felt–felt · keep–kept–kept · mean–meant–meant · send–sent–sent · deal–dealt–dealt · weep–wept–wept · sweep–swept–swept · lend–lent–lent · leave–left–left · burn–burnt/burned · learn–learnt/learned · dream–dreamt/dreamed</em></div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <table class=\"theory-table\">\n  <thead><tr><th>V1 (Nguyên mẫu)</th><th>V2 (Quá khứ)</th><th>V3 (Quá khứ phân từ)</th></tr></thead>\n  <tbody>\n    <tr><td><strong>sleep</strong></td><td>slept</td><td>slept</td></tr>\n    <tr><td><strong>spend</strong></td><td>spent</td><td>spent</td></tr>\n    <tr><td><strong>feel</strong></td><td>felt</td><td>felt</td></tr>\n    <tr><td><strong>keep</strong></td><td>kept</td><td>kept</td></tr>\n    <tr><td><strong>mean</strong></td><td>meant</td><td>meant</td></tr>\n    <tr><td><strong>send</strong></td><td>sent</td><td>sent</td></tr>\n    <tr><td><strong>deal</strong></td><td>dealt</td><td>dealt</td></tr>\n    <tr><td><strong>weep</strong></td><td>wept</td><td>wept</td></tr>\n    <tr><td><strong>sweep</strong></td><td>swept</td><td>swept</td></tr>\n    <tr><td><strong>lend</strong></td><td>lent</td><td>lent</td></tr>\n    <tr><td><strong>leave</strong></td><td>left</td><td>left</td></tr>\n    <tr><td><strong>burn</strong></td><td>burnt/burned</td><td>burnt/burned</td></tr>\n    <tr><td><strong>learn</strong></td><td>learnt/learned</td><td>learnt/learned</td></tr>\n    <tr><td><strong>dream</strong></td><td>dreamt/dreamed</td><td>dreamt/dreamed</td></tr>\n  </tbody>\n</table>\n</div>\n",
     "questions": [
       {
         "q": "Cặp V2 – V3 nào sau đây viết <strong>SAI</strong>?",
@@ -2088,7 +2129,7 @@
     "shortTitle": "Nhóm 3: V3 đuôi -en",
     "title": "3. Nhóm 3: V3 kết thúc bằng -en (và dạng gần giống)",
     "page": "Bất Quy Tắc.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><em>awake–awoke–awoken · bear–bore–born · beat–beat–beaten · begin–began–begun · bite–bit–bitten · blow–blew–blown · break–broke–broken · choose–chose–chosen · draw–drew–drawn · drive–drove–driven · eat–ate–eaten · fall–fell–fallen · get–got–gotten · forget–forgot–forgotten · forbid–forbade–forbidden · forgive–forgave–forgiven · give–gave–given · hide–hid–hidden · ride–rode–ridden · rise–rose–risen · see–saw–seen · shake–shook–shaken · take–took–taken · throw–threw–thrown · wear–wore–worn · write–wrote–written · speak–spoke–spoken · steal–stole–stolen · swear–swore–sworn</em></div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <table class=\"theory-table\">\n  <thead><tr><th>V1 (Nguyên mẫu)</th><th>V2 (Quá khứ)</th><th>V3 (Quá khứ phân từ)</th></tr></thead>\n  <tbody>\n    <tr><td><strong>awake</strong></td><td>awoke</td><td>awoken</td></tr>\n    <tr><td><strong>bear</strong></td><td>bore</td><td>born</td></tr>\n    <tr><td><strong>beat</strong></td><td>beat</td><td>beaten</td></tr>\n    <tr><td><strong>begin</strong></td><td>began</td><td>begun</td></tr>\n    <tr><td><strong>bite</strong></td><td>bit</td><td>bitten</td></tr>\n    <tr><td><strong>blow</strong></td><td>blew</td><td>blown</td></tr>\n    <tr><td><strong>break</strong></td><td>broke</td><td>broken</td></tr>\n    <tr><td><strong>choose</strong></td><td>chose</td><td>chosen</td></tr>\n    <tr><td><strong>draw</strong></td><td>drew</td><td>drawn</td></tr>\n    <tr><td><strong>drive</strong></td><td>drove</td><td>driven</td></tr>\n    <tr><td><strong>eat</strong></td><td>ate</td><td>eaten</td></tr>\n    <tr><td><strong>fall</strong></td><td>fell</td><td>fallen</td></tr>\n    <tr><td><strong>get</strong></td><td>got</td><td>gotten</td></tr>\n    <tr><td><strong>forget</strong></td><td>forgot</td><td>forgotten</td></tr>\n    <tr><td><strong>forbid</strong></td><td>forbade</td><td>forbidden</td></tr>\n    <tr><td><strong>forgive</strong></td><td>forgave</td><td>forgiven</td></tr>\n    <tr><td><strong>give</strong></td><td>gave</td><td>given</td></tr>\n    <tr><td><strong>hide</strong></td><td>hid</td><td>hidden</td></tr>\n    <tr><td><strong>ride</strong></td><td>rode</td><td>ridden</td></tr>\n    <tr><td><strong>rise</strong></td><td>rose</td><td>risen</td></tr>\n    <tr><td><strong>see</strong></td><td>saw</td><td>seen</td></tr>\n    <tr><td><strong>shake</strong></td><td>shook</td><td>shaken</td></tr>\n    <tr><td><strong>take</strong></td><td>took</td><td>taken</td></tr>\n    <tr><td><strong>throw</strong></td><td>threw</td><td>thrown</td></tr>\n    <tr><td><strong>wear</strong></td><td>wore</td><td>worn</td></tr>\n    <tr><td><strong>write</strong></td><td>wrote</td><td>written</td></tr>\n    <tr><td><strong>speak</strong></td><td>spoke</td><td>spoken</td></tr>\n    <tr><td><strong>steal</strong></td><td>stole</td><td>stolen</td></tr>\n    <tr><td><strong>swear</strong></td><td>swore</td><td>sworn</td></tr>\n  </tbody>\n</table>\n</div>\n",
     "questions": [
       {
         "q": "I have ______ a lot of letters to my friend.",
@@ -2207,7 +2248,7 @@
     "shortTitle": "Nhóm 4: Còn lại",
     "title": "4. Nhóm 4: Các động từ bất quy tắc thường gặp còn lại",
     "page": "Bất Quy Tắc.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><em>be (am/is/are)–was/were–been · go–went–gone · come–came–come · become–became–become · run–ran–run · sink–sank–sunk · show–showed–shown · sing–sang–sung · swim–swam–swum · drink–drank–drunk</em></div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <table class=\"theory-table\">\n  <thead><tr><th>V1 (Nguyên mẫu)</th><th>V2 (Quá khứ)</th><th>V3 (Quá khứ phân từ)</th></tr></thead>\n  <tbody>\n    <tr><td><strong>be (am/is/are)</strong></td><td>was/were</td><td>been</td></tr>\n    <tr><td><strong>go</strong></td><td>went</td><td>gone</td></tr>\n    <tr><td><strong>come</strong></td><td>came</td><td>come</td></tr>\n    <tr><td><strong>become</strong></td><td>became</td><td>become</td></tr>\n    <tr><td><strong>run</strong></td><td>ran</td><td>run</td></tr>\n    <tr><td><strong>sink</strong></td><td>sank</td><td>sunk</td></tr>\n    <tr><td><strong>show</strong></td><td>showed</td><td>shown</td></tr>\n    <tr><td><strong>sing</strong></td><td>sang</td><td>sung</td></tr>\n    <tr><td><strong>swim</strong></td><td>swam</td><td>swum</td></tr>\n    <tr><td><strong>drink</strong></td><td>drank</td><td>drunk</td></tr>\n  </tbody>\n</table>\n</div>\n",
     "questions": [
       {
         "q": "Chọn dãy V1 – V2 – V3 viết <strong>ĐÚNG</strong> hoàn toàn:",

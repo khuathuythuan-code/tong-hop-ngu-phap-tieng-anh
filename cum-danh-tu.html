@@ -1731,6 +1731,47 @@
       flex-shrink: 0;
     }
     .back-home:hover { background: #e0e7ff; }
+    .formula-head {
+      font-size: 13.5px;
+      color: #1e3a8a;
+      margin-bottom: 5px;
+      padding-bottom: 4px;
+      border-bottom: 1px dashed #c7d2fe;
+    }
+    .formula-line {
+      display: block;
+      padding: 4px 0;
+      line-height: 1.65;
+    }
+    .formula-line + .formula-line {
+      border-top: 1px dashed rgba(59, 91, 219, 0.16);
+      margin-top: 2px;
+      padding-top: 6px;
+    }
+    .suffix-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+    .suffix-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 8px;
+      background: #ffffff;
+      border: 1px solid #c7d2fe;
+      color: #1e3a8a;
+      font-size: 13.5px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+    .suffix-chip code {
+      background: transparent;
+      padding: 0;
+      color: inherit;
+      font-weight: 700;
+    }
     @media (max-width: 680px) {
       .back-home span.bh-text { display: none; }
       .back-home { padding: 5px 9px; font-size: 12px; }
@@ -1850,7 +1891,7 @@
     "shortTitle": "Mạo từ & Chỉ định",
     "title": "1. Mạo từ & Đại từ chỉ định",
     "page": "cụm danh từ.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"theory-subtitle\">Mạo từ (Articles)</div>\n  <div class=\"formula\"><code>a</code> · <code>an</code> · <code>the</code></div>\n</div>\n<div class=\"theory-block\">\n  <div class=\"theory-subtitle\">Đại từ chỉ định (Demonstratives)</div>\n  <table class=\"theory-table\">\n    <thead><tr><th>Từ</th><th>Số lượng &amp; Khoảng cách</th><th>Nghĩa</th></tr></thead>\n    <tbody>\n      <tr><td><strong>this</strong></td><td>Số ít · ở gần</td><td>cái này</td></tr>\n      <tr><td><strong>that</strong></td><td>Số ít · ở xa</td><td>cái đó, cái kia</td></tr>\n      <tr><td><strong>these</strong></td><td>Số nhiều · ở gần</td><td>những cái này</td></tr>\n      <tr><td><strong>those</strong></td><td>Số nhiều · ở xa</td><td>những cái kia</td></tr>\n    </tbody>\n  </table>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"theory-subtitle\">Mạo từ (Articles)</div>\n  <div class=\"formula\"><div class=\"suffix-chips\"><span class=\"suffix-chip\"><code>a</code></span><span class=\"suffix-chip\"><code>an</code></span><span class=\"suffix-chip\"><code>the</code></span></div></div>\n</div>\n<div class=\"theory-block\">\n  <div class=\"theory-subtitle\">Đại từ chỉ định (Demonstratives)</div>\n  <table class=\"theory-table\">\n    <thead><tr><th>Từ</th><th>Số lượng &amp; Khoảng cách</th><th>Nghĩa</th></tr></thead>\n    <tbody>\n      <tr><td><strong>this</strong></td><td>Số ít · ở gần</td><td>cái này</td></tr>\n      <tr><td><strong>that</strong></td><td>Số ít · ở xa</td><td>cái đó, cái kia</td></tr>\n      <tr><td><strong>these</strong></td><td>Số nhiều · ở gần</td><td>những cái này</td></tr>\n      <tr><td><strong>those</strong></td><td>Số nhiều · ở xa</td><td>những cái kia</td></tr>\n    </tbody>\n  </table>\n</div>\n",
     "questions": [
       {
         "q": "Từ nào sau đây là <strong>đại từ chỉ định số ít</strong> chỉ vật ở gần?",
@@ -2207,7 +2248,7 @@
     "shortTitle": "Trật tự cụm danh từ",
     "title": "4. Công thức & Trật tự cụm danh từ hoàn chỉnh",
     "page": "cụm danh từ.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><strong>Cụm danh từ</strong> = (Mạo từ / Lượng từ / Đại từ chỉ định / Tính từ sở hữu) + (Tính từ / thông tin thêm) + <strong>Danh từ chính</strong></div>\n  <div class=\"example-box\">\n    <span class=\"example-tag\">Ví dụ</span>\n    <p><strong>a big black dog</strong> (một con chó đen to)<br/><strong>those three friendly students</strong> (ba bạn học sinh thân thiện kia)<br/><strong>my new English book</strong> (quyển sách Tiếng Anh mới của tôi)</p>\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>Cụm danh từ</strong> = (Mạo từ / Lượng từ / Đại từ chỉ định / Tính từ sở hữu) + (Tính từ / thông tin thêm) + <strong>Danh từ chính</strong></div></div>\n  <div class=\"example-box\">\n    <span class=\"example-tag\">Ví dụ</span>\n    <p><strong>a big black dog</strong> (một con chó đen to)<br/><strong>those three friendly students</strong> (ba bạn học sinh thân thiện kia)<br/><strong>my new English book</strong> (quyển sách Tiếng Anh mới của tôi)</p>\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "Trật tự đúng của một cụm danh từ cơ bản là gì?",

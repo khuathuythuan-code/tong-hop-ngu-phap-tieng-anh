@@ -1731,6 +1731,47 @@
       flex-shrink: 0;
     }
     .back-home:hover { background: #e0e7ff; }
+    .formula-head {
+      font-size: 13.5px;
+      color: #1e3a8a;
+      margin-bottom: 5px;
+      padding-bottom: 4px;
+      border-bottom: 1px dashed #c7d2fe;
+    }
+    .formula-line {
+      display: block;
+      padding: 4px 0;
+      line-height: 1.65;
+    }
+    .formula-line + .formula-line {
+      border-top: 1px dashed rgba(59, 91, 219, 0.16);
+      margin-top: 2px;
+      padding-top: 6px;
+    }
+    .suffix-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+    .suffix-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 8px;
+      background: #ffffff;
+      border: 1px solid #c7d2fe;
+      color: #1e3a8a;
+      font-size: 13.5px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+    .suffix-chip code {
+      background: transparent;
+      padding: 0;
+      color: inherit;
+      font-weight: 700;
+    }
     @media (max-width: 680px) {
       .back-home span.bh-text { display: none; }
       .back-home { padding: 5px 9px; font-size: 12px; }
@@ -1850,7 +1891,7 @@
     "shortTitle": "Kết hợp thì Tương lai",
     "title": "1. Kết hợp thì xảy ra trong Tương lai",
     "page": "Kết hợp thì.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    <em>When = once = as soon as = since</em> (khi / ngay khi)<br/>\n    • <strong>when HTĐ, TLĐ</strong> — xảy ra nối tiếp trong tương lai<br/>\n    • <strong>when HTĐ, TLTD</strong> — đang xảy ra trong TL, HĐ khác xen vào<br/>\n    • <strong>when / before / by the time HTĐ, TLHT</strong> = <strong>after TLHT, HTĐ</strong> — xảy ra trước HĐ khác trong TL\n  </div>\n  <div class=\"note-box\">\n    <strong>★ Lưu ý:</strong> Không dùng <em>will</em> trong mệnh đề thời gian bắt đầu bằng <em>when, as soon as, before, after, by the time</em>.\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><em>When = once = as soon as = since</em> (khi / ngay khi)</div><div class=\"formula-line\">• <strong>when HTĐ, TLĐ</strong> — xảy ra nối tiếp trong tương lai</div><div class=\"formula-line\">• <strong>when HTĐ, TLTD</strong> — đang xảy ra trong TL, HĐ khác xen vào</div><div class=\"formula-line\">• <strong>when / before / by the time HTĐ, TLHT</strong> = <strong>after TLHT, HTĐ</strong> — xảy ra trước HĐ khác trong TL</div></div>\n  <div class=\"note-box\">\n    <strong>★ Lưu ý:</strong> Không dùng <em>will</em> trong mệnh đề thời gian bắt đầu bằng <em>when, as soon as, before, after, by the time</em>.\n  </div>\n</div>\n",
     "questions": [
       {
         "q": "As soon as she ______ home, she will call you.",
@@ -1969,7 +2010,7 @@
     "shortTitle": "Kết hợp thì Quá khứ",
     "title": "2. Kết hợp thì xảy ra trong Quá khứ",
     "page": "Kết hợp thì.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    • <strong>when QKĐ, QKĐ</strong> — nối tiếp trong quá khứ<br/>\n    • <strong>when QKĐ, QKTD</strong> — đang xảy ra trong QK, HĐ khác xen vào<br/>\n    • <strong>when / before / by the time QKĐ, QKHT</strong> = <strong>after QKHT, QKĐ</strong> — xảy ra trước HĐ khác trong QK\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\">• <strong>when QKĐ, QKĐ</strong> — nối tiếp trong quá khứ</div><div class=\"formula-line\">• <strong>when QKĐ, QKTD</strong> — đang xảy ra trong QK, HĐ khác xen vào</div><div class=\"formula-line\">• <strong>when / before / by the time QKĐ, QKHT</strong> = <strong>after QKHT, QKĐ</strong> — xảy ra trước HĐ khác trong QK</div></div>\n</div>\n",
     "questions": [
       {
         "q": "When I came in, my sister ______ to music.",
@@ -2088,7 +2129,7 @@
     "shortTitle": "While & Till / Until",
     "title": "3. Cấu trúc với While & Till / Until",
     "page": "Kết hợp thì.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    <strong>While (trong khi):</strong><br/>\n    • <strong>while + QKTD, QKTD</strong> — 2 hành động xảy ra song song<br/>\n    • <strong>while + QKTD, QKĐ</strong> — 1 hành động đang xảy ra, 1 hành động xen vào\n  </div>\n  <div class=\"formula\">\n    <strong>Till / Until (cho tới khi):</strong><br/>\n    • <strong>TLĐ until HTĐ</strong> · <strong>QKĐ until QKĐ</strong>\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>While (trong khi):</strong></div><div class=\"formula-line\">• <strong>while + QKTD, QKTD</strong> — 2 hành động xảy ra song song</div><div class=\"formula-line\">• <strong>while + QKTD, QKĐ</strong> — 1 hành động đang xảy ra, 1 hành động xen vào</div></div>\n  <div class=\"formula\"><div class=\"formula-line\"><strong>Till / Until (cho tới khi):</strong></div><div class=\"formula-line\">• <strong>TLĐ until HTĐ</strong></div><div class=\"formula-line\"><strong>QKĐ until QKĐ</strong></div></div>\n</div>\n",
     "questions": [
       {
         "q": "While I was studying, my brother ______ video games.",
@@ -2207,7 +2248,7 @@
     "shortTitle": "Ứng dụng HTHT",
     "title": "4. Ứng dụng Hiện tại hoàn thành (Bắt đầu / Lần đầu / Lần cuối)",
     "page": "Kết hợp thì.docx",
-    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\">\n    <strong>① Bắt đầu một việc:</strong><br/>\n    S + started + V-ing + since/when + QKĐ = <strong>S + have/has + V3 + since/when + QKĐ</strong>\n  </div>\n  <div class=\"formula\">\n    <strong>② Lần đầu…:</strong><br/>\n    This is the first time + S + have/has + V3 = <strong>S + have/has + never + V3 + before</strong> = <strong>S + haven’t/hasn’t + V3 + before</strong><br/>\n    <em>(Quá khứ: This was the first time + S + had + V3)</em>\n  </div>\n  <div class=\"formula\">\n    <strong>③ Lần cuối…:</strong><br/>\n    The last time + S + V2/Ved + was + thời gian = <strong>S + haven’t/hasn’t + V3 + since</strong> (điểm TG) / <strong>for</strong> (khoảng TG)\n  </div>\n</div>\n",
+    "theoryHTML": "\n<div class=\"theory-block\">\n  <div class=\"formula\"><div class=\"formula-line\"><strong>① Bắt đầu một việc:</strong></div><div class=\"formula-line\">S + started + V-ing + since/when + QKĐ = <strong>S + have/has + V3 + since/when + QKĐ</strong></div></div>\n  <div class=\"formula\"><div class=\"formula-line\"><strong>② Lần đầu…:</strong></div><div class=\"formula-line\">This is the first time + S + have/has + V3 = <strong>S + have/has + never + V3 + before</strong> = <strong>S + haven’t/hasn’t + V3 + before</strong></div><div class=\"formula-line\"><em>(Quá khứ: This was the first time + S + had + V3)</em></div></div>\n  <div class=\"formula\"><div class=\"formula-line\"><strong>③ Lần cuối…:</strong></div><div class=\"formula-line\">The last time + S + V2/Ved + was + thời gian = <strong>S + haven’t/hasn’t + V3 + since</strong> (điểm TG) / <strong>for</strong> (khoảng TG)</div></div>\n</div>\n",
     "questions": [
       {
         "q": "<em>“I started learning English 5 years ago.”</em> đồng nghĩa với:",
