@@ -1,0 +1,3643 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Chuyên đề 15: Các cấu trúc khác — Lí thuyết & Trắc nghiệm (Tiếng Anh 9)</title>
+  <style>
+    :root {
+      --bg: #f3f5fa;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text: #0f172a;
+      --text-secondary: #334155;
+      --muted: #64748b;
+
+      --primary: #3b5bdb;
+      --primary-hover: #2f4ac7;
+      --primary-soft: #edf2ff;
+      --primary-border: #bac8ff;
+
+      --success: #0b875b;
+      --success-soft: #e6f7ef;
+      --success-border: #8ed5b5;
+
+      --danger: #d93025;
+      --danger-soft: #fdecec;
+      --danger-border: #f5b4ae;
+
+      --warn: #b45309;
+      --warn-soft: #fff7e6;
+      --warn-border: #fcd38a;
+
+      --radius: 14px;
+      --radius-sm: 10px;
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+      --shadow-lg: 0 12px 32px rgba(15, 23, 42, 0.14);
+      --header-h: 74px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-h) + 18px);
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button,
+    a {
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    /* Sticky Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 1px 6px rgba(15, 23, 42, 0.04);
+    }
+
+    .topbar-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-badge {
+      flex-shrink: 0;
+      background: linear-gradient(135deg, #3b5bdb, #5c7cfa);
+      color: #fff;
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 0.03em;
+      padding: 8px 11px;
+      border-radius: 10px;
+      line-height: 1;
+      text-align: center;
+    }
+
+    .brand-badge span {
+      display: block;
+      font-size: 16px;
+      margin-top: 2px;
+    }
+
+    .brand-text h1 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-text p {
+      margin: 1px 0 0;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .topbar-stats {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .stat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+    }
+
+    .stat-pill.good {
+      background: var(--success-soft);
+      border-color: var(--success-border);
+      color: var(--success);
+    }
+
+    .stat-pill.bad {
+      background: var(--danger-soft);
+      border-color: var(--danger-border);
+      color: var(--danger);
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .progress-track {
+      height: 4px;
+      background: #e9eef7;
+      width: 100%;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #3b5bdb, #0ca678);
+      transition: width 0.25s ease;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 9px;
+      font-size: 13.5px;
+      font-weight: 600;
+      border: 1px solid var(--border-strong);
+      background: #fff;
+      color: var(--text);
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn:hover:not(:disabled) {
+      background: var(--surface-soft);
+      border-color: #94a3b8;
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-sm {
+      padding: 6px 11px;
+      font-size: 12.5px;
+      border-radius: 8px;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: var(--primary-hover);
+      border-color: var(--primary-hover);
+    }
+
+    .btn-retry {
+      background: var(--warn-soft);
+      border-color: var(--warn-border);
+      color: var(--warn);
+    }
+
+    .btn-retry:hover:not(:disabled) {
+      background: #ffedd5;
+      border-color: #f59e0b;
+    }
+
+    .btn-danger-ghost {
+      background: transparent;
+      border-color: transparent;
+      color: var(--muted);
+    }
+
+    .btn-danger-ghost:hover:not(:disabled) {
+      background: var(--danger-soft);
+      color: var(--danger);
+      border-color: var(--danger-border);
+    }
+
+    /* Layout */
+    .layout {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 270px minmax(0, 1fr);
+      gap: 22px;
+      align-items: start;
+    }
+
+    /* Sidebar Navigation */
+    .sidebar {
+      position: sticky;
+      top: calc(var(--header-h) + 18px);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      max-height: calc(100vh - var(--header-h) - 36px);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sidebar-header {
+      padding: 14px 16px 10px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-soft);
+    }
+
+    .sidebar-header h2 {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    .sidebar-nav {
+      overflow-y: auto;
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 10px;
+      border-radius: 9px;
+      text-decoration: none;
+      color: var(--text-secondary);
+      font-size: 13px;
+      font-weight: 500;
+      transition: all 0.15s ease;
+      border: 1px solid transparent;
+    }
+
+    .nav-item:hover {
+      background: var(--surface-soft);
+      color: var(--text);
+    }
+
+    .nav-item.active {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-color: var(--primary-border);
+      font-weight: 600;
+    }
+
+    .nav-num {
+      flex-shrink: 0;
+      width: 23px;
+      height: 23px;
+      border-radius: 7px;
+      background: #e2e8f0;
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .nav-item.active .nav-num {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .nav-meta {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .nav-title {
+      display: block;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      line-height: 1.3;
+    }
+
+    .nav-page {
+      display: block;
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 400;
+    }
+
+    .nav-badge {
+      flex-shrink: 0;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: #eef2f6;
+      color: var(--muted);
+    }
+
+    .nav-badge.progress {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .nav-badge.perfect {
+      background: var(--success-soft);
+      color: var(--success);
+    }
+
+    .nav-badge.has-wrong {
+      background: var(--danger-soft);
+      color: var(--danger);
+    }
+
+    .sidebar-footer {
+      padding: 10px 12px;
+      border-top: 1px solid var(--border);
+      background: var(--surface-soft);
+      display: flex;
+      justify-content: center;
+    }
+
+    /* Main Content */
+    .main {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      min-width: 0;
+    }
+
+    .intro-card {
+      background: linear-gradient(135deg, #3b5bdb 0%, #4c6ef5 60%, #5c7cfa 100%);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 22px 26px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .intro-card h2 {
+      margin: 0 0 6px;
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .intro-card p {
+      margin: 0;
+      font-size: 14px;
+      opacity: 0.94;
+      max-width: 680px;
+    }
+
+    .intro-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .intro-chip {
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+
+    /* Section Card */
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .section-header {
+      padding: 16px 22px;
+      background: linear-gradient(to right, #f8fafc, #ffffff);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .section-title-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .sec-number {
+      flex-shrink: 0;
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 17px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 3px 8px rgba(59, 91, 219, 0.25);
+    }
+
+    .section-title-group h2 {
+      margin: 0;
+      font-size: 17.5px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    .page-tag {
+      display: inline-block;
+      margin-top: 3px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--primary);
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      padding: 1px 8px;
+      border-radius: 999px;
+    }
+
+    .section-header-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    /* Theory Box */
+    .theory-wrap {
+      padding: 18px 22px;
+      background: #fbfcff;
+      border-bottom: 2px dashed #dbe4ff;
+    }
+
+    .theory-wrap.collapsed {
+      display: none;
+    }
+
+    .theory-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #2b45a8;
+      margin-bottom: 12px;
+    }
+
+    .theory-block {
+      margin-bottom: 12px;
+    }
+
+    .theory-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .formula {
+      display: block;
+      background: #eef2ff;
+      border-left: 4px solid var(--primary);
+      padding: 9px 13px;
+      border-radius: 0 8px 8px 0;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #1e293b;
+      margin: 6px 0;
+      overflow-wrap: break-word;
+    }
+
+    .formula .meaning {
+      font-weight: 500;
+      color: #334155;
+    }
+
+    .formula-sub {
+      display: inline-block;
+      margin-top: 4px;
+      font-weight: 600;
+      color: #334155;
+    }
+
+    .theory-subtitle {
+      margin: 12px 0 6px;
+      font-size: 14px;
+      font-weight: 700;
+      color: #1e3a8a;
+    }
+
+    .theory-desc {
+      margin: 4px 0 8px;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .example-box {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 9px;
+      padding: 9px 13px;
+      margin: 6px 0 10px;
+      font-size: 13.5px;
+    }
+
+    .example-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: #475569;
+      background: #f1f5f9;
+      padding: 2px 7px;
+      border-radius: 5px;
+      margin-bottom: 4px;
+    }
+
+    .example-box p {
+      margin: 3px 0;
+      color: #1e293b;
+    }
+
+    .example-box em {
+      color: #64748b;
+      font-style: italic;
+    }
+
+    .ex-bad {
+      color: var(--danger);
+      font-weight: 700;
+    }
+
+    .ex-good {
+      color: var(--success);
+      font-weight: 700;
+    }
+
+    .note-box {
+      background: var(--warn-soft);
+      border: 1px solid var(--warn-border);
+      border-left: 4px solid #d97706;
+      border-radius: 0 9px 9px 0;
+      padding: 9px 13px;
+      margin: 8px 0;
+      font-size: 13.5px;
+      color: #78350f;
+    }
+
+    .note-box strong {
+      color: #92400e;
+    }
+
+    /* OSASCOMP Grid */
+    .osascomp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .osas-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: #fff;
+      border: 1px solid #dbe4ff;
+      border-radius: 9px;
+      padding: 9px 11px;
+      font-size: 13px;
+    }
+
+    .osas-letter {
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      background: var(--primary);
+      color: #fff;
+      font-weight: 800;
+      font-size: 15px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .osas-item strong {
+      display: block;
+      color: var(--text);
+      font-size: 13px;
+    }
+
+    .osas-item span {
+      color: var(--muted);
+      font-size: 12.5px;
+    }
+
+    /* Table for Mục 11 */
+    .theory-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 13.5px;
+      background: #fff;
+      border-radius: 9px;
+      overflow: hidden;
+      border: 1px solid #dbe4ff;
+    }
+
+    .theory-table th,
+    .theory-table td {
+      padding: 9px 12px;
+      border: 1px solid #e2e8f0;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .theory-table th {
+      background: #eef2ff;
+      color: #1e3a8a;
+      font-weight: 700;
+    }
+
+    /* Quiz Section */
+    .quiz-wrap {
+      padding: 18px 22px 6px;
+    }
+
+    .quiz-header-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .quiz-label {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+
+    .retry-banner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--warn-soft);
+      border: 1px solid var(--warn-border);
+      color: #92400e;
+      padding: 10px 14px;
+      border-radius: 10px;
+      margin-bottom: 14px;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .question-card {
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 14px 16px;
+      margin-bottom: 13px;
+      background: #fff;
+      transition: border-color 0.2s, background-color 0.2s;
+    }
+
+    .question-card.state-correct {
+      border-color: var(--success-border);
+      background: #f6fdf9;
+    }
+
+    .question-card.state-wrong {
+      border-color: var(--danger-border);
+      background: #fff9f9;
+    }
+
+    .question-card.state-unanswered {
+      border-color: var(--warn-border);
+      background: #fffdf7;
+    }
+
+    .q-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .q-stem {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0;
+    }
+
+    .q-num {
+      color: var(--primary);
+      font-weight: 800;
+      margin-right: 4px;
+    }
+
+    .q-status-badge {
+      flex-shrink: 0;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .q-status-badge.ok {
+      background: var(--success-soft);
+      color: var(--success);
+      border: 1px solid var(--success-border);
+    }
+
+    .q-status-badge.err {
+      background: var(--danger-soft);
+      color: var(--danger);
+      border: 1px solid var(--danger-border);
+    }
+
+    .q-status-badge.skip {
+      background: var(--warn-soft);
+      color: var(--warn);
+      border: 1px solid var(--warn-border);
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .opt-btn {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      text-align: left;
+      padding: 9px 12px;
+      border-radius: 9px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-soft);
+      color: var(--text);
+      font-size: 13.8px;
+      line-height: 1.38;
+      transition: all 0.14s ease;
+      width: 100%;
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .opt-btn:disabled {
+      cursor: default;
+    }
+
+    .opt-key {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      background: #fff;
+      border: 1px solid var(--border-strong);
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-secondary);
+    }
+
+    .opt-btn.selected {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      font-weight: 600;
+    }
+
+    .opt-btn.selected .opt-key {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .opt-btn.correct-reveal {
+      border-color: var(--success);
+      background: var(--success-soft);
+      color: #065f46;
+      font-weight: 600;
+    }
+
+    .opt-btn.correct-reveal .opt-key {
+      background: var(--success);
+      border-color: var(--success);
+      color: #fff;
+    }
+
+    .opt-btn.wrong-reveal {
+      border-color: var(--danger);
+      background: var(--danger-soft);
+      color: #991b1b;
+      font-weight: 600;
+    }
+
+    .opt-btn.wrong-reveal .opt-key {
+      background: var(--danger);
+      border-color: var(--danger);
+      color: #fff;
+    }
+
+    /* Explanation Box */
+    .explain-box {
+      margin-top: 10px;
+      padding: 10px 13px;
+      border-radius: 9px;
+      background: #f1f5f9;
+      border-left: 4px solid var(--primary);
+      font-size: 13.5px;
+      color: #1e293b;
+      line-height: 1.5;
+    }
+
+    .explain-box.is-correct {
+      background: #ecfdf5;
+      border-left-color: var(--success);
+    }
+
+    .explain-box.is-wrong {
+      background: #fef2f2;
+      border-left-color: var(--danger);
+    }
+
+    .explain-box strong.exp-title {
+      display: inline-block;
+      margin-right: 4px;
+      font-weight: 700;
+    }
+
+    /* Section Footer Bar */
+    .section-footer {
+      padding: 14px 22px;
+      background: var(--surface-soft);
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .sec-result {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .score-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .score-chip.high {
+      background: var(--success-soft);
+      color: var(--success);
+    }
+
+    .score-chip.mid {
+      background: var(--warn-soft);
+      color: var(--warn);
+    }
+
+    .score-chip.low {
+      background: var(--danger-soft);
+      color: var(--danger);
+    }
+
+    .sec-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.5);
+      backdrop-filter: blur(3px);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: #fff;
+      border-radius: 16px;
+      max-width: 680px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: var(--shadow-lg);
+      animation: modalIn 0.2s ease;
+    }
+
+    @keyframes modalIn {
+      from { transform: translateY(12px) scale(0.98); opacity: 0; }
+      to { transform: translateY(0) scale(1); opacity: 1; }
+    }
+
+    .modal-header {
+      padding: 20px 24px 14px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .modal-header h3 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .modal-close {
+      background: #f1f5f9;
+      border: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      font-size: 18px;
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-close:hover {
+      background: #e2e8f0;
+    }
+
+    .modal-body {
+      padding: 18px 24px;
+    }
+
+    .overall-hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 20px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+
+    .score-ring {
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      background: var(--primary-soft);
+      border: 6px solid var(--primary);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .score-ring.high { border-color: var(--success); background: var(--success-soft); color: var(--success); }
+    .score-ring.mid { border-color: #d97706; background: var(--warn-soft); color: var(--warn); }
+    .score-ring.low { border-color: var(--danger); background: var(--danger-soft); color: var(--danger); }
+
+    .score-ring .big {
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1.1;
+    }
+
+    .score-ring .small {
+      font-size: 11px;
+      font-weight: 700;
+      opacity: 0.85;
+    }
+
+    .overall-info h4 {
+      margin: 0 0 4px;
+      font-size: 17px;
+      font-weight: 800;
+    }
+
+    .overall-info p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+      gap: 8px;
+    }
+
+    .sum-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 11px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: #fff;
+      cursor: pointer;
+      transition: all 0.15s;
+      text-align: left;
+    }
+
+    .sum-item:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .sum-item .s-name {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .sum-item .s-score {
+      flex-shrink: 0;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    .modal-footer {
+      padding: 14px 24px 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: #0f172a;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.25);
+      z-index: 120;
+      opacity: 0;
+      transition: all 0.25s ease;
+      pointer-events: none;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    /* Floating Theory Button (FAB) */
+    .theory-fab {
+      position: fixed;
+      right: 24px;
+      bottom: calc(24px + env(safe-area-inset-bottom));
+      z-index: 60;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: linear-gradient(135deg, #3b5bdb, #4c6ef5);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      box-shadow: 0 8px 24px rgba(59, 91, 219, 0.38);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .theory-fab:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(59, 91, 219, 0.45);
+    }
+
+    .theory-fab:active {
+      transform: scale(0.96);
+    }
+
+    .fab-sec-pill {
+      background: rgba(255, 255, 255, 0.22);
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    /* Floating Theory Drawer / Bottom Sheet */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.46);
+      backdrop-filter: blur(2px);
+      z-index: 110;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .drawer-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .theory-drawer {
+      width: min(500px, 94vw);
+      height: 100%;
+      background: #fff;
+      box-shadow: -8px 0 32px rgba(15, 23, 42, 0.18);
+      display: flex;
+      flex-direction: column;
+      transform: translateX(100%);
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .drawer-backdrop.open .theory-drawer {
+      transform: translateX(0);
+    }
+
+    .drawer-handle {
+      display: none;
+      width: 42px;
+      height: 4px;
+      border-radius: 999px;
+      background: #cbd5e1;
+      margin: 9px auto 2px;
+      flex-shrink: 0;
+    }
+
+    .drawer-header {
+      padding: 16px 18px 10px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .drawer-header h3 {
+      margin: 0;
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .drawer-header p {
+      margin: 2px 0 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .drawer-tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scroll-snap-type: x proximity;
+      padding: 10px 14px;
+      background: var(--surface-soft);
+      border-bottom: 1px solid var(--border);
+      flex-shrink: 0;
+      scrollbar-width: thin;
+    }
+
+    .drawer-tab {
+      flex-shrink: 0;
+      scroll-snap-align: start;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: #fff;
+      color: var(--text-secondary);
+      font-size: 12.5px;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: all 0.14s ease;
+    }
+
+    .drawer-tab:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .drawer-tab.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .drawer-tab .tab-dot {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 19px;
+      height: 19px;
+      border-radius: 50%;
+      background: #e2e8f0;
+      color: var(--text);
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    .drawer-tab.active .tab-dot {
+      background: rgba(255, 255, 255, 0.25);
+      color: #fff;
+    }
+
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 16px 18px 20px;
+      background: #fbfcff;
+    }
+
+    .drawer-sec-title {
+      margin: 0 0 6px;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.35;
+    }
+
+    .drawer-sec-page {
+      display: inline-block;
+      margin-bottom: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--primary);
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    .drawer-footer {
+      padding: 12px 18px calc(12px + env(safe-area-inset-bottom));
+      border-top: 1px solid var(--border);
+      background: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .layout {
+        grid-template-columns: 1fr;
+        padding: 14px;
+      }
+
+      .sidebar {
+        position: static;
+        max-height: none;
+      }
+
+      .sidebar-nav {
+        flex-direction: row;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scroll-snap-type: x proximity;
+        padding: 8px;
+        gap: 6px;
+        scrollbar-width: thin;
+      }
+
+      .nav-item {
+        flex-shrink: 0;
+        min-width: 158px;
+        max-width: 210px;
+        scroll-snap-align: start;
+      }
+
+      .sidebar-footer {
+        justify-content: flex-end;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .topbar-inner {
+        padding: 8px 12px;
+        gap: 7px;
+      }
+
+      .brand {
+        gap: 9px;
+        width: 100%;
+      }
+
+      .brand-badge {
+        padding: 6px 9px;
+        font-size: 11px;
+        border-radius: 8px;
+      }
+
+      .brand-badge span {
+        font-size: 14px;
+      }
+
+      .brand-text h1 {
+        font-size: 14.5px;
+      }
+
+      .brand-text p {
+        display: none;
+      }
+
+      .topbar-stats {
+        gap: 5px;
+        width: 100%;
+      }
+
+      .stat-pill {
+        padding: 3px 8px;
+        font-size: 11.5px;
+      }
+
+      .topbar-actions {
+        width: 100%;
+        gap: 6px;
+      }
+
+      .topbar-actions .btn-sm {
+        flex: 1 1 auto;
+        padding: 6px 8px;
+        font-size: 11.5px;
+        min-height: 36px;
+      }
+
+      .layout {
+        padding: 10px 10px calc(86px + env(safe-area-inset-bottom));
+        gap: 14px;
+      }
+
+      .main {
+        gap: 16px;
+      }
+
+      .intro-card {
+        padding: 15px 16px;
+        gap: 12px;
+      }
+
+      .intro-card h2 {
+        font-size: 17px;
+      }
+
+      .intro-card p {
+        font-size: 13px;
+      }
+
+      .intro-chip {
+        padding: 4px 10px;
+        font-size: 11.5px;
+      }
+
+      .section-header,
+      .theory-wrap,
+      .quiz-wrap,
+      .section-footer {
+        padding-left: 12px;
+        padding-right: 12px;
+      }
+
+      .section-header {
+        padding-top: 13px;
+        padding-bottom: 13px;
+        gap: 10px;
+      }
+
+      .sec-number {
+        width: 32px;
+        height: 32px;
+        font-size: 15px;
+      }
+
+      .section-title-group h2 {
+        font-size: 15px;
+      }
+
+      .section-header-right {
+        width: 100%;
+      }
+
+      .section-header-right .btn {
+        width: 100%;
+        min-height: 38px;
+      }
+
+      .formula {
+        font-size: 13.5px;
+        padding: 8px 11px;
+      }
+
+      .example-box,
+      .note-box {
+        font-size: 13px;
+        padding: 8px 11px;
+      }
+
+      .osascomp-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .theory-table {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        font-size: 12.5px;
+      }
+
+      .theory-table th,
+      .theory-table td {
+        padding: 7px 9px;
+      }
+
+      .question-card {
+        padding: 12px;
+        margin-bottom: 11px;
+      }
+
+      .q-stem {
+        font-size: 14px;
+      }
+
+      .options-grid {
+        grid-template-columns: 1fr;
+        gap: 7px;
+      }
+
+      .opt-btn {
+        min-height: 46px;
+        padding: 10px 11px;
+        font-size: 13.5px;
+      }
+
+      .explain-box {
+        font-size: 13px;
+        padding: 9px 11px;
+      }
+
+      .retry-banner {
+        flex-direction: column;
+        align-items: stretch;
+        font-size: 12.5px;
+      }
+
+      .section-footer {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+      }
+
+      .sec-actions {
+        width: 100%;
+      }
+
+      .sec-actions .btn-sm {
+        flex: 1 1 auto;
+        min-height: 40px;
+        font-size: 12.5px;
+      }
+
+      .modal-backdrop {
+        padding: 10px;
+        align-items: flex-end;
+      }
+
+      .modal {
+        max-height: 88vh;
+        border-radius: 16px 16px 12px 12px;
+      }
+
+      .modal-header,
+      .modal-body,
+      .modal-footer {
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+
+      .overall-hero {
+        justify-content: center;
+        text-align: center;
+        padding: 14px;
+        gap: 12px;
+      }
+
+      .summary-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .modal-footer {
+        flex-direction: column-reverse;
+        padding-bottom: calc(16px + env(safe-area-inset-bottom));
+      }
+
+      .modal-footer .btn {
+        width: 100%;
+        min-height: 44px;
+      }
+
+      .toast {
+        bottom: calc(74px + env(safe-area-inset-bottom));
+        max-width: calc(100vw - 24px);
+        text-align: center;
+        border-radius: 12px;
+        font-size: 12.5px;
+      }
+
+      .theory-fab {
+        right: 14px;
+        bottom: calc(16px + env(safe-area-inset-bottom));
+        padding: 11px 15px;
+        font-size: 13.5px;
+      }
+
+      .drawer-backdrop {
+        align-items: flex-end;
+        justify-content: center;
+      }
+
+      .theory-drawer {
+        width: 100%;
+        height: auto;
+        max-height: 84vh;
+        border-radius: 18px 18px 0 0;
+        transform: translateY(100%);
+      }
+
+      .drawer-backdrop.open .theory-drawer {
+        transform: translateY(0);
+      }
+
+      .drawer-handle {
+        display: block;
+      }
+
+      .drawer-header {
+        padding: 8px 14px 10px;
+      }
+
+      .drawer-body {
+        padding: 14px 14px 18px;
+      }
+
+      .drawer-footer {
+        padding: 10px 14px calc(12px + env(safe-area-inset-bottom));
+      }
+
+      .drawer-footer .btn {
+        flex: 1 1 auto;
+        min-height: 42px;
+      }
+    }
+
+    @media print {
+      .topbar, .sidebar, .section-header-right, .section-footer, .modal-backdrop, .toast, .theory-fab, .drawer-backdrop {
+        display: none !important;
+      }
+      .layout {
+        display: block;
+        padding: 0;
+      }
+      .section-card {
+        box-shadow: none;
+        break-inside: avoid-page;
+        margin-bottom: 18px;
+      }
+      .theory-wrap.collapsed {
+        display: block !important;
+      }
+    }
+
+    .back-home {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--primary);
+      background: #edf2ff;
+      border: 1px solid #c7d2fe;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .back-home:hover { background: #e0e7ff; }
+    @media (max-width: 680px) {
+      .back-home span.bh-text { display: none; }
+      .back-home { padding: 5px 9px; font-size: 12px; }
+    }
+    @media print { .back-home { display: none !important; } }
+  </style>
+</head>
+<body>
+
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a class="back-home" href="./index.html" title="Quay về trang chủ 16 chuyên đề">← <span class="bh-text">Trang chủ</span></a>
+      <div class="brand">
+        <div class="brand-badge">CĐ<span>15</span></div>
+        <div class="brand-text">
+          <h1>Các cấu trúc khác (Other Common Structures)</h1>
+          <p>Tổng ôn Tiếng Anh 9 – Tập 1 · Trang 365–368 · 11 mục · 110 câu trắc nghiệm</p>
+        </div>
+      </div>
+
+      <div class="topbar-stats" id="globalStats">
+        <span class="stat-pill" id="statAnswered">Đã chọn: 0/110</span>
+        <span class="stat-pill good" id="statCorrect">Đúng: 0</span>
+        <span class="stat-pill bad" id="statWrong">Sai: 0</span>
+      </div>
+
+      <div class="topbar-actions">
+        <button class="btn btn-sm" id="btnToggleAllTheory" type="button">Thu gọn lí thuyết</button>
+        <button class="btn btn-sm btn-retry" id="btnRetryAllWrong" type="button" disabled>Làm lại câu sai (0)</button>
+        <button class="btn btn-sm btn-primary" id="btnSubmitAll" type="button">Nộp tất cả</button>
+      </div>
+    </div>
+    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Mục lục 11 mục">
+      <div class="sidebar-header">
+        <h2>Mục lục theo sách (tr. 365–368)</h2>
+      </div>
+      <nav class="sidebar-nav" id="sidebarNav"></nav>
+      <div class="sidebar-footer">
+        <button class="btn btn-sm btn-danger-ghost" id="btnResetAll" type="button">Xóa toàn bộ tiến độ</button>
+      </div>
+    </aside>
+
+    <main class="main" id="mainContent">
+      <section class="intro-card">
+        <div>
+          <h2>Ôn tập & Luyện đề theo đúng thứ tự sách</h2>
+          <p>Mỗi mục gồm phần <strong>tóm tắt lí thuyết, ví dụ và lưu ý</strong> bám sát sách giáo khoa kèm <strong>10 câu trắc nghiệm</strong> ngay bên dưới để học sinh dễ đối chiếu. Bạn có thể nộp từng mục hoặc nộp cả 110 câu, xem giải thích chi tiết và làm lại riêng những câu sai.</p>
+        </div>
+        <div class="intro-chips">
+          <span class="intro-chip">📘 11 mục (tr. 365–368)</span>
+          <span class="intro-chip">✍️ 10 câu / mục</span>
+          <span class="intro-chip">🔁 Tự động lưu bài</span>
+          <span class="intro-chip">💡 Giải thích chi tiết</span>
+        </div>
+      </section>
+
+      <div id="sectionsContainer"></div>
+    </main>
+  </div>
+
+  <!-- Summary Modal -->
+  <div class="modal-backdrop" id="resultModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <h3 id="modalTitle">Kết quả tổng hợp — Chuyên đề 15</h3>
+          <p style="margin:3px 0 0;font-size:13px;color:var(--muted);">Nhấn vào từng mục bên dưới để chuyển nhanh tới phần cần xem lại.</p>
+        </div>
+        <button class="modal-close" id="btnCloseModal" type="button" aria-label="Đóng">×</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-footer">
+        <button class="btn btn-retry" id="modalRetryWrong" type="button">Làm lại tất cả câu sai</button>
+        <button class="btn btn-primary" id="modalCloseBtn" type="button">Xem chi tiết & giải thích</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Theory Button -->
+  <button type="button" class="theory-fab" id="theoryFab" aria-haspopup="dialog" aria-controls="theoryDrawer">
+    <span>📘 Lí thuyết</span>
+    <span class="fab-sec-pill" id="fabSecPill">Mục 1</span>
+  </button>
+
+  <!-- Quick Theory Drawer / Bottom Sheet -->
+  <div class="drawer-backdrop" id="theoryDrawerBackdrop" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="theory-drawer" id="theoryDrawer">
+      <div class="drawer-handle" aria-hidden="true"></div>
+      <div class="drawer-header">
+        <div>
+          <h3 id="drawerTitle">Tra cứu lí thuyết nhanh</h3>
+          <p>Chọn mục bên dưới để xem ngay ngữ pháp không cần cuộn lên.</p>
+        </div>
+        <button class="modal-close" id="btnCloseDrawer" type="button" aria-label="Đóng">×</button>
+      </div>
+      <div class="drawer-tabs" id="drawerTabs" role="tablist" aria-label="Danh sách 11 mục ngữ pháp"></div>
+      <div class="drawer-body" id="drawerBody"></div>
+      <div class="drawer-footer">
+        <button class="btn btn-sm" id="btnDrawerJump" type="button">Nhảy tới bài tập Mục 1</button>
+        <button class="btn btn-sm btn-primary" id="btnDrawerCloseFooter" type="button">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const STORAGE_KEY = "cd15_english9_quiz_v1";
+
+    const SECTIONS = [
+      {
+        id: 1,
+        shortTitle: "It takes sb… = spend…",
+        title: "It takes sb + thời gian + to V = spend + thời gian + (on) + V-ing",
+        page: "Trang 365",
+        theoryHTML: `
+          <div class="theory-block">
+            <div class="formula">
+              It takes sb + thời gian + to V = spend + thời gian + (on) + V-ing
+              <div class="formula-sub meaning">→ Tốn bao nhiêu thời gian của ai để làm gì / dành thời gian để làm gì</div>
+            </div>
+            <div class="example-box">
+              <span class="example-tag">Ví dụ</span>
+              <p><strong>It took me three hours to fix my computer.</strong><br/><em>(Nó tốn của tôi 3 giờ để sửa máy tính của tôi.)</em></p>
+              <p>= <strong>I spent three hours (on) fixing my computer.</strong><br/><em>(Tôi dành 3 giờ sửa máy tính của tôi.)</em></p>
+            </div>
+          </div>
+          <div class="note-box">
+            <strong>★ Ghi nhớ nhanh:</strong> Sau <code>It takes/took + sb + thời gian</code> luôn là <strong>to V</strong>; còn sau <code>spend/spent + thời gian</code> luôn là <strong>(on) + V-ing</strong> (hoặc <code>on + danh từ</code>). Chia thì đồng bộ giữa hai vế (<code>takes ↔ spend(s)</code>, <code>took ↔ spent</code>).
+          </div>
+        `,
+        questions: [
+          {
+            q: "It takes me 20 minutes ______ to school by bicycle every morning.",
+            opts: ["ride", "riding", "to ride", "rode"],
+            ans: 2,
+            exp: "Áp dụng cấu trúc: <strong>It takes + sb + thời gian + to V</strong>. Vì vậy cần động từ nguyên mẫu có <em>to</em> → <strong>to ride</strong>."
+          },
+          {
+            q: "She spent two hours ______ her bedroom yesterday.",
+            opts: ["to clean", "cleaning", "clean", "cleaned"],
+            ans: 1,
+            exp: "Áp dụng cấu trúc: <strong>S + spend/spent + thời gian + (on) + V-ing</strong> → chọn <strong>cleaning</strong>."
+          },
+          {
+            q: "How long ______ it take you to finish this essay last night?",
+            opts: ["did", "does", "was", "is"],
+            ans: 0,
+            exp: "Dấu hiệu <em>last night</em> là thì quá khứ đơn, động từ thường <em>take</em> nên câu hỏi dùng trợ động từ <strong>did</strong>: <em>How long did it take sb to V?</em>"
+          },
+          {
+            q: "My brother spends a lot of time ______ video games at weekends.",
+            opts: ["to play", "play", "played", "playing"],
+            ans: 3,
+            exp: "Sau <strong>spends a lot of time</strong> phải dùng dạng <strong>V-ing</strong> → <strong>playing</strong>."
+          },
+          {
+            q: "Chọn câu viết lại đồng nghĩa: “It took us three days to paint the house.”",
+            opts: [
+              "We spent three days to paint the house.",
+              "We spent three days painting the house.",
+              "We spend three days painting the house.",
+              "We took three days painting the house."
+            ],
+            ans: 1,
+            exp: "<em>It took us</em> (quá khứ đơn) chuyển sang <strong>We spent</strong> + thời gian + <strong>V-ing</strong> (<em>painting</em>)."
+          },
+          {
+            q: "Chọn câu viết lại đồng nghĩa: “Lan spends 45 minutes a day practising English speaking.”",
+            opts: [
+              "It took Lan 45 minutes a day to practise English speaking.",
+              "It takes Lan 45 minutes a day practising English speaking.",
+              "It takes Lan 45 minutes a day to practise English speaking.",
+              "It takes 45 minutes for Lan practising English speaking."
+            ],
+            ans: 2,
+            exp: "Hiện tại đơn <em>Lan spends</em> → <strong>It takes Lan</strong> + thời gian + <strong>to V</strong> (<em>to practise</em>)."
+          },
+          {
+            q: "Nam spent the whole afternoon ______ his Math project.",
+            opts: ["on", "in", "for", "at"],
+            ans: 0,
+            exp: "Trước danh từ/cụm danh từ (<em>his Math project</em>) trong cấu trúc với <em>spend</em>, ta dùng giới từ <strong>on</strong>: <em>spend + thời gian + on + sth</em>."
+          },
+          {
+            q: "It ______ my mom an hour to prepare dinner every evening.",
+            opts: ["take", "takes", "took", "spending"],
+            ans: 1,
+            exp: "<em>every evening</em> là thì hiện tại đơn, chủ ngữ giả <em>It</em> số ít nên động từ chia là <strong>takes</strong>."
+          },
+          {
+            q: "Chọn câu đúng ngữ pháp:",
+            opts: [
+              "It took them four hours repairing the roof.",
+              "They spent four hours to repair the roof.",
+              "It takes they four hours to repair the roof.",
+              "They spent four hours repairing the roof."
+            ],
+            ans: 3,
+            exp: "Đáp án đúng: <strong>spend/spent + thời gian + V-ing</strong>. Các câu còn lại sai ở <em>repairing</em> (phải là <em>to repair</em>), <em>to repair</em> (phải là <em>repairing</em>), và tân ngữ <em>they</em> (phải là <em>them</em>)."
+          },
+          {
+            q: "Chọn câu viết lại đồng nghĩa: “How much time do you spend commuting to work?”",
+            opts: [
+              "How long does it take you to commute to work?",
+              "How long did it take you to commute to work?",
+              "How long does it take you commuting to work?",
+              "How much time it takes you to commute to work?"
+            ],
+            ans: 0,
+            exp: "Hiện tại đơn <em>do you spend + V-ing</em> viết lại thành <strong>How long does it take you + to V?</strong>"
+          }
+        ]
+      },
+      {
+        id: 2,
+        shortTitle: "Cấu trúc gợi ý",
+        title: "Cấu trúc gợi ý (suggest, let's, what/how about, why don't we, shall we)",
+        page: "Trang 365",
+        theoryHTML: `
+          <div class="theory-block">
+            <div class="formula">+ Suggest + V-ing: <span class="meaning">gợi ý làm gì</span></div>
+            <div class="formula">+ Suggest that + S + (should) + V-inf: <span class="meaning">gợi ý ai đó làm gì</span></div>
+            <div class="example-box">
+              <span class="example-tag">Ví dụ</span>
+              <p><strong>He suggests packing everything before setting off.</strong> <em>(Anh ấy gợi ý đóng gói đồ đạc trước khi khởi hành.)</em></p>
+              <p><strong>He suggests that she pack everything before setting off.</strong></p>
+            </div>
+            <div class="note-box">
+              <strong>★ Lưu ý:</strong> Với mệnh đề <code>that + S + (should) + V-inf</code> trong cấu trúc <strong>suggest that ...</strong>, bất cứ chủ ngữ nào cũng đi với động từ ở dạng <strong>nguyên thể</strong>.
+            </div>
+          </div>
+          <div class="theory-block">
+            <div class="formula">+ Let's + V-inf: <span class="meaning">hãy làm gì</span></div>
+            <div class="example-box"><span class="example-tag">Ví dụ</span><p><strong>Let's go on a picnic.</strong> <em>(Hãy đi dã ngoại nào.)</em></p></div>
+
+            <div class="formula">+ What about / How about + V-ing?: <span class="meaning">Vậy còn ... thì sao?</span></div>
+            <div class="example-box"><span class="example-tag">Ví dụ</span><p><strong>What about taking some photos?</strong> <em>(Vậy còn chụp một vài tấm ảnh thì sao?)</em><br/>= <strong>How about taking some photos?</strong></p></div>
+
+            <div class="formula">+ Why don't we + V-inf?: <span class="meaning">Tại sao chúng ta không ...?</span></div>
+            <div class="example-box"><span class="example-tag">Ví dụ</span><p><strong>Why don't we play football in the rain?</strong> <em>(Tại sao chúng ta không chơi bóng đá dưới mưa nhỉ?)</em></p></div>
+
+            <div class="formula">+ Shall we + V-inf?: <span class="meaning">Chúng ta sẽ ... chứ?</span></div>
+            <div class="example-box"><span class="example-tag">Ví dụ</span><p><strong>Shall we visit our grandmother next week?</strong> <em>(Chúng ta sẽ ghé thăm bà tuần tới chứ?)</em></p></div>
+          </div>
+        `,
+        questions: [
+          {
+            q: "He suggests ______ by train to save money and enjoy the scenery.",
+            opts: ["travel", "travelling", "to travel", "travelled"],
+            ans: 1,
+            exp: "Cấu trúc <strong>suggest + V-ing</strong> (gợi ý làm gì) → <strong>travelling</strong>."
+          },
+          {
+            q: "The doctor suggested that Mr. Nam ______ smoking immediately.",
+            opts: ["stops", "stopped", "stop", "stopping"],
+            ans: 2,
+            exp: "Trong mệnh đề <strong>suggest that + S + (should) + V-inf</strong>, với mọi chủ ngữ (kể cả <em>Mr. Nam</em>), động từ luôn ở dạng <strong>nguyên thể</strong> → <strong>stop</strong>."
+          },
+          {
+            q: "Let's ______ to the library after class to borrow some reference books.",
+            opts: ["go", "going", "to go", "went"],
+            ans: 0,
+            exp: "Cấu trúc <strong>Let's + V-inf</strong> → chọn động từ nguyên thể <strong>go</strong>."
+          },
+          {
+            q: "What about ______ a picnic by the lake this Sunday?",
+            opts: ["have", "to have", "had", "having"],
+            ans: 3,
+            exp: "Cấu trúc <strong>What about / How about + V-ing?</strong> → chọn <strong>having</strong>."
+          },
+          {
+            q: "Why don't we ______ our grandparents this weekend?",
+            opts: ["visiting", "visit", "to visit", "visited"],
+            ans: 1,
+            exp: "Cấu trúc <strong>Why don't we + V-inf?</strong> → chọn <strong>visit</strong>."
+          },
+          {
+            q: "Shall we ______ the living room before the guests arrive?",
+            opts: ["tidying", "to tidy", "tidy", "tidied"],
+            ans: 2,
+            exp: "Cấu trúc <strong>Shall we + V-inf?</strong> → chọn động từ nguyên thể <strong>tidy</strong>."
+          },
+          {
+            q: "How about ______ some photos in front of the old pagoda?",
+            opts: ["taking", "take", "to take", "taken"],
+            ans: 0,
+            exp: "Cấu trúc <strong>How about + V-ing?</strong> → chọn <strong>taking</strong>."
+          },
+          {
+            q: "Chọn câu viết lại đúng nhất: “Why don't we plant more trees around the school?” said Hoa.",
+            opts: [
+              "Hoa suggested to plant more trees around the school.",
+              "Hoa suggested plant more trees around the school.",
+              "Hoa suggested us planting more trees around the school.",
+              "Hoa suggested planting more trees around the school."
+            ],
+            ans: 3,
+            exp: "Lời đề nghị <em>Why don't we + V-inf?</em> viết lại bằng <strong>suggest + V-ing</strong> → <strong>Hoa suggested planting...</strong> (không dùng <em>suggest to V</em> hay <em>suggest sb doing</em>)."
+          },
+          {
+            q: "My teacher suggested that she ______ more carefully before the final exam.",
+            opts: ["revises", "revise", "revised", "revising"],
+            ans: 1,
+            exp: "Theo lưu ý trong sách: sau <strong>suggest that + S</strong> (dù chủ ngữ là <em>she</em>), động từ vẫn ở dạng <strong>nguyên thể</strong> → <strong>revise</strong>."
+          },
+          {
+            q: "Chọn câu SAI ngữ pháp:",
+            opts: [
+              "Let's go to the cinema tonight.",
+              "Why don't we go to the cinema tonight?",
+              "What about go to the cinema tonight?",
+              "Shall we go to the cinema tonight?"
+            ],
+            ans: 2,
+            exp: "Sau <strong>What about</strong> phải là <strong>V-ing</strong> (<em>going</em>), không được dùng <em>go</em> nguyên thể."
+          }
+        ]
+      },
+      {
+        id: 3,
+        shortTitle: "Cấu trúc với used to",
+        title: "Cấu trúc với used to / be (get, become) used to",
+        page: "Trang 365–366",
+        theoryHTML: `
+          <div class="theory-block">
+            <div class="formula">+ used to + V-inf: <span class="meaning">đã từng làm gì trong quá khứ (nay không còn nữa)</span></div>
+            <div class="formula">+ Phủ định: didn't use to + V-inf</div>
+            <div class="example-box">
+              <span class="example-tag">Ví dụ</span>
+              <p><strong>I used to play games a lot when I was young.</strong><br/><em>(Tôi từng chơi trò chơi điện tử rất nhiều khi tôi còn trẻ.)</em></p>
+            </div>
+          </div>
+          <div class="theory-block">
+            <div class="formula">
+              + be / get / become used to + V-ing: <span class="meaning">trở nên quen với việc làm gì</span>
+              <div class="formula-sub">= be accustomed to + V-ing</div>
+            </div>
+            <div class="example-box">
+              <span class="example-tag">Ví dụ</span>
+              <p><strong>I'm used to living on my own.</strong> <em>(Tôi quen dần với việc sống một mình.)</em></p>
+              <p><strong>I'm accustomed to living on my own.</strong></p>
+            </div>
+          </div>
+        `,
+        questions: [
+          {
+            q: "My grandfather ______ live in a small village near the river when he was young.",
+            opts: ["use to", "used to", "is used to", "was used to"],
+            ans: 1,
+            exp: "Diễn tả thói quen trong quá khứ kèm động từ nguyên thể <em>live</em> → dùng <strong>used to + V-inf</strong>."
+          },
+          {
+            q: "Did you ______ collect stamps when you were in primary school?",
+            opts: ["use to", "used to", "uses to", "using to"],
+            ans: 0,
+            exp: "Trong câu hỏi quá khứ có trợ động từ <em>Did</em>, ta đưa động từ về nguyên thể: <strong>use to</strong> (bỏ <em>-d</em>)."
+          },
+          {
+            q: "Linh is used to ______ up early to go jogging with her dad.",
+            opts: ["get", "got", "to get", "getting"],
+            ans: 3,
+            exp: "Cấu trúc <strong>be used to + V-ing</strong> (quen với việc làm gì) → <strong>getting</strong>."
+          },
+          {
+            q: "Tom didn't ______ like spicy food, but now he loves it.",
+            opts: ["used to", "using to", "use to", "uses to"],
+            ans: 2,
+            exp: "Phủ định của <em>used to</em> là <strong>didn't use to + V-inf</strong>."
+          },
+          {
+            q: "After living in Hanoi for two years, Peter has got used to ______ a motorbike in heavy traffic.",
+            opts: ["ride", "riding", "to ride", "rode"],
+            ans: 1,
+            exp: "Cấu trúc <strong>get used to + V-ing</strong> (trở nên quen với việc làm gì) → <strong>riding</strong>."
+          },
+          {
+            q: "I'm accustomed to ______ on my own since I moved to the city.",
+            opts: ["living", "live", "lived", "to live"],
+            ans: 0,
+            exp: "<strong>be accustomed to + V-ing</strong> (= <em>be used to + V-ing</em>) → <strong>living</strong>."
+          },
+          {
+            q: "Chọn câu viết lại đúng nghĩa: “There was a big cinema here, but it was knocked down.”",
+            opts: [
+              "There is used to be a big cinema here.",
+              "There used to being a big cinema here.",
+              "There used to be a big cinema here.",
+              "There didn't use to be a big cinema here."
+            ],
+            ans: 2,
+            exp: "Sự việc từng tồn tại trong quá khứ nhưng nay không còn → dùng <strong>There used to be + N</strong>."
+          },
+          {
+            q: "Chọn câu viết lại đồng nghĩa: “I find it normal to work under pressure now.”",
+            opts: [
+              "I used to work under pressure now.",
+              "I am used to working under pressure now.",
+              "I am used to work under pressure now.",
+              "I didn't use to work under pressure now."
+            ],
+            ans: 1,
+            exp: "Thấy bình thường/quen với việc gì ở hiện tại → <strong>be used to + V-ing</strong>: <em>I am used to working...</em>"
+          },
+          {
+            q: "People in the past ______ travel by horse and carriage before cars were invented.",
+            opts: ["are used to", "get used to", "used to", "use to"],
+            ans: 2,
+            exp: "Sau chỗ trống là động từ nguyên thể <em>travel</em>, diễn tả thói quen quá khứ → <strong>used to</strong>."
+          },
+          {
+            q: "Chọn câu ĐÚNG ngữ pháp:",
+            opts: [
+              "He didn't used to wake up early.",
+              "She used to playing tennis every morning.",
+              "They are used to live in a big city.",
+              "Mai is getting used to speaking English every day."
+            ],
+            ans: 3,
+            exp: "Đáp án D đúng: <strong>be getting used to + V-ing</strong>. Câu A sai <em>didn't used to</em> (phải là <em>didn't use to</em>); B sai <em>used to playing</em>; C sai <em>are used to live</em>."
+          }
+        ]
+      },
+      {
+        id: 4,
+        shortTitle: "Cấu trúc vô ích",
+        title: "Cấu trúc vô ích khi làm gì",
+        page: "Trang 366",
+        theoryHTML: `
+          <div class="theory-block">
+            <div class="formula">+ There + to be + no point in + V-ing: <span class="meaning">Không có lí do gì để làm gì</span></div>
+            <div class="formula">+ It + to be + no use / no good + V-ing: <span class="meaning">Vô ích làm gì</span></div>
+            <div class="formula">+ It + to be + not worth + V-ing: <span class="meaning">không đáng làm gì</span></div>
+            <div class="example-box">
+              <span class="example-tag">Ví dụ</span>
+              <p><strong>It's no good using sunblock if you keep playing in the sun.</strong><br/><em>(Nó vô ích khi sử dụng kem chống nắng nếu bạn cứ chơi đùa dưới nắng.)</em></p>
+              <p>= <strong>There's no point in using sunblock if you keep playing in the sun.</strong></p>
+              <p><strong>It's not worth wasting my time on computer games.</strong><br/><em>(Không đáng để lãng phí thời gian vào chơi game.)</em></p>
+            </div>
+          </div>
+          <div class="note-box">
+            <strong>★ Lưu ý:</strong> Cả 3 cấu trúc này đều đi với <strong>V-ing</strong>. Riêng <code>There's no point</code> luôn đi kèm giới từ <strong>in</strong> trước V-ing.
+          </div>
+        `,
+        questions: [
+          {
+            q: "It's no use ______ about the exam results; let's study harder for the next one.",
+            opts: ["complain", "complaining", "to complain", "complained"],
+            ans: 1,
+            exp: "Cấu trúc <strong>It is no use + V-ing</strong> (vô ích khi làm gì) → <strong>complaining</strong>."
+          },
+          {
+            q: "There is no point in ______ him to change his mind — he is too stubborn.",
+            opts: ["ask", "to ask", "asking", "asked"],
+            ans: 2,
+            exp: "Cấu trúc <strong>There is no point in + V-ing</strong> → <strong>asking</strong>."
+          },
+          {
+            q: "That old laptop is broken beyond repair; it's not worth ______ it.",
+            opts: ["fixing", "fix", "to fix", "fixed"],
+            ans: 0,
+            exp: "Cấu trúc <strong>It is not worth + V-ing</strong> (không đáng làm gì) → <strong>fixing</strong>."
+          },
+          {
+            q: "It's no good ______ sunblock if you keep swimming in the noon sun for hours.",
+            opts: ["use", "to use", "used", "using"],
+            ans: 3,
+            exp: "Cấu trúc <strong>It is no good + V-ing</strong> → <strong>using</strong>."
+          },
+          {
+            q: "Chọn câu viết lại đồng nghĩa: “It is useless to wait for the bus after midnight.”",
+            opts: [
+              "There is no point in wait for the bus after midnight.",
+              "There is no point in waiting for the bus after midnight.",
+              "It's no use to wait for the bus after midnight.",
+              "There is no point to waiting for the bus after midnight."
+            ],
+            ans: 1,
+            exp: "<em>It is useless to V</em> = <strong>There is no point in + V-ing</strong> → <em>There is no point in waiting...</em>"
+          },
+          {
+            q: "There is no point ______ crying over spilt milk.",
+            opts: ["on", "for", "in", "at"],
+            ans: 2,
+            exp: "Cố định trong cấu trúc: <strong>There is no point in + V-ing</strong> → điền giới từ <strong>in</strong>."
+          },
+          {
+            q: "Is this film worth ______ at the cinema, or should we wait for it online?",
+            opts: ["watch", "watching", "to watch", "watched"],
+            ans: 1,
+            exp: "Cấu trúc dạng nghi vấn: <strong>to be + sth + worth + V-ing?</strong> → <strong>watching</strong>."
+          },
+          {
+            q: "Chọn câu viết lại đồng nghĩa: “You shouldn't waste time playing computer games all night.”",
+            opts: [
+              "It's not worth to waste time playing computer games all night.",
+              "It's no use waste time playing computer games all night.",
+              "There's no point wasting to play computer games all night.",
+              "It's not worth wasting time playing computer games all night."
+            ],
+            ans: 3,
+            exp: "Dùng đúng cấu trúc <strong>It's not worth + V-ing</strong> → <strong>wasting</strong>."
+          },
+          {
+            q: "It's no good ______ to explain if they refuse to listen carefully.",
+            opts: ["try", "to try", "trying", "tried"],
+            ans: 2,
+            exp: "Sau <strong>It's no good</strong> luôn dùng <strong>V-ing</strong> → <strong>trying</strong>."
+          },
+          {
+            q: "Chọn câu SAI ngữ pháp:",
+            opts: [
+              "There is no point to buy such an expensive phone.",
+              "It's no use buying such an expensive phone.",
+              "It's no good buying such an expensive phone.",
+              "It's not worth buying such an expensive phone."
+            ],
+            ans: 0,
+            exp: "Câu A sai vì cấu trúc đúng là <strong>There is no point in + V-ing</strong> (<em>in buying</em>), không dùng <em>to buy</em>."
+          }
+        ]
+      },
+      {
+        id: 5,
+        shortTitle: "Cấu trúc với prefer",
+        title: "Cấu trúc với prefer / would rather",
+        page: "Trang 366",
+        theoryHTML: `
+          <div class="theory-block">
+            <div class="formula">+ prefer (sb) to V: <span class="meaning">thích (ai) làm gì</span></div>
+            <div class="formula">
+              + prefer doing sth to doing sth: <span class="meaning">thích làm gì hơn làm gì</span>
+              <div class="formula-sub">= would rather do sth than do sth</div>
+            </div>
+            <div class="example-box">
+              <span class="example-tag">Ví dụ</span>
+              <p><strong>I prefer to live in the countryside.</strong> <em>(Tôi thích sống ở miền quê.)</em></p>
+              <p><strong>Mai prefers Nam not to smoke here.</strong> <em>(Mai muốn Nam không hút thuốc ở đây.)</em></p>
+              <p><strong>She prefers living in the countryside to living in big cities.</strong><br/>= <strong>She would rather live in the countryside than live in big cities.</strong><br/><em>(Cô ấy thích sống ở nông thôn hơn ở thành phố lớn.)</em></p>
+            </div>
+          </div>
+          <div class="note-box">
+            <strong>★ Cẩn thận nhầm giới từ:</strong> <code>prefer V-ing <strong>to</strong> V-ing</code> (không dùng <em>than</em>), còn <code>would rather V-inf <strong>than</strong> V-inf</code> (không dùng <em>to</em>).
+          </div>
+        `,
+        questions: [
+          {
+            q: "I prefer ______ in the countryside because the air is fresher.",
+            opts: ["live", "living to", "to live", "lived"],
+            ans: 2,
+            exp: "Cấu trúc <strong>prefer + to V</strong> (thích làm gì) → <strong>to live</strong>."
+          },
+          {
+            q: "She prefers reading printed books ______ reading e-books on a screen.",
+            opts: ["to", "than", "over", "more"],
+            ans: 0,
+            exp: "Cấu trúc <strong>prefer + V-ing + to + V-ing</strong> → chọn giới từ <strong>to</strong> (không dùng <em>than</em>)."
+          },
+          {
+            q: "Mai prefers Nam ______ in the living room.",
+            opts: ["not smoke", "don't smoke", "not smoking", "not to smoke"],
+            ans: 3,
+            exp: "Cấu trúc <strong>prefer sb (not) to V</strong> (muốn ai đó không làm gì) → <strong>not to smoke</strong>."
+          },
+          {
+            q: "My dad would rather ______ football on TV than go to the stadium.",
+            opts: ["to watch", "watch", "watching", "watched"],
+            ans: 1,
+            exp: "Cấu trúc <strong>would rather + V-inf + than + V-inf</strong> → <strong>watch</strong>."
+          },
+          {
+            q: "Chọn câu viết lại đồng nghĩa: “Minh prefers cycling to school to taking the bus.”",
+            opts: [
+              "Minh would rather cycling to school than taking the bus.",
+              "Minh would rather cycle to school to take the bus.",
+              "Minh would rather cycle to school than take the bus.",
+              "Minh would rather to cycle to school than to take the bus."
+            ],
+            ans: 2,
+            exp: "Chuyển từ <em>prefer V-ing to V-ing</em> sang <strong>would rather V-inf than V-inf</strong> → <strong>cycle ... than take</strong>."
+          },
+          {
+            q: "My sister prefers ______ music to ______ movies.",
+            opts: [
+              "listen to / watch",
+              "listening to / watching",
+              "to listen to / watch",
+              "listening to / watch"
+            ],
+            ans: 1,
+            exp: "Cả hai vế của <strong>prefer V-ing to V-ing</strong> đều dùng V-ing → <strong>listening to / watching</strong>."
+          },
+          {
+            q: "He would rather stay home ______ go out in this storm.",
+            opts: ["than", "to", "from", "then"],
+            ans: 0,
+            exp: "Đi với <strong>would rather</strong> luôn là liên từ <strong>than</strong> (không nhầm với <em>then</em> hoặc <em>to</em>)."
+          },
+          {
+            q: "Chọn câu viết lại đồng nghĩa: “I'd rather drink green tea than drink coffee.”",
+            opts: [
+              "I prefer drink green tea to drink coffee.",
+              "I prefer drinking green tea than drinking coffee.",
+              "I prefer to drink green tea than to drink coffee.",
+              "I prefer drinking green tea to drinking coffee."
+            ],
+            ans: 3,
+            exp: "Chuyển từ <em>would rather V-inf than V-inf</em> sang <strong>prefer V-ing to V-ing</strong>."
+          },
+          {
+            q: "Our teacher prefers us ______ our homework before Friday.",
+            opts: ["submit", "submitting", "to submit", "submitted"],
+            ans: 2,
+            exp: "Cấu trúc <strong>prefer sb to V</strong> → <strong>to submit</strong>."
+          },
+          {
+            q: "Chọn câu ĐÚNG ngữ pháp:",
+            opts: [
+              "She would rather walking than taking a taxi.",
+              "She would rather walk than take a taxi.",
+              "She prefers walk to take a taxi.",
+              "She prefers walking than taking a taxi."
+            ],
+            ans: 1,
+            exp: "Đáp án B đúng: <strong>would rather V-inf than V-inf</strong>. Các câu khác sai dạng động từ hoặc sai liên từ."
+          }
+        ]
+      },
+      {
+        id: 6,
+        shortTitle: "Cấu trúc đồng tình",
+        title: "Cấu trúc đồng tình (so, too, either, neither)",
+        page: "Trang 366–367",
+        theoryHTML: `
+          <div class="theory-block">
+            <h3 class="theory-subtitle">➤ Đồng tình với câu khẳng định dùng <em>so, too</em></h3>
+            <div class="formula">So + to be / trợ động từ / modal verb + S.</div>
+            <div class="formula">S + to be / trợ động từ / modal verb, too.</div>
+            <div class="example-box">
+              <span class="example-tag">Ví dụ</span>
+              <p>She likes eating sweets. <em>(Cô ấy thích ăn kẹo.)</em></p>
+              <p>→ <strong>So does he.</strong> hoặc <strong>He does, too.</strong> <em>(Anh ta cũng vậy.)</em></p>
+            </div>
+            <div class="note-box">
+              <strong>★ Lưu ý:</strong> Khi chủ ngữ là <strong>I</strong>, ta có thể nói ngắn gọn là <strong>me too</strong>.
+            </div>
+          </div>
+          <div class="theory-block">
+            <h3 class="theory-subtitle">➤ Đồng tình với câu phủ định dùng <em>either, neither</em></h3>
+            <div class="formula">Neither + to be / trợ động từ / modal verb + S.</div>
+            <div class="formula">S + to be / trợ động từ / modal verb + not, either.</div>
+            <div class="example-box">
+              <span class="example-tag">Ví dụ</span>
+              <p>Peter didn't break that vase. <em>(Peter đã không làm vỡ cái bình đó.)</em></p>
+              <p>→ <strong>Neither did I.</strong> hoặc <strong>I did not, either.</strong> <em>(Tôi cũng không làm.)</em></p>
+            </div>
+            <div class="note-box">
+              <strong>★ Lưu ý:</strong> Khi chủ ngữ là <strong>I</strong>, ta có thể nói ngắn gọn là <strong>me neither</strong>. Lưu ý sau <code>Neither</code> KHÔNG thêm <em>not</em>.
+            </div>
+          </div>
+        `,
+        questions: [
+          {
+            q: "Hoa loves traditional Vietnamese music. — “______.”",
+            opts: ["Neither do I", "So do I", "I don't either", "So am I"],
+            ans: 1,
+            exp: "Câu khẳng định với động từ thường <em>loves</em> (hiện tại đơn) → đồng tình dùng <strong>So do I</strong>."
+          },
+          {
+            q: "Peter didn't break that glass vase yesterday. — “______.”",
+            opts: ["Neither did I", "Neither didn't I", "So did I", "I did, either"],
+            ans: 0,
+            exp: "Câu phủ định quá khứ đơn (<em>didn't break</em>) → đồng tình dùng <strong>Neither did I</strong> (sau <em>Neither</em> không có <em>not</em>)."
+          },
+          {
+            q: "My sister can swim very fast, and ______ my brother.",
+            opts: ["so is", "so does", "so can", "neither can"],
+            ans: 2,
+            exp: "Câu khẳng định dùng modal verb <em>can</em> → đồng tình giữ nguyên modal verb: <strong>so can</strong>."
+          },
+          {
+            q: "I'm not interested in horror movies. — “I'm not, ______.”",
+            opts: ["too", "so", "neither", "either"],
+            ans: 3,
+            exp: "Đồng tình với câu phủ định, dạng <strong>S + to be + not, either</strong> → <strong>either</strong>."
+          },
+          {
+            q: "Tuấn is going to Da Nang next week. — “Lan is, ______.”",
+            opts: ["either", "too", "neither", "so"],
+            ans: 1,
+            exp: "Đồng tình với câu khẳng định, dạng <strong>S + to be, too</strong> → <strong>too</strong>."
+          },
+          {
+            q: "They haven't finished the report yet, and ______ we.",
+            opts: ["neither have", "so have", "neither haven't", "either have"],
+            ans: 0,
+            exp: "Câu phủ định dùng trợ động từ <em>haven't</em> → <strong>Neither + have + S</strong> (không thêm <em>not</em>)."
+          },
+          {
+            q: "“I love eating mangoes!” — “______!” (cách nói ngắn gọn khi chủ ngữ là I)",
+            opts: ["Me neither", "Me either", "Me too", "So me"],
+            ans: 2,
+            exp: "Theo lưu ý trong sách: đồng tình khẳng định khi chủ ngữ là <em>I</em> có thể nói ngắn gọn là <strong>Me too</strong>."
+          },
+          {
+            q: "“I didn't understand that Math exercise.” — “______.” (cách nói ngắn gọn khi chủ ngữ là I)",
+            opts: ["Me too", "Me so", "So neither", "Me neither"],
+            ans: 3,
+            exp: "Đồng tình phủ định khi chủ ngữ là <em>I</em> có thể nói ngắn gọn là <strong>Me neither</strong>."
+          },
+          {
+            q: "My father won't attend the meeting tomorrow, and my uncle won't, ______.",
+            opts: ["too", "either", "neither", "so"],
+            ans: 1,
+            exp: "Phủ định ở cuối mệnh đề với <em>won't</em> (= <em>will not</em>) → dùng <strong>either</strong>."
+          },
+          {
+            q: "Chọn lời đáp đồng tình ĐÚNG cho câu: “She was at the library at 5 p.m.”",
+            opts: ["So did he.", "Neither was he.", "So was he.", "He does, too."],
+            ans: 2,
+            exp: "Câu gốc khẳng định dùng <em>to be</em> ở quá khứ đơn (<em>was</em>) → đồng tình phải dùng cùng động từ <strong>was</strong>: <strong>So was he.</strong>"
+          }
+        ]
+      },
+      {
+        id: 7,
+        shortTitle: "Trật tự tính từ (OSASCOMP)",
+        title: "Trật tự tính từ — Quy tắc OSASCOMP",
+        page: "Trang 367",
+        theoryHTML: `
+          <div class="theory-block">
+            <p class="theory-desc">Khi có nhiều tính từ cùng đứng trước một danh từ, ta cần sắp xếp chúng theo trật tự <strong>OSASCOMP</strong> như sau:</p>
+            <div class="osascomp-grid">
+              <div class="osas-item"><span class="osas-letter">O</span><div><strong>Opinion – Ý kiến</strong><span>beautiful, pretty, ugly, nice, ...</span></div></div>
+              <div class="osas-item"><span class="osas-letter">S</span><div><strong>Size – Kích cỡ</strong><span>big, large, small, tiny, long, short, ...</span></div></div>
+              <div class="osas-item"><span class="osas-letter">A</span><div><strong>Age – Tuổi</strong><span>old, new, young, ancient, ...</span></div></div>
+              <div class="osas-item"><span class="osas-letter">S</span><div><strong>Shape – Hình dáng</strong><span>round, oval, rectangular, cube, square, ...</span></div></div>
+              <div class="osas-item"><span class="osas-letter">C</span><div><strong>Color – Màu sắc</strong><span>violet, orange, red, ...</span></div></div>
+              <div class="osas-item"><span class="osas-letter">O</span><div><strong>Origin – Xuất xứ</strong><span>Chinese, French, European, Asian, ...</span></div></div>
+              <div class="osas-item"><span class="osas-letter">M</span><div><strong>Material – Chất liệu</strong><span>feather, leather, glass, wooden, ...</span></div></div>
+              <div class="osas-item"><span class="osas-letter">P</span><div><strong>Purpose – Mục đích</strong><span>sleeping, sporty, washing, ...</span></div></div>
+            </div>
+          </div>
+          <div class="note-box">
+            <strong>★ Mẹo nhớ:</strong> Đọc vui <em>“<strong>O</strong>pinion – <strong>S</strong>ize – <strong>A</strong>ge – <strong>S</strong>hape – <strong>C</strong>olor – <strong>O</strong>rigin – <strong>M</strong>aterial – <strong>P</strong>urpose”</em> (<strong>Ô</strong>ng <strong>S</strong>áu <strong>Ă</strong>n <strong>S</strong>úp <strong>C</strong>ua <strong>Ô</strong>ng <strong>M</strong>ập <strong>P</strong>hì).
+          </div>
+        `,
+        questions: [
+          {
+            q: "She bought a ______ dress for the party.",
+            opts: [
+              "beautiful red silk",
+              "red beautiful silk",
+              "silk red beautiful",
+              "beautiful silk red"
+            ],
+            ans: 0,
+            exp: "OSASCOMP: <em>beautiful</em> (<strong>O</strong>pinion) → <em>red</em> (<strong>C</strong>olor) → <em>silk</em> (<strong>M</strong>aterial)."
+          },
+          {
+            q: "There is a ______ table in the middle of the room.",
+            opts: [
+              "wooden round large",
+              "round large wooden",
+              "large round wooden",
+              "large wooden round"
+            ],
+            ans: 2,
+            exp: "OSASCOMP: <em>large</em> (<strong>S</strong>ize) → <em>round</em> (<strong>S</strong>hape) → <em>wooden</em> (<strong>M</strong>aterial)."
+          },
+          {
+            q: "He is wearing a pair of ______ shoes.",
+            opts: [
+              "black new leather",
+              "new black leather",
+              "leather black new",
+              "new leather black"
+            ],
+            ans: 1,
+            exp: "OSASCOMP: <em>new</em> (<strong>A</strong>ge) → <em>black</em> (<strong>C</strong>olor) → <em>leather</em> (<strong>M</strong>aterial)."
+          },
+          {
+            q: "We stayed in a ______ house by the sea.",
+            opts: [
+              "wooden old small",
+              "old small wooden",
+              "small wooden old",
+              "small old wooden"
+            ],
+            ans: 3,
+            exp: "OSASCOMP: <em>small</em> (<strong>S</strong>ize) → <em>old</em> (<strong>A</strong>ge) → <em>wooden</em> (<strong>M</strong>aterial)."
+          },
+          {
+            q: "My aunt gave me a ______ bag.",
+            opts: [
+              "lovely blue sleeping",
+              "blue lovely sleeping",
+              "sleeping lovely blue",
+              "lovely sleeping blue"
+            ],
+            ans: 0,
+            exp: "OSASCOMP: <em>lovely</em> (<strong>O</strong>pinion) → <em>blue</em> (<strong>C</strong>olor) → <em>sleeping</em> (<strong>P</strong>urpose — túi ngủ)."
+          },
+          {
+            q: "They exported ______ vases to Europe.",
+            opts: [
+              "Chinese ancient glass",
+              "glass ancient Chinese",
+              "ancient Chinese glass",
+              "ancient glass Chinese"
+            ],
+            ans: 2,
+            exp: "OSASCOMP: <em>ancient</em> (<strong>A</strong>ge) → <em>Chinese</em> (<strong>O</strong>rigin) → <em>glass</em> (<strong>M</strong>aterial)."
+          },
+          {
+            q: "Look at that ______ car parked outside!",
+            opts: [
+              "red big Japanese",
+              "big red Japanese",
+              "Japanese red big",
+              "big Japanese red"
+            ],
+            ans: 1,
+            exp: "OSASCOMP: <em>big</em> (<strong>S</strong>ize) → <em>red</em> (<strong>C</strong>olor) → <em>Japanese</em> (<strong>O</strong>rigin)."
+          },
+          {
+            q: "Grandma likes sitting on her ______ chair.",
+            opts: [
+              "wooden old ugly",
+              "old ugly wooden",
+              "ugly wooden old",
+              "ugly old wooden"
+            ],
+            ans: 3,
+            exp: "OSASCOMP: <em>ugly</em> (<strong>O</strong>pinion) → <em>old</em> (<strong>A</strong>ge) → <em>wooden</em> (<strong>M</strong>aterial)."
+          },
+          {
+            q: "Mom bought a ______ machine last Sunday.",
+            opts: [
+              "modern white washing",
+              "white modern washing",
+              "washing white modern",
+              "modern washing white"
+            ],
+            ans: 0,
+            exp: "OSASCOMP: <em>modern</em> (<strong>A</strong>ge) → <em>white</em> (<strong>C</strong>olor) → <em>washing</em> (<strong>P</strong>urpose — máy giặt)."
+          },
+          {
+            q: "Chọn trật tự tính từ ĐÚNG theo OSASCOMP: “She hung a ______ mirror on the wall.”",
+            opts: [
+              "small pretty oval French",
+              "pretty oval small French",
+              "pretty small oval French",
+              "French pretty small oval"
+            ],
+            ans: 2,
+            exp: "OSASCOMP: <em>pretty</em> (<strong>O</strong>pinion) → <em>small</em> (<strong>S</strong>ize) → <em>oval</em> (<strong>S</strong>hape) → <em>French</em> (<strong>O</strong>rigin)."
+          }
+        ]
+      },
+      {
+        id: 8,
+        shortTitle: "Cấu trúc liên quan đến tính từ",
+        title: "Cấu trúc liên quan đến tính từ (It + be + adj… / find sth + adj)",
+        page: "Trang 367",
+        theoryHTML: `
+          <div class="theory-block">
+            <div class="formula">+ It + to be + adj (+ for sb) + to V: <span class="meaning">như thế nào để ai làm gì</span></div>
+            <div class="formula">+ Sb find sth + adj (+ to V): <span class="meaning">thấy cái gì như thế nào</span></div>
+            <div class="example-box">
+              <span class="example-tag">Ví dụ</span>
+              <p><strong>It's really difficult for him to pass the exam.</strong><br/><em>(Rất khó cho anh ta để vượt qua kì thi.)</em></p>
+              <p><strong>I found this dog very cute.</strong><br/><em>(Tôi thấy chú chó này rất dễ thương.)</em></p>
+            </div>
+          </div>
+        `,
+        questions: [
+          {
+            q: "It is really difficult ______ him to pass the entrance exam.",
+            opts: ["to", "for", "with", "at"],
+            ans: 1,
+            exp: "Áp dụng cấu trúc <strong>It + to be + adj + for sb + to V</strong> → giới từ <strong>for</strong>."
+          },
+          {
+            q: "I found this puppy very ______.",
+            opts: ["cute", "cutely", "cuteness", "cuterly"],
+            ans: 0,
+            exp: "Áp dụng cấu trúc <strong>Sb find sth + adj</strong> → dùng tính từ <strong>cute</strong> (không dùng trạng từ hay danh từ)."
+          },
+          {
+            q: "It's important ______ us ______ a healthy diet every day.",
+            opts: [
+              "to / keep",
+              "for / keeping",
+              "of / to keep",
+              "for / to keep"
+            ],
+            ans: 3,
+            exp: "Cấu trúc <strong>It + be + adj + for sb + to V</strong> → <strong>for / to keep</strong>."
+          },
+          {
+            q: "Many students find it hard ______ all the new vocabulary in one night.",
+            opts: ["remember", "remembering", "to remember", "remembered"],
+            ans: 2,
+            exp: "Cấu trúc <strong>find it + adj + to V</strong> → sau tính từ <em>hard</em> cần <strong>to remember</strong>."
+          },
+          {
+            q: "Chọn câu viết lại đồng nghĩa: “Learning to play the guitar is interesting for Nam.”",
+            opts: [
+              "It is interesting for Nam learning to play the guitar.",
+              "It is interesting for Nam to learn to play the guitar.",
+              "It is interested for Nam to learn to play the guitar.",
+              "It is interesting of Nam to learn to play the guitar."
+            ],
+            ans: 1,
+            exp: "Dùng chủ ngữ giả <strong>It is + adj (interesting) + for sb + to V</strong> → <em>to learn to play the guitar</em>."
+          },
+          {
+            q: "It was easy for me ______ the task with my partner's help.",
+            opts: ["to complete", "completing", "complete", "completed"],
+            ans: 0,
+            exp: "Sau <strong>It was + adj + for me</strong> luôn là <strong>to V</strong> → <strong>to complete</strong>."
+          },
+          {
+            q: "She finds the new movie really ______ because it has a great plot.",
+            opts: ["excite", "excitement", "excited", "exciting"],
+            ans: 3,
+            exp: "Sau <strong>find + sth</strong> cần tính từ. Bộ phim gây ra sự hào hứng nên dùng tính từ đuôi <em>-ing</em> → <strong>exciting</strong>."
+          },
+          {
+            q: "Chọn câu viết lại đồng nghĩa dùng động từ “find”: “I think this exercise is very easy.”",
+            opts: [
+              "I find this exercise is easily.",
+              "I find this exercise very easily.",
+              "I find this exercise very easy.",
+              "I found for this exercise very easy."
+            ],
+            ans: 2,
+            exp: "Cấu trúc <strong>S + find + sth + adj</strong> → <strong>I find this exercise very easy.</strong>"
+          },
+          {
+            q: "It is dangerous ______ children to play near the busy road.",
+            opts: ["to", "for", "with", "about"],
+            ans: 1,
+            exp: "Cấu trúc <strong>It is + adj (dangerous) + for sb + to V</strong> → chọn <strong>for</strong>."
+          },
+          {
+            q: "Chọn câu ĐÚNG ngữ pháp:",
+            opts: [
+              "He found it impossible to solve the puzzle alone.",
+              "It is easy for he to pass the test.",
+              "I found the book very bored.",
+              "It is necessary for you wearing a helmet."
+            ],
+            ans: 0,
+            exp: "Đáp án A đúng: <strong>find it + adj + to V</strong>. Câu B sai <em>for he</em> (phải là <em>for him</em>); C sai <em>bored</em> (phải là <em>boring</em>); D sai <em>wearing</em> (phải là <em>to wear</em>)."
+          }
+        ]
+      },
+      {
+        id: 9,
+        shortTitle: "Câu cảm thán",
+        title: "Câu cảm thán (What…! / How…!)",
+        page: "Trang 367",
+        theoryHTML: `
+          <div class="theory-block">
+            <div class="formula">What + (a/an) + (adj) + N! &nbsp;<span class="meaning">(Trong sách tóm gọn: <strong>What + N!</strong>)</span></div>
+            <div class="formula">How + adj + S + V!</div>
+            <div class="example-box">
+              <span class="example-tag">Ví dụ</span>
+              <p><strong>What beautiful weather!</strong> <em>(Quả là một ngày đẹp trời!)</em></p>
+              <p><strong>How cute the puppy is!</strong> <em>(Chú cún mới đáng yêu làm sao!)</em></p>
+            </div>
+          </div>
+          <div class="note-box">
+            <strong>★ Lưu ý:</strong> Danh từ <em>đếm được số ít</em> sau <strong>What</strong> cần có <code>a/an</code> (VD: <em>What <strong>a</strong> lovely garden!</em>). Danh từ <em>số nhiều</em> hoặc <em>không đếm được</em> (như <em>weather, milk, advice...</em>) KHÔNG dùng <code>a/an</code>.
+          </div>
+        `,
+        questions: [
+          {
+            q: "______ beautiful weather we are having today!",
+            opts: ["What", "How", "What a", "How a"],
+            ans: 0,
+            exp: "<em>weather</em> là danh từ không đếm được nên dùng <strong>What + adj + N!</strong> (không có <em>a/an</em>) → <strong>What</strong>."
+          },
+          {
+            q: "______ cute the puppy is!",
+            opts: ["What", "What a", "How", "How a"],
+            ans: 2,
+            exp: "Cấu trúc <strong>How + adj + S + V!</strong> (<em>cute</em> = adj, <em>the puppy</em> = S, <em>is</em> = V) → <strong>How</strong>."
+          },
+          {
+            q: "What ______ interesting movie! I want to watch it again.",
+            opts: ["a", "an", "Ø (không mạo từ)", "the"],
+            ans: 1,
+            exp: "<em>movie</em> là danh từ đếm được số ít và <em>interesting</em> bắt đầu bằng nguyên âm → dùng <strong>an</strong>."
+          },
+          {
+            q: "How ______ the exam was!",
+            opts: ["difficulty", "difficulties", "difficultly", "difficult"],
+            ans: 3,
+            exp: "Cấu trúc <strong>How + adj + S + V!</strong> → cần tính từ <strong>difficult</strong>."
+          },
+          {
+            q: "______ delicious soup your mother cooked!",
+            opts: ["What", "How", "What a", "What an"],
+            ans: 0,
+            exp: "<em>soup</em> là danh từ không đếm được, đi kèm cụm danh từ <em>delicious soup</em> → dùng <strong>What</strong> (không có <em>a/an</em>)."
+          },
+          {
+            q: "______ tall those coconut trees are!",
+            opts: ["What", "What a", "How", "How a"],
+            ans: 2,
+            exp: "Phía sau có <em>adj (tall) + S (those coconut trees) + V (are)</em> → dùng <strong>How</strong>."
+          },
+          {
+            q: "Chọn câu cảm thán ĐÚNG từ câu: “This is a very lovely garden.”",
+            opts: [
+              "What lovely garden!",
+              "What a lovely garden!",
+              "How lovely garden is!",
+              "What a lovely garden is!"
+            ],
+            ans: 1,
+            exp: "<em>garden</em> là danh từ đếm được số ít → <strong>What a lovely garden!</strong>"
+          },
+          {
+            q: "Chọn câu cảm thán ĐÚNG từ câu: “The test is extremely easy.”",
+            opts: [
+              "What easy the test is!",
+              "How an easy test!",
+              "How the test is easy!",
+              "How easy the test is!"
+            ],
+            ans: 3,
+            exp: "Áp dụng đúng trật tự: <strong>How + adj (easy) + S (the test) + V (is)!</strong>"
+          },
+          {
+            q: "What ______ nice shoes you are wearing!",
+            opts: ["Ø (không mạo từ)", "a", "an", "much"],
+            ans: 0,
+            exp: "<em>shoes</em> là danh từ số nhiều nên KHÔNG dùng <em>a/an</em> → chọn <strong>Ø (không mạo từ)</strong>."
+          },
+          {
+            q: "Chọn câu cảm thán SAI ngữ pháp:",
+            opts: [
+              "What a wonderful day!",
+              "How wonderful the day is!",
+              "How a wonderful day it is!",
+              "What wonderful weather!"
+            ],
+            ans: 2,
+            exp: "Câu C sai vì sau <strong>How</strong> là <strong>adj</strong> trực tiếp (không có <em>a/an + N</em>); phải viết là <em>How wonderful the day is!</em> hoặc <em>What a wonderful day!</em>"
+          }
+        ]
+      },
+      {
+        id: 10,
+        shortTitle: "enough, too, so, such",
+        title: "Cấu trúc với enough, too, so, such",
+        page: "Trang 368",
+        theoryHTML: `
+          <div class="theory-block">
+            <h3 class="theory-subtitle">+ enough: đủ để làm gì</h3>
+            <div class="formula">adj + enough (+ for sb) + to V</div>
+            <div class="formula">enough + N (+ for sb) + to V</div>
+            <div class="example-box">
+              <span class="example-tag">Ví dụ</span>
+              <p><strong>He is strong enough to lift the box.</strong> <em>(Anh ấy đủ khỏe để nâng chiếc hộp.)</em></p>
+              <p><strong>John has enough money to buy that car.</strong> <em>(John có đủ tiền để mua chiếc xe đó.)</em></p>
+            </div>
+          </div>
+
+          <div class="theory-block">
+            <h3 class="theory-subtitle">+ too: quá để làm gì</h3>
+            <div class="formula">too + adj (+ for sb) + to V</div>
+            <div class="example-box">
+              <span class="example-tag">Ví dụ</span>
+              <p><strong>It's too easy for me to solve that Maths problem.</strong> <em>(Nó quá dễ để tôi giải bài toán đó.)</em></p>
+            </div>
+            <div class="note-box">
+              <strong>★ Lưu ý:</strong> Không lặp lại chủ ngữ (tân ngữ chỉ lại chủ ngữ đầu câu) sau <strong>to V</strong> trong 2 cấu trúc với <strong>enough</strong> và <strong>too</strong>.<br/>
+              <span class="ex-bad">✗</span> This box is too heavy for me to lift <s>it</s>.<br/>
+              <span class="ex-good">✓</span> This box is too heavy for me to lift.
+            </div>
+          </div>
+
+          <div class="theory-block">
+            <h3 class="theory-subtitle">+ so ... that / such ... that: quá ... đến nỗi mà</h3>
+            <div class="formula">so + adj + that + S + V</div>
+            <div class="formula">such + (a/an) + N + that + S + V</div>
+            <div class="example-box">
+              <span class="example-tag">Ví dụ</span>
+              <p><strong>The movie was so entertaining that I watched it twice.</strong> <em>(Bộ phim hay đến nỗi mà tôi xem nó tận hai lần.)</em></p>
+              <p><strong>This was such an interesting book that I finished it in one day.</strong> <em>(Cuốn sách quá thú vị đến nỗi mà tôi đọc nó xong trong một ngày.)</em></p>
+            </div>
+          </div>
+        `,
+        questions: [
+          {
+            q: "He is strong ______ to lift that heavy suitcase by himself.",
+            opts: ["too", "enough", "so", "such"],
+            ans: 1,
+            exp: "Cấu trúc <strong>adj + enough + to V</strong> (đủ khỏe để nâng chiếc vali) → <strong>enough</strong>."
+          },
+          {
+            q: "John doesn't have ______ to buy that new sports car.",
+            opts: ["money enough", "too money", "enough money", "so money"],
+            ans: 2,
+            exp: "<em>enough</em> đứng <strong>trước danh từ</strong>: <strong>enough + N</strong> → <strong>enough money</strong>."
+          },
+          {
+            q: "It's ______ easy for me to solve that Math problem.",
+            opts: ["too", "enough", "so", "such"],
+            ans: 0,
+            exp: "Đứng trước tính từ <em>easy</em> theo cấu trúc <strong>too + adj + for sb + to V</strong> (ví dụ sách tr. 368) → <strong>too</strong>."
+          },
+          {
+            q: "This box is too heavy for me ______.",
+            opts: ["to lift it", "lifting", "lift", "to lift"],
+            ans: 3,
+            exp: "Lưu ý quan trọng trong sách: <strong>không lặp lại chủ ngữ/tân ngữ</strong> (<em>it</em>) sau <em>to V</em> trong cấu trúc <em>too / enough</em> → chọn <strong>to lift</strong>."
+          },
+          {
+            q: "The movie was ______ entertaining that I watched it twice.",
+            opts: ["such", "so", "too", "enough"],
+            ans: 1,
+            exp: "Sau chỗ trống chỉ có tính từ (<em>entertaining</em>) + <em>that</em> → dùng <strong>so + adj + that</strong>."
+          },
+          {
+            q: "This was ______ an interesting book that I finished it in one day.",
+            opts: ["such", "so", "too", "very"],
+            ans: 0,
+            exp: "Sau chỗ trống là cụm danh từ <em>an interesting book</em> + <em>that</em> → dùng <strong>such + (a/an) + adj + N + that</strong>."
+          },
+          {
+            q: "The coffee is too hot ______ right now.",
+            opts: ["to drink it", "drinking", "to drink", "drink it"],
+            ans: 2,
+            exp: "Cấu trúc <strong>too + adj + to V</strong> và không lặp lại <em>it</em> chỉ lại <em>The coffee</em> → chọn <strong>to drink</strong>."
+          },
+          {
+            q: "Chọn câu viết lại đồng nghĩa: “The water is so cold that we can't swim in it.”",
+            opts: [
+              "The water is too cold for us to swim in it.",
+              "The water is enough cold for us to swim in.",
+              "The water is too cold for we to swim in.",
+              "The water is too cold for us to swim in."
+            ],
+            ans: 3,
+            exp: "Chuyển từ <em>so...that...can't</em> sang <strong>too + adj + for sb + to V</strong> và <strong>bỏ tân ngữ “it”</strong> lặp lại → <em>for us to swim in.</em>"
+          },
+          {
+            q: "Chọn câu viết lại đồng nghĩa: “She is too young to drive a car.”",
+            opts: [
+              "She isn't enough old to drive a car.",
+              "She isn't old enough to drive a car.",
+              "She is old enough to drive a car.",
+              "She is so young to drive a car."
+            ],
+            ans: 1,
+            exp: "<em>too young</em> (quá trẻ) = <strong>not old enough</strong> (không đủ lớn). Chú ý <em>enough</em> đứng sau tính từ <em>old</em>."
+          },
+          {
+            q: "They are ______ friendly neighbours that everyone in the street loves them.",
+            opts: ["such", "so", "such a", "too"],
+            ans: 0,
+            exp: "<em>friendly neighbours</em> là cụm danh từ <strong>số nhiều</strong> → dùng <strong>such</strong> (không thêm <em>a/an</em>)."
+          }
+        ]
+      },
+      {
+        id: 11,
+        shortTitle: "Wh- + to V",
+        title: "Cấu trúc Wh- + to V",
+        page: "Trang 368",
+        theoryHTML: `
+          <div class="theory-block">
+            <p class="theory-desc">Chúng ta thường dùng các từ để hỏi như <strong>where, when, who, what, which, how</strong> + <strong>to V</strong> để thể hiện sự phân vân, khó xử hoặc không chắc chắn của chủ ngữ.</p>
+            <div class="note-box">
+              <strong>★ Lưu ý quan trọng:</strong> KHÔNG CÓ <strong>why + to V</strong>!
+            </div>
+            <table class="theory-table">
+              <thead>
+                <tr>
+                  <th>Câu trực tiếp</th>
+                  <th>Dạng “Wh- + to V”</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>I don't know what I should do.</td>
+                  <td>I don't know <strong>what to do</strong>. <em>(Tôi không biết phải làm gì.)</em></td>
+                </tr>
+                <tr>
+                  <td>Can you tell me where I can go?</td>
+                  <td>Can you tell me <strong>where to go</strong>? <em>(Bạn có thể nói cho tôi biết tôi phải đi đâu không?)</em></td>
+                </tr>
+                <tr>
+                  <td>She showed us how we could solve it.</td>
+                  <td>She showed us <strong>how to solve it</strong>. <em>(Cô ấy cho chúng tôi thấy làm thế nào để giải quyết nó.)</em></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        `,
+        questions: [
+          {
+            q: "I don't know ______ to do to fix this broken printer.",
+            opts: ["how", "what", "why", "when"],
+            ans: 1,
+            exp: "Động từ <em>do</em> thiếu tân ngữ (<em>làm cái gì</em>) → dùng <strong>what to do</strong>."
+          },
+          {
+            q: "Can you tell me ______ to go to find the nearest bus stop?",
+            opts: ["where", "who", "what", "why"],
+            ans: 0,
+            exp: "Chỉ nơi chốn (<em>đi đâu để tìm trạm xe buýt</em>) → dùng <strong>where to go</strong>."
+          },
+          {
+            q: "She showed us ______ to solve the difficult geometry problem.",
+            opts: ["who", "what", "why", "how"],
+            ans: 3,
+            exp: "Chỉ cách thức (<em>làm thế nào để giải bài hình học</em>) → dùng <strong>how to solve</strong>."
+          },
+          {
+            q: "They haven't decided ______ to start the charity project yet.",
+            opts: ["what", "why", "when", "who"],
+            ans: 2,
+            exp: "Chỉ thời điểm (<em>khi nào bắt đầu dự án</em>) → dùng <strong>when to start</strong>."
+          },
+          {
+            q: "I'm confused about ______ dress to wear for the graduation ceremony — the blue one or the white one.",
+            opts: ["why", "which", "who", "where"],
+            ans: 1,
+            exp: "Khi có sự lựa chọn giữa 2 phương án cụ thể (<em>chiếc xanh hay chiếc trắng</em>) → dùng <strong>which + N + to V</strong>."
+          },
+          {
+            q: "Từ để hỏi nào KHÔNG được dùng trong cấu trúc “Wh- + to V”?",
+            opts: ["where", "which", "how", "why"],
+            ans: 3,
+            exp: "Theo lưu ý trong sách trang 368: <strong>KHÔNG CÓ why + to V</strong>."
+          },
+          {
+            q: "Chọn câu viết lại đồng nghĩa: “I don't know what I should buy for her birthday.”",
+            opts: [
+              "I don't know what to buy for her birthday.",
+              "I don't know what buying for her birthday.",
+              "I don't know what buy for her birthday.",
+              "I don't know how to buy for her birthday."
+            ],
+            ans: 0,
+            exp: "Rút gọn <em>what I should buy</em> thành <strong>what to buy</strong> (giữ nguyên từ để hỏi + <em>to V</em>)."
+          },
+          {
+            q: "Chọn câu viết lại đồng nghĩa: “Could you tell me who I should contact about the scholarship?”",
+            opts: [
+              "Could you tell me who contact about the scholarship?",
+              "Could you tell me why to contact about the scholarship?",
+              "Could you tell me who to contact about the scholarship?",
+              "Could you tell me who contacting about the scholarship?"
+            ],
+            ans: 2,
+            exp: "Rút gọn <em>who I should contact</em> thành <strong>who to contact</strong>."
+          },
+          {
+            q: "My mom taught me ______ to make spring rolls when I was twelve.",
+            opts: ["what", "how", "where", "why"],
+            ans: 1,
+            exp: "<em>dạy tôi cách làm nem rán</em> → dùng <strong>how to make</strong>."
+          },
+          {
+            q: "Chọn câu SAI ngữ pháp:",
+            opts: [
+              "Nobody knows where to go.",
+              "He forgot what to bring.",
+              "We asked her when to leave.",
+              "Nobody understands why to cancel the trip."
+            ],
+            ans: 3,
+            exp: "Câu D sai vì trong tiếng Anh <strong>KHÔNG CÓ cấu trúc why + to V</strong>."
+          }
+        ]
+      }
+    ];
+
+    const OPT_KEYS = ["A", "B", "C", "D"];
+    const TOTAL_QUESTIONS = SECTIONS.reduce((sum, s) => sum + s.questions.length, 0);
+
+    // State
+    function createEmptyState() {
+      const answers = {};
+      const submitted = {};
+      const retryMode = {};
+      const retryPool = {};
+      const theoryCollapsed = {};
+      SECTIONS.forEach(s => {
+        answers[s.id] = Array(s.questions.length).fill(null);
+        submitted[s.id] = false;
+        retryMode[s.id] = false;
+        retryPool[s.id] = [];
+        theoryCollapsed[s.id] = false;
+      });
+      return { answers, submitted, retryMode, retryPool, theoryCollapsed };
+    }
+
+    function loadState() {
+      const fallback = createEmptyState();
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return fallback;
+        const parsed = JSON.parse(raw);
+        SECTIONS.forEach(s => {
+          if (!Array.isArray(parsed.answers?.[s.id]) || parsed.answers[s.id].length !== s.questions.length) {
+            parsed.answers = parsed.answers || {};
+            parsed.answers[s.id] = fallback.answers[s.id];
+          }
+          parsed.submitted = parsed.submitted || {};
+          if (typeof parsed.submitted[s.id] !== "boolean") parsed.submitted[s.id] = false;
+          parsed.retryMode = parsed.retryMode || {};
+          if (typeof parsed.retryMode[s.id] !== "boolean") parsed.retryMode[s.id] = false;
+          parsed.retryPool = parsed.retryPool || {};
+          if (!Array.isArray(parsed.retryPool[s.id])) parsed.retryPool[s.id] = [];
+          parsed.theoryCollapsed = parsed.theoryCollapsed || {};
+          if (typeof parsed.theoryCollapsed[s.id] !== "boolean") parsed.theoryCollapsed[s.id] = false;
+        });
+        return parsed;
+      } catch {
+        return fallback;
+      }
+    }
+
+    let state = loadState();
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch {
+        // ignore storage errors
+      }
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+
+    // Helpers to compute section stats
+    function getSectionStats(sec) {
+      const ans = state.answers[sec.id];
+      let answered = 0, correct = 0, wrong = 0, skipped = 0;
+      const wrongIndices = [];
+      sec.questions.forEach((q, idx) => {
+        const picked = ans[idx];
+        if (picked === null) {
+          skipped++;
+          wrongIndices.push(idx);
+        } else {
+          answered++;
+          if (picked === q.ans) {
+            correct++;
+          } else {
+            wrong++;
+            wrongIndices.push(idx);
+          }
+        }
+      });
+      return {
+        total: sec.questions.length,
+        answered,
+        correct,
+        wrong,
+        skipped,
+        wrongIndices,
+        pct: Math.round((correct / sec.questions.length) * 100)
+      };
+    }
+
+    function getGlobalStats() {
+      let answered = 0, correct = 0, wrong = 0, skippedSubmitted = 0, submittedSections = 0;
+      SECTIONS.forEach(sec => {
+        const st = getSectionStats(sec);
+        answered += st.answered;
+        if (state.submitted[sec.id]) {
+          submittedSections++;
+          correct += st.correct;
+          wrong += st.wrong;
+          skippedSubmitted += st.skipped;
+        }
+      });
+      return {
+        total: TOTAL_QUESTIONS,
+        answered,
+        correct,
+        wrong,
+        skippedSubmitted,
+        needRetry: wrong + skippedSubmitted,
+        submittedSections,
+        pct: Math.round((correct / TOTAL_QUESTIONS) * 100)
+      };
+    }
+
+    function scoreBandClass(pct) {
+      if (pct >= 80) return "high";
+      if (pct >= 50) return "mid";
+      return "low";
+    }
+
+    // Render Sidebar
+    function renderSidebar() {
+      const nav = document.getElementById("sidebarNav");
+      nav.innerHTML = SECTIONS.map(sec => {
+        const st = getSectionStats(sec);
+        const isSub = state.submitted[sec.id];
+        let badgeText = `${st.answered}/${st.total}`;
+        let badgeCls = st.answered > 0 ? "progress" : "";
+        if (isSub) {
+          if (st.correct === st.total) {
+            badgeText = `${st.correct}/${st.total} ✓`;
+            badgeCls = "perfect";
+          } else {
+            badgeText = `${st.correct}/${st.total}`;
+            badgeCls = "has-wrong";
+          }
+        }
+        return `
+          <a href="#section-${sec.id}" class="nav-item" data-nav-sec="${sec.id}">
+            <span class="nav-num">${sec.id}</span>
+            <span class="nav-meta">
+              <span class="nav-title">${sec.shortTitle}</span>
+              <span class="nav-page">${sec.page}</span>
+            </span>
+            <span class="nav-badge ${badgeCls}">${badgeText}</span>
+          </a>
+        `;
+      }).join("");
+    }
+
+    // Update global header bar
+    function updateGlobalUI() {
+      const g = getGlobalStats();
+      document.getElementById("statAnswered").textContent = `Đã chọn: ${g.answered}/${g.total}`;
+      document.getElementById("statCorrect").textContent = `Đúng: ${g.correct}`;
+      document.getElementById("statWrong").textContent = `Sai: ${g.wrong}${g.skippedSubmitted ? ` (+${g.skippedSubmitted} bỏ)` : ""}`;
+      document.getElementById("progressFill").style.width = `${Math.round((g.answered / g.total) * 100)}%`;
+
+      const retryAllBtn = document.getElementById("btnRetryAllWrong");
+      retryAllBtn.textContent = `Làm lại câu sai (${g.needRetry})`;
+      retryAllBtn.disabled = g.needRetry === 0;
+
+      const allCollapsed = SECTIONS.every(s => state.theoryCollapsed[s.id]);
+      document.getElementById("btnToggleAllTheory").textContent = allCollapsed ? "Mở hết lí thuyết" : "Thu gọn lí thuyết";
+
+      renderSidebar();
+    }
+
+    // Render single section card HTML
+    function buildSectionHTML(sec) {
+      const st = getSectionStats(sec);
+      const isSub = state.submitted[sec.id];
+      const isRetry = state.retryMode[sec.id];
+      const pool = state.retryPool[sec.id];
+      const collapsed = state.theoryCollapsed[sec.id];
+
+      const visibleIndices = isRetry && pool.length > 0
+        ? pool
+        : sec.questions.map((_, i) => i);
+
+      const retryBannerHTML = isRetry && pool.length > 0 ? `
+        <div class="retry-banner">
+          <span>🔁 Đang làm lại ${pool.length} câu sai / chưa làm của Mục ${sec.id}. Chọn xong bấm “Nộp bài Mục ${sec.id}”.</span>
+          <button class="btn btn-sm" type="button" data-action="show-all" data-sec="${sec.id}">Hiện lại cả 10 câu</button>
+        </div>
+      ` : "";
+
+      const questionsHTML = visibleIndices.map(qIdx => {
+        const q = sec.questions[qIdx];
+        const picked = state.answers[sec.id][qIdx];
+        const isCorrect = isSub && picked === q.ans;
+        const isWrong = isSub && picked !== null && picked !== q.ans;
+        const isSkip = isSub && picked === null;
+
+        let cardCls = "question-card";
+        let badgeHTML = "";
+        if (isCorrect) {
+          cardCls += " state-correct";
+          badgeHTML = `<span class="q-status-badge ok">✓ Đúng</span>`;
+        } else if (isWrong) {
+          cardCls += " state-wrong";
+          badgeHTML = `<span class="q-status-badge err">✗ Sai</span>`;
+        } else if (isSkip) {
+          cardCls += " state-unanswered";
+          badgeHTML = `<span class="q-status-badge skip">○ Chưa làm</span>`;
+        }
+
+        const optsHTML = q.opts.map((opt, optIdx) => {
+          let optCls = "opt-btn";
+          if (!isSub && picked === optIdx) {
+            optCls += " selected";
+          } else if (isSub) {
+            if (optIdx === q.ans) optCls += " correct-reveal";
+            else if (picked === optIdx && optIdx !== q.ans) optCls += " wrong-reveal";
+          }
+          return `
+            <button
+              type="button"
+              class="${optCls}"
+              data-action="pick"
+              data-sec="${sec.id}"
+              data-q="${qIdx}"
+              data-opt="${optIdx}"
+              ${isSub ? "disabled" : ""}
+              aria-pressed="${picked === optIdx}"
+            >
+              <span class="opt-key">${OPT_KEYS[optIdx]}</span>
+              <span>${opt}</span>
+            </button>
+          `;
+        }).join("");
+
+        const explainHTML = isSub ? `
+          <div class="explain-box ${isCorrect ? "is-correct" : "is-wrong"}">
+            <strong class="exp-title">💡 Giải thích (Đáp án ${OPT_KEYS[q.ans]}):</strong> ${q.exp}
+          </div>
+        ` : "";
+
+        return `
+          <div class="${cardCls}" id="q-${sec.id}-${qIdx}">
+            <div class="q-top">
+              <p class="q-stem"><span class="q-num">Câu ${qIdx + 1}.</span>${q.q}</p>
+              ${badgeHTML}
+            </div>
+            <div class="options-grid">${optsHTML}</div>
+            ${explainHTML}
+          </div>
+        `;
+      }).join("");
+
+      const needRetryCount = st.wrong + st.skipped;
+      let resultHTML = `<span>Đã chọn <strong>${st.answered}/${st.total}</strong> câu</span>`;
+      if (isSub) {
+        const band = scoreBandClass(st.pct);
+        resultHTML = `
+          <span class="score-chip ${band}">Điểm: ${st.correct}/${st.total} (${st.pct}%)</span>
+          <span>Đúng: <strong style="color:var(--success)">${st.correct}</strong></span>
+          <span>Sai: <strong style="color:var(--danger)">${st.wrong}</strong></span>
+          ${st.skipped ? `<span>Bỏ trống: <strong style="color:var(--warn)">${st.skipped}</strong></span>` : ""}
+        `;
+      }
+
+      const retryBtnHTML = isSub && needRetryCount > 0 ? `
+        <button class="btn btn-sm btn-retry" type="button" data-action="retry-sec" data-sec="${sec.id}">
+          Làm lại câu sai (${needRetryCount})
+        </button>
+      ` : "";
+
+      return `
+        <section class="section-card" id="section-${sec.id}" data-sec-card="${sec.id}">
+          <div class="section-header">
+            <div class="section-title-group">
+              <span class="sec-number">${sec.id}</span>
+              <div>
+                <h2>${sec.title}</h2>
+                <span class="page-tag">${sec.page} · 10 câu trắc nghiệm</span>
+              </div>
+            </div>
+            <div class="section-header-right">
+              <button class="btn btn-sm" type="button" data-action="toggle-theory" data-sec="${sec.id}">
+                ${collapsed ? "Xem lí thuyết" : "Ẩn lí thuyết"}
+              </button>
+            </div>
+          </div>
+
+          <div class="theory-wrap ${collapsed ? "collapsed" : ""}">
+            <div class="theory-label">📘 Tóm tắt lí thuyết trọng tâm</div>
+            ${sec.theoryHTML}
+          </div>
+
+          <div class="quiz-wrap">
+            <div class="quiz-header-bar">
+              <span class="quiz-label">✍️ Bài tập trắc nghiệm — Mục ${sec.id} (${visibleIndices.length === 10 ? "10 câu" : `${visibleIndices.length}/10 câu cần làm lại`})</span>
+              ${isSub && st.correct === st.total ? `<span class="q-status-badge ok">🎉 Xuất sắc! Đúng 10/10</span>` : ""}
+            </div>
+            ${retryBannerHTML}
+            ${questionsHTML}
+          </div>
+
+          <div class="section-footer">
+            <div class="sec-result">${resultHTML}</div>
+            <div class="sec-actions">
+              <button class="btn btn-sm" type="button" data-action="reset-sec" data-sec="${sec.id}">Làm lại cả mục</button>
+              ${retryBtnHTML}
+              <button class="btn btn-sm btn-primary" type="button" data-action="submit-sec" data-sec="${sec.id}">
+                ${isSub ? "Đã nộp bài" : `Nộp bài Mục ${sec.id}`}
+              </button>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderSection(secId) {
+      const sec = SECTIONS.find(s => s.id === secId);
+      const oldEl = document.getElementById(`section-${secId}`);
+      if (!sec || !oldEl) return;
+      oldEl.outerHTML = buildSectionHTML(sec);
+      updateGlobalUI();
+      observeSections();
+    }
+
+    function renderAllSections() {
+      const container = document.getElementById("sectionsContainer");
+      container.innerHTML = SECTIONS.map(buildSectionHTML).join("");
+      updateGlobalUI();
+      observeSections();
+    }
+
+    // Event Delegation for Sections
+    document.getElementById("sectionsContainer").addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-action]");
+      if (!btn) return;
+      const action = btn.dataset.action;
+      const secId = Number(btn.dataset.sec);
+      const sec = SECTIONS.find(s => s.id === secId);
+      if (!sec) return;
+
+      if (action === "pick") {
+        if (state.submitted[secId]) return;
+        const qIdx = Number(btn.dataset.q);
+        const optIdx = Number(btn.dataset.opt);
+        state.answers[secId][qIdx] = optIdx;
+        saveState();
+        renderSection(secId);
+      } else if (action === "toggle-theory") {
+        state.theoryCollapsed[secId] = !state.theoryCollapsed[secId];
+        saveState();
+        renderSection(secId);
+      } else if (action === "submit-sec") {
+        if (state.submitted[secId]) {
+          showToast(`Mục ${secId} đã được nộp rồi!`);
+          return;
+        }
+        state.submitted[secId] = true;
+        saveState();
+        renderSection(secId);
+        const st = getSectionStats(sec);
+        showToast(`Mục ${secId}: Đúng ${st.correct}/${st.total} (${st.pct}%)`);
+      } else if (action === "retry-sec") {
+        const st = getSectionStats(sec);
+        if (st.wrongIndices.length === 0) {
+          showToast(`Mục ${secId} đã đúng hết 10/10!`);
+          return;
+        }
+        state.retryPool[secId] = [...st.wrongIndices];
+        st.wrongIndices.forEach(idx => { state.answers[secId][idx] = null; });
+        state.submitted[secId] = false;
+        state.retryMode[secId] = true;
+        saveState();
+        renderSection(secId);
+        document.getElementById(`section-${secId}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+        showToast(`Đang làm lại ${st.wrongIndices.length} câu chưa đúng ở Mục ${secId}`);
+      } else if (action === "show-all") {
+        state.retryMode[secId] = false;
+        saveState();
+        renderSection(secId);
+      } else if (action === "reset-sec") {
+        if (!confirm(`Bạn muốn xóa toàn bộ đáp án của Mục ${secId} để làm lại từ đầu?`)) return;
+        state.answers[secId] = Array(sec.questions.length).fill(null);
+        state.submitted[secId] = false;
+        state.retryMode[secId] = false;
+        state.retryPool[secId] = [];
+        saveState();
+        renderSection(secId);
+        showToast(`Đã làm mới Mục ${secId}`);
+      }
+    });
+
+    // Global Actions
+    document.getElementById("btnToggleAllTheory").addEventListener("click", () => {
+      const allCollapsed = SECTIONS.every(s => state.theoryCollapsed[s.id]);
+      SECTIONS.forEach(s => { state.theoryCollapsed[s.id] = !allCollapsed; });
+      saveState();
+      renderAllSections();
+    });
+
+    function openResultModal() {
+      const g = getGlobalStats();
+      const band = scoreBandClass(g.pct);
+      let praise = "Hãy xem lại lí thuyết các mục còn sai rồi bấm “Làm lại câu sai” nhé!";
+      if (g.pct >= 90) praise = "Xuất sắc! Bạn đã nắm rất vững toàn bộ Chuyên đề 15.";
+      else if (g.pct >= 80) praise = "Rất tốt! Chỉ cần ôn thêm vài câu sai nhỏ là hoàn hảo.";
+      else if (g.pct >= 60) praise = "Khá ổn! Hãy rà soát lại các mục điểm chưa cao nhé.";
+
+      const gridHTML = SECTIONS.map(sec => {
+        const st = getSectionStats(sec);
+        const cls = scoreBandClass(st.pct);
+        const chipBg = cls === "high" ? "var(--success-soft);color:var(--success)"
+          : cls === "mid" ? "var(--warn-soft);color:var(--warn)"
+          : "var(--danger-soft);color:var(--danger)";
+        return `
+          <button type="button" class="sum-item" data-jump-sec="${sec.id}">
+            <span class="s-name">${sec.id}. ${sec.shortTitle}</span>
+            <span class="s-score" style="background:${chipBg}">${st.correct}/${st.total}</span>
+          </button>
+        `;
+      }).join("");
+
+      document.getElementById("modalBody").innerHTML = `
+        <div class="overall-hero">
+          <div class="score-ring ${band}">
+            <span class="big">${g.correct}/${g.total}</span>
+            <span class="small">${g.pct}%</span>
+          </div>
+          <div class="overall-info">
+            <h4>Đúng ${g.correct} · Sai ${g.wrong}${g.skippedSubmitted ? ` · Bỏ trống ${g.skippedSubmitted}` : ""}</h4>
+            <p>${praise}</p>
+          </div>
+        </div>
+        <div class="summary-grid">${gridHTML}</div>
+      `;
+
+      const modalRetry = document.getElementById("modalRetryWrong");
+      modalRetry.disabled = g.needRetry === 0;
+      modalRetry.textContent = g.needRetry > 0 ? `Làm lại tất cả câu sai (${g.needRetry})` : "Không còn câu sai ✓";
+
+      document.getElementById("resultModal").classList.add("open");
+    }
+
+    function closeResultModal() {
+      document.getElementById("resultModal").classList.remove("open");
+    }
+
+    document.getElementById("btnSubmitAll").addEventListener("click", () => {
+      SECTIONS.forEach(s => { state.submitted[s.id] = true; });
+      saveState();
+      renderAllSections();
+      openResultModal();
+    });
+
+    function retryAllWrong() {
+      let firstSec = null;
+      let totalRetried = 0;
+      SECTIONS.forEach(sec => {
+        if (!state.submitted[sec.id]) return;
+        const st = getSectionStats(sec);
+        if (st.wrongIndices.length > 0) {
+          if (firstSec === null) firstSec = sec.id;
+          totalRetried += st.wrongIndices.length;
+          state.retryPool[sec.id] = [...st.wrongIndices];
+          st.wrongIndices.forEach(idx => { state.answers[sec.id][idx] = null; });
+          state.submitted[sec.id] = false;
+          state.retryMode[sec.id] = true;
+        }
+      });
+      if (totalRetried === 0) {
+        showToast("Không có câu sai nào để làm lại!");
+        return;
+      }
+      saveState();
+      renderAllSections();
+      closeResultModal();
+      if (firstSec !== null) {
+        document.getElementById(`section-${firstSec}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+      showToast(`Đã mở chế độ làm lại ${totalRetried} câu sai / chưa làm`);
+    }
+
+    document.getElementById("btnRetryAllWrong").addEventListener("click", retryAllWrong);
+    document.getElementById("modalRetryWrong").addEventListener("click", retryAllWrong);
+
+    document.getElementById("btnCloseModal").addEventListener("click", closeResultModal);
+    document.getElementById("modalCloseBtn").addEventListener("click", closeResultModal);
+    document.getElementById("resultModal").addEventListener("click", (e) => {
+      if (e.target.id === "resultModal") closeResultModal();
+      const jumpBtn = e.target.closest("button[data-jump-sec]");
+      if (jumpBtn) {
+        const secId = jumpBtn.dataset.jumpSec;
+        closeResultModal();
+        document.getElementById(`section-${secId}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    });
+
+    document.getElementById("btnResetAll").addEventListener("click", () => {
+      if (!confirm("Bạn có chắc muốn xóa toàn bộ đáp án và kết quả của cả 11 mục?")) return;
+      state = createEmptyState();
+      saveState();
+      renderAllSections();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      showToast("Đã xóa toàn bộ tiến độ");
+    });
+
+    // Active section highlight on scroll + sync floating theory button
+    let currentActiveSecId = 1;
+    let drawerSelectedSecId = 1;
+
+    function updateFabLabel(secId) {
+      currentActiveSecId = Number(secId) || 1;
+      const pill = document.getElementById("fabSecPill");
+      if (pill) pill.textContent = `Mục ${currentActiveSecId}`;
+    }
+
+    function renderDrawerTabs() {
+      const tabsEl = document.getElementById("drawerTabs");
+      tabsEl.innerHTML = SECTIONS.map(sec => `
+        <button
+          type="button"
+          role="tab"
+          aria-selected="${sec.id === drawerSelectedSecId}"
+          class="drawer-tab ${sec.id === drawerSelectedSecId ? "active" : ""}"
+          data-drawer-sec="${sec.id}"
+        >
+          <span class="tab-dot">${sec.id}</span>
+          <span>${sec.shortTitle}</span>
+        </button>
+      `).join("");
+      const activeTab = tabsEl.querySelector(".drawer-tab.active");
+      if (activeTab) {
+        activeTab.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+      }
+    }
+
+    function renderDrawerContent(secId) {
+      drawerSelectedSecId = Number(secId) || 1;
+      const sec = SECTIONS.find(s => s.id === drawerSelectedSecId) || SECTIONS[0];
+      renderDrawerTabs();
+      const body = document.getElementById("drawerBody");
+      body.innerHTML = `
+        <h4 class="drawer-sec-title">Mục ${sec.id}. ${sec.title}</h4>
+        <span class="drawer-sec-page">${sec.page}</span>
+        ${sec.theoryHTML}
+      `;
+      body.scrollTop = 0;
+      document.getElementById("btnDrawerJump").textContent = `Nhảy tới bài tập Mục ${sec.id}`;
+    }
+
+    function openTheoryDrawer(secId) {
+      renderDrawerContent(secId || currentActiveSecId);
+      document.getElementById("theoryDrawerBackdrop").classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeTheoryDrawer() {
+      document.getElementById("theoryDrawerBackdrop").classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    document.getElementById("theoryFab").addEventListener("click", () => openTheoryDrawer(currentActiveSecId));
+    document.getElementById("btnCloseDrawer").addEventListener("click", closeTheoryDrawer);
+    document.getElementById("btnDrawerCloseFooter").addEventListener("click", closeTheoryDrawer);
+    document.getElementById("theoryDrawerBackdrop").addEventListener("click", (e) => {
+      if (e.target.id === "theoryDrawerBackdrop") closeTheoryDrawer();
+    });
+    document.getElementById("drawerTabs").addEventListener("click", (e) => {
+      const tab = e.target.closest("button[data-drawer-sec]");
+      if (!tab) return;
+      renderDrawerContent(Number(tab.dataset.drawerSec));
+    });
+    document.getElementById("btnDrawerJump").addEventListener("click", () => {
+      const targetId = drawerSelectedSecId;
+      closeTheoryDrawer();
+      document.getElementById(`section-${targetId}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
+    let sectionObserver = null;
+    function observeSections() {
+      if (sectionObserver) sectionObserver.disconnect();
+      const cards = document.querySelectorAll("[data-sec-card]");
+      sectionObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const id = entry.target.dataset.secCard;
+            updateFabLabel(id);
+            document.querySelectorAll(".nav-item").forEach(a => {
+              a.classList.toggle("active", a.dataset.navSec === id);
+            });
+          }
+        });
+      }, { rootMargin: "-20% 0px -65% 0px" });
+      cards.forEach(c => sectionObserver.observe(c));
+    }
+
+    // Measure sticky header height for accurate scroll padding
+    function syncHeaderHeight() {
+      const h = document.getElementById("topbar").offsetHeight;
+      document.documentElement.style.setProperty("--header-h", `${h}px`);
+    }
+    window.addEventListener("resize", syncHeaderHeight);
+
+    // Keyboard escape closes modal / drawer
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeResultModal();
+        closeTheoryDrawer();
+      }
+    });
+
+    // Init
+    renderAllSections();
+    syncHeaderHeight();
+  </script>
+</body>
+</html>
