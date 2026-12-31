@@ -1,0 +1,20 @@
+{
+  "rules": {
+    "hs": {
+      ".read": true,
+      "$uid": {
+        ".write": "auth != null && auth.uid === $uid",
+        "ten": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 40" }
+      }
+    },
+    "bai": {
+      ".read": true,
+      "$uid": {
+        "$t": {
+          ".write": "auth != null && auth.uid === $uid && newData.exists()",
+          ".validate": "$t.matches(/^[0-9]{13}$/) && newData.hasChildren(['tr', 't', 'n', 'st'])"
+        }
+      }
+    }
+  }
+}

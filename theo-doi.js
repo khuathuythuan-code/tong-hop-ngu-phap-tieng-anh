@@ -1,0 +1,62 @@
+// Phía học sinh: hỏi tên khi vào app, rồi gửi việc làm bài lên trang theo dõi (giao-vien.html).
+// Có cấu hình Firebase thì gửi lên Realtime Database, chưa có thì ghi vào trình duyệt của máy này để chạy thử.
+// hs/{mã}: {ten, tao, cuoi, noi:{phiên}, dang}    bai/{mã}/{lúc bắt đầu}: một bài làm, xem tdGui trong trang bài học
+(()=>{
+const SDK='https://www.gstatic.com/firebasejs/12.0.0/firebase-',TEN='trac-nghiem-ten',GUI='trac-nghiem-cho-gui',THU='trac-nghiem-thu',cfg=window.TD_FIREBASE;
+const doc=(k,m)=>{try{return JSON.parse(localStorage.getItem(k))||m}catch(e){return m}},ghi=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return 1}catch(e){return 0}};
+const phien='p'+Math.random().toString(36).slice(2,10);
+let ten='';try{ten=localStorage.getItem(TEN)||''}catch(e){}
+
+// ---------- hai nơi lưu, cùng cách dùng: {id, sua(đường dẫn, các mục), dat(đường dẫn, giá trị)} ----------
+async function khoFirebase(){
+  const[a,b,c]=await Promise.all(['app','auth','database'].map(x=>import(SDK+x+'.js')));
+  const app=a.initializeApp(cfg),db=c.getDatabase(app),id=(await b.signInAnonymously(b.getAuth(app))).user.uid,r=p=>c.ref(db,p),gio=c.serverTimestamp();
+  c.onValue(r('.info/connected'),s=>{if(!s.val())return;
+    c.onDisconnect(r(`hs/${id}/noi/${phien}`)).remove();c.onDisconnect(r(`hs/${id}/cuoi`)).set(gio);
+    c.update(r('hs/'+id),{ten,cuoi:gio,['noi/'+phien]:true}).catch(()=>{})});
+  return{id,gio,sua:(p,v)=>c.update(r(p),v),dat:(p,v)=>c.set(r(p),v)}}
+async function khoMay(){
+  let id=doc(THU+'-ma','');if(!id){id='may'+Math.random().toString(36).slice(2,10);ghi(THU+'-ma',id)}
+  const bc='BroadcastChannel'in window?new BroadcastChannel(THU):null;
+  const doi=f=>{const d=doc(THU,{hs:{},bai:{}});f(d);const b=d.bai[id]||{};for(const t of Object.keys(b).sort().slice(0,-30))delete b[t];ghi(THU,d);bc?.postMessage(1)};
+  const sua=async(p,v)=>doi(d=>{const o=d.hs[id]=d.hs[id]||{};for(const k in v){const[x,y]=k.split('/');if(!y)o[x]=v[k];else{o[x]=o[x]||{};if(v[k]==null)delete o[x][y];else o[x][y]=v[k]}}});
+  const nhip=()=>{if(ten)sua('',{ten,cuoi:Date.now(),['noi/'+phien]:Date.now()})};
+  setInterval(nhip,8000);addEventListener('pagehide',()=>{if(ten)sua('',{cuoi:Date.now(),['noi/'+phien]:null})});nhip();
+  return{id,get gio(){return Date.now()},sua,dat:async(p,v)=>doi(d=>{(d.bai[id]=d.bai[id]||{})[p.split('/')[2]]=v})}}
+
+// ---------- hàng chờ gửi: nằm trong localStorage nên mất mạng hay đóng trang vẫn gửi được ở lần sau ----------
+let kho=null,noi=null,dang=null,h1=0,h2=0;const nghe=[],moi={};
+const ketNoi=()=>noi=noi||(cfg?khoFirebase():khoMay()).then(k=>{kho=k;const m=doc(GUI,{});for(const t in m)moi[t]=moi[t]||m[t];gui();guiDang()}).catch(e=>{noi=null;console.warn('Chưa nối được trang theo dõi:',e.message);setTimeout(ketNoi,30000)});
+const cat=()=>{const m=doc(GUI,{});Object.assign(m,moi);const k=Object.keys(m).sort();for(const t of k.slice(0,-20))delete m[t];ghi(GUI,m)};
+function gui(){
+  clearTimeout(h1);h1=0;cat();if(!kho)return;
+  for(const t in moi){const a=moi[t];delete moi[t];
+    kho.dat(`bai/${kho.id}/${t}`,a).then(()=>{const m=doc(GUI,{});if(m[t]&&m[t].cap<=a.cap){delete m[t];ghi(GUI,m)}nghe.forEach(f=>f(t))}).catch(e=>console.warn('Chưa gửi được bài:',e.message))}}
+function guiDang(){clearTimeout(h2);h2=0;if(kho&&ten)kho.sua('hs/'+kho.id,{ten,cuoi:kho.gio,dang}).catch(e=>console.warn('Chưa gửi được trạng thái:',e.message))}
+addEventListener('pagehide',()=>{if(Object.keys(moi).length)gui()});
+
+// ---------- hỏi tên ----------
+const css=document.createElement('style');css.textContent=`#tdTen{border:0;border-radius:26px;padding:24px 20px;width:min(92vw,400px);color:#12303d;font:500 16px/1.5 "Be Vietnam Pro",system-ui,sans-serif}#tdTen::backdrop{background:#062f47d9}
+#tdTen h2{font:800 28px/1.1 "Baloo 2","Be Vietnam Pro",sans-serif;margin:0}#tdTen p{margin:8px 0 16px}#tdTen input{width:100%;min-height:54px;border:2px solid #9db6c2;border-radius:14px;padding:8px 14px;font:600 18px "Be Vietnam Pro",sans-serif;color:inherit;box-sizing:border-box}
+#tdTen input:focus{outline:4px solid #ffd02e;border-color:#064a80}#tdTen .l{color:#b3211d;font-weight:600;margin:6px 0 0;min-height:24px;font-size:14px}#tdTen button{width:100%;min-height:56px;margin-top:8px;border:0;border-radius:18px;background:#0b78c9;color:#fff;font:800 19px/1 "Baloo 2","Be Vietnam Pro",sans-serif;box-shadow:0 5px 0 #064a80;cursor:pointer;text-align:center}#tdTen button.b{background:#fff;color:#064a80;box-shadow:0 5px 0 #b9ccd6;margin-top:14px}#tdTen button[hidden]{display:none}`;
+document.head.append(css);
+const choTen=[];let hop;
+function hoi(){
+  if(!hop){hop=document.createElement('dialog');hop.id='tdTen';hop.setAttribute('aria-labelledby','tdTenH');hop.innerHTML='<form novalidate><h2 id="tdTenH"></h2><p>'+(cfg&&window.TD_CONG_KHAI?'Ghi tên để thầy cô biết bài nào là của bạn. Người có link trang theo dõi sẽ thấy tên và bài bạn làm, nên chỉ cần ghi tên gọi, đừng ghi số điện thoại hay địa chỉ.':'Ghi họ và tên để thầy cô biết bài nào là của bạn. Thầy cô sẽ xem được bài bạn làm và câu bạn chọn.')+'</p><input id="tdTenO" maxlength="40" autocomplete="name" aria-label="Họ và tên" placeholder="Họ và tên"><p class="l" role="alert"></p><button type="submit"></button><button type="button" class="b">Để sau</button></form>';
+    document.body.append(hop);const o=hop.querySelector('input'),l=hop.querySelector('.l');
+    hop.querySelector('form').onsubmit=e=>{e.preventDefault();const t=o.value.replace(/\s+/g,' ').trim();if((t.match(/\p{L}/gu)||[]).length<2)return l.textContent='Bạn ghi tên có ít nhất 2 chữ cái nhé.',o.focus();
+      ten=TD.ten=t;try{localStorage.setItem(TEN,t)}catch(x){}hop.close();hien();ketNoi();guiDang();choTen.splice(0).forEach(f=>f())};
+    hop.querySelector('.b').onclick=()=>hop.close();
+    hop.addEventListener('cancel',e=>{if(!ten)e.preventDefault()});hop.addEventListener('close',()=>{if(!ten)hoi()})}
+  hop.querySelector('h2').textContent=ten?'Đổi tên':'Bạn tên là gì?';hop.querySelector('[type=submit]').textContent=ten?'Lưu tên':'Vào học';hop.querySelector('.b').hidden=!ten;hop.querySelector('.l').textContent='';
+  hop.querySelector('input').value=ten;if(!hop.open)hop.showModal()}
+const hien=()=>document.querySelectorAll('[data-td-ten]').forEach(e=>{e.hidden=!ten;e.innerHTML='<span></span><b>Đổi tên</b>';e.firstChild.textContent=ten;e.onclick=hoi});
+
+const TD=window.TD={ten,that:!!cfg,
+  khiCoTen:f=>ten?f():choTen.push(f),
+  bai(a){moi[a.t]=JSON.parse(JSON.stringify(a));if(!h1)h1=setTimeout(gui,700)},
+  dang(x){dang=x;if(!h2)h2=setTimeout(guiDang,500)},
+  daGui:t=>!moi[t]&&!doc(GUI,{})[t],khiGui:f=>nghe.push(f)};
+const mo=()=>{hien();if(ten)ketNoi();else hoi()};
+document.readyState=='loading'?document.addEventListener('DOMContentLoaded',mo):mo();
+})();
