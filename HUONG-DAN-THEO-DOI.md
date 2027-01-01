@@ -18,7 +18,7 @@ Mở **Authentication**, bấm bắt đầu, rồi ở thẻ **Sign-in method** 
 2. Mở thẻ **Rules**, xóa hết rồi dán nội dung file `luat-firebase.json`.
 3. Bấm **Publish**.
 
-Luật này cho mọi người đọc, còn học sinh chỉ ghi được bài của chính mình. **Ai có link `giao-vien.html` cũng xem được tên và bài làm của học sinh.**
+Luật này cho mọi người đọc, còn học sinh chỉ ghi được bài của chính mình. **Ai có link `giao-vien.html` cũng xem được tên, bài làm và tin nhắn của học sinh, và nhắn được dưới tên thầy.**
 
 ## 4. Dán cấu hình
 Mở `cau-hinh-theo-doi.js`, thay `null` bằng phần trong ngoặc nhọn của `firebaseConfig`. Phải có dòng `databaseURL`; nếu thiếu thì chép địa chỉ ở đầu trang Realtime Database.
@@ -29,9 +29,13 @@ Các giá trị này được phép công khai, dữ liệu được bảo vệ 
 2. Mở `giao-vien.html`, không cần đăng nhập.
 3. Dùng điện thoại mở trang bài học, ghi tên, làm vài câu. Panel phải hiện ngay.
 
+## Hỏi thầy và chat
+- Nút **Hỏi thầy** và bong bóng chat chỉ hiện khi luật trên Firebase đã có phần `chat`. Nếu bạn đã làm các bước trên từ trước: mở Realtime Database, thẻ **Rules**, xóa hết, dán lại nội dung `luat-firebase.json` rồi bấm **Publish**. Dữ liệu cũ giữ nguyên.
+- Em bấm Hỏi thầy thì trang theo dõi hiện thông báo. Bấm vào thông báo để mở đúng câu đó, rồi bấm **Trình chiếu** nếu muốn chiếu lên bảng.
+
 ## Cần biết
 - Mỗi trình duyệt là một học sinh. Một em dùng hai máy sẽ thành hai panel; hai em dùng chung một trình duyệt sẽ chung một panel.
 - Mất mạng thì bài được giữ trên máy học sinh (20 bài gần nhất) và tự gửi khi vào lại trang.
 - Gói miễn phí cho khoảng 100 người mở trang cùng lúc.
 - Kết quả do trình duyệt học sinh gửi lên, nên học sinh rành kỹ thuật vẫn có thể gửi kết quả giả. Phù hợp để theo dõi học tập, không phù hợp để thi lấy điểm chính thức.
-- Trang lưu tên và bài làm của học sinh. Nên báo cho phụ huynh, và xóa học sinh cũ trên Firebase: Realtime Database, thẻ Data, xóa mã của em đó trong cả `hs` và `bai`.
+- Trang lưu tên, bài làm và tin nhắn của học sinh. Nên báo cho phụ huynh, và xóa học sinh cũ trên Firebase: Realtime Database, thẻ Data, xóa mã của em đó trong cả `hs`, `bai` và `chat`.

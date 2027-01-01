@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|
 | Phông Baloo 2 | trang chủ, 25 trang chuyên đề và trang giáo viên | Ek Type | SIL OFL 1.1 | https://fonts.google.com/specimen/Baloo+2 | 2026-12-29 |
 | Phông Be Vietnam Pro | trang chủ, 25 trang chuyên đề và trang giáo viên | Lâm Bảo, Tony Lê, ViệtAnh Nguyễn | SIL OFL 1.1 | https://fonts.google.com/specimen/Be+Vietnam+Pro | 2026-12-29 |
-| Firebase JavaScript SDK 12.0.0 (tải từ gstatic.com lúc chạy) | gửi và xem kết quả học sinh | Google | Apache 2.0 | https://github.com/firebase/firebase-js-sdk | 2026-12-31 |
+| Firebase JavaScript SDK 9.23.0 (tải từ gstatic.com lúc chạy) | gửi và xem kết quả học sinh, chat với thầy | Google | Apache 2.0 | https://github.com/firebase/firebase-js-sdk | 2027-01-01 |
 
 Chuyên đề 17 (Mệnh đề quan hệ): phương pháp ghép 2 câu của khuathuythuan-code, có bổ sung thêm bước. Lí thuyết, câu hỏi, tranh SVG, chú vẹt và âm thanh (WebAudio) được làm riêng cho trang. Giọng đọc do thiết bị cung cấp.
 

@@ -8,16 +8,16 @@
 <style>
 :root{color-scheme:light;--ink:#12303d;--soft:#4b6672;--d:#064a80;--sun:#ffd02e}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
-body{margin:0;background:#d8effc;color:var(--ink);font:500 16px/1.5 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:#d8effc;color:var(--ink);font:500 16px/1.5 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:hidden;overflow-x:clip}
 h1,h2{font-family:"Baloo 2","Be Vietnam Pro",sans-serif;font-weight:800;line-height:1.1;margin:0}
 p{margin:0}svg{display:block}
 .wrap{max-width:1000px;margin:auto;padding:0 16px}
 .hero{position:relative;height:270px;background:linear-gradient(#36b3ee,#a5e4fb);overflow:hidden}
-.hero>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero>svg{position:absolute;top:0;right:0;bottom:0;left:0;width:100%;height:100%}
 .hero .wrap{position:relative;padding-top:22px}
 .rong{display:none}
-@media(min-width:700px){.hero{height:272px}.hero>svg{display:none}.rong{display:block;position:absolute;inset:0}.rong svg{position:absolute;bottom:0}.rong .doi{left:0;width:100%;height:92px}.rong .nui{right:max(16px,calc(50% - 500px));width:560px;height:210px}.rong .bong{right:max(40px,calc(50% - 440px));width:130px;height:190px;bottom:46px;overflow:visible}.rong .may{left:calc(50% - 60px);width:150px;height:60px;top:26px;bottom:auto}.hero .wrap{padding-top:28px}}
-.hero h1{font-size:clamp(36px,10vw,56px);color:#062f47;max-width:7em}
+@media(min-width:700px){.hero{height:272px}.hero>svg{display:none}.rong{display:block;position:absolute;top:0;right:0;bottom:0;left:0}.rong svg{position:absolute;bottom:0}.rong .doi{left:0;width:100%;height:92px}.rong .nui{right:max(16px,calc(50% - 500px));width:560px;height:210px}.rong .bong{right:max(40px,calc(50% - 440px));width:130px;height:190px;bottom:46px;overflow:visible}.rong .may{left:calc(50% - 60px);width:150px;height:60px;top:26px;bottom:auto}.hero .wrap{padding-top:28px}}
+.hero h1{font-size:max(36px,min(10vw,56px));color:#062f47;max-width:7em}
 .hero p{margin-top:6px;color:#062f47;font-weight:600}
 .hang{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}a.chao{text-decoration:none}.chao{display:inline-flex;gap:10px;align-items:center;max-width:100%;min-height:44px;border:0;border-radius:14px;background:#fff;color:var(--ink);padding:4px 14px;font:600 15px "Be Vietnam Pro",sans-serif;cursor:pointer}.chao[hidden]{display:none}.chao span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.chao b{color:var(--d);text-decoration:underline;text-underline-offset:3px;flex:none}
 .balloon{animation:float 6s ease-in-out infinite alternate}.cloud{animation:drift 14s ease-in-out infinite alternate}
@@ -32,7 +32,7 @@ main{padding-top:16px!important;padding-bottom:28px!important}
 @media(min-width:700px){.luoi{gap:22px 18px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}}
 .the{display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:var(--d);color:#fff;text-decoration:none;box-shadow:0 6px 0 #0003;transition:transform .1s;animation:rise .4s both ease-out}
 .the:active{transform:translateY(5px);box-shadow:0 1px 0 #0003}
-.the .anh{position:relative;aspect-ratio:16/9;background:var(--c)}.the .anh svg{width:100%;height:100%}
+.the .anh{position:relative;height:0;padding-top:56.25%;background:var(--c)}.the .anh svg{position:absolute;top:0;left:0;width:100%;height:100%}
 .the .so{position:absolute;left:10px;top:10px;min-width:42px;text-align:center;background:#fff;color:var(--d);border-radius:13px;padding:6px 10px 2px;font:800 24px/1 "Baloo 2",sans-serif;box-shadow:0 3px 0 #0002}
 .the .chan{flex:1;display:flex;flex-direction:column;padding:10px 12px 12px}
 .the h2{font-size:19px;margin-bottom:auto}
@@ -42,14 +42,54 @@ main{padding-top:16px!important;padding-bottom:28px!important}
 .trong{padding:24px 0;text-align:center;color:var(--soft)}
 footer{margin-top:26px;font-size:13px;color:var(--soft)}footer summary{cursor:pointer;min-height:44px;padding:10px 0}footer a{color:var(--d)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-</style></head><body>
+.co-chat main{padding-bottom:84px!important}
+</style><script>
+// Bù cho trình duyệt cũ, như iPhone 6 (dừng ở iOS 12): hàm thiếu, hộp thoại <dialog>, khoảng cách gap trong flex.
+// File này phải viết bằng cú pháp cũ. Trình duyệt mới thì mọi nhánh bên dưới đều bỏ qua.
+(function(){
+  var d=document,h=d.documentElement;
+  function them(o,k,f){if(!o[k])Object.defineProperty(o,k,{value:f,writable:true,configurable:true})}
+  them(Array.prototype,'at',function(i){return this[i<0?i+this.length:i]});
+  them(String.prototype,'replaceAll',function(a,b){return a instanceof RegExp?this.replace(a,b):this.split(a).join(b)});
+  them(Object,'fromEntries',function(a){var o={};a.forEach(function(x){o[x[0]]=x[1]});return o});
+
+  // gap trong flex (có từ iOS 14.5): đổi thành margin. Đặt trước style của trang để margin trang tự ghi vẫn thắng
+  function buGap(css){
+    var r='',m,re=/([^{}]+)\{([^{}]*)\}/g;css=css.replace(/\/\*[\s\S]*?\*\//g,'');
+    while(m=re.exec(css)){var g=/(?:^|;)\s*gap:\s*([^;]+)/.exec(m[2]);if(!g||!/display:\s*(inline-)?flex/.test(m[2]))continue;
+      var v=g[1].trim().split(/\s+/),y=v[0],x=v[1]||y,w=/flex-wrap:\s*wrap/.test(m[2]),c=/flex-direction:\s*column/.test(m[2]);
+      m[1].trim().split(',').forEach(function(s){r+=w?s+'>*{margin:0 '+x+' '+y+' 0}':s+'>*+*{margin-'+(c?'top:'+y:'left:'+x)+'}'})}
+    return r}
+  var t=d.createElement('div');t.style.cssText='display:flex;flex-direction:column;row-gap:1px;position:absolute';
+  t.appendChild(d.createElement('div'));t.appendChild(d.createElement('div'));h.appendChild(t);var co=t.scrollHeight==1;h.removeChild(t);
+  window.themCss=function(css){var s=d.createElement('style');s.textContent=(co?'':buGap(css))+css;d.head.appendChild(s)};
+  if(!co){var s0=d.querySelector('style'),s=d.createElement('style');s.textContent=buGap([].map.call(d.querySelectorAll('style'),function(x){return x.textContent}).join('\n'))+'.node.r>*+*{margin-left:0;margin-right:14px}';d.head.insertBefore(s,s0)}
+
+  // <dialog> (có từ iOS 15.4)
+  var mau=d.createElement('dialog'),P=Object.getPrototypeOf(mau);
+  if(!mau.showModal){
+    if(P===HTMLElement.prototype||window.HTMLUnknownElement&&P===HTMLUnknownElement.prototype)Object.defineProperty(P,'open',{configurable:true,get:function(){return this.hasAttribute('open')},set:function(v){v?this.setAttribute('open',''):this.removeAttribute('open')}});
+    var z=1000,nut=null,c=d.createElement('style');
+    c.textContent='dialog{display:none;position:fixed;left:0;right:0;top:0;bottom:0;margin:auto;background:#fff}dialog[open]{display:block}.dnen{position:fixed;left:0;right:0;top:0;bottom:0;background:#062f47b0}.dnen.tr{background:none}';
+    d.head.insertBefore(c,d.head.firstChild);
+    P.showModal=function(){
+      var e=this;if(e.open)return;e.setAttribute('open','');var n=e._nen=d.createElement('div');n.className='dnen'+(e.id=='tour'?' tr':'');n.style.zIndex=++z;e.style.zIndex=++z;
+      n.onclick=function(){e.click()};e.parentNode.insertBefore(n,e);
+      e.style.top='0';e.style.bottom='auto';var H=e.offsetHeight;if(H<innerHeight*.86)e.style.top=Math.max(12,(innerHeight-H)/2)+'px';else e.style.top=e.style.bottom='';
+      var f=e.querySelector('button:not([disabled])');if(f&&e.id!='tour')try{f.focus({preventScroll:true})}catch(x){}};
+    P.close=function(v){var e=this;if(!e.open)return;e.removeAttribute('open');e.style.top=e.style.bottom='';if(e._nen){e._nen.parentNode.removeChild(e._nen);e._nen=null}if(v!==undefined)e.returnValue=v;
+      setTimeout(function(){e.dispatchEvent(new Event('close'))},0)};
+    d.addEventListener('click',function(e){nut=e.target.closest?e.target.closest('button'):null},true);
+    d.addEventListener('submit',function(e){var f=e.target;if(f.getAttribute('method')!='dialog')return;e.preventDefault();f.closest('dialog').close(nut&&f.contains(nut)?nut.value:'')})}
+})();
+</script></head><body>
 <header class="hero"><div class="wrap"><h1>Ngữ pháp tiếng Anh</h1><p id="stat"></p><div class="hang"><button class="chao" data-td-ten hidden></button><a class="chao" id="quanSat" href="./giao-vien.html" hidden><b>Quan sát</b></a></div></div></header>
 <main class="wrap">
 <label class="tim"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.500"/><path d="M16 16l4.500 4.500"/></svg><input id="tim" type="search" placeholder="Tìm bài" aria-label="Tìm bài" autocomplete="off"></label>
 <div class="luoi" id="luoi"></div>
 <footer><details><summary>Ghi công và lưu trữ</summary><p>Tiến độ được lưu trong trình duyệt của máy này.</p><p>Phông chữ: <a href="https://fonts.google.com/specimen/Baloo+2">Baloo 2</a> của Ek Type và <a href="https://fonts.google.com/specimen/Be+Vietnam+Pro">Be Vietnam Pro</a> của Lâm Bảo, Tony Lê, ViệtAnh Nguyễn; giấy phép SIL OFL 1.1, lấy từ Google Fonts.</p><p>Lí thuyết và câu hỏi dựa trên tài liệu của chủ trang, đã soát, sửa lại và viết thêm. Tranh được vẽ riêng bằng mã cho bộ trang này.</p></details></footer>
 </main>
-<script src="cau-hinh-theo-doi.js"></script><script src="theo-doi.js"></script>
+<script src="cau-hinh-theo-doi.js"></script><script src="khung-chat.js"></script><script src="theo-doi.js"></script>
 <script>
 const dots=(n,c)=>Array.from({length:n},(_,i)=>`<circle cx="${(i*83+17)%400}" cy="${(i*47+11)%190}" r="${1+i%3*.6}" fill="${c}"/>`).join('');
 const person=(x,skin,shirt,hat)=>`<g transform="translate(${x} 0)"><path d="M-34 150c0-32 14-42 34-42s34 10 34 42v60h-68z" fill="${shirt}"/><path d="M8 108c16 3 26 14 26 42v60H14z" fill="#0002"/><path d="M-8 96h16v16q-8 8-16 0z" fill="${skin}"/><circle cy="80" r="23" fill="${skin}"/><path d="M8 58.500a23 23 0 0 1 0 43q10-20 0-43z" fill="#0002"/><circle cx="-8" cy="81" r="2.600" fill="#2b1a10"/><circle cx="7" cy="81" r="2.600" fill="#2b1a10"/><path d="M-7 89q6 6 12 0" stroke="#2b1a10" stroke-width="2.400" fill="none" stroke-linecap="round"/>${hat}</g>`;
@@ -118,8 +158,8 @@ function ve(){
   const q=tron($('tim').value.trim());let tong=0;
   const h=DS.map((t,i)=>{const n=thuoc(t);tong+=n;if(q&&!tron(`${t.so} ${t.ten} ${t.tim}`).includes(q))return'';
     return`<a class="the" href="./${t.f}" style="--c:${t.c};--d:${t.d};animation-delay:${Math.min(i,8)*40}ms"><div class="anh">${TRANH[i]}<span class="so">${t.so}</span></div><div class="chan"><h2>${esc(t.ten)}</h2><small>${n}/${t.n} câu</small><div class="bar"><i style="transform:scaleX(${n/t.n})"></i></div></div></a>`}).join('');
-  $('luoi').innerHTML=h||'';$('luoi').hidden=!h;$('trong')?.remove();
+  $('luoi').innerHTML=h||'';$('luoi').hidden=!h;const tr=$('trong');if(tr)tr.parentNode.removeChild(tr);
   if(!h)$('luoi').insertAdjacentHTML('afterend','<p class="trong" id="trong">Không có bài nào khớp.</p>');
   $('stat').textContent=`Đã thuộc ${tong} trên ${DS.reduce((a,t)=>a+t.n,0)} câu`}
-$('tim').oninput=()=>{$('luoi').classList.add('yen');ve()};addEventListener('pageshow',ve);ve();if(window.TD){$('quanSat').hidden=false;TD.dang({k:'chon',bai:''});document.querySelector('footer').insertAdjacentHTML('beforeend','<a href="./giao-vien.html" style="display:inline-block;padding:12px 0">Trang theo dõi cho giáo viên</a>');document.querySelector('footer details').insertAdjacentHTML('beforeend',`<p>Tên và bài làm của bạn được gửi cho thầy cô. Gửi kết quả bằng <a href="https://github.com/firebase/firebase-js-sdk">Firebase JavaScript SDK</a> 12.0.0 của Google; giấy phép Apache 2.0.</p>`)}
+$('tim').oninput=()=>{$('luoi').classList.add('yen');ve()};addEventListener('pageshow',ve);ve();if(window.TD){$('quanSat').hidden=false;TD.dang({k:'chon',bai:''});document.querySelector('footer').insertAdjacentHTML('beforeend','<a href="./giao-vien.html" style="display:inline-block;padding:12px 0">Trang theo dõi cho giáo viên</a>');document.querySelector('footer details').insertAdjacentHTML('beforeend',`<p>Tên và bài làm của bạn được gửi cho thầy cô. Gửi kết quả bằng <a href="https://github.com/firebase/firebase-js-sdk">Firebase JavaScript SDK</a> 9.23.0 của Google; giấy phép Apache 2.0.</p>`)}
 </script></body></html>
