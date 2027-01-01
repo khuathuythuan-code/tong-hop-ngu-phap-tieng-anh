@@ -3,10 +3,18 @@
 // hs/{mã}: {ten, tao, cuoi, noi:{phiên}, dang}    bai/{mã}/{lúc bắt đầu}: một bài làm, xem tdGui trong trang bài học
 (()=>{
 if(location.hash=='#xem')return; // giáo viên đang xem trang này trong giao-vien.html
-const SDK='https://www.gstatic.com/firebasejs/9.23.0/firebase-',TEN='trac-nghiem-ten',GUI='trac-nghiem-cho-gui',THU='trac-nghiem-thu',cfg=window.TD_FIREBASE;
-const doc=(k,m)=>{try{return JSON.parse(localStorage.getItem(k))||m}catch(e){return m}},ghi=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return 1}catch(e){return 0}};
+// Giả lập học sinh: giáo viên bấm nút trong giao-vien.html, trang mở bằng index.html?gia-lap. Dùng y như học sinh nhưng không hỏi tên, không nối Firebase,
+// mọi thứ ghi vào sessionStorage của thẻ này (TD_KHO) nên không đụng tên và tiến độ đã lưu trên máy. Thoát hoặc đóng thẻ là mất hết.
+const GLK='trac-nghiem-gia-lap',coGL=()=>{try{return sessionStorage.getItem(GLK)=='1'}catch(e){return false}};
+let GL=/[?&]gia-lap\b/.test(location.search);
+if(GL)try{sessionStorage.clear();sessionStorage.setItem(GLK,'1');history.replaceState(null,'',location.pathname+location.hash)}catch(e){}
+GL=GL||coGL();const KHO=GL?window.TD_KHO=sessionStorage:null;
+const thoat=()=>{try{sessionStorage.clear()}catch(e){}location.href='./giao-vien.html'};
+addEventListener('pageshow',e=>{if(e.persisted&&coGL()!=GL)location.reload()});
+const SDK='https://www.gstatic.com/firebasejs/9.23.0/firebase-',TEN='trac-nghiem-ten',GUI='trac-nghiem-cho-gui',THU='trac-nghiem-thu',cfg=GL?null:window.TD_FIREBASE;
+const doc=(k,m)=>{try{return JSON.parse((KHO||localStorage).getItem(k))||m}catch(e){return m}},ghi=(k,v)=>{try{(KHO||localStorage).setItem(k,JSON.stringify(v));return 1}catch(e){return 0}};
 const phien='p'+Math.random().toString(36).slice(2,10);
-let ten='';try{ten=localStorage.getItem(TEN)||''}catch(e){}
+let ten='';if(GL)ten='Học sinh thử';else try{ten=localStorage.getItem(TEN)||''}catch(e){}
 
 // ---------- hai nơi lưu, cùng cách dùng: {id, sua(đường dẫn, các mục), dat(đường dẫn, giá trị)} ----------
 async function khoFirebase(){
@@ -19,7 +27,7 @@ async function khoFirebase(){
     ngheChat(nhan,san,loi){const q=c.query(r('chat/'+id),c.orderByKey(),c.limitToLast(150)),f=s=>nhan(s.key,s.val());c.onChildAdded(q,f,loi);c.onChildChanged(q,f);c.onValue(q,san,loi,{onlyOnce:true})}}}
 async function khoMay(){
   let id=doc(THU+'-ma','');if(!id){id='may'+Math.random().toString(36).slice(2,10);ghi(THU+'-ma',id)}
-  const bc='BroadcastChannel'in window?new BroadcastChannel(THU):null;
+  const bc=!GL&&'BroadcastChannel'in window?new BroadcastChannel(THU):null;
   const doi=f=>{const d=doc(THU,{hs:{},bai:{}});f(d);const b=d.bai[id]||{};for(const t of Object.keys(b).sort().slice(0,-30))delete b[t];ghi(THU,d);if(bc)bc.postMessage(1)};
   const sua=async(p,v)=>doi(d=>{const o=d.hs[id]=d.hs[id]||{};for(const k in v){const[x,y]=k.split('/');if(!y)o[x]=v[k];else{o[x]=o[x]||{};if(v[k]==null)delete o[x][y];else o[x][y]=v[k]}}});
   const nhip=()=>{if(ten)sua('',{ten,cuoi:Date.now(),['noi/'+phien]:Date.now()})};
@@ -42,7 +50,7 @@ addEventListener('pagehide',()=>{if(Object.keys(moi).length)gui()});
 // ---------- chat với thầy. chat/{mã học sinh}/{mã tin}: {tu:'hs'|'gv', nd, t, loai:'hoi' nếu bấm nút Hỏi thầy, và câu đính kèm tr:trang, b:bài, c:câu, s:số câu, bai, de} ----------
 const TIN={},ngheTin=[],DOC='trac-nghiem-chat-doc';let kc=null,chatMo=0,chatDau=1;
 const dsTin=()=>Object.keys(TIN).sort().map(k=>TIN[k]),tinMoi=()=>dsTin().filter(m=>m.tu=='gv'&&m.t>doc(DOC,0));
-function veChat(){if(!kc)return;if(kc.dangMo){ghi(DOC,Math.max(0,...dsTin().map(m=>m.t)));kc.ve({tieu:'Thầy',phu:'Hỏi bài hoặc xem thầy nhắn',tin:dsTin()})}kc.so(tinMoi().length);ngheTin.forEach(f=>f())}
+function veChat(){if(!kc)return;if(kc.dangMo){ghi(DOC,Math.max(0,...dsTin().map(m=>m.t)));kc.ve({tieu:'Thầy',phu:GL?'Đang giả lập, tin không gửi đi':'Hỏi bài hoặc xem thầy nhắn',tin:dsTin()})}kc.so(tinMoi().length);ngheTin.forEach(f=>f())}
 const guiTin=m=>kho.them(JSON.parse(JSON.stringify({tu:'hs',...m})));
 function moChat(){if(chatMo||!window.KhungChat)return;chatMo=1;
   kho.ngheChat((k,m)=>{const moi=!TIN[k];if(!m||!m.tu)return;TIN[k]=m;if(kc)veChat();if(moi&&!chatDau&&m.tu=='gv'&&kc&&!kc.dangMo)kc.bao(m.c?'Thầy nhắn về một câu':'Thầy nhắn',m.nd,()=>kc.mo())},
@@ -63,15 +71,16 @@ function hoi(){
     hop.addEventListener('cancel',e=>{if(!ten)e.preventDefault()});hop.addEventListener('close',()=>{if(!ten)hoi()})}
   hop.querySelector('h2').textContent=ten?'Đổi tên':'Bạn tên là gì?';hop.querySelector('[type=submit]').textContent=ten?'Lưu tên':'Vào học';hop.querySelector('.b').hidden=!ten;hop.querySelector('.l').textContent='';
   hop.querySelector('input').value=ten;if(!hop.open)hop.showModal()}
-const hien=()=>document.querySelectorAll('[data-td-ten]').forEach(e=>{e.hidden=!ten;e.innerHTML='<span></span><b>Đổi tên</b>';e.firstChild.textContent=ten;e.onclick=hoi});
+const hien=()=>document.querySelectorAll('[data-td-ten]').forEach(e=>{e.hidden=!ten;e.innerHTML='<span></span><b>'+(GL?'Thoát':'Đổi tên')+'</b>';e.firstChild.textContent=GL?'Đang giả lập':ten;e.onclick=GL?thoat:hoi});
 
-const TD=window.TD={ten,that:!!cfg,
+const TD=window.TD={ten,that:!!cfg||GL,giaLap:GL,thoat,
   khiCoTen:f=>ten?f():choTen.push(f),
   bai(a){moi[a.t]=JSON.parse(JSON.stringify(a));if(!h1)h1=setTimeout(gui,700)},
   dang(x){dang=x;if(!h2)h2=setTimeout(guiDang,500)},
-  chat:{hoi:m=>{const g=guiTin({loai:'hoi',nd:'Em hỏi câu này',...m});g.then(()=>{},()=>kc.bao('Chưa gửi được câu hỏi','Kiểm tra mạng rồi bấm Hỏi thầy lại nhé.',()=>{}));kc.bao('Đã báo cho thầy','Bấm vào đây nếu muốn ghi thêm.',()=>kc.mo(m))},mo:m=>kc.mo(m),
+  chat:{hoi:m=>{const g=guiTin({loai:'hoi',nd:'Em hỏi câu này',...m});g.then(()=>{},()=>kc.bao('Chưa gửi được câu hỏi','Kiểm tra mạng rồi bấm Hỏi thầy lại nhé.',()=>{}));kc.bao(GL?'Đang giả lập, câu hỏi không gửi đi':'Đã báo cho thầy','Bấm vào đây nếu muốn ghi thêm.',()=>kc.mo(m))},mo:m=>kc.mo(m),
     daHoi:(tr,b,c)=>dsTin().some(m=>m.loai=='hoi'&&m.tr==tr&&m.b==b&&m.c==c),nx:(tr,c)=>dsTin().filter(m=>m.tu=='gv'&&m.tr==tr&&m.c==c),nghe:f=>ngheTin.push(f)},
   daGui:t=>!moi[t]&&!doc(GUI,{})[t],khiGui:f=>nghe.push(f)};
+if(GL)themCss('body::after{content:"";position:fixed;top:0;right:0;bottom:0;left:0;border:4px solid #ff9d2e;pointer-events:none;z-index:2147483000}');
 const mo=()=>{hien();if(ten)ketNoi();else hoi()};
 document.readyState=='loading'?document.addEventListener('DOMContentLoaded',mo):mo();
 })();

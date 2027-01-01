@@ -33,6 +33,10 @@ Các giá trị này được phép công khai, dữ liệu được bảo vệ 
 - Nút **Hỏi thầy** và bong bóng chat chỉ hiện khi luật trên Firebase đã có phần `chat`. Nếu bạn đã làm các bước trên từ trước: mở Realtime Database, thẻ **Rules**, xóa hết, dán lại nội dung `luat-firebase.json` rồi bấm **Publish**. Dữ liệu cũ giữ nguyên.
 - Em bấm Hỏi thầy thì trang theo dõi hiện thông báo. Bấm vào thông báo để mở đúng câu đó, rồi bấm **Trình chiếu** nếu muốn chiếu lên bảng.
 
+## Giả lập học sinh
+- Bấm **Giả lập học sinh** trong trang theo dõi để tự làm bài như học sinh. Trang không hỏi tên, không gửi bài, tin nhắn hay câu hỏi nào lên trang theo dõi, và không đụng tên, tiến độ đã lưu trên máy.
+- Khi đang giả lập, màn hình có viền cam. Bấm **Thoát** ở trang chủ hoặc **Thoát giả lập** ở trang bài học để về trang theo dõi. Mỗi lần vào giả lập là bắt đầu lại từ đầu.
+
 ## Cần biết
 - Mỗi trình duyệt là một học sinh. Một em dùng hai máy sẽ thành hai panel; hai em dùng chung một trình duyệt sẽ chung một panel.
 - Mất mạng thì bài được giữ trên máy học sinh (20 bài gần nhất) và tự gửi khi vào lại trang.
