@@ -83,7 +83,7 @@ dialog{border:0;border-radius:20px;padding:22px;width:min(92vw,420px);color:var(
 <dialog id="hoi" aria-labelledby="hoiT"><h2 id="hoiT"></h2><p id="hoiP"></p><div><button class="nut" id="hoiN">Không xóa</button><button class="nut xoa" id="hoiY">Xóa</button></div></dialog>
 <script src="cau-hinh-theo-doi.js"></script><script src="khung-chat.js"></script>
 <script>
-{
+(()=>{ // phải bọc bằng hàm: khối { } trần làm Safari 15 (iOS 15.8) không thấy biến của khối từ trong hàm
 const $=id=>document.getElementById(id),esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),lay=(o,...k)=>k.reduce((a,x)=>a==null?a:a[x],o);
 const cfg=window.TD_FIREBASE,CONG_KHAI=!!(cfg&&window.TD_CONG_KHAI),SDK='https://www.gstatic.com/firebasejs/9.23.0/firebase-',THU='trac-nghiem-thu';
 const doc=(k,m)=>{try{const x=JSON.parse(localStorage.getItem(k));return x==null?m:x}catch(e){return m}},ghi=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
@@ -362,5 +362,5 @@ const doiLoc=e=>{const k=e.target.dataset.l,x=e.target.dataset.x,v=e.target.valu
 document.addEventListener('change',doiLoc);$('tim').oninput=()=>ve1();$('nd').addEventListener('input',e=>{if(e.target.dataset.l=='tim')doiLoc(e)});
 addEventListener('hashchange',()=>{L.tim='';locKhoa='';const[a,id]=duong();if(chatVoi&&HS[id]&&id!=chatVoi&&a=='lam')chatVoi=id;ve1();$('nd').scrollTop=0});
 L.tim='';veChuong();chay();
-}
+})();
 </script></body></html>

@@ -360,7 +360,7 @@ const RAW=[
    ["hoi", "Chọn câu mời ĐÚNG ngữ pháp:", "Would you like to go out?", "Would you like/love + to Vo? là cấu trúc đúng.", "Bạn có muốn đi chơi không?", "Would you like to go out?", "Would you love going out?", "Would you mind to go out?", "Would you like going out?"]]}]}];
 </script>
 <script>
-{
+(()=>{ // phải bọc bằng hàm: khối { } trần làm Safari 15 (iOS 15.8) không thấy biến của khối từ trong hàm
 const UNITS=RAW.map(({n,t,e,c,d,l,lt})=>({n,t,e,c,d,l,lt}));
 const W={};
 UNITS.forEach((u,a)=>{let i=0;u.pt=RAW[a].parts.map(p=>p.ten);u.plt=RAW[a].parts.map(p=>p.lt||'');u.tt=RAW[a].parts.map(p=>p.tt);
@@ -846,5 +846,5 @@ function xVe(x){
   if(moi&&x.che=='ca'&&x.toi){const e=document.getElementById('kq'+soCau(W[x.cau],x.p)),b=$(`.chips [data-i="${x.cau}"]`);truot(e,x.toi==2);b.parentNode.scrollLeft=b.offsetLeft-b.parentNode.offsetLeft-120;b.parentNode.scrollTop=b.offsetTop-b.parentNode.offsetTop-40}}
 act.xLui=()=>xBuoc(-1);act.xToi=()=>xBuoc(1);
 if(XEM){document.documentElement.classList.add('xem');window.XEMBAI={ve:xVe}}else route();
-}
+})();
 </script></body></html>

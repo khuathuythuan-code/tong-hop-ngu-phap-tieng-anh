@@ -371,7 +371,7 @@ const RAW=[
    ["hoi", "The boys ______ around the park every morning, but yesterday they ______ faster.", "The boys run around the park every morning, but yesterday they ran faster.", "HTĐ: run; QKĐ (yesterday): V2 = ran.", "Sáng nào các cậu bé cũng chạy quanh công viên, nhưng hôm qua họ chạy nhanh hơn.", "run / ran", "ran / run", "run / runned", "ran / ran"]]}]}];
 </script>
 <script>
-{
+(()=>{ // phải bọc bằng hàm: khối { } trần làm Safari 15 (iOS 15.8) không thấy biến của khối từ trong hàm
 const UNITS=RAW.map(({n,t,e,c,d,l,lt})=>({n,t,e,c,d,l,lt}));
 const W={};
 UNITS.forEach((u,a)=>{let i=0;u.pt=RAW[a].parts.map(p=>p.ten);u.plt=RAW[a].parts.map(p=>p.lt||'');u.tt=RAW[a].parts.map(p=>p.tt);
@@ -857,5 +857,5 @@ function xVe(x){
   if(moi&&x.che=='ca'&&x.toi){const e=document.getElementById('kq'+soCau(W[x.cau],x.p)),b=$(`.chips [data-i="${x.cau}"]`);truot(e,x.toi==2);b.parentNode.scrollLeft=b.offsetLeft-b.parentNode.offsetLeft-120;b.parentNode.scrollTop=b.offsetTop-b.parentNode.offsetTop-40}}
 act.xLui=()=>xBuoc(-1);act.xToi=()=>xBuoc(1);
 if(XEM){document.documentElement.classList.add('xem');window.XEMBAI={ve:xVe}}else route();
-}
+})();
 </script></body></html>
