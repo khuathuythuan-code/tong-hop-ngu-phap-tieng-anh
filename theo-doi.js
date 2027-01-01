@@ -54,7 +54,7 @@ function veChat(){if(!kc)return;if(kc.dangMo){ghi(DOC,Math.max(0,...dsTin().map(
 const guiTin=m=>kho.them(JSON.parse(JSON.stringify({tu:'hs',...m})));
 function moChat(){if(chatMo||!window.KhungChat)return;chatMo=1;
   kho.ngheChat((k,m)=>{const moi=!TIN[k];if(!m||!m.tu)return;TIN[k]=m;if(kc)veChat();if(moi&&!chatDau&&m.tu=='gv'&&kc&&!kc.dangMo)kc.bao(m.c?'Thầy nhắn về một câu':'Thầy nhắn',m.nd,()=>kc.mo())},
-    ()=>{chatDau=0;kc=KhungChat({ben:'hs',gui:(nd,c)=>guiTin({nd,...c}),khiMo:veChat});document.body.classList.add('co-chat');veChat();const n=tinMoi();if(n.length)kc.bao('Thầy có '+n.length+' tin nhắn mới',n[n.length-1].nd,()=>kc.mo())},
+    ()=>{chatDau=0;kc=KhungChat({ben:'hs',chonCau:m=>{if(TD.chat.toi)TD.chat.toi(m);else if(/^[\w-]+\.html$/.test(m.tr||''))location.href='./'+m.tr+'#thay-'+m.b+'-'+encodeURIComponent(m.c)},gui:(nd,c)=>guiTin({nd,...c}),khiMo:veChat});document.body.classList.add('co-chat');veChat();const n=tinMoi();if(n.length)kc.bao('Thầy có '+n.length+' tin nhắn mới',n[n.length-1].nd,()=>kc.mo())},
     e=>console.warn('Chưa bật được chat, luật Firebase chưa có phần chat:',e.message))}
 
 // ---------- hỏi tên ----------
@@ -77,7 +77,7 @@ const TD=window.TD={ten,that:!!cfg||GL,giaLap:GL,thoat,
   khiCoTen:f=>ten?f():choTen.push(f),
   bai(a){moi[a.t]=JSON.parse(JSON.stringify(a));if(!h1)h1=setTimeout(gui,700)},
   dang(x){dang=x;if(!h2)h2=setTimeout(guiDang,500)},
-  chat:{hoi:m=>{const g=guiTin({loai:'hoi',nd:'Em hỏi câu này',...m});g.then(()=>{},()=>kc.bao('Chưa gửi được câu hỏi','Kiểm tra mạng rồi bấm Hỏi thầy lại nhé.',()=>{}));kc.bao(GL?'Đang giả lập, câu hỏi không gửi đi':'Đã báo cho thầy','Bấm vào đây nếu muốn ghi thêm.',()=>kc.mo(m))},mo:m=>kc.mo(m),
+  chat:{hoi:m=>{const g=guiTin({loai:'hoi',nd:'Em hỏi câu này',...m});g.then(()=>{},()=>kc.bao('Chưa gửi được câu hỏi','Kiểm tra mạng rồi bấm Hỏi thầy lại nhé.',()=>{}));kc.bao(GL?'Đang giả lập, câu hỏi không gửi đi':'Đã báo cho thầy','Bấm vào đây nếu muốn ghi thêm.',()=>kc.mo(m))},mo:m=>kc.mo(m),dong:()=>kc.dong(),bao:(t,nd)=>kc.bao(t,nd,()=>{}),
     daHoi:(tr,b,c)=>dsTin().some(m=>m.loai=='hoi'&&m.tr==tr&&m.b==b&&m.c==c),nx:(tr,c)=>dsTin().filter(m=>m.tu=='gv'&&m.tr==tr&&m.c==c),nghe:f=>ngheTin.push(f)},
   daGui:t=>!moi[t]&&!doc(GUI,{})[t],khiGui:f=>nghe.push(f)};
 if(GL)themCss('body::after{content:"";position:fixed;top:0;right:0;bottom:0;left:0;border:4px solid #ff9d2e;pointer-events:none;z-index:2147483000}');

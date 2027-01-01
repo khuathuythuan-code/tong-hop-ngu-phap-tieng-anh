@@ -29,7 +29,7 @@ button,select,input{font:600 15px "Be Vietnam Pro",sans-serif;color:inherit}butt
 #emD{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:0 8px 80px}
 .dong{display:flex;align-items:center;gap:11px;width:100%;border:0;background:none;text-align:left;border-radius:14px;padding:10px;min-height:62px;font-weight:500}.dong:hover{background:#f0f7fb}.dong[aria-current]{background:var(--l)}
 .dong span{flex:1}.dong b{display:block;font-size:16px;font-weight:700;overflow-wrap:break-word}.dong small{display:block;font-size:13px;line-height:1.4;color:var(--soft)}.dong small.lam{color:var(--d);font-weight:600}
-.dong em{font:700 13px/24px "Be Vietnam Pro",sans-serif;border-radius:12px;padding:0 9px;background:var(--sun);color:#4a3200;flex:none}.dong i.so{font:700 15px "Be Vietnam Pro",sans-serif;color:var(--soft);flex:none}
+.dong em{font:700 13px/24px "Be Vietnam Pro",sans-serif;border-radius:12px;padding:0 9px;background:var(--sun);color:#4a3200;flex:none}.dong .ems{flex:none;display:flex;flex-direction:column;gap:4px;text-align:center}.dong em.n{background:#d42e2a;color:#fff}.dong i.so{font:700 15px "Be Vietnam Pro",sans-serif;color:var(--soft);flex:none}
 .nhom{font:600 13px "Be Vietnam Pro",sans-serif;color:var(--soft);padding:12px 10px 4px}
 /* vùng chính */
 #nd{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:22px 24px 90px}#nd>*{max-width:1180px;margin-left:auto;margin-right:auto}#nd.hep>*{max-width:760px}
@@ -61,7 +61,7 @@ th{padding:0;white-space:nowrap;background:#f3f8fb}th button{width:100%;min-heig
 #toast{position:fixed;right:18px;bottom:84px;z-index:50;display:grid;gap:10px;width:340px;max-width:calc(100% - 32px)}
 .tb{display:block;background:#fff;border-radius:16px;padding:12px 16px 12px 20px;box-shadow:0 10px 30px #062f4747,0 0 0 1px var(--vien);animation:vao .25s ease-out;text-align:left;border:0;width:100%;position:relative;font-weight:500;font-size:14px}
 .tb::before{content:"";position:absolute;left:8px;top:12px;bottom:12px;width:5px;border-radius:4px;background:var(--c)}.tb.xong::before{background:var(--ok)}.tb.hoi{background:#fff8dc;box-shadow:0 10px 30px #062f4747,0 0 0 2px var(--sun)}.tb.hoi::before{background:#e0a800}.tb b{display:block;font-weight:700;font-size:15px}
-.chat-mo #toast{right:402px}.trinh #toast{top:66px;bottom:auto}
+.chat-mo #toast{right:16px;bottom:auto;top:12px}.chat-mo #toast .tb:nth-child(n+2){display:none}.trinh #toast{top:66px;bottom:auto}
 @keyframes vao{from{transform:translateX(30px);opacity:0}}
 dialog{border:0;border-radius:20px;padding:22px;width:min(92vw,420px);color:var(--ink)}dialog::backdrop{background:#062f4788}dialog p{margin:8px 0 18px}dialog div{display:flex;gap:10px;justify-content:flex-end}
 .vaocua{max-width:460px;margin:12vh auto 0;background:#fff;border-radius:22px;padding:28px}.vaocua h2{font-size:28px}.vaocua p{margin:8px 0 18px}.vaocua .loi{color:#a8201d;margin:14px 0 0}
@@ -188,18 +188,31 @@ const locHtml=(cac,k)=>{const sl=(id,ds,v,ten)=>`<select data-l="${id}" aria-lab
 let CHAT={};const daDoc=doc('gv-doc',{}),daXong=doc('gv-xong',{});
 const tinCua=id=>Object.keys(CHAT[id]||{}).sort().map(k=>({...CHAT[id][k],k}));
 const moiCua=id=>tinCua(id).filter(m=>m.tu=='hs'&&m.t>(daDoc[id]||0)).length;
+const chuaDoc=id=>tinCua(id).filter(m=>m.tu=='hs'&&m.loai!='hoi'&&m.t>(daDoc[id]||0)).length; // tin chữ chưa đọc, câu hỏi thì đếm riêng ở choTl
 const nhanTin=(id,k,m,dau)=>{if(!m||!m.tu||!m.t)return;const moi=!lay(CHAT,id,k);(CHAT[id]=CHAT[id]||{})[k]=m;ve();if(moi&&!dau&&m.tu=='hs')baoTin(id,{...m,k})};
 // câu đang chờ: em bấm Hỏi thầy mà thầy chưa nhắn lại về câu đó và chưa bấm Xong
 const choTl=()=>Object.keys(CHAT).filter(id=>HS[id]).flatMap(id=>{const l=tinCua(id);return l.filter((m,i)=>m.loai=='hoi'&&!daXong[m.k]&&Date.now()-m.t<7*864e5&&!l.slice(i+1).some(x=>x.tu=='gv'&&x.c==m.c&&x.tr==m.tr)).map(m=>({id,m}))}).sort((a,b)=>b.m.t-a.m.t);
-let chatVoi=null,kc=null;
-function veChat(){if(!kc)return;if(chatVoi&&!HS[chatVoi])chatVoi=null;
-  if(kc.dangMo){if(chatVoi){const l=tinCua(chatVoi);daDoc[chatVoi]=Math.max(0,...l.map(m=>m.t));if(!mau)ghi('gv-doc',daDoc);kc.ve({tieu:HS[chatVoi].ten,phu:online(HS[chatVoi])?'Đang mở trang':'Nghỉ '+cach(HS[chatVoi].cuoi)+'. Em sẽ thấy tin khi vào lại',tin:l})}
-    else kc.ve({tieu:'Tin nhắn',ds:Object.keys(HS).map(id=>{const l=tinCua(id),c=l.at(-1);return{id,ten:HS[id].ten,t:c?c.t:0,moi:moiCua(id),cuoi:c?(c.tu=='gv'?'Bạn: ':'')+c.nd:'Chưa có tin nhắn'}}).sort((a,b)=>b.t-a.t||a.ten.localeCompare(b.ten,'vi'))})}
+// Đã đọc hay chưa: chỉ tính là đã đọc khi bấm mở khung chat của em đó, hoặc bấm, gõ trong khung đang mở. Chọn em ở danh sách ngoài, hay tin tới lúc khung đang mở, đều chưa tính
+let kc=null;const CUA={},NHAP={}; // CUA[mã]: khung chat đang mở, NHAP[mã]: tin đang gõ dở của khung đã đóng
+const danhDau=id=>{const t=Math.max(0,...tinCua(id).filter(m=>m.tu=='hs').map(m=>m.t));if(t<=(daDoc[id]||0))return;daDoc[id]=t;if(!mau)ghi('gv-doc',{...doc('gv-doc',{}),[id]:t});ve()};
+addEventListener('storage',e=>{if(e.key=='gv-doc'&&!mau){const m=doc('gv-doc',{});for(const id in m)daDoc[id]=Math.max(daDoc[id]||0,m[id]);ve()}});
+function veChat(){if(!kc)return;
+  if(kc.dangMo){const[a,xem]=duong();kc.ve({tieu:'Tin nhắn',ds:Object.keys(HS).map(id=>{const l=tinCua(id),c=l.at(-1);return{id,ten:HS[id].ten,t:c?c.t:0,moi:moiCua(id),mo:!!CUA[id],xem:id==xem&&a!='cau',cuoi:c?(c.tu=='gv'?'Bạn: ':'')+c.nd:'Chưa có tin nhắn'}}).sort((a,b)=>b.xem-a.xem||b.t-a.t||a.ten.localeCompare(b.ten,'vi'))})}
+  for(const id of Object.keys(CUA)){const k=CUA[id];if(!HS[id]){k.dong();continue}k.ve({tieu:HS[id].ten,phu:online(HS[id])?'Đang mở trang':'Nghỉ '+cach(HS[id].cuoi)+'. Em sẽ thấy tin khi vào lại',tin:tinCua(id)});k.so(moiCua(id))}
   kc.so(Object.keys(HS).reduce((s,id)=>s+moiCua(id),0))}
-function moChat(){$('baoChat').hidden=true;if(kc)return veChat();kc=KhungChat({ben:'gv',khiMo:veChat,khiDong:()=>{chatVoi=null;ve()},lui:()=>{chatVoi=null;veChat()},chonEm:id=>{chatVoi=id;veChat()},
-  chonCau:m=>{location.hash=duong1('lam',chatVoi,m.b,m.c)},gui:(nd,c)=>{const m=c?{tr:c.tr,b:c.b,c:c.c,s:c.s,bai:c.bai,de:c.de}:{};return nguon.gui(chatVoi,JSON.parse(JSON.stringify({tu:'gv',nd,...m})))}});
-  kc.nut.addEventListener('click',()=>{const[a,id]=duong();if(HS[id]&&a!='cau'){chatVoi=id;veChat()}},true);veChat()}
-const nhanVoi=(id,c)=>{if(!kc)return;chatVoi=id;kc.mo(c||null)};
+// xếp các khung từ phải sang trái, cạnh danh sách. Hết chỗ thì đóng khung lâu chưa đụng tới, tin gõ dở được giữ lại. Điện thoại chỉ đủ chỗ một khung, nằm đè lên danh sách
+function xepCua(){
+  const hep=innerWidth<700,r0=hep?14:kc&&kc.dangMo?324:82,max=hep?1:Math.max(1,(innerWidth-r0-4)/330|0),ds=Object.keys(CUA);
+  ds.sort((a,b)=>CUA[b].luc-CUA[a].luc).slice(max).forEach(id=>CUA[id].dong());
+  Object.keys(CUA).sort((a,b)=>CUA[a].tt-CUA[b].tt).forEach((id,i)=>{CUA[id].bang.style.right=innerWidth<=600?'':r0+i*330+'px'});
+  document.body.classList.toggle('chat-mo',!!(kc&&kc.dangMo)||!!Object.keys(CUA).length)}
+let thuTu=0;
+function moCua(id,c){if(!kc||!HS[id])return;let k=CUA[id];
+  if(!k){k=CUA[id]=KhungChat({ben:'gv',cua:1,khiCham:()=>{k.luc=++thuTu;danhDau(id)},khiDong:()=>{if(k.nhap.trim())NHAP[id]=k.nhap;else delete NHAP[id];delete CUA[id];xepCua();ve()},
+    chonCau:m=>{location.hash=duong1('lam',id,m.b,m.c)},gui:(nd,c)=>{const m=c?{tr:c.tr,b:c.b,c:c.c,s:c.s,bai:c.bai,de:c.de}:{};return nguon.gui(id,JSON.parse(JSON.stringify({tu:'gv',nd,...m})))}});k.tt=++thuTu;if(NHAP[id])k.nhap=NHAP[id]}
+  k.luc=++thuTu;boTb(id);xepCua();danhDau(id);veChat();k.mo(c);veChat();k.cuoi()}
+function moChat(){$('baoChat').hidden=true;if(!kc){kc=KhungChat({ben:'gv',khiMo:()=>{boTb();xepCua();veChat()},khiDong:()=>{xepCua();ve()},chonEm:id=>moCua(id)});addEventListener('resize',xepCua)}veChat()}
+const nhanVoi=(id,c)=>moCua(id,c||undefined);
 
 // ---------- danh sách học sinh ----------
 let hen=0,locKhoa='';
@@ -214,7 +227,7 @@ function veEm(chonId){
   const [c,d]=L.xep.hs,o=Object.keys(HS);let ds=o.map(id=>({id,h:HS[id],a:dangLam(id),k:tong(baiCua(id))})).filter(x=>tron(x.h.ten).includes(q)&&(L.tt!='lam'||x.a)&&(L.tt!='on'||online(x.h)));
   ds=xep(ds,'hs',{moi:x=>(x.a?2e15:online(x.h)?1e15:+x.h.cuoi||0)-(x.a||online(x.h)?o.indexOf(x.id):0),ten:x=>cuoiTen(x.h.ten),bai:x=>x.k.bai,dung:x=>x.k.dung,sai:x=>x.k.sai,s:x=>x.k.s,tb:x=>x.k.tb,roi:x=>x.k.roi});
   const mot=x=>{const{id,h,a}=x,on=online(h);if(a)canNap([a.tr]);
-    return`<button class="dong" data-a="em" data-id="${esc(id)}" data-f="em${esc(id)}"${id==chonId?' aria-current="true"':''}><i class="ch ${on?'on':''}"></i><span><b>${esc(h.ten)}</b>${a?`<small class="lam">${a.cau?'Câu '+soCau(a,a.cau)+', đã làm '+a.da+'/'+a.tong:'Đã nộp lượt '+a.luot}</small><small>${esc(a.bai)}</small>`:`<small>${on?lay(h,'dang','k')=='doc'?'Đang đọc '+esc(h.dang.bai):'Đang mở trang':'Nghỉ '+cach(h.cuoi)}</small>`}</span>${SO[c]?`<i class="so">${SO[c](x)}</i>`:''}${cho[id]?`<em>Hỏi ${cho[id]}</em>`:moiCua(id)?`<em>Nhắn ${moiCua(id)}</em>`:''}</button>`};
+    return`<button class="dong" data-a="em" data-id="${esc(id)}" data-f="em${esc(id)}"${id==chonId?' aria-current="true"':''}><i class="ch ${on?'on':''}"></i><span><b>${esc(h.ten)}</b>${a?`<small class="lam">${a.cau?'Câu '+soCau(a,a.cau)+', đã làm '+a.da+'/'+a.tong:'Đã nộp lượt '+a.luot}</small><small>${esc(a.bai)}</small>`:`<small>${on?lay(h,'dang','k')=='doc'?'Đang đọc '+esc(h.dang.bai):'Đang mở trang':'Nghỉ '+cach(h.cuoi)}</small>`}</span>${SO[c]?`<i class="so">${SO[c](x)}</i>`:''}${cho[id]||chuaDoc(id)?`<span class="ems">${cho[id]?`<em>Hỏi ${cho[id]}</em>`:''}${chuaDoc(id)?`<em class="n">Nhắn ${chuaDoc(id)}</em>`:''}</span>`:''}</button>`};
   const lam=ds.filter(x=>x.a),con=ds.filter(x=>!x.a),h=!ds.length?`<p class="nhom">${o.length?'Không có học sinh nào khớp.':'Chưa có học sinh nào. Gửi link trang bài học cho các em, em nào ghi tên thì hiện ở đây.'}</p>`:c=='moi'?(lam.length?`<h2 class="nhom">Đang làm bài (${lam.length})</h2>${lam.map(mot).join('')}`:'')+(con.length?`<h2 class="nhom">${lam.length?'Các em khác':'Chưa em nào đang làm bài'}</h2>${con.map(mot).join('')}`:''):ds.map(mot).join('');
   dat($('emD'),h);
   dat($('xepHs'),`<select data-l="tt" aria-label="Lọc học sinh">${[['','Mọi học sinh'],['lam','Đang làm bài'],['on','Đang mở trang']].map(([x,t])=>`<option value="${x}"${x==L.tt?' selected':''}>${t}</option>`).join('')}</select><select data-l="xep" data-k="hs" aria-label="Xếp theo">${XEP.hs.map(([x,t])=>`<option value="${x}"${x==c?' selected':''}>Xếp theo: ${t}</option>`).join('')}</select><button class="nut" data-a="chieu" data-k="hs">${d<0?'↓ Giảm dần':'↑ Tăng dần'}</button>`)}
@@ -319,12 +332,13 @@ const cauTb=s=>{const a=lay(BAI,s.id,s.t),h=HS[s.id];if(!a||!h)return null;retur
 function popup(lop,tieu,nd,f,ms,kg){
   const b=document.createElement('button');b.className='tb '+lop;b.innerHTML=`<b>${esc(tieu)}</b>${esc(nd)}`;b.onclick=()=>{b.remove();f()};
   $('toast').prepend(b);while($('toast').children.length>4)$('toast').lastChild.remove();let h=setTimeout(()=>b.remove(),ms);b.onmouseenter=b.onfocus=()=>clearTimeout(h);b.onmouseleave=b.onblur=()=>h=setTimeout(()=>b.remove(),4000);
-  keu(kg);if(document.hidden&&am&&window.Notification&&Notification.permission=='granted')try{new Notification(tieu,{body:nd})}catch(e){}}
+  keu(kg);if(document.hidden&&am&&window.Notification&&Notification.permission=='granted')try{new Notification(tieu,{body:nd})}catch(e){}return b}
 function thongBao(s){setTimeout(()=>{ // chờ chút để nếu nộp là xong luôn thì chỉ hiện một popup
   if(trung(s))return;const c=cauTb(s);if(c)popup(s.loai=='x'?'xong':'',c[0],c[1],()=>{location.hash=duong1('lam',s.id,s.t)},9000,s.loai=='x'?1:0)},300)}
 function baoTin(id,m){const h=HS[id];if(!h)return;
   if(m.loai=='hoi')return popup('hoi',`${h.ten} hỏi câu ${m.s}`,`${m.bai}. ${m.de}`.slice(0,140),()=>{location.hash=duong1('lam',id,m.b,m.c)},30000,2);
-  if(!(kc&&kc.dangMo&&chatVoi==id))popup('hoi',`${h.ten} nhắn`,m.nd.slice(0,140),()=>nhanVoi(id),15000,2)}
+  if((CUA[id]||kc&&kc.dangMo)&&!document.hidden)keu(2);else popup('hoi',`${h.ten} nhắn`,m.nd.slice(0,140),()=>nhanVoi(id),15000,2).dataset.em=id} // đang mở chat thì đã có chấm đỏ, chỉ kêu
+const boTb=id=>document.querySelectorAll('#toast [data-em]').forEach(b=>{if(!id||b.dataset.em==id)b.remove()});
 const trung=s=>s.loai=='n'&&SK.some(x=>x.id==s.id&&x.t==s.t&&x.loai=='x'&&Math.abs(x.luc-s.luc)<3000);
 const dsTb=()=>SK.filter(s=>HS[s.id]&&!trung(s)).sort((a,b)=>b.luc-a.luc);
 const veChuong=()=>{$('nAm').textContent=am?'Tắt chuông':'Bật chuông'};
@@ -335,7 +349,7 @@ function noi(x){if(x)daNoi=true;$('chNoi').classList.toggle('on',!!x);$('ttNoi')
 function vao(){$('cua').innerHTML='';$('ben').hidden=false;ve()}
 function cua(loi='',sai=0){$('ben').hidden=true;$('chNoi').classList.remove('on');$('ttNoi').textContent=sai==2?'Chưa đọc được dữ liệu':'Chưa đăng nhập';
   $('cua').innerHTML=sai==2?`<div class="vaocua"><h2>Chưa mở được</h2><p>${esc(loi)}</p><button class="nut chinh" onclick="location.reload()">Thử lại</button></div>`:`<div class="vaocua"><h2>Đăng nhập</h2><p>Trang này chỉ dành cho giáo viên đã được cấp quyền.</p>${sai?'<button class="nut" data-a="ra">Đăng xuất tài khoản này</button>':'<button class="nut chinh" data-a="vao">Đăng nhập bằng Google</button>'}${loi?`<p class="loi" role="alert">${esc(loi)}</p>`:''}</div>`}
-const sach=()=>{HS={};BAI={};SK=[];CHAT={};for(const k in daThay)delete daThay[k]};
+const sach=()=>{for(const id of Object.keys(CUA))CUA[id].dong();HS={};BAI={};SK=[];CHAT={};for(const k in daThay)delete daThay[k]};
 async function chay(){
   if(nguon&&nguon.dung)nguon.dung();sach();$('ben').hidden=true;$('cua').innerHTML='';$('baoChat').hidden=true;
   $('bao').hidden=!!cfg&&!mau;$('baoC').textContent=mau?'Đang xem dữ liệu mẫu, không phải học sinh thật.':'Chưa nối Firebase. Trang chỉ thấy bài làm trên chính trình duyệt này, xem HUONG-DAN-THEO-DOI.md để nối.';$('nMau').textContent=mau?'Thoát dữ liệu mẫu':'Xem dữ liệu mẫu';
@@ -343,7 +357,7 @@ async function chay(){
   try{nguon=await nguonFirebase()}catch(e){cua('Không tải được Firebase, kiểm tra mạng hoặc cấu hình: '+e.message,CONG_KHAI?2:0)}}
 const doiChieu=k=>{L.xep[k]=[L.xep[k][0],-L.xep[k][1]];luuL();locKhoa='';ve1()};
 const act={
-  em:e=>{const a=dangLam(e.id)||ganNhat(e.id);location.hash=a?duong1('lam',e.id,a.t):duong1('em',e.id);if(kc&&kc.dangMo){chatVoi=e.id;veChat()}},
+  em:e=>{const a=dangLam(e.id)||ganNhat(e.id);location.hash=a?duong1('lam',e.id,a.t):duong1('em',e.id)},
   lam:e=>{location.hash=duong1('lam',e.id,e.t)},di:e=>{location.hash=e.h},nhan:e=>nhanVoi(e.id),
   xongHoi:e=>{daXong[e.k]=1;if(!mau)ghi('gv-xong',daXong);ve1()},
   che:e=>{NH.che=e.k;NH.toi=1;ve1()},anSo:()=>{XV.so=XV.so?0:1;luuXv();NH.toi=NH.cau?2:0;ve1()},anChon:()=>{XV.hc=XV.hc?0:1;luuXv();ve1()},theo:()=>{NH.theo=1;NH.luot=0;NH.cau='';NH.toi=1;ve1()},
@@ -360,7 +374,7 @@ const doiLoc=e=>{const k=e.target.dataset.l,x=e.target.dataset.x,v=e.target.valu
   if(x=='bai')return void(location.hash=duong1('lam',duong()[1],v));if(x=='luot'){NH.luot=+v;NH.theo=0;NH.cau='';return ve1()}
   if(!k)return;if(k=='xep'){L.xep[e.target.dataset.k]=[v,v=='ten'||v=='so'?1:-1];locKhoa=''}else L[k]=v;if(k!='tim')luuL();ve1()};
 document.addEventListener('change',doiLoc);$('tim').oninput=()=>ve1();$('nd').addEventListener('input',e=>{if(e.target.dataset.l=='tim')doiLoc(e)});
-addEventListener('hashchange',()=>{L.tim='';locKhoa='';const[a,id]=duong();if(chatVoi&&HS[id]&&id!=chatVoi&&a=='lam')chatVoi=id;ve1();$('nd').scrollTop=0});
+addEventListener('hashchange',()=>{L.tim='';locKhoa='';ve1();$('nd').scrollTop=0});
 L.tim='';veChuong();chay();
 })();
 </script></body></html>

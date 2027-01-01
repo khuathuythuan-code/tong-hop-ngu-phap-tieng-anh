@@ -178,7 +178,10 @@ dialog{border:0;border-radius:26px;padding:24px 20px;width:min(92vw,400px);color
 dialog h2{font-size:25px}dialog p{margin:8px 0 18px}
 /* kiểm tra */
 .kt{max-width:640px;margin:auto;min-height:100%;display:flex;flex-direction:column}
-.kbar{position:-webkit-sticky;position:sticky;top:0;z-index:3;background:var(--d);color:#fff;padding:10px 16px 0;box-shadow:0 0 0 100vmax var(--d);clip-path:inset(0 -100vmax)}
+.kbar{position:-webkit-sticky;position:sticky;top:0;z-index:3;background:var(--d);color:#fff;padding:10px 16px 0}
+/* nền tràn hai bên ở màn hình rộng. Đừng dùng box-shadow 100vmax cắt bằng clip-path: iPhone thật không cắt khi thanh đang dính, bóng che hết câu hỏi */
+@media(min-width:641px){.kbar{box-shadow:600px 0 0 var(--d),-600px 0 0 var(--d),1200px 0 0 var(--d),-1200px 0 0 var(--d)}}
+.nhay{box-shadow:0 0 0 4px var(--sun)!important}.kchon.mo{background:var(--l);color:var(--ink)}
 .kbar .r1{display:flex;align-items:center;gap:12px}.kbar .r1>div{flex:1}.kbar h1{font-size:21px}.kbar small{font-size:14px}
 .kbar time{font-variant-numeric:tabular-nums}
 .chips{display:flex;gap:6px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
@@ -529,7 +532,7 @@ function route(){
   if(h=='hoc'&&(S||D.cur)){S=S||D.cur;S.end?result():ask()}
   else if(ktRoute(h))S=null;
   else{S=null;m&&unit(m[1])?unitView(unit(m[1])):home()}
-  scrollTo(0,0);if(ti<0&&!location.hash.slice(1)){if(replay){replay=0;startTour(TOUR)}else if(D.remind){D.remind=0;save();startTour(REMIND)}else if(!daXem())TDo?TDo.khiCoTen(()=>{ghiXem();startTour()}):(ghiXem(),startTour())}}
+  scrollTo(0,0);if(choCau&&!/^#thay/.test(location.hash)){const c=choCau;choCau='';setTimeout(()=>hienCau(c),80)}if(ti<0&&!location.hash.slice(1)){if(replay){replay=0;startTour(TOUR)}else if(D.remind){D.remind=0;save();startTour(REMIND)}else if(!daXem())TDo?TDo.khiCoTen(()=>{ghiXem();startTour()}):(ghiXem(),startTour())}}
 addEventListener('hashchange',route);
 
 const FOOT=`<footer><details><summary>Ghi công và lưu trữ</summary><p>Tiến độ được lưu trong trình duyệt của máy này.${window.TD?' Tên và bài làm của bạn được gửi cho thầy cô.':''}</p>${window.TD?`<p>Gửi kết quả bằng <a href="https://github.com/firebase/firebase-js-sdk">Firebase JavaScript SDK</a> 9.23.0 của Google; giấy phép Apache 2.0.</p>`:''}<p>Phông chữ: <a href="https://fonts.google.com/specimen/Baloo+2">Baloo 2</a> của Ek Type và <a href="https://fonts.google.com/specimen/Be+Vietnam+Pro">Be Vietnam Pro</a> của Lâm Bảo, Tony Lê, ViệtAnh Nguyễn; giấy phép SIL OFL 1.1, lấy từ Google Fonts.</p><p>Lí thuyết và câu hỏi dựa trên tài liệu “các công thức khác.docx” của chủ trang, đã soát, sửa lại và viết thêm câu mới. Tranh, chú vẹt và âm thanh được tạo riêng bằng mã cho trang này. Giọng đọc do thiết bị cung cấp.</p></details></footer>`;
@@ -580,6 +583,7 @@ function start(m,u,p=0,ids){
   const custom=!!ids;
   ids=ids||(m=='weak'?weakOf(u).slice(0,15):(m=='all'?unit(u).w:unit(u).parts[p]).map(w=>w.id));
   if(!ids.length)return go(u?'unit-'+u:'');
+  if(m!='weak'&&ti<0)for(const id of ids){delete D.weak[id];delete D.known[id]} // làm lại từ đầu: số câu sai và đã thuộc của lần trước về 0 (thầy vẫn có bài cũ)
   if(m=='weak')for(const id of ids)D.weak[id]=D.weak[id]||{x:1,n:2};
   if(m=='weak')for(const id of ids)D.weak[id].n=2;
   S={m,u,p,sub:m=='weak'&&custom?p:-1,q:m=='part'&&unit(u).tt[p]?[...ids]:shuf(ids),n:ids.length,done:0,ok:0,tries:0,bad:[],combo:0,best:0,end:0,t:Date.now(),ch:{},nk:[],sk:[],roi:0,s:0};D.cur=S;save();tone(660,0,.1);tone(880,.08,.14);go('hoc')}
@@ -605,7 +609,7 @@ function answer(i){
   if(!Q||Q.lock)return;Q.lock=1;
   const w=Q.w,good=Q.o[i]===w.o[0],bs=app.querySelectorAll('.ans'),b=bs[i],ri=Q.o.indexOf(w.o[0]),r=b.getBoundingClientRect();
   bs.forEach((e,k)=>{e.style.animationDelay='0s';e.classList.add(k==ri?'ok':k==i?'no':'dim')});
-  {const gi=Math.min(3600,Math.max(1,Math.round((Date.now()-Q.t0)/1000)));S.s+=gi;(S.ch[w.id]=S.ch[w.id]||[]).push([w.auto?Q.o[i]:w.o.indexOf(Q.o[i]),good?1:0,gi,Q.peek?1:0,1]);moc(S,'c',w.id,w.auto?Q.o[i]:w.o.indexOf(Q.o[i]))}
+  {const gi=Math.min(3600,Math.max(1,Math.round((Date.now()-Q.t0)/1000)));S.s+=gi;(S.ch[w.id]=S.ch[w.id]||[]).push([w.auto?Q.o[i]:w.o.indexOf(Q.o[i]),good?1:0,gi,Q.peek?1:0,1]);moc(S,'c',w.id,w.auto?Q.o[i]:w.o.indexOf(Q.o[i]));(D.gan=D.gan||{})[w.id]=Q.o[i]}
   S.tries++;S.q.shift();
   if(good){S.ok++;S.combo++;S.best=Math.max(S.best,S.combo);D.known[w.id]=1;
     const k=D.weak[w.id];if(k&&!Q.peek&&--k.n<=0)delete D.weak[w.id];
@@ -689,13 +693,14 @@ if(D.kt&&ktWs(D.kt).length!=D.kt.n)D.kt=null; // trang đã sửa số câu thì
 D.ls=(D.ls||[]).filter(r=>ktWs(r).length==r.n);
 const ktCat=r=>({...r,v:r.v.map(({s,roi,c})=>({s,roi,c}))});
 const ktLuu=r=>{D.ls.unshift(ktCat(r));D.ls.length=Math.min(D.ls.length,40)};
+const ktCatDo=()=>{const r=D.kt;if(!r)return;if(!r.nop)r.v.pop();if(r.v.length)ktLuu(r);D.kt=null}; // cất bài kiểm tra dở vào lịch sử
 const dangKt=()=>location.hash=='#kiem-tra'&&D.kt&&!D.kt.nop;
 
 const ktD=document.getElementById('ktD'),ktC=document.getElementById('ktC');let ktMo;
 function ktHoi(u,p){
   const n=(p<0?u.w:u.parts[p]).length,mo=()=>{ktTen1.parentNode.hidden=!!TDo;ktMo=[u.n,p];ktDT.textContent=p<0?'Kiểm tra cả bài':'Kiểm tra phần '+(p+1);ktDP.textContent=`${n} câu. Làm câu nào trước cũng được, làm xong thì nộp bài. Câu sai phải làm lại, đúng hết mới hiện đáp án.`;try{ktTen0()}catch(e){}ktD.returnValue='';ktD.showModal()};
   if(!D.kt)return mo();
-  confirmBox('Bạn có bài kiểm tra đang dở',`${ktTen(D.kt)}. Làm bài mới thì bài dở được cất vào lịch sử.`,'Làm bài mới','Để sau',()=>{const r=D.kt;if(!r.nop)r.v.pop();if(r.v.length)ktLuu(r);D.kt=null;save();mo()})}
+  confirmBox('Bạn có bài kiểm tra đang dở',`${ktTen(D.kt)}. Làm bài mới thì bài dở được cất vào lịch sử.`,'Làm bài mới','Để sau',()=>{ktCatDo();save();mo()})}
 const ktTen0=()=>{ktTen1.value=LS().getItem(KTEN)||''},ktTen1=document.getElementById('ktTen');
 ktD.addEventListener('close',()=>{if(ktD.returnValue!='ok')return;const[u,p]=ktMo,ten=TDo?TDo.ten:ktTen1.value.trim();if(!TDo)try{LS().setItem(KTEN,ten)}catch(e){}
   const r={u,p,ten,t:Date.now(),nop:0,end:0},ws=ktWs(r);r.n=ws.length;r.nk=[];r.sk=[];r.v=[ktLuot(ws)];D.kt=r;save();tone(660,0,.1);tone(880,.08,.14);go('kiem-tra')});
@@ -729,7 +734,7 @@ function ktNop(){
   confirmBox(con.length?`Còn ${con.length} câu chưa làm`:'Nộp bài nhé?',con.length?'Câu bỏ trống được tính là sai.':'Nộp rồi thì không đổi được các câu đã chọn.',con.length?'Vẫn nộp bài':'Nộp bài',con.length?'Làm tiếp':'Xem lại',nop)}
 function ktXong(){
   const r=D.kt,s1=ktQ(r,1);r.end=Date.now();moc(r,'x');suKien(r,'x',dung1(r),r.n);tdKt();
-  for(const w of ktWs(r))if(s1.includes(w)){const k=D.weak[w.id]=D.weak[w.id]||{x:0,n:2};k.x+=ktSai(r,w);k.n=2;delete D.known[w.id]}else D.known[w.id]=1;
+  for(const w of ktWs(r))if(s1.includes(w)){D.weak[w.id]={x:ktSai(r,w),n:2};delete D.known[w.id]}else{D.known[w.id]=1;delete D.weak[w.id]} // chỉ tính bài vừa xong, không cộng lần trước
   const pc=dung1(r)/r.n*100,key=r.u+'-'+(r.p<0?'all':r.p);D.stars[key]=Math.max(D.stars[key]||0,pc>=90?3:pc>=70?2:1);
   ktLuu(r);D.kt=null;save();go('bao-cao-'+r.t);sWin();burst(innerWidth/2,innerHeight*.3,90,13)}
 // câu đang làm: câu vừa bấm, hoặc sau khi cuộn thì là câu ở ngang vạch đọc (vạch đi từ trên xuống dưới theo mức cuộn, để câu đầu và câu cuối đều có lúc được tính)
@@ -752,7 +757,7 @@ if(TDo&&TDo.that)TDo.khiGui(t=>{const e=document.getElementById('tdTt');if(e&&lo
 function baoCao(r,gui){
   theme(unit(r.u));const ws=ktWs(r),L=r.v.length,sai=ws.map(w=>[w,ktSai(r,w)]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]),dg=ws.filter(w=>!ktSai(r,w)),roi=r.v.reduce((a,v)=>a+v.roi,0);
   const chon=w=>r.v.map((v,k)=>ktQ(r,k).includes(w)?`<div class="kchon ${trung(w,v.c[w.id])?'ok':''}">Lượt ${k+1}: ${esc(chu(w,v.c[w.id]))}</div>`:'').join('');
-  const muc=(w,n)=>`<details><summary><b>${ktSo(r,w)}</b><span lang="${CFG.tieng||'vi'}">${de(w)}</span>${n?`<em>Sai ${n} lần</em>`:''}</summary><div class="trong">${chon(w)}${r.end?`<div class="kdap"><b>Đáp án: ${esc(w.o[0])}</b>${w.en!=w.o[0]?`<p class="ng" lang="${CFG.tieng||'vi'}">${esc(w.en)}</p>`:''}${w.ng?`<p>${esc(w.ng)}</p>`:''}${w.vi&&!w.auto?`<p>${esc(w.vi)}</p>`:''}</div>`:''}${gui?'':`<div class="kq" style="padding:0">${hoiNut(w,ktSo(r,w),r.t)}${gvNx(w)}</div>`}</div></details>`;
+  const muc=(w,n)=>`<details data-w="${w.id}"><summary><b>${ktSo(r,w)}</b><span lang="${CFG.tieng||'vi'}">${de(w)}</span>${n?`<em>Sai ${n} lần</em>`:''}</summary><div class="trong">${chon(w)}${r.end?`<div class="kdap"><b>Đáp án: ${esc(w.o[0])}</b>${w.en!=w.o[0]?`<p class="ng" lang="${CFG.tieng||'vi'}">${esc(w.en)}</p>`:''}${w.ng?`<p>${esc(w.ng)}</p>`:''}${w.vi&&!w.auto?`<p>${esc(w.vi)}</p>`:''}</div>`:''}${gui?'':`<div class="kq" style="padding:0">${hoiNut(w,ktSo(r,w),r.t)}${gvNx(w)}</div>`}</div></details>`;
   app.innerHTML=`<main class="kt" style="padding-bottom:28px"><header class="kbar" style="padding-bottom:10px"><div class="r1"><button class="icon" data-a="ktQuit" aria-label="Về trang chọn phần">${ic.back}</button><div><h1>Kết quả kiểm tra</h1><small>${ktTen(r)}</small></div></div></header>
   <section class="kpan"><h1>${r.ten?esc(r.ten):gui?'Học sinh chưa ghi tên':r.end?'Hoàn thành!':'Bài làm dở'}</h1><p>${ngay(r.t)}${r.end?'':', chưa làm đúng hết'}</p>
   <div class="nums"><div><b>${diem(r)}</b><span>Điểm lượt 1</span></div><div><b>${dung1(r)}/${r.n}</b><span>Đúng lượt 1</span></div><div><b>${gio(tongS(r))}</b><span>Thời gian</span></div><div><b>${roi}</b><span>Lần rời bài</span></div></div>
@@ -776,10 +781,36 @@ async function ktGui(r){
   ktCV.value=text+' '+url;ktC.showModal();ktCV.select();
   try{await navigator.clipboard.writeText(ktCV.value);ktCT.textContent='Đã chép kết quả'}catch(x){ktCT.textContent='Gửi kết quả'}}
 const ktRoute=h=>{
+  const y=h.match(/^thay-(\d+)-(.+)$/),yw=y&&W[decodeURIComponent(y[2])];if(yw)return thayCau(+y[1],yw),1;
   if(h=='kiem-tra'&&D.kt)return ktView(),1;if(h=='lich-su')return lichSu(),1;
   const b=h.match(/^bao-cao-(\d+)$/),r=b?D.ls.find(r=>r.t==b[1]):h.startsWith('kq=')?ktGiai(h.slice(3)):null;
   if(r)return baoCao(r,!b),1;
   if(h.startsWith('kq='))return app.innerHTML='<main class="kt"><section class="kpan"><h1>Không đọc được kết quả</h1><p>Link bị thiếu, hoặc trang đã đổi câu hỏi sau khi học sinh làm bài.</p><div class="stack"><button class="btn" data-a="home">Về trang bài học</button></div></section></main>',1};
+
+// ---------- bấm vào câu thầy nhận xét trong khung chat thì tới đúng câu đó ----------
+// tin: {tr:trang, b:lúc bắt đầu bài, c:mã câu, bai}. Câu có sẵn trên màn hình thì trượt tới; ở ngoài bài đang làm thì hỏi trước khi rời
+let choCau='';const VE='trac-nghiem-dang-lam';
+const nhay=e=>{e.classList.add('nhay');setTimeout(()=>e.classList.remove('nhay'),2600)};
+function hienCau(id){const e=[...app.querySelectorAll('.kq[data-w],details[data-w]')].find(x=>x.dataset.w==id);if(!e)return 0;if(e.tagName=='DETAILS'){e.open=true;truot(e)}else ktDi(e.id.slice(2));nhay(e);return 1}
+function toiCau(m){
+  if(ti>=0||!/^[\w-]+\.html$/.test(m.tr||''))return;
+  const nha=m.tr==trangNay,w=nha&&W[m.c],h=location.hash,hoc=h=='#hoc'&&S&&!S.end,kt=h=='#kiem-tra'&&D.kt,dich='thay-'+m.b+'-'+encodeURIComponent(m.c);
+  if(nha&&!w)return TDo.chat.bao('Không mở được câu này','Trang bài học đã đổi câu hỏi sau khi thầy nhắn.');
+  const di=()=>{TDo.chat.dong();clearTimeout(timer);if(dangKt()){D.kt.v.at(-1).roi++;moc(D.kt,'r');save();tdKt()}
+    if(nha)return go(dich);try{hoc||kt?sessionStorage.setItem(VE,trangNay+h):sessionStorage.removeItem(VE)}catch(e){}location.href='./'+m.tr+'#'+dich};
+  if(w&&[...app.querySelectorAll('.kq[data-w],details[data-w]')].some(x=>x.dataset.w==w.id)){TDo.chat.dong();return hienCau(w.id)}
+  if(w&&hoc&&S.q.includes(w.id)){TDo.chat.dong();if(Q.w!==w||Q.lock){clearTimeout(timer);S.q=[w.id,...S.q.filter(x=>x!=w.id)];save();ask()}return nhay($('.card'))}
+  if(!hoc&&!kt||w&&(hoc?S.ch[w.id]:ktWs(D.kt).includes(w)))return di();
+  confirmBox('Câu này ở phần khác',`${w?phan(w.u,w.u.parts.findIndex(p=>p.includes(w))):'Chuyên đề '+(m.bai||'khác')}. Bài đang làm được lưu lại, xem xong bạn vào làm tiếp được.`,'Xem câu đó','Ở lại làm tiếp',di)}
+function thayCau(b,w){
+  const r=D.kt,L=D.ls.some(x=>x.t==b),trongKt=r&&ktWs(r).includes(w);
+  if(r&&r.t==b&&ktQ(r,r.v.length-1).includes(w)||L){choCau=w.id;return location.replace('#'+(L?'bao-cao-'+b:'kiem-tra'))}
+  const p=w.u.parts.findIndex(p=>p.includes(w)),giau=trongKt||D.cur&&D.cur.q.includes(w.id),v=r&&r.t==b&&r.v.filter(v=>v.c[w.id]!=null).pop(),c=v?chu(w,v.c[w.id]):(D.gan||{})[w.id];
+  let ve='';try{ve=sessionStorage.getItem(VE)||''}catch(e){}if(!/^[\w-]+\.html#(hoc|kiem-tra)$/.test(ve)||ve.split('#')[0]==trangNay)ve='';
+  theme(w.u);app.innerHTML=`<main class="kt"><header class="kbar" style="padding-bottom:10px"><div class="r1"><button class="icon" data-a="home" aria-label="Về trang chọn phần">${ic.back}</button><div><h1>Câu thầy nhận xét</h1><small>${esc(phan(w.u,p))}</small></div></div></header>
+  <div class="kcau">${ktCau(w,soCau(w,p),(c?`<div class="kchon ${giau?'mo':c==w.o[0]?'ok':''}">Bạn đã chọn: ${esc(c)}</div>`:'')+(giau?'':`<div class="kdap"><b>Đáp án: ${esc(w.o[0])}</b>${w.en!=w.o[0]?`<p class="ng" lang="${CFG.tieng||'vi'}">${esc(w.en)}</p>`:''}${w.ng?`<p>${esc(w.ng)}</p>`:''}${w.vi&&!w.auto?`<p>${esc(w.vi)}</p>`:''}</div>`),0)}</div>
+  <footer class="kfoot cuoi">${ve?`<a class="btn sun" style="text-decoration:none" href="./${ve}">Quay lại bài đang làm</a>`:r?'<button class="btn sun" data-a="ktTiep">Quay lại bài kiểm tra</button>':D.cur?'<button class="btn sun" data-a="resume">Quay lại bài đang làm</button>':'<button class="btn" data-a="home">Về trang bài học</button>'}</footer></main>`}
+if(TDo&&TDo.chat)TDo.chat.toi=toiCau;
 
 // ---------- danh sách câu (xem trước, hoặc mở lại khi đang làm) ----------
 const lst=document.getElementById('lst');lstX.innerHTML=ic.x;
@@ -903,7 +934,7 @@ const act={
   fix:()=>start('weak',S.u,S.m=='part'?S.p:-1,S.bad.filter(id=>D.weak[id])),
   ans:e=>answer(+e.i),next:()=>{clearTimeout(timer);ask()},
   quit:()=>{const u=S.u;clearTimeout(timer);go(u?'unit-'+u:'')},
-  reset:e=>{const u=unit(e.u);confirmBox(`Học lại Bài ${u.n} từ đầu?`,'Sao và số câu đã thuộc của bài này về 0. Danh sách câu hay sai vẫn được giữ.','Học lại từ đầu','Để sau',()=>{u.parts.forEach((_,p)=>delete D.stars[u.n+'-'+p]);delete D.stars[u.n+'-all'];u.w.forEach(w=>delete D.known[w.id]);if(D.cur&&D.cur.u==u.n)D.cur=null;save();S=null;go('unit-'+u.n)})}};
+  reset:e=>{const u=unit(e.u);confirmBox(`Học lại Bài ${u.n} từ đầu?`,'Sao, số câu đã thuộc và số câu sai của bài này về 0, bài đang làm dở cũng bỏ.'+(TDo?' Thầy cô vẫn xem được các bài bạn đã làm.':''),'Học lại từ đầu','Để sau',()=>{u.parts.forEach((_,p)=>delete D.stars[u.n+'-'+p]);delete D.stars[u.n+'-all'];u.w.forEach(w=>{delete D.known[w.id];delete D.weak[w.id]});if(D.kt&&D.kt.u==u.n)ktCatDo();if(D.cur&&D.cur.u==u.n)D.cur=null;save();S=null;go('unit-'+u.n)})}};
 addEventListener('keydown',e=>{if(XEM&&!lst.open&&X&&X.che=='tung'&&/^Arrow(Left|Right)$/.test(e.key))xBuoc(e.key=='ArrowLeft'?-1:1)});
 document.addEventListener('click',e=>{const s=e.target.closest('[data-say]');if(s)return say(s.dataset.say);const b=e.target.closest('[data-a]');if(b)act[b.dataset.a](b.dataset)});
 addEventListener('keydown',e=>{if(location.hash!='#hoc'||dlg.open||lst.open||tour.open||e.repeat)return;const i='1234'.indexOf(e.key),j='abcd'.indexOf(e.key.toLowerCase()),k=i>=0?i:j;if(k>=0&&e.key.length==1&&!S.end)answer(k)});
