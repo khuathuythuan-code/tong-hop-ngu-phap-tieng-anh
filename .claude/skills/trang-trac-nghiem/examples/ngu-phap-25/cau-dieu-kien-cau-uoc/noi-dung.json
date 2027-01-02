@@ -1,0 +1,1016 @@
+{
+ "tieu_de": "Chuyên đề 12: Câu điều kiện, câu ước",
+ "h1": "Câu điều kiện, câu ước",
+ "mo_ta": "Trang luyện Câu điều kiện & Câu ước với 70 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd12_dieu_kien_uoc_v3",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi dựa trên tài liệu “câu điều kiện- Câu ước.docx” của chủ trang, đã soát, sửa lại và viết thêm câu mới.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Câu điều kiện, câu ước",
+   "phu": "Chuyên đề 12",
+   "tranh": "trung-thu",
+   "mau": "xanh-la",
+   "phan": [
+    {
+     "ten": "Loại 0, 1, unless",
+     "lt": [
+      "# Điều kiện loại 0",
+      "= **If** + S + Vo/Vs,",
+      "= S + Vo/Vs",
+      "> sự thật hiển nhiên",
+      "- If you heat ice, it melts. | Làm nóng đá thì nó tan.",
+      "# Điều kiện loại 1",
+      "= **If** + S + Vo/Vs,",
+      "= S + **will/can/may/must/should** + Vo",
+      "> có thể xảy ra ở hiện tại, tương lai",
+      "# Điều kiện của câu mệnh lệnh",
+      "= **If** + S + Vo/Vs, **Vo**",
+      "= **If** + S + Vo/Vs, **don’t + Vo**",
+      "> yêu cầu, ra lệnh (vế sau không có chủ ngữ)",
+      "# unless = if … not: nếu … không",
+      "= **Unless** + S + V (khẳng định)",
+      "- Unless you hurry, you’ll be late. | Nếu không nhanh, bạn sẽ muộn."
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "______ you study harder, you will fail the exam.",
+       "dung": "Unless",
+       "sai": [
+        "If",
+        "Because",
+        "Wish"
+       ],
+       "giai": "Unless = if … not (nếu bạn không học chăm hơn…).",
+       "en": "Unless you study harder, you will fail the exam.",
+       "nghia": "Nếu không học chăm hơn, bạn sẽ trượt kỳ thi."
+      },
+      {
+       "k": "nb",
+       "q": "If you feel cold, ______ the window.",
+       "dung": "close",
+       "sai": [
+        "will close",
+        "closing",
+        "closes"
+       ],
+       "giai": "Điều kiện của câu mệnh lệnh: If + S + Vo/Vs, Vo.",
+       "en": "If you feel cold, close the window.",
+       "nghia": "Nếu thấy lạnh, hãy đóng cửa sổ lại."
+      },
+      {
+       "k": "nb",
+       "q": "If it rains heavily, ______ outside.",
+       "dung": "don’t go",
+       "sai": [
+        "not go",
+        "won’t go",
+        "didn’t go"
+       ],
+       "giai": "Câu mệnh lệnh phủ định: If + S + Vo/Vs, don’t + Vo.",
+       "en": "If it rains heavily, don’t go outside.",
+       "nghia": "Nếu trời mưa to, đừng ra ngoài."
+      },
+      {
+       "k": "vl",
+       "q": "If you don’t hurry, you’ll miss the bus.",
+       "dung": "Unless you hurry, you’ll miss the bus.",
+       "sai": [
+        "If you hurry, you’ll miss the bus.",
+        "Unless you don’t hurry, you’ll miss the bus.",
+        "Unless you will hurry, you’ll miss the bus."
+       ],
+       "giai": "Thay If you don’t bằng Unless you (không giữ don’t sau unless).",
+       "en": "Unless you hurry, you’ll miss the bus.",
+       "nghia": "Nếu bạn không nhanh lên, bạn sẽ lỡ xe buýt."
+      },
+      {
+       "k": "nb",
+       "q": "______ me if you need any help with your homework.",
+       "dung": "Call",
+       "sai": [
+        "Calling",
+        "Calls",
+        "Called"
+       ],
+       "giai": "Vế mệnh lệnh đứng đầu câu dùng Vo (Call).",
+       "en": "Call me if you need any help with your homework.",
+       "nghia": "Hãy gọi cho tôi nếu bạn cần giúp làm bài tập."
+      },
+      {
+       "k": "nb",
+       "q": "Unless she ______ now, she will be late for school.",
+       "dung": "leaves",
+       "sai": [
+        "doesn’t leave",
+        "will leave",
+        "left"
+       ],
+       "giai": "Sau Unless chia khẳng định (vì unless đã mang nghĩa phủ định) → leaves.",
+       "en": "Unless she leaves now, she will be late for school.",
+       "nghia": "Nếu cô ấy không đi ngay, cô ấy sẽ trễ học."
+      },
+      {
+       "k": "nb",
+       "q": "If you see Lan, ______ her I said hello.",
+       "dung": "tell",
+       "sai": [
+        "tells",
+        "to tell",
+        "telling"
+       ],
+       "giai": "Vế sau là câu mệnh lệnh → dùng Vo (tell).",
+       "en": "If you see Lan, tell her I said hello.",
+       "nghia": "Nếu gặp Lan, hãy nói tôi gửi lời chào bạn ấy."
+      },
+      {
+       "k": "nb",
+       "q": "If you are tired, ______ stay up too late tonight.",
+       "dung": "don’t",
+       "sai": [
+        "not",
+        "won’t",
+        "doesn’t"
+       ],
+       "giai": "Phủ định mệnh lệnh dùng don’t + Vo.",
+       "en": "If you are tired, don’t stay up too late tonight.",
+       "nghia": "Nếu mệt thì tối nay đừng thức quá khuya."
+      },
+      {
+       "k": "nb",
+       "q": "We won’t go camping unless the weather ______ nice.",
+       "dung": "is",
+       "sai": [
+        "will be",
+        "isn’t",
+        "was"
+       ],
+       "giai": "unless = if … not → sau unless chia HTĐ khẳng định (is).",
+       "en": "We won’t go camping unless the weather is nice.",
+       "nghia": "Chúng tôi sẽ không đi cắm trại nếu thời tiết không đẹp."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu SAI ngữ pháp:",
+       "dung": "Unless you don’t work hard, you won’t succeed.",
+       "sai": [
+        "If you don’t work hard, you won’t succeed.",
+        "If you feel sleepy, go to bed.",
+        "Unless you work hard, you won’t succeed."
+       ],
+       "giai": "Không dùng phủ định don’t ngay sau Unless.",
+       "en": "Unless you work hard, you won’t succeed.",
+       "nghia": "Nếu không chăm chỉ, bạn sẽ không thành công. (câu đúng)"
+      },
+      {
+       "k": "nb",
+       "q": "If you heat ice, it ______ into water.",
+       "dung": "melts",
+       "sai": [
+        "melted",
+        "would melt",
+        "melting"
+       ],
+       "giai": "Sự thật hiển nhiên → ĐK loại 0: If + HTĐ, HTĐ.",
+       "en": "If you heat ice, it melts into water.",
+       "nghia": "Nếu làm nóng nước đá, nó sẽ tan thành nước."
+      },
+      {
+       "k": "nb",
+       "q": "If it rains tomorrow, we ______ the football match.",
+       "dung": "will cancel",
+       "sai": [
+        "would cancel",
+        "cancel",
+        "cancelled"
+       ],
+       "giai": "Có thể xảy ra ở tương lai → ĐK loại 1: If + HTĐ, will + Vo.",
+       "en": "If it rains tomorrow, we will cancel the football match.",
+       "nghia": "Nếu mai trời mưa, chúng tôi sẽ hủy trận bóng đá."
+      },
+      {
+       "k": "nb",
+       "q": "If plants don’t get enough water, they ______.",
+       "dung": "die",
+       "sai": [
+        "had died",
+        "would die",
+        "died"
+       ],
+       "giai": "Sự thật hiển nhiên → ĐK loại 0 (die).",
+       "en": "If plants don’t get enough water, they die.",
+       "nghia": "Nếu cây không có đủ nước, chúng sẽ chết."
+      },
+      {
+       "k": "nb",
+       "q": "If she ______ early, she can catch the first bus.",
+       "dung": "gets up",
+       "sai": [
+        "will get up",
+        "had got up",
+        "got up"
+       ],
+       "giai": "ĐK loại 1: mệnh đề If luôn chia HTĐ (gets up).",
+       "en": "If she gets up early, she can catch the first bus.",
+       "nghia": "Nếu dậy sớm, cô ấy có thể bắt được chuyến xe buýt đầu tiên."
+      },
+      {
+       "k": "nb",
+       "q": "You should see a doctor if you ______ well tomorrow.",
+       "dung": "don’t feel",
+       "sai": [
+        "didn’t feel",
+        "won’t feel",
+        "hadn’t felt"
+       ],
+       "giai": "ĐK loại 1 với should + Vo → vế If chia HTĐ (don’t feel).",
+       "en": "You should see a doctor if you don’t feel well tomorrow.",
+       "nghia": "Bạn nên đi khám nếu ngày mai không thấy khỏe."
+      },
+      {
+       "k": "nb",
+       "q": "If I have free time this weekend, I ______ you.",
+       "dung": "will visit",
+       "sai": [
+        "would visit",
+        "visit",
+        "visited"
+       ],
+       "giai": "ĐK loại 1 → will visit.",
+       "en": "If I have free time this weekend, I will visit you.",
+       "nghia": "Nếu cuối tuần này rảnh, tôi sẽ đến thăm bạn."
+      },
+      {
+       "k": "nb",
+       "q": "If you mix red and yellow, you ______ orange.",
+       "dung": "get",
+       "sai": [
+        "had got",
+        "got",
+        "would get"
+       ],
+       "giai": "Sự thật hiển nhiên (ĐK loại 0) → get.",
+       "en": "If you mix red and yellow, you get orange.",
+       "nghia": "Nếu trộn màu đỏ với màu vàng, bạn được màu cam."
+      },
+      {
+       "k": "nb",
+       "q": "We may go to the beach if the weather ______ sunny.",
+       "dung": "is",
+       "sai": [
+        "will be",
+        "were",
+        "was"
+       ],
+       "giai": "ĐK loại 1 với may + Vo → vế If chia HTĐ (is).",
+       "en": "We may go to the beach if the weather is sunny.",
+       "nghia": "Chúng tôi có thể đi biển nếu trời nắng."
+      },
+      {
+       "k": "nb",
+       "q": "If you eat too much candy, you ______ a toothache.",
+       "dung": "will get",
+       "sai": [
+        "got",
+        "had got",
+        "would get"
+       ],
+       "giai": "ĐK loại 1 → will get.",
+       "en": "If you eat too much candy, you will get a toothache.",
+       "nghia": "Nếu ăn quá nhiều kẹo, bạn sẽ bị đau răng."
+      },
+      {
+       "k": "nb",
+       "q": "If he studies hard, he ______ pass the test easily.",
+       "dung": "can",
+       "sai": [
+        "would",
+        "had",
+        "might have"
+       ],
+       "giai": "ĐK loại 1 dùng will/can/may/must/should + Vo → can.",
+       "en": "If he studies hard, he can pass the test easily.",
+       "nghia": "Nếu học chăm, anh ấy có thể đỗ kỳ thi dễ dàng."
+      }
+     ]
+    },
+    {
+     "ten": "Loại 2, 3, câu ước",
+     "lt": [
+      "# Điều kiện loại 2",
+      "= **If** + S + **V2/ed**,",
+      "= S + **would/could/might** + **Vo**",
+      "> không có thật ở hiện tại",
+      "! to be luôn dùng **were**. | If I were you…",
+      "# Điều kiện loại 3",
+      "= **If** + S + **had + V3/ed**,",
+      "= S + **would/could/might** + **have + V3/ed**",
+      "> không có thật ở quá khứ",
+      "# Câu ước: S + wish = If only",
+      "= S + wish + S + **V2/ed / were / could + Vo**",
+      "> ước ở hiện tại",
+      "= S + wish + S + **had + V3/ed**",
+      "> ước ở quá khứ",
+      "= S + wish + S + **would + Vo**",
+      "> ước ở tương lai"
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "If I ______ you, I would accept that offer.",
+       "dung": "were",
+       "sai": [
+        "am",
+        "had been",
+        "was"
+       ],
+       "giai": "ĐK loại 2: to be luôn là were cho mọi chủ ngữ.",
+       "en": "If I were you, I would accept that offer.",
+       "nghia": "Nếu là bạn, tôi sẽ nhận lời đề nghị đó."
+      },
+      {
+       "k": "nb",
+       "q": "If she ______ a car, she would drive to work.",
+       "dung": "had",
+       "sai": [
+        "had had",
+        "has",
+        "will have"
+       ],
+       "giai": "ĐK loại 2: vế If chia V2/Ved (had).",
+       "en": "If she had a car, she would drive to work.",
+       "nghia": "Nếu có ô tô, cô ấy sẽ lái xe đi làm."
+      },
+      {
+       "k": "nb",
+       "q": "If we lived near the sea, we ______ swimming every day.",
+       "dung": "would go",
+       "sai": [
+        "went",
+        "go",
+        "will go"
+       ],
+       "giai": "ĐK loại 2: vế chính dùng would + Vo.",
+       "en": "If we lived near the sea, we would go swimming every day.",
+       "nghia": "Nếu sống gần biển, ngày nào chúng tôi cũng sẽ đi bơi."
+      },
+      {
+       "k": "nb",
+       "q": "He could buy a new bike if he ______ enough money.",
+       "dung": "saved",
+       "sai": [
+        "had saved",
+        "will save",
+        "saves"
+       ],
+       "giai": "Vế chính có could buy → vế If chia QKĐ (saved).",
+       "en": "He could buy a new bike if he saved enough money.",
+       "nghia": "Anh ấy có thể mua xe đạp mới nếu để dành đủ tiền."
+      },
+      {
+       "k": "nb",
+       "q": "If I knew her phone number, I ______ her right now.",
+       "dung": "would call",
+       "sai": [
+        "had called",
+        "will call",
+        "call"
+       ],
+       "giai": "ĐK loại 2 → would call.",
+       "en": "If I knew her phone number, I would call her right now.",
+       "nghia": "Nếu biết số điện thoại của cô ấy, tôi sẽ gọi ngay."
+      },
+      {
+       "k": "nb",
+       "q": "What ______ you do if you won a million dollars?",
+       "dung": "would",
+       "sai": [
+        "do",
+        "did",
+        "will"
+       ],
+       "giai": "Câu hỏi ĐK loại 2: would + S + Vo.",
+       "en": "What would you do if you won a million dollars?",
+       "nghia": "Bạn sẽ làm gì nếu trúng một triệu đô la?"
+      },
+      {
+       "k": "nb",
+       "q": "If it ______ so cold today, we would go for a picnic.",
+       "dung": "weren’t",
+       "sai": [
+        "isn’t",
+        "hadn’t been",
+        "won’t be"
+       ],
+       "giai": "Giả định trái với hiện tại (today) → weren’t.",
+       "en": "If it weren’t so cold today, we would go for a picnic.",
+       "nghia": "Nếu hôm nay trời không lạnh thế này, chúng tôi sẽ đi dã ngoại."
+      },
+      {
+       "k": "nb",
+       "q": "If Nam studied harder, he ______ better grades.",
+       "dung": "could get",
+       "sai": [
+        "gets",
+        "got",
+        "will get"
+       ],
+       "giai": "ĐK loại 2 → could get.",
+       "en": "If Nam studied harder, he could get better grades.",
+       "nghia": "Nếu Nam học chăm hơn, bạn ấy có thể đạt điểm cao hơn."
+      },
+      {
+       "k": "nb",
+       "q": "If I had wings, I ______ around the world.",
+       "dung": "might fly",
+       "sai": [
+        "will fly",
+        "flew",
+        "fly"
+       ],
+       "giai": "ĐK loại 2 dùng would / could / might + Vo → might fly.",
+       "en": "If I had wings, I might fly around the world.",
+       "nghia": "Nếu có cánh, có lẽ tôi sẽ bay vòng quanh thế giới."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu ĐK loại 2 đúng:",
+       "dung": "If I had time, I would help you.",
+       "sai": [
+        "If I have time, I will help you.",
+        "If I had had time, I would have helped you.",
+        "If I had time, I will help you."
+       ],
+       "giai": "Cấu trúc chuẩn: If + S + V2/were, S + would + Vo.",
+       "en": "If I had time, I would help you.",
+       "nghia": "Nếu có thời gian, tôi sẽ giúp bạn. (thật ra không có)"
+      },
+      {
+       "k": "nb",
+       "q": "If she had set the alarm clock, she ______ late yesterday.",
+       "dung": "wouldn’t have been",
+       "sai": [
+        "won’t be",
+        "wouldn’t be",
+        "hadn’t been"
+       ],
+       "giai": "ĐK loại 3: would/could/might + have + V3.",
+       "en": "If she had set the alarm clock, she wouldn’t have been late yesterday.",
+       "nghia": "Nếu đã đặt báo thức, hôm qua cô ấy đã không bị muộn."
+      },
+      {
+       "k": "nb",
+       "q": "If they ______ earlier, they wouldn’t have missed the train.",
+       "dung": "had left",
+       "sai": [
+        "left",
+        "leave",
+        "have left"
+       ],
+       "giai": "ĐK loại 3: vế If chia had + V3 (had left).",
+       "en": "If they had left earlier, they wouldn’t have missed the train.",
+       "nghia": "Nếu đi sớm hơn, họ đã không lỡ tàu."
+      },
+      {
+       "k": "nb",
+       "q": "I ______ you if I had known you were in the hospital.",
+       "dung": "would have visited",
+       "sai": [
+        "would visit",
+        "will visit",
+        "visited"
+       ],
+       "giai": "ĐK loại 3 → would have visited.",
+       "en": "I would have visited you if I had known you were in the hospital.",
+       "nghia": "Tôi đã đến thăm bạn nếu biết bạn nằm viện."
+      },
+      {
+       "k": "nb",
+       "q": "If he had studied harder, he ______ the exam last year.",
+       "dung": "could have passed",
+       "sai": [
+        "passed",
+        "will pass",
+        "could pass"
+       ],
+       "giai": "ĐK loại 3 với could → could have passed.",
+       "en": "If he had studied harder, he could have passed the exam last year.",
+       "nghia": "Nếu học chăm hơn, năm ngoái anh ấy đã có thể thi đỗ."
+      },
+      {
+       "k": "nb",
+       "q": "We wouldn’t have got lost if we ______ a map.",
+       "dung": "had brought",
+       "sai": [
+        "bring",
+        "brought",
+        "have brought"
+       ],
+       "giai": "Vế If chia had + V3 (had brought).",
+       "en": "We wouldn’t have got lost if we had brought a map.",
+       "nghia": "Chúng tôi đã không bị lạc nếu mang theo bản đồ."
+      },
+      {
+       "k": "nb",
+       "q": "If the weather had been nice, we ______ hiking.",
+       "dung": "might have gone",
+       "sai": [
+        "went",
+        "would go",
+        "will go"
+       ],
+       "giai": "ĐK loại 3 với might → might have gone.",
+       "en": "If the weather had been nice, we might have gone hiking.",
+       "nghia": "Nếu hôm đó thời tiết đẹp, có lẽ chúng tôi đã đi bộ đường dài."
+      },
+      {
+       "k": "nb",
+       "q": "If you ______ me, I would have helped you.",
+       "dung": "had told",
+       "sai": [
+        "told",
+        "tell",
+        "have told"
+       ],
+       "giai": "Vế If chia had + V3 (had told).",
+       "en": "If you had told me, I would have helped you.",
+       "nghia": "Nếu bạn nói với tôi, tôi đã giúp bạn rồi."
+      },
+      {
+       "k": "nb",
+       "q": "She ______ her leg if she hadn’t slipped on the ice.",
+       "dung": "wouldn’t have broken",
+       "sai": [
+        "wouldn’t break",
+        "won’t break",
+        "didn’t break"
+       ],
+       "giai": "ĐK loại 3 → wouldn’t have broken.",
+       "en": "She wouldn’t have broken her leg if she hadn’t slipped on the ice.",
+       "nghia": "Cô ấy đã không gãy chân nếu không trượt trên băng."
+      },
+      {
+       "k": "nb",
+       "q": "If I hadn’t stayed up late, I ______ so tired this morning.",
+       "dung": "wouldn’t have felt",
+       "sai": [
+        "didn’t feel",
+        "hadn’t felt",
+        "won’t feel"
+       ],
+       "giai": "ĐK loại 3 → wouldn’t have felt.",
+       "en": "If I hadn’t stayed up late, I wouldn’t have felt so tired this morning.",
+       "nghia": "Nếu không thức khuya, sáng nay tôi đã không thấy mệt thế."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức đúng của câu điều kiện loại 3 là:",
+       "dung": "If + S + had + V3, S + would + have + V3",
+       "sai": [
+        "If + S + had + V3, S + would + Vo",
+        "If + S + V2, S + would + Vo",
+        "If + S + Vo/Vs, S + will + Vo"
+       ],
+       "giai": "ĐK loại 3: If + S + had + V3, S + would/could/might + have + V3.",
+       "en": "If I had known, I would have come.",
+       "nghia": "Nếu biết thì tôi đã đến rồi."
+      },
+      {
+       "k": "nb",
+       "q": "I wish I ______ taller so I could play basketball better.",
+       "dung": "were",
+       "sai": [
+        "had been",
+        "am",
+        "will be"
+       ],
+       "giai": "Ước ở hiện tại: to be luôn là were.",
+       "en": "I wish I were taller so I could play basketball better.",
+       "nghia": "Ước gì tôi cao hơn để chơi bóng rổ giỏi hơn."
+      },
+      {
+       "k": "nb",
+       "q": "She wishes she ______ more carefully before buying that phone yesterday.",
+       "dung": "had checked",
+       "sai": [
+        "checks",
+        "checked",
+        "would check"
+       ],
+       "giai": "Có yesterday (ước ở quá khứ) → had + V3 (had checked).",
+       "en": "She wishes she had checked more carefully before buying that phone yesterday.",
+       "nghia": "Cô ấy ước đã xem kỹ hơn trước khi mua chiếc điện thoại đó hôm qua."
+      },
+      {
+       "k": "nb",
+       "q": "I wish it ______ stop raining tomorrow so we can go camping.",
+       "dung": "would",
+       "sai": [
+        "had",
+        "will",
+        "can"
+       ],
+       "giai": "Ước ở tương lai (tomorrow) → would + Vo.",
+       "en": "I wish it would stop raining tomorrow so we can go camping.",
+       "nghia": "Ước gì ngày mai trời tạnh mưa để chúng tôi đi cắm trại."
+      },
+      {
+       "k": "nb",
+       "q": "If only I ______ speak English fluently!",
+       "dung": "could",
+       "sai": [
+        "can",
+        "will",
+        "have"
+       ],
+       "giai": "If only = I wish, ước ở hiện tại → could + Vo.",
+       "en": "If only I could speak English fluently!",
+       "nghia": "Giá như tôi nói tiếng Anh trôi chảy được!"
+      },
+      {
+       "k": "nb",
+       "q": "He wishes he ______ a new laptop now.",
+       "dung": "had",
+       "sai": [
+        "has",
+        "will have",
+        "had had"
+       ],
+       "giai": "Ước ở hiện tại (now) → chia V2 (had).",
+       "en": "He wishes he had a new laptop now.",
+       "nghia": "Anh ấy ước bây giờ có một chiếc máy tính xách tay mới."
+      },
+      {
+       "k": "nb",
+       "q": "We wish we ______ to the party last night.",
+       "dung": "had gone",
+       "sai": [
+        "go",
+        "went",
+        "would go"
+       ],
+       "giai": "Có last night (ước ở quá khứ) → had + V3 (had gone).",
+       "en": "We wish we had gone to the party last night.",
+       "nghia": "Chúng tôi ước tối qua đã đi dự tiệc."
+      },
+      {
+       "k": "nb",
+       "q": "They wish their neighbors ______ making so much noise tonight.",
+       "dung": "would stop",
+       "sai": [
+        "had stopped",
+        "will stop",
+        "stop"
+       ],
+       "giai": "Ước sự thay đổi ở tương lai → would + Vo.",
+       "en": "They wish their neighbors would stop making so much noise tonight.",
+       "nghia": "Họ ước tối nay hàng xóm sẽ thôi làm ồn như vậy."
+      },
+      {
+       "k": "nb",
+       "q": "I wish I ______ at the beach right now.",
+       "dung": "were",
+       "sai": [
+        "had been",
+        "am",
+        "will be"
+       ],
+       "giai": "Ước ở hiện tại → were.",
+       "en": "I wish I were at the beach right now.",
+       "nghia": "Ước gì ngay bây giờ tôi đang ở bãi biển."
+      },
+      {
+       "k": "nb",
+       "q": "Lan wishes she ______ her umbrella yesterday morning.",
+       "dung": "hadn’t forgotten",
+       "sai": [
+        "didn’t forget",
+        "wouldn’t forget",
+        "doesn’t forget"
+       ],
+       "giai": "Có yesterday morning → hadn’t forgotten.",
+       "en": "Lan wishes she hadn’t forgotten her umbrella yesterday morning.",
+       "nghia": "Lan ước sáng hôm qua đã không để quên ô."
+      },
+      {
+       "k": "hoi",
+       "q": "Cụm từ nào đồng nghĩa với I wish?",
+       "dung": "If only",
+       "sai": [
+        "Because",
+        "Although",
+        "Unless"
+       ],
+       "giai": "S + wish = If only.",
+       "en": "If only I were rich!",
+       "nghia": "Giá như tôi giàu!"
+      }
+     ]
+    },
+    {
+     "ten": "Dạng đề vào 10",
+     "lt": [
+      "# Cách làm câu điều kiện",
+      "| Thấy ở một vế | Vế còn lại",
+      "| will/can + Vo | If + **HTĐ**",
+      "| would + Vo | If + **V2/ed**",
+      "| would have + V3 | If + **had + V3**",
+      "| Vo (mệnh lệnh) | If + **HTĐ**",
+      "! Sau **if** và **unless** không dùng **will**.",
+      "! **unless** đã có nghĩa “không”, không thêm don’t.",
+      "# Cách làm câu ước",
+      "* Bây giờ → **V2/ed, were, could**",
+      "* Quá khứ → **had + V3**",
+      "* Tương lai → **would + Vo**"
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "______ you hurry, you will miss the bus.",
+       "dung": "Unless",
+       "sai": [
+        "If",
+        "When",
+        "Because"
+       ],
+       "giai": "Unless = if not: nếu không nhanh lên.",
+       "en": "Unless you hurry, you will miss the bus.",
+       "nghia": "Nếu không nhanh lên, bạn sẽ lỡ xe buýt."
+      },
+      {
+       "k": "nb",
+       "q": "If we ______ plastic bags, the sea will be cleaner.",
+       "dung": "don’t use",
+       "sai": [
+        "won’t use",
+        "didn’t use",
+        "not use"
+       ],
+       "giai": "Loại 1: sau If dùng HTĐ.",
+       "en": "If we don’t use plastic bags, the sea will be cleaner.",
+       "nghia": "Nếu chúng ta không dùng túi nhựa, biển sẽ sạch hơn."
+      },
+      {
+       "k": "nb",
+       "q": "If I ______ you, I would say sorry.",
+       "dung": "were",
+       "sai": [
+        "am",
+        "will be",
+        "have been"
+       ],
+       "giai": "Loại 2: If I were you.",
+       "en": "If I were you, I would say sorry.",
+       "nghia": "Nếu tôi là bạn, tôi sẽ xin lỗi."
+      },
+      {
+       "k": "nb",
+       "q": "I wish I ______ taller.",
+       "dung": "were",
+       "sai": [
+        "am",
+        "will be",
+        "have been"
+       ],
+       "giai": "Ước ở hiện tại: to be → were.",
+       "en": "I wish I were taller.",
+       "nghia": "Tôi ước mình cao hơn."
+      },
+      {
+       "k": "nb",
+       "q": "If it is sunny tomorrow, we ______ a picnic.",
+       "dung": "can have",
+       "sai": [
+        "could have",
+        "had",
+        "would have"
+       ],
+       "giai": "Loại 1: will/can + Vo.",
+       "en": "If it is sunny tomorrow, we can have a picnic.",
+       "nghia": "Nếu mai trời nắng, chúng ta có thể đi dã ngoại."
+      },
+      {
+       "k": "nb",
+       "q": "______ you have any questions, please call me.",
+       "dung": "If",
+       "sai": [
+        "Unless",
+        "Although",
+        "So"
+       ],
+       "giai": "If: nếu.",
+       "en": "If you have any questions, please call me.",
+       "nghia": "Nếu bạn có câu hỏi gì, hãy gọi cho tôi."
+      },
+      {
+       "k": "nb",
+       "q": "He wishes he ______ a new bike.",
+       "dung": "had",
+       "sai": [
+        "has",
+        "will have",
+        "have"
+       ],
+       "giai": "Ước ở hiện tại: V2/ed.",
+       "en": "He wishes he had a new bike.",
+       "nghia": "Anh ấy ước có một chiếc xe đạp mới."
+      },
+      {
+       "k": "nb",
+       "q": "If you mix red and yellow, you ______ orange.",
+       "dung": "get",
+       "sai": [
+        "got",
+        "would get",
+        "getting"
+       ],
+       "giai": "Loại 0: sự thật hiển nhiên.",
+       "en": "If you mix red and yellow, you get orange.",
+       "nghia": "Nếu trộn đỏ với vàng, bạn được màu cam."
+      },
+      {
+       "k": "nb",
+       "q": "You can borrow my book ______ you return it on Friday.",
+       "dung": "if",
+       "sai": [
+        "unless",
+        "although",
+        "so"
+       ],
+       "giai": "if: nếu.",
+       "en": "You can borrow my book if you return it on Friday.",
+       "nghia": "Bạn có thể mượn sách của tôi nếu bạn trả vào thứ Sáu."
+      },
+      {
+       "k": "nb",
+       "q": "If you feel tired, ______ a rest.",
+       "dung": "take",
+       "sai": [
+        "taking",
+        "took",
+        "to take"
+       ],
+       "giai": "If + HTĐ, Vo (mệnh lệnh).",
+       "en": "If you feel tired, take a rest.",
+       "nghia": "Nếu thấy mệt thì hãy nghỉ ngơi."
+      },
+      {
+       "k": "nb",
+       "q": "If she ______ more time, she would learn French.",
+       "dung": "had",
+       "sai": [
+        "has",
+        "will have",
+        "have"
+       ],
+       "giai": "would learn → loại 2: V2/ed.",
+       "en": "If she had more time, she would learn French.",
+       "nghia": "Nếu có nhiều thời gian hơn, cô ấy sẽ học tiếng Pháp."
+      },
+      {
+       "k": "nb",
+       "q": "Unless you ______ hard, you won’t pass.",
+       "dung": "study",
+       "sai": [
+        "don’t study",
+        "studied",
+        "will study"
+       ],
+       "giai": "Unless + câu khẳng định.",
+       "en": "Unless you study hard, you won’t pass.",
+       "nghia": "Nếu không học chăm, bạn sẽ không đỗ."
+      },
+      {
+       "k": "nb",
+       "q": "What would you do if you ______ a lot of money?",
+       "dung": "won",
+       "sai": [
+        "win",
+        "will win",
+        "have won"
+       ],
+       "giai": "would do → loại 2: V2/ed.",
+       "en": "What would you do if you won a lot of money?",
+       "nghia": "Bạn sẽ làm gì nếu trúng nhiều tiền?"
+      },
+      {
+       "k": "nb",
+       "q": "I wish it ______ raining now.",
+       "dung": "weren’t",
+       "sai": [
+        "isn’t",
+        "won’t",
+        "doesn’t"
+       ],
+       "giai": "Ước ở hiện tại: to be → were.",
+       "en": "I wish it weren’t raining now.",
+       "nghia": "Ước gì bây giờ trời không mưa."
+      },
+      {
+       "k": "nb",
+       "q": "If he had got up early, he ______ the bus.",
+       "dung": "would have caught",
+       "sai": [
+        "would catch",
+        "will catch",
+        "catches"
+       ],
+       "giai": "had got → loại 3: would have + V3.",
+       "en": "If he had got up early, he would have caught the bus.",
+       "nghia": "Nếu dậy sớm, anh ấy đã bắt kịp xe buýt."
+      },
+      {
+       "k": "nb",
+       "q": "If you want to sleep well, you ______ coffee at night.",
+       "dung": "shouldn’t drink",
+       "sai": [
+        "wouldn’t drink",
+        "didn’t drink",
+        "not drink"
+       ],
+       "giai": "Loại 1: should + Vo để khuyên.",
+       "en": "If you want to sleep well, you shouldn’t drink coffee at night.",
+       "nghia": "Nếu muốn ngủ ngon, bạn không nên uống cà phê buổi tối."
+      },
+      {
+       "k": "nb",
+       "q": "We will be late if we ______ now.",
+       "dung": "don’t leave",
+       "sai": [
+        "won’t leave",
+        "didn’t leave",
+        "not leave"
+       ],
+       "giai": "Loại 1: sau if dùng HTĐ.",
+       "en": "We will be late if we don’t leave now.",
+       "nghia": "Chúng ta sẽ muộn nếu không đi bây giờ."
+      },
+      {
+       "k": "nb",
+       "q": "She wishes she ______ speak English well.",
+       "dung": "could",
+       "sai": [
+        "can",
+        "will",
+        "may"
+       ],
+       "giai": "wish + could + Vo.",
+       "en": "She wishes she could speak English well.",
+       "nghia": "Cô ấy ước mình nói tiếng Anh giỏi."
+      },
+      {
+       "k": "nb",
+       "q": "If Lan ______, tell her I’m in the garden.",
+       "dung": "comes",
+       "sai": [
+        "will come",
+        "came",
+        "come"
+       ],
+       "giai": "If + HTĐ, Vo (mệnh lệnh).",
+       "en": "If Lan comes, tell her I’m in the garden.",
+       "nghia": "Nếu Lan đến, bảo bạn ấy tôi ở trong vườn."
+      },
+      {
+       "k": "nb",
+       "q": "Plants die if they ______ water.",
+       "dung": "don’t get",
+       "sai": [
+        "won’t get",
+        "didn’t get",
+        "doesn’t get"
+       ],
+       "giai": "Loại 0: sự thật hiển nhiên.",
+       "en": "Plants die if they don’t get water.",
+       "nghia": "Cây chết nếu không có nước."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

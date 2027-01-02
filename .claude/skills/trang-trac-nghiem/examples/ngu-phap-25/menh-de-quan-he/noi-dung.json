@@ -1,0 +1,897 @@
+{
+ "tieu_de": "Chuyên đề 17: Mệnh đề quan hệ",
+ "h1": "Mệnh đề quan hệ",
+ "mo_ta": "Trang luyện Mệnh đề quan hệ (Relative Clauses) với 60 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd17_menh_de_quan_he_v2",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Phương pháp ghép 2 câu do chủ trang đưa ra, có bổ sung thêm bước. Lí thuyết và câu hỏi soạn riêng cho trang này.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống",
+  "td": "Hiểu tác dụng của từ",
+  "ghep": "Ghép 2 câu thành 1 câu",
+  "loi": "Tìm từ sai hoặc từ thừa"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Mệnh đề quan hệ",
+   "phu": "Chuyên đề 17",
+   "tranh": "nguoi-nao",
+   "mau": "xanh-duong",
+   "phan": [
+    {
+     "ten": "Hiểu và điền từ",
+     "lt": [
+      "# Người",
+      "= N + **who** + V",
+      "> làm chủ ngữ",
+      "- The girl who is singing is my sister. | Cô gái đang hát là chị tôi.",
+      "= N + **whom** + S + V",
+      "> làm tân ngữ",
+      "# Vật, con vật",
+      "= N + **which** + V",
+      "= N + **which** + S + V",
+      "# that",
+      "* Thay được cho **who, whom, which**",
+      "* **Không** dùng sau dấu phẩy và sau giới từ",
+      "# Sở hữu",
+      "= N + **whose** + N",
+      "# Nơi chốn, thời gian, lí do",
+      "= N (nơi chốn) + **where** + S + V",
+      "= N (thời gian) + **when** + S + V",
+      "= the reason + **why** + S + V",
+      "# Lưu ý",
+      "* **who** ở đây nghĩa là “người mà”, không phải “ai”.",
+      "* Thay **it** → **which**: a city which has beaches",
+      "* Thay **there** → **where**: the city where I live"
+     ],
+     "cau": [
+      {
+       "k": "td",
+       "q": "Phần “which Mai made” để làm gì?\nthe cake which Mai made",
+       "dung": "Nói rõ là cái bánh nào",
+       "sai": [
+        "Hỏi xem ai làm bánh",
+        "Nói lí do Mai làm bánh",
+        "Nói nơi Mai làm bánh"
+       ],
+       "giai": "Mệnh đề quan hệ đứng sau danh từ để nói rõ người nào, vật nào.",
+       "en": "The cake which Mai made is delicious.",
+       "nghia": "Cái bánh mà Mai làm rất ngon."
+      },
+      {
+       "k": "td",
+       "q": "Từ who trong cụm sau nghĩa là gì?\nthe man who helped me",
+       "dung": "người mà",
+       "sai": [
+        "ai (để hỏi)",
+        "cái mà",
+        "của người đó"
+       ],
+       "giai": "who đứng sau the man để nối thêm thông tin, không phải để hỏi “ai”.",
+       "en": "The man who helped me is very kind.",
+       "nghia": "Người đàn ông đã giúp tôi rất tốt bụng."
+      },
+      {
+       "k": "td",
+       "q": "who dùng để làm gì?",
+       "dung": "Thay cho người, làm chủ ngữ",
+       "sai": [
+        "Thay cho vật, làm chủ ngữ",
+        "Chỉ sự sở hữu của người",
+        "Thay cho nơi chốn"
+       ],
+       "giai": "who thay cho he, she, they. Ngay sau who thường là động từ.",
+       "en": "The girl who lives next door is my friend.",
+       "nghia": "Cô bé sống ở nhà bên cạnh là bạn tôi."
+      },
+      {
+       "k": "td",
+       "q": "whom dùng để làm gì?",
+       "dung": "Thay cho người, làm tân ngữ",
+       "sai": [
+        "Thay cho người, làm chủ ngữ",
+        "Thay cho vật, làm tân ngữ",
+        "Chỉ sự sở hữu của người"
+       ],
+       "giai": "whom thay cho him, her, them. Sau whom là chủ ngữ khác rồi mới tới động từ.",
+       "en": "The singer whom I like is from Hue.",
+       "nghia": "Ca sĩ mà tôi thích là người Huế."
+      },
+      {
+       "k": "td",
+       "q": "which dùng để làm gì?",
+       "dung": "Thay cho vật hoặc con vật",
+       "sai": [
+        "Thay cho người",
+        "Thay cho his, her, its",
+        "Thay cho there (ở đó)"
+       ],
+       "giai": "which thay cho it, they, them khi nói về vật hoặc con vật.",
+       "en": "The shirt which I bought is too small.",
+       "nghia": "Cái áo mà tôi mua bị chật quá."
+      },
+      {
+       "k": "td",
+       "q": "that khác who và which ở điểm nào?",
+       "dung": "Thay được cho cả người và vật",
+       "sai": [
+        "Chỉ thay được cho người",
+        "Chỉ thay được cho vật",
+        "Chỉ dùng sau dấu phẩy"
+       ],
+       "giai": "that thay được who, whom, which, nhưng không đứng sau dấu phẩy và sau giới từ.",
+       "en": "The bag that is on the chair is mine.",
+       "nghia": "Cái túi ở trên ghế là của tôi."
+      },
+      {
+       "k": "td",
+       "q": "whose dùng để làm gì?",
+       "dung": "Chỉ sự sở hữu, thay his, her, its, their",
+       "sai": [
+        "Làm chủ ngữ, thay he, she, they",
+        "Làm tân ngữ, thay him, her, them",
+        "Là cách viết gọn của who is"
+       ],
+       "giai": "Ngay sau whose luôn là một danh từ: whose voice. Viết gọn của who is là who’s.",
+       "en": "I know a girl whose voice is beautiful.",
+       "nghia": "Tôi biết một cô bé có giọng hát hay."
+      },
+      {
+       "k": "td",
+       "q": "where trong mệnh đề quan hệ dùng để làm gì?",
+       "dung": "Thay cho nơi chốn: nơi mà",
+       "sai": [
+        "Thay cho thời gian: khi mà",
+        "Thay cho lí do: vì sao",
+        "Thay cho người: người mà"
+       ],
+       "giai": "where là trạng từ quan hệ, thay cho there (ở đó).",
+       "en": "That is the restaurant where we had dinner.",
+       "nghia": "Đó là nhà hàng nơi chúng tôi đã ăn tối."
+      },
+      {
+       "k": "td",
+       "q": "when trong mệnh đề quan hệ dùng để làm gì?",
+       "dung": "Thay cho thời gian: khi mà",
+       "sai": [
+        "Thay cho nơi chốn: nơi mà",
+        "Thay cho lí do: vì sao",
+        "Thay cho vật: cái mà"
+       ],
+       "giai": "when là trạng từ quan hệ, đứng sau từ chỉ thời gian như the day, the year.",
+       "en": "2020 was the year when my brother was born.",
+       "nghia": "2020 là năm em trai tôi ra đời."
+      },
+      {
+       "k": "td",
+       "q": "why trong mệnh đề quan hệ dùng để làm gì?",
+       "dung": "Nói lí do, đứng sau the reason",
+       "sai": [
+        "Nói thời gian, đứng sau the day",
+        "Nói nơi chốn, đứng sau the place",
+        "Nói sở hữu, đứng trước danh từ"
+       ],
+       "giai": "the reason why nghĩa là “lí do mà, lí do vì sao”.",
+       "en": "That is the reason why he was sad.",
+       "nghia": "Đó là lí do anh ấy buồn."
+      },
+      {
+       "k": "nb",
+       "q": "The boy ______ is wearing a red hat is my brother.",
+       "dung": "who",
+       "sai": [
+        "whom",
+        "which",
+        "whose"
+       ],
+       "giai": "the boy là người và làm chủ ngữ của is wearing nên dùng who.",
+       "nghia": "Cậu bé đang đội mũ đỏ là em trai tôi."
+      },
+      {
+       "k": "nb",
+       "q": "The woman ______ I met yesterday is a doctor.",
+       "dung": "whom",
+       "sai": [
+        "which",
+        "whose",
+        "where"
+       ],
+       "giai": "Tôi gặp cô ấy (her): người, làm tân ngữ nên dùng whom.",
+       "nghia": "Người phụ nữ mà tôi gặp hôm qua là bác sĩ."
+      },
+      {
+       "k": "nb",
+       "q": "The bus ______ goes to my school is late.",
+       "dung": "which",
+       "sai": [
+        "who",
+        "whom",
+        "where"
+       ],
+       "giai": "the bus là vật và làm chủ ngữ của goes nên dùng which.",
+       "nghia": "Chiếc xe buýt đi tới trường tôi bị trễ."
+      },
+      {
+       "k": "nb",
+       "q": "This is the best film ______ I have ever seen.",
+       "dung": "that",
+       "sai": [
+        "who",
+        "whose",
+        "what"
+       ],
+       "giai": "Sau so sánh nhất (the best) thường dùng that. what không phải đại từ quan hệ.",
+       "nghia": "Đây là bộ phim hay nhất tôi từng xem."
+      },
+      {
+       "k": "nb",
+       "q": "I have a friend ______ mother is a nurse.",
+       "dung": "whose",
+       "sai": [
+        "who",
+        "whom",
+        "which"
+       ],
+       "giai": "Mẹ của bạn ấy (his mother, her mother): chỉ sở hữu nên dùng whose + danh từ.",
+       "nghia": "Tôi có một người bạn có mẹ là y tá."
+      },
+      {
+       "k": "nb",
+       "q": "The cat ______ tail is short is mine.",
+       "dung": "whose",
+       "sai": [
+        "which",
+        "that",
+        "who"
+       ],
+       "giai": "Cái đuôi của con mèo (its tail). whose dùng được cho cả con vật và đồ vật.",
+       "nghia": "Con mèo có cái đuôi ngắn là của tôi."
+      },
+      {
+       "k": "nb",
+       "q": "The village ______ I was born is near the sea.",
+       "dung": "where",
+       "sai": [
+        "which",
+        "that",
+        "when"
+       ],
+       "giai": "Tôi sinh ra ở đó (there) nên dùng where.",
+       "nghia": "Ngôi làng nơi tôi sinh ra ở gần biển."
+      },
+      {
+       "k": "nb",
+       "q": "Da Nang is a city ______ has beautiful beaches.",
+       "dung": "which",
+       "sai": [
+        "where",
+        "who",
+        "when"
+       ],
+       "giai": "Sau chỗ trống là động từ has nên cần chủ ngữ: thay it, dùng which, không dùng where.",
+       "nghia": "Đà Nẵng là thành phố có những bãi biển đẹp."
+      },
+      {
+       "k": "nb",
+       "q": "I will never forget the day ______ I met you.",
+       "dung": "when",
+       "sai": [
+        "which",
+        "where",
+        "who"
+       ],
+       "giai": "the day chỉ thời gian, thay cho on that day nên dùng when.",
+       "nghia": "Tôi sẽ không bao giờ quên ngày tôi gặp bạn."
+      },
+      {
+       "k": "nb",
+       "q": "Tell me the reason ______ you were late.",
+       "dung": "why",
+       "sai": [
+        "which",
+        "where",
+        "when"
+       ],
+       "giai": "Sau the reason (lí do) dùng why.",
+       "nghia": "Hãy nói cho tôi biết lí do bạn đến muộn."
+      }
+     ]
+    },
+    {
+     "ten": "Ghép câu, sửa lỗi",
+     "lt": [
+      "# Ghép 2 câu theo 4 bước",
+      "- The man is a doctor. I met **him** yesterday.",
+      "= **Bước 1**: tìm điểm chung",
+      "> the man = him",
+      "= **Bước 2**: chọn từ thay",
+      "> him → **whom**",
+      "= **Bước 3**: bỏ him, đưa whom lên đầu",
+      "> whom I met yesterday",
+      "= **Bước 4**: đặt ngay sau the man",
+      "> The man **whom I met yesterday** is a doctor.",
+      "# Bảng thay từ (bước 2)",
+      "| Từ cũ | Từ thay",
+      "| he, she, they | **who**",
+      "| him, her, them | **whom**",
+      "| it, they, them (vật) | **which**",
+      "| his, her, its, their + N | **whose** + N",
+      "| there | **where**",
+      "| then, on that day | **when**",
+      "# Chia động từ",
+      "* Sau **who, which, that**: nhìn danh từ đứng trước",
+      "- The **boy** who **plays** football is Nam. | boy số ít nên plays",
+      "* Động từ chính: **che** mệnh đề quan hệ rồi đọc lại",
+      "- The **boy** (who plays with my dogs) **is** Nam.",
+      "! Tên riêng thì thêm **dấu phẩy** và không dùng that. | Lan, who sings well, is my friend."
+     ],
+     "cau": [
+      {
+       "k": "ghep",
+       "q": "The girl is my sister.\nShe is singing.",
+       "dung": "The girl who is singing is my sister.",
+       "sai": [
+        "The girl who she is singing is my sister.",
+        "The girl which is singing is my sister.",
+        "The girl whose is singing is my sister."
+       ],
+       "giai": "She = the girl, làm chủ ngữ nên thay bằng who, rồi bỏ she.",
+       "en": "The girl who is singing is my sister.",
+       "nghia": "Cô gái đang hát là chị gái tôi."
+      },
+      {
+       "k": "ghep",
+       "q": "The man is a doctor.\nI met him yesterday.",
+       "dung": "The man whom I met yesterday is a doctor.",
+       "sai": [
+        "The man whom I met him yesterday is a doctor.",
+        "The man which I met yesterday is a doctor.",
+        "The man whose I met yesterday is a doctor."
+       ],
+       "giai": "him = the man, làm tân ngữ nên thay bằng whom, đưa lên đầu và bỏ him.",
+       "en": "The man whom I met yesterday is a doctor.",
+       "nghia": "Người đàn ông mà tôi gặp hôm qua là bác sĩ."
+      },
+      {
+       "k": "ghep",
+       "q": "The letter is on the desk.\nShe wrote it.",
+       "dung": "The letter which she wrote is on the desk.",
+       "sai": [
+        "The letter is on the desk which she wrote.",
+        "The letter which she wrote it is on the desk.",
+        "The letter who she wrote is on the desk."
+       ],
+       "giai": "it = the letter. Cụm which she wrote phải đứng ngay sau the letter, không đứng sau the desk.",
+       "en": "The letter which she wrote is on the desk.",
+       "nghia": "Lá thư mà cô ấy viết ở trên bàn."
+      },
+      {
+       "k": "ghep",
+       "q": "The boy is crying.\nHis bike is broken.",
+       "dung": "The boy whose bike is broken is crying.",
+       "sai": [
+        "The boy who bike is broken is crying.",
+        "The boy whose his bike is broken is crying.",
+        "The boy which bike is broken is crying."
+       ],
+       "giai": "His bike là xe của cậu bé nên thay his bằng whose, giữ lại bike.",
+       "en": "The boy whose bike is broken is crying.",
+       "nghia": "Cậu bé có chiếc xe đạp bị hỏng đang khóc."
+      },
+      {
+       "k": "ghep",
+       "q": "This is the park.\nWe play football there.",
+       "dung": "This is the park where we play football.",
+       "sai": [
+        "This is the park where we play football there.",
+        "This is the park which we play football.",
+        "This is the park when we play football."
+       ],
+       "giai": "there = in the park nên thay bằng where, rồi bỏ there.",
+       "en": "This is the park where we play football.",
+       "nghia": "Đây là công viên nơi chúng tôi chơi bóng đá."
+      },
+      {
+       "k": "ghep",
+       "q": "I remember the day.\nWe first met on that day.",
+       "dung": "I remember the day when we first met.",
+       "sai": [
+        "I remember the day when we first met on that day.",
+        "I remember the day which we first met.",
+        "I remember the day where we first met."
+       ],
+       "giai": "on that day chỉ thời gian nên thay bằng when, rồi bỏ on that day.",
+       "en": "I remember the day when we first met.",
+       "nghia": "Tôi nhớ ngày chúng ta gặp nhau lần đầu."
+      },
+      {
+       "k": "ghep",
+       "q": "The students are from Hue.\nThey live here.",
+       "dung": "The students who live here are from Hue.",
+       "sai": [
+        "The students who lives here are from Hue.",
+        "The students who live here is from Hue.",
+        "The students who they live here are from Hue."
+       ],
+       "giai": "the students là số nhiều nên cả hai động từ chia số nhiều: live và are.",
+       "en": "The students who live here are from Hue.",
+       "nghia": "Các học sinh sống ở đây đến từ Huế."
+      },
+      {
+       "k": "ghep",
+       "q": "The house is very old.\nIt has a red door.",
+       "dung": "The house which has a red door is very old.",
+       "sai": [
+        "The house where has a red door is very old.",
+        "The house which it has a red door is very old.",
+        "The house which have a red door is very old."
+       ],
+       "giai": "It = the house, làm chủ ngữ của has nên dùng which, không dùng where.",
+       "en": "The house which has a red door is very old.",
+       "nghia": "Ngôi nhà có cánh cửa đỏ rất cũ."
+      },
+      {
+       "k": "ghep",
+       "q": "Lan is my best friend.\nShe sings very well.",
+       "dung": "Lan, who sings very well, is my best friend.",
+       "sai": [
+        "Lan, that sings very well, is my best friend.",
+        "Lan, who she sings very well, is my best friend.",
+        "Lan, which sings very well, is my best friend."
+       ],
+       "giai": "Lan là tên riêng nên cần hai dấu phẩy, và sau dấu phẩy không dùng that.",
+       "en": "Lan, who sings very well, is my best friend.",
+       "nghia": "Lan, người hát rất hay, là bạn thân nhất của tôi."
+      },
+      {
+       "k": "ghep",
+       "q": "The chair is broken.\nHe is sitting on it.",
+       "dung": "The chair which he is sitting on is broken.",
+       "sai": [
+        "The chair which he is sitting is broken.",
+        "The chair which he is sitting on it is broken.",
+        "The chair where he is sitting on is broken."
+       ],
+       "giai": "which thay cho it nên bỏ it, nhưng phải giữ on: sitting on.",
+       "en": "The chair which he is sitting on is broken.",
+       "nghia": "Cái ghế mà anh ấy đang ngồi bị hỏng."
+      },
+      {
+       "k": "loi",
+       "q": "The man who live next door is a doctor.",
+       "dung": "live",
+       "sai": [
+        "who",
+        "next",
+        "doctor"
+       ],
+       "giai": "the man là số ít nên live sửa thành lives.",
+       "en": "The man who lives next door is a doctor.",
+       "nghia": "Người đàn ông sống ở nhà bên cạnh là bác sĩ."
+      },
+      {
+       "k": "loi",
+       "q": "The girls who sits there are my cousins.",
+       "dung": "sits",
+       "sai": [
+        "who",
+        "there",
+        "cousins"
+       ],
+       "giai": "the girls là số nhiều nên sits sửa thành sit.",
+       "en": "The girls who sit there are my cousins.",
+       "nghia": "Mấy cô gái ngồi ở đó là chị em họ của tôi."
+      },
+      {
+       "k": "loi",
+       "q": "The pens which is on the desk are new.",
+       "dung": "is",
+       "sai": [
+        "which",
+        "desk",
+        "new"
+       ],
+       "giai": "which thay cho the pens (số nhiều) nên is sửa thành are.",
+       "en": "The pens which are on the desk are new.",
+       "nghia": "Những cây bút ở trên bàn là bút mới."
+      },
+      {
+       "k": "loi",
+       "q": "The boy who plays with my dogs are Nam.",
+       "dung": "are",
+       "sai": [
+        "who",
+        "plays",
+        "with"
+       ],
+       "giai": "Che “who plays with my dogs” rồi đọc: The boy is Nam. are sửa thành is.",
+       "en": "The boy who plays with my dogs is Nam.",
+       "nghia": "Cậu bé chơi với mấy con chó của tôi là Nam."
+      },
+      {
+       "k": "loi",
+       "q": "The book who I read last night is great.",
+       "dung": "who",
+       "sai": [
+        "read",
+        "last",
+        "great"
+       ],
+       "giai": "the book là vật nên who sửa thành which hoặc that.",
+       "en": "The book which I read last night is great.",
+       "nghia": "Quyển sách tôi đọc tối qua rất hay."
+      },
+      {
+       "k": "loi",
+       "q": "The teacher whom teaches us English is kind.",
+       "dung": "whom",
+       "sai": [
+        "teaches",
+        "us",
+        "kind"
+       ],
+       "giai": "Ngay sau là động từ teaches nên cần chủ ngữ: whom sửa thành who.",
+       "en": "The teacher who teaches us English is kind.",
+       "nghia": "Giáo viên dạy chúng tôi tiếng Anh rất tốt bụng."
+      },
+      {
+       "k": "loi",
+       "q": "I know a boy who father is a singer.",
+       "dung": "who",
+       "sai": [
+        "know",
+        "boy",
+        "singer"
+       ],
+       "giai": "Bố của cậu bé (his father) nên who sửa thành whose.",
+       "en": "I know a boy whose father is a singer.",
+       "nghia": "Tôi biết một cậu bé có bố là ca sĩ."
+      },
+      {
+       "k": "loi",
+       "q": "This is the town which I was born.",
+       "dung": "which",
+       "sai": [
+        "This",
+        "town",
+        "was"
+       ],
+       "giai": "Tôi sinh ra ở đó (there) nên which sửa thành where.",
+       "en": "This is the town where I was born.",
+       "nghia": "Đây là thị trấn nơi tôi sinh ra."
+      },
+      {
+       "k": "loi",
+       "q": "My mother, that is a nurse, works at night.",
+       "dung": "that",
+       "sai": [
+        "is",
+        "nurse",
+        "works"
+       ],
+       "giai": "Sau dấu phẩy không dùng that: that sửa thành who.",
+       "en": "My mother, who is a nurse, works at night.",
+       "nghia": "Mẹ tôi, một y tá, làm việc vào ban đêm."
+      },
+      {
+       "k": "loi",
+       "q": "The film which we watched it was funny.",
+       "dung": "it",
+       "sai": [
+        "which",
+        "we",
+        "funny"
+       ],
+       "giai": "which đã thay cho the film rồi nên bỏ từ it.",
+       "en": "The film which we watched was funny.",
+       "nghia": "Bộ phim chúng tôi xem rất vui nhộn."
+      }
+     ]
+    },
+    {
+     "ten": "Dạng đề vào 10",
+     "lt": [
+      "# Nhìn 2 bên chỗ trống",
+      "| Trước | Sau | Chọn",
+      "| người | V | **who, that**",
+      "| người | S + V | **whom, who, that**",
+      "| vật | V hoặc S + V | **which, that**",
+      "| người, vật | N | **whose**",
+      "| nơi chốn | S + V | **where**",
+      "| thời gian | S + V | **when**",
+      "# Có dấu phẩy",
+      "* Danh từ là **tên riêng**, **my/his/her** + N",
+      "* **Không** dùng **that**",
+      "- Hue, which is an old city, is beautiful. | Huế, một thành phố cổ, rất đẹp.",
+      "# Dựng câu từ gợi ý",
+      "* Tìm **động từ chính**",
+      "* Bỏ từ đã được thay (it, him, there)",
+      "* Chia động từ theo **danh từ đứng trước**"
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "My uncle, ______ is a pilot, lives in Hue.",
+       "dung": "who",
+       "sai": [
+        "that",
+        "which",
+        "whose"
+       ],
+       "giai": "Người, làm chủ ngữ. Có dấu phẩy nên không dùng that.",
+       "en": "My uncle, who is a pilot, lives in Hue.",
+       "nghia": "Chú tôi, một phi công, sống ở Huế."
+      },
+      {
+       "k": "nb",
+       "q": "Do you know the boy ______ bike was stolen?",
+       "dung": "whose",
+       "sai": [
+        "who",
+        "which",
+        "whom"
+       ],
+       "giai": "whose + N: xe của cậu bé.",
+       "en": "Do you know the boy whose bike was stolen?",
+       "nghia": "Bạn có biết cậu bé bị mất xe đạp không?"
+      },
+      {
+       "k": "nb",
+       "q": "Sa Pa, ______ is in the north, is very cold in winter.",
+       "dung": "which",
+       "sai": [
+        "that",
+        "where",
+        "who"
+       ],
+       "giai": "Tên nơi chốn làm chủ ngữ → which. Có dấu phẩy nên không dùng that.",
+       "en": "Sa Pa, which is in the north, is very cold in winter.",
+       "nghia": "Sa Pa, nằm ở miền bắc, rất lạnh vào mùa đông."
+      },
+      {
+       "k": "nb",
+       "q": "The café ______ we met is now closed.",
+       "dung": "where",
+       "sai": [
+        "which",
+        "who",
+        "whose"
+       ],
+       "giai": "where + S + V: nơi chúng tôi gặp nhau.",
+       "en": "The café where we met is now closed.",
+       "nghia": "Quán cà phê nơi chúng tôi gặp nhau nay đã đóng cửa."
+      },
+      {
+       "k": "nb",
+       "q": "The book ______ is on the table is mine.",
+       "dung": "which",
+       "sai": [
+        "who",
+        "whose",
+        "where"
+       ],
+       "giai": "Vật, làm chủ ngữ → which.",
+       "en": "The book which is on the table is mine.",
+       "nghia": "Quyển sách ở trên bàn là của tôi."
+      },
+      {
+       "k": "nb",
+       "q": "Mrs Hoa, ______ son is my friend, is a nurse.",
+       "dung": "whose",
+       "sai": [
+        "who",
+        "that",
+        "which"
+       ],
+       "giai": "whose + N: con trai của cô Hoa.",
+       "en": "Mrs Hoa, whose son is my friend, is a nurse.",
+       "nghia": "Cô Hoa, có con trai là bạn tôi, là y tá."
+      },
+      {
+       "k": "nb",
+       "q": "I still remember the day ______ we first met.",
+       "dung": "when",
+       "sai": [
+        "where",
+        "who",
+        "whose"
+       ],
+       "giai": "Thời gian → when + S + V.",
+       "en": "I still remember the day when we first met.",
+       "nghia": "Tôi vẫn nhớ ngày chúng tôi gặp nhau lần đầu."
+      },
+      {
+       "k": "nb",
+       "q": "The people ______ live next door are very kind.",
+       "dung": "who",
+       "sai": [
+        "whose",
+        "which",
+        "whom"
+       ],
+       "giai": "Người, làm chủ ngữ → who.",
+       "en": "The people who live next door are very kind.",
+       "nghia": "Những người sống cạnh nhà rất tốt bụng."
+      },
+      {
+       "k": "nb",
+       "q": "The shoes ______ I bought last week are too small.",
+       "dung": "that",
+       "sai": [
+        "who",
+        "where",
+        "whose"
+       ],
+       "giai": "Vật → which/that.",
+       "en": "The shoes that I bought last week are too small.",
+       "nghia": "Đôi giày tôi mua tuần trước chật quá."
+      },
+      {
+       "k": "nb",
+       "q": "Green Park, ______ we often go jogging, is near my house.",
+       "dung": "where",
+       "sai": [
+        "which",
+        "that",
+        "who"
+       ],
+       "giai": "where + S + V: nơi chúng tôi chạy bộ.",
+       "en": "Green Park, where we often go jogging, is near my house.",
+       "nghia": "Công viên Xanh, nơi chúng tôi hay chạy bộ, ở gần nhà tôi."
+      },
+      {
+       "k": "nb",
+       "q": "The man ______ is talking to my dad is my teacher.",
+       "dung": "who",
+       "sai": [
+        "whom",
+        "whose",
+        "which"
+       ],
+       "giai": "Người, làm chủ ngữ → who.",
+       "en": "The man who is talking to my dad is my teacher.",
+       "nghia": "Người đang nói chuyện với bố tôi là thầy giáo của tôi."
+      },
+      {
+       "k": "nb",
+       "q": "The girl who ______ next to me is Lan.",
+       "dung": "sits",
+       "sai": [
+        "sit",
+        "sitting",
+        "are sitting"
+       ],
+       "giai": "girl số ít → sits.",
+       "en": "The girl who sits next to me is Lan.",
+       "nghia": "Bạn gái ngồi cạnh tôi là Lan."
+      },
+      {
+       "k": "gy",
+       "q": "The cake / Mom / make / be / delicious.",
+       "dung": "The cake Mom made was delicious.",
+       "sai": [
+        "The cake Mom made it was delicious.",
+        "The cake who Mom made was delicious.",
+        "The cake Mom made were delicious."
+       ],
+       "giai": "Bỏ it, The cake số ít → was.",
+       "en": "The cake Mom made was delicious.",
+       "nghia": "Chiếc bánh mẹ làm rất ngon."
+      },
+      {
+       "k": "gy",
+       "q": "Lan / whose / brother / be / singer / be / my friend.",
+       "dung": "Lan, whose brother is a singer, is my friend.",
+       "sai": [
+        "Lan, who brother is a singer, is my friend.",
+        "Lan, whose brother is a singer, are my friend.",
+        "Lan, whose is brother a singer, is my friend."
+       ],
+       "giai": "whose + N, Lan số ít → is.",
+       "en": "Lan, whose brother is a singer, is my friend.",
+       "nghia": "Lan, có anh trai là ca sĩ, là bạn tôi."
+      },
+      {
+       "k": "vl",
+       "q": "This is my friend.\nShe won the prize.",
+       "dung": "This is my friend who won the prize.",
+       "sai": [
+        "This is my friend who she won the prize.",
+        "This is my friend which won the prize.",
+        "This is my friend whose won the prize."
+       ],
+       "giai": "She → who, bỏ she.",
+       "en": "This is my friend who won the prize.",
+       "nghia": "Đây là bạn tôi, người đã đoạt giải."
+      },
+      {
+       "k": "vl",
+       "q": "Da Lat is a city.\nIt has many flowers.",
+       "dung": "Da Lat is a city which has many flowers.",
+       "sai": [
+        "Da Lat is a city which it has many flowers.",
+        "Da Lat is a city where has many flowers.",
+        "Da Lat is a city who has many flowers."
+       ],
+       "giai": "It → which, bỏ it.",
+       "en": "Da Lat is a city which has many flowers.",
+       "nghia": "Đà Lạt là thành phố có nhiều hoa."
+      },
+      {
+       "k": "vl",
+       "q": "I met a man.\nHis son is a doctor.",
+       "dung": "I met a man whose son is a doctor.",
+       "sai": [
+        "I met a man who son is a doctor.",
+        "I met a man whose his son is a doctor.",
+        "I met a man which son is a doctor."
+       ],
+       "giai": "His + N → whose + N.",
+       "en": "I met a man whose son is a doctor.",
+       "nghia": "Tôi gặp một người đàn ông có con trai là bác sĩ."
+      },
+      {
+       "k": "vl",
+       "q": "That is the shop.\nI bought this hat there.",
+       "dung": "That is the shop where I bought this hat.",
+       "sai": [
+        "That is the shop which I bought this hat.",
+        "That is the shop where I bought this hat there.",
+        "That is the shop who I bought this hat."
+       ],
+       "giai": "there → where, bỏ there.",
+       "en": "That is the shop where I bought this hat.",
+       "nghia": "Đó là cửa hàng nơi tôi mua chiếc mũ này."
+      },
+      {
+       "k": "vl",
+       "q": "The boy is my cousin.\nYou saw him.",
+       "dung": "The boy whom you saw is my cousin.",
+       "sai": [
+        "The boy whom you saw him is my cousin.",
+        "The boy whose you saw is my cousin.",
+        "The boy which you saw is my cousin."
+       ],
+       "giai": "him → whom, bỏ him.",
+       "en": "The boy whom you saw is my cousin.",
+       "nghia": "Cậu bé bạn nhìn thấy là em họ tôi."
+      },
+      {
+       "k": "vl",
+       "q": "Nam has a dog.\nIt can swim.",
+       "dung": "Nam has a dog which can swim.",
+       "sai": [
+        "Nam has a dog which it can swim.",
+        "Nam has a dog who it can swim.",
+        "Nam has a dog where can swim."
+       ],
+       "giai": "It → which, bỏ it.",
+       "en": "Nam has a dog which can swim.",
+       "nghia": "Nam có một con chó biết bơi."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

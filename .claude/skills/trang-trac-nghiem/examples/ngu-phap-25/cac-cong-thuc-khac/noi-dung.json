@@ -1,0 +1,1592 @@
+{
+ "tieu_de": "Chuyên đề 16: Công thức khác",
+ "h1": "Công thức khác",
+ "mo_ta": "Trang luyện Các công thức khác (Other Common Structures) với 110 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd15_english9_quiz_v3",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi dựa trên tài liệu “các công thức khác.docx” của chủ trang, đã soát, sửa lại và viết thêm câu mới.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Công thức khác",
+   "phu": "Chuyên đề 16",
+   "tranh": "may-tinh",
+   "mau": "cham",
+   "phan": [
+    {
+     "ten": "take, spend, used to",
+     "lt": [
+      "# Mất bao lâu để làm gì",
+      "= **It takes** + sb + thời gian + **to Vo**",
+      "- It takes me 2 days to finish my homework.",
+      "= = S + **spend** + thời gian + (on) + **V-ing**",
+      "- I spend 2 days finishing my homework. | Tôi mất 2 ngày để làm xong bài tập.",
+      "= S + **spend** + thời gian + **on** + N",
+      "# used to: đã từng (nay không còn)",
+      "= KĐ: S + **used to** + Vo",
+      "= PĐ: S + **didn’t use to** + Vo",
+      "= NV: **Did** + S + **use to** + Vo?",
+      "# Quen với việc gì",
+      "= **be used to** + **V-ing**",
+      "> đã quen",
+      "= **get used to** + **V-ing**",
+      "> dần quen",
+      "= **be accustomed to** + **V-ing**",
+      "> đã quen",
+      "- I am used to waking up early. | Tôi quen dậy sớm rồi."
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "It takes me 20 minutes ______ to school by bicycle every morning.",
+       "dung": "to ride",
+       "sai": [
+        "ride",
+        "riding",
+        "rode"
+       ],
+       "giai": "Áp dụng cấu trúc: It takes + sb + thời gian + to V. Vì vậy cần động từ nguyên mẫu có to → to ride.",
+       "en": "It takes me 20 minutes to ride to school by bicycle every morning.",
+       "nghia": "Mỗi sáng tôi mất 20 phút đạp xe đến trường."
+      },
+      {
+       "k": "nb",
+       "q": "She spent two hours ______ her bedroom yesterday.",
+       "dung": "cleaning",
+       "sai": [
+        "to clean",
+        "clean",
+        "cleaned"
+       ],
+       "giai": "Áp dụng cấu trúc: S + spend/spent + thời gian + (on) + V-ing → chọn cleaning.",
+       "en": "She spent two hours cleaning her bedroom yesterday.",
+       "nghia": "Hôm qua cô ấy dành hai tiếng dọn phòng ngủ."
+      },
+      {
+       "k": "nb",
+       "q": "How long ______ it take you to finish this essay last night?",
+       "dung": "did",
+       "sai": [
+        "does",
+        "was",
+        "is"
+       ],
+       "giai": "Dấu hiệu last night là thì quá khứ đơn, động từ thường take nên câu hỏi dùng trợ động từ did: How long did it take sb to V?",
+       "en": "How long did it take you to finish this essay last night?",
+       "nghia": "Tối qua bạn mất bao lâu để viết xong bài luận này?"
+      },
+      {
+       "k": "nb",
+       "q": "My brother spends a lot of time ______ video games at weekends.",
+       "dung": "playing",
+       "sai": [
+        "to play",
+        "play",
+        "played"
+       ],
+       "giai": "Sau spends a lot of time phải dùng dạng V-ing → playing.",
+       "en": "My brother spends a lot of time playing video games at weekends.",
+       "nghia": "Em trai tôi dành nhiều thời gian chơi điện tử vào cuối tuần."
+      },
+      {
+       "k": "vl",
+       "q": "It took us three days to paint the house.",
+       "dung": "We spent three days painting the house.",
+       "sai": [
+        "We spent three days to paint the house.",
+        "We spend three days painting the house.",
+        "We took three days painting the house."
+       ],
+       "giai": "It took us (quá khứ đơn) chuyển sang We spent + thời gian + V-ing (painting).",
+       "en": "We spent three days painting the house.",
+       "nghia": "Chúng tôi mất ba ngày để sơn ngôi nhà."
+      },
+      {
+       "k": "vl",
+       "q": "Lan spends 45 minutes a day practising English speaking.",
+       "dung": "It takes Lan 45 minutes a day to practise English speaking.",
+       "sai": [
+        "It took Lan 45 minutes a day to practise English speaking.",
+        "It takes Lan 45 minutes a day practising English speaking.",
+        "It takes 45 minutes for Lan practising English speaking."
+       ],
+       "giai": "Hiện tại đơn Lan spends → It takes Lan + thời gian + to V (to practise).",
+       "en": "It takes Lan 45 minutes a day to practise English speaking.",
+       "nghia": "Mỗi ngày Lan mất 45 phút để luyện nói tiếng Anh."
+      },
+      {
+       "k": "nb",
+       "q": "Nam spent the whole afternoon ______ his Math project.",
+       "dung": "on",
+       "sai": [
+        "in",
+        "for",
+        "at"
+       ],
+       "giai": "Trước danh từ/cụm danh từ (his Math project) trong cấu trúc với spend, ta dùng giới từ on: spend + thời gian + on + sth.",
+       "en": "Nam spent the whole afternoon on his Math project.",
+       "nghia": "Nam dành cả buổi chiều cho dự án Toán."
+      },
+      {
+       "k": "nb",
+       "q": "It ______ my mom an hour to prepare dinner every evening.",
+       "dung": "takes",
+       "sai": [
+        "take",
+        "took",
+        "spending"
+       ],
+       "giai": "every evening là thì hiện tại đơn, chủ ngữ giả It số ít nên động từ chia là takes.",
+       "en": "It takes my mom an hour to prepare dinner every evening.",
+       "nghia": "Tối nào mẹ tôi cũng mất một tiếng để chuẩn bị bữa tối."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu đúng ngữ pháp:",
+       "dung": "They spent four hours repairing the roof.",
+       "sai": [
+        "It took them four hours repairing the roof.",
+        "They spent four hours to repair the roof.",
+        "It takes they four hours to repair the roof."
+       ],
+       "giai": "Đáp án đúng: spend/spent + thời gian + V-ing. Các câu còn lại sai ở repairing (phải là to repair), to repair (phải là repairing), và tân ngữ they (phải là them).",
+       "en": "They spent four hours repairing the roof.",
+       "nghia": "Họ mất bốn tiếng để sửa mái nhà."
+      },
+      {
+       "k": "vl",
+       "q": "How much time do you spend commuting to work?",
+       "dung": "How long does it take you to commute to work?",
+       "sai": [
+        "How long did it take you to commute to work?",
+        "How long does it take you commuting to work?",
+        "How much time it takes you to commute to work?"
+       ],
+       "giai": "Hiện tại đơn do you spend + V-ing viết lại thành How long does it take you + to V?",
+       "en": "How long does it take you to commute to work?",
+       "nghia": "Bạn mất bao lâu để đi làm?"
+      },
+      {
+       "k": "nb",
+       "q": "My grandfather ______ live in a small village near the river when he was young.",
+       "dung": "used to",
+       "sai": [
+        "use to",
+        "is used to",
+        "was used to"
+       ],
+       "giai": "Diễn tả thói quen trong quá khứ kèm động từ nguyên thể live → dùng used to + V-inf.",
+       "en": "My grandfather used to live in a small village near the river when he was young.",
+       "nghia": "Hồi trẻ ông tôi từng sống ở một ngôi làng nhỏ gần sông."
+      },
+      {
+       "k": "nb",
+       "q": "Did you ______ collect stamps when you were in primary school?",
+       "dung": "use to",
+       "sai": [
+        "used to",
+        "uses to",
+        "using to"
+       ],
+       "giai": "Trong câu hỏi quá khứ có trợ động từ Did, ta đưa động từ về nguyên thể: use to (bỏ -d).",
+       "en": "Did you use to collect stamps when you were in primary school?",
+       "nghia": "Hồi tiểu học bạn có từng sưu tập tem không?"
+      },
+      {
+       "k": "nb",
+       "q": "Linh is used to ______ up early to go jogging with her dad.",
+       "dung": "getting",
+       "sai": [
+        "get",
+        "got",
+        "to get"
+       ],
+       "giai": "Cấu trúc be used to + V-ing (quen với việc làm gì) → getting.",
+       "en": "Linh is used to getting up early to go jogging with her dad.",
+       "nghia": "Linh đã quen với việc dậy sớm để chạy bộ cùng bố."
+      },
+      {
+       "k": "nb",
+       "q": "Tom didn't ______ like spicy food, but now he loves it.",
+       "dung": "use to",
+       "sai": [
+        "used to",
+        "using to",
+        "uses to"
+       ],
+       "giai": "Phủ định của used to là didn't use to + V-inf.",
+       "en": "Tom didn't use to like spicy food, but now he loves it.",
+       "nghia": "Trước đây Tom không thích đồ cay, nhưng giờ cậu ấy rất thích."
+      },
+      {
+       "k": "nb",
+       "q": "After living in Hanoi for two years, Peter has got used to ______ a motorbike in heavy traffic.",
+       "dung": "riding",
+       "sai": [
+        "ride",
+        "to ride",
+        "rode"
+       ],
+       "giai": "Cấu trúc get used to + V-ing (trở nên quen với việc làm gì) → riding.",
+       "en": "After living in Hanoi for two years, Peter has got used to riding a motorbike in heavy traffic.",
+       "nghia": "Sau hai năm sống ở Hà Nội, Peter đã quen lái xe máy khi đường đông."
+      },
+      {
+       "k": "nb",
+       "q": "I have been accustomed to ______ on my own since I moved to the city.",
+       "dung": "living",
+       "sai": [
+        "live",
+        "lived",
+        "to live"
+       ],
+       "giai": "be accustomed to + V-ing (= be used to + V-ing) → living.",
+       "en": "I have been accustomed to living on my own since I moved to the city.",
+       "nghia": "Tôi đã quen sống một mình từ khi chuyển đến thành phố."
+      },
+      {
+       "k": "vl",
+       "q": "There was a big cinema here, but it was knocked down.",
+       "dung": "There used to be a big cinema here.",
+       "sai": [
+        "There is used to be a big cinema here.",
+        "There used to being a big cinema here.",
+        "There didn't use to be a big cinema here."
+       ],
+       "giai": "Sự việc từng tồn tại trong quá khứ nhưng nay không còn → dùng There used to be + N.",
+       "en": "There used to be a big cinema here.",
+       "nghia": "Trước đây ở đây có một rạp chiếu phim lớn."
+      },
+      {
+       "k": "vl",
+       "q": "I find it normal to work under pressure now.",
+       "dung": "I am used to working under pressure now.",
+       "sai": [
+        "I used to work under pressure now.",
+        "I am used to work under pressure now.",
+        "I didn't use to work under pressure now."
+       ],
+       "giai": "Thấy bình thường/quen với việc gì ở hiện tại → be used to + V-ing: I am used to working...",
+       "en": "I am used to working under pressure now.",
+       "nghia": "Bây giờ tôi đã quen làm việc dưới áp lực."
+      },
+      {
+       "k": "nb",
+       "q": "People in the past ______ travel by horse and carriage before cars were invented.",
+       "dung": "used to",
+       "sai": [
+        "are used to",
+        "get used to",
+        "use to"
+       ],
+       "giai": "Sau chỗ trống là động từ nguyên thể travel, diễn tả thói quen quá khứ → used to.",
+       "en": "People in the past used to travel by horse and carriage before cars were invented.",
+       "nghia": "Ngày xưa, người ta từng đi lại bằng xe ngựa trước khi có ô tô."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu ĐÚNG ngữ pháp:",
+       "dung": "Mai is getting used to speaking English every day.",
+       "sai": [
+        "He didn't used to wake up early.",
+        "She used to playing tennis every morning.",
+        "They are used to live in a big city."
+       ],
+       "giai": "be getting used to + V-ing. Các câu kia phải sửa thành didn’t use to wake, used to play, are used to living.",
+       "en": "Mai is getting used to speaking English every day.",
+       "nghia": "Mai đang dần quen với việc nói tiếng Anh mỗi ngày."
+      }
+     ]
+    },
+    {
+     "ten": "Vô ích, thích hơn",
+     "lt": [
+      "# Vô ích, không đáng",
+      "= **There is no point in** + V-ing",
+      "= **It is no use / no good** + V-ing",
+      "= **It is not worth** + V-ing",
+      "# prefer: thích hơn",
+      "= **prefer** + V-ing / to Vo",
+      "> thích",
+      "= **prefer** + sb + (not) **to Vo**",
+      "> muốn ai làm (không làm) gì",
+      "# Thích A hơn B",
+      "= **prefer** + V-ing + **to** + V-ing",
+      "- I prefer reading to watching TV.",
+      "= = **would rather** + Vo + **than** + Vo",
+      "- I would rather read than watch TV. | Tôi thích đọc sách hơn xem tivi."
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "It's no use ______ about the exam results; let's study harder for the next one.",
+       "dung": "complaining",
+       "sai": [
+        "complain",
+        "to complain",
+        "complained"
+       ],
+       "giai": "Cấu trúc It is no use + V-ing (vô ích khi làm gì) → complaining.",
+       "en": "It's no use complaining about the exam results; let's study harder for the next one.",
+       "nghia": "Than phiền về kết quả thi cũng vô ích; hãy học chăm hơn cho lần sau."
+      },
+      {
+       "k": "nb",
+       "q": "There is no point in ______ him to change his mind — he is too stubborn.",
+       "dung": "asking",
+       "sai": [
+        "ask",
+        "to ask",
+        "asked"
+       ],
+       "giai": "Cấu trúc There is no point in + V-ing → asking.",
+       "en": "There is no point in asking him to change his mind — he is too stubborn.",
+       "nghia": "Khuyên anh ấy đổi ý cũng chẳng ích gì, anh ấy quá bướng bỉnh."
+      },
+      {
+       "k": "nb",
+       "q": "That old laptop is broken beyond repair; it's not worth ______ it.",
+       "dung": "fixing",
+       "sai": [
+        "fix",
+        "to fix",
+        "fixed"
+       ],
+       "giai": "Cấu trúc It is not worth + V-ing (không đáng làm gì) → fixing.",
+       "en": "That old laptop is broken beyond repair; it's not worth fixing it.",
+       "nghia": "Chiếc máy tính cũ đó hỏng nặng rồi, không đáng sửa."
+      },
+      {
+       "k": "nb",
+       "q": "It's no good ______ sunblock if you keep swimming in the noon sun for hours.",
+       "dung": "using",
+       "sai": [
+        "use",
+        "to use",
+        "used"
+       ],
+       "giai": "Cấu trúc It is no good + V-ing → using.",
+       "en": "It's no good using sunblock if you keep swimming in the noon sun for hours.",
+       "nghia": "Bôi kem chống nắng cũng vô ích nếu bạn cứ bơi hàng giờ dưới nắng trưa."
+      },
+      {
+       "k": "vl",
+       "q": "It is useless to wait for the bus after midnight.",
+       "dung": "There is no point in waiting for the bus after midnight.",
+       "sai": [
+        "There is no point in wait for the bus after midnight.",
+        "It's no use to wait for the bus after midnight.",
+        "There is no point to waiting for the bus after midnight."
+       ],
+       "giai": "It is useless to V = There is no point in + V-ing → There is no point in waiting...",
+       "en": "There is no point in waiting for the bus after midnight.",
+       "nghia": "Đợi xe buýt sau nửa đêm thì chẳng ích gì."
+      },
+      {
+       "k": "nb",
+       "q": "There is no point ______ crying over spilt milk.",
+       "dung": "in",
+       "sai": [
+        "on",
+        "for",
+        "at"
+       ],
+       "giai": "Cố định trong cấu trúc: There is no point in + V-ing → điền giới từ in.",
+       "en": "There is no point in crying over spilt milk.",
+       "nghia": "Có khóc vì sữa đã đổ thì cũng chẳng ích gì. (chuyện đã qua, tiếc cũng vậy)"
+      },
+      {
+       "k": "nb",
+       "q": "Is this film worth ______ at the cinema, or should we wait for it online?",
+       "dung": "watching",
+       "sai": [
+        "watch",
+        "to watch",
+        "watched"
+       ],
+       "giai": "Cấu trúc dạng nghi vấn: to be + sth + worth + V-ing? → watching.",
+       "en": "Is this film worth watching at the cinema, or should we wait for it online?",
+       "nghia": "Bộ phim này có đáng ra rạp xem không, hay nên đợi xem trên mạng?"
+      },
+      {
+       "k": "vl",
+       "q": "You shouldn’t waste time playing games.",
+       "dung": "It’s not worth wasting time playing games.",
+       "sai": [
+        "It’s not worth to waste time playing games.",
+        "It’s no use waste time playing games.",
+        "There’s no point wasting to play games."
+       ],
+       "giai": "Dùng đúng cấu trúc It's not worth + V-ing → wasting.",
+       "en": "It’s not worth wasting time playing games.",
+       "nghia": "Không đáng phí thời gian chơi điện tử."
+      },
+      {
+       "k": "nb",
+       "q": "It's no good ______ to explain if they refuse to listen carefully.",
+       "dung": "trying",
+       "sai": [
+        "try",
+        "to try",
+        "tried"
+       ],
+       "giai": "Sau It's no good luôn dùng V-ing → trying.",
+       "en": "It's no good trying to explain if they refuse to listen carefully.",
+       "nghia": "Cố giải thích cũng vô ích nếu họ không chịu lắng nghe."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu SAI ngữ pháp:",
+       "dung": "There is no point to buy such an expensive phone.",
+       "sai": [
+        "It's no use buying such an expensive phone.",
+        "It's no good buying such an expensive phone.",
+        "It's not worth buying such an expensive phone."
+       ],
+       "giai": "Cấu trúc đúng là There is no point in + V-ing, không dùng to buy.",
+       "en": "There is no point in buying such an expensive phone.",
+       "nghia": "Mua chiếc điện thoại đắt như vậy chẳng ích gì. (câu đã sửa)"
+      },
+      {
+       "k": "nb",
+       "q": "I prefer ______ in the countryside because the air is fresher.",
+       "dung": "to live",
+       "sai": [
+        "live",
+        "living to",
+        "lived"
+       ],
+       "giai": "Cấu trúc prefer + to V (thích làm gì) → to live.",
+       "en": "I prefer to live in the countryside because the air is fresher.",
+       "nghia": "Tôi thích sống ở nông thôn hơn vì không khí trong lành hơn."
+      },
+      {
+       "k": "nb",
+       "q": "She prefers reading printed books ______ reading e-books on a screen.",
+       "dung": "to",
+       "sai": [
+        "than",
+        "over",
+        "more"
+       ],
+       "giai": "Cấu trúc prefer + V-ing + to + V-ing → chọn giới từ to (không dùng than).",
+       "en": "She prefers reading printed books to reading e-books on a screen.",
+       "nghia": "Cô ấy thích đọc sách in hơn đọc sách điện tử trên màn hình."
+      },
+      {
+       "k": "nb",
+       "q": "Mai prefers Nam ______ in the living room.",
+       "dung": "not to smoke",
+       "sai": [
+        "not smoke",
+        "don't smoke",
+        "not smoking"
+       ],
+       "giai": "Cấu trúc prefer sb (not) to V (muốn ai đó không làm gì) → not to smoke.",
+       "en": "Mai prefers Nam not to smoke in the living room.",
+       "nghia": "Mai muốn Nam không hút thuốc trong phòng khách."
+      },
+      {
+       "k": "nb",
+       "q": "My dad would rather ______ football on TV than go to the stadium.",
+       "dung": "watch",
+       "sai": [
+        "to watch",
+        "watching",
+        "watched"
+       ],
+       "giai": "Cấu trúc would rather + V-inf + than + V-inf → watch.",
+       "en": "My dad would rather watch football on TV than go to the stadium.",
+       "nghia": "Bố tôi thích xem bóng đá trên tivi hơn là đến sân vận động."
+      },
+      {
+       "k": "vl",
+       "q": "Minh prefers cycling to school to taking the bus.",
+       "dung": "Minh would rather cycle to school than take the bus.",
+       "sai": [
+        "Minh would rather cycling to school than taking the bus.",
+        "Minh would rather cycle to school to take the bus.",
+        "Minh would rather to cycle to school than to take the bus."
+       ],
+       "giai": "Chuyển từ prefer V-ing to V-ing sang would rather V-inf than V-inf → cycle ... than take.",
+       "en": "Minh would rather cycle to school than take the bus.",
+       "nghia": "Minh thích đạp xe đến trường hơn đi xe buýt."
+      },
+      {
+       "k": "hoi",
+       "q": "My sister prefers ______ music to ______ movies.",
+       "dung": "listening to / watching",
+       "sai": [
+        "listen to / watch",
+        "to listen to / watch",
+        "listening to / watch"
+       ],
+       "giai": "Cả hai vế của prefer V-ing to V-ing đều dùng V-ing → listening to / watching.",
+       "en": "My sister prefers listening to music to watching movies.",
+       "nghia": "Chị tôi thích nghe nhạc hơn xem phim."
+      },
+      {
+       "k": "nb",
+       "q": "He would rather stay home ______ go out in this storm.",
+       "dung": "than",
+       "sai": [
+        "to",
+        "from",
+        "then"
+       ],
+       "giai": "Đi với would rather luôn là liên từ than (không nhầm với then hoặc to).",
+       "en": "He would rather stay home than go out in this storm.",
+       "nghia": "Anh ấy thà ở nhà còn hơn ra ngoài trong cơn bão này."
+      },
+      {
+       "k": "vl",
+       "q": "I'd rather drink green tea than drink coffee.",
+       "dung": "I prefer drinking green tea to drinking coffee.",
+       "sai": [
+        "I prefer drink green tea to drink coffee.",
+        "I prefer drinking green tea than drinking coffee.",
+        "I prefer to drink green tea than to drink coffee."
+       ],
+       "giai": "Chuyển từ would rather V-inf than V-inf sang prefer V-ing to V-ing.",
+       "en": "I prefer drinking green tea to drinking coffee.",
+       "nghia": "Tôi thích uống trà xanh hơn uống cà phê."
+      },
+      {
+       "k": "nb",
+       "q": "Our teacher prefers us ______ our homework before Friday.",
+       "dung": "to submit",
+       "sai": [
+        "submit",
+        "submitting",
+        "submitted"
+       ],
+       "giai": "Cấu trúc prefer sb to V → to submit.",
+       "en": "Our teacher prefers us to submit our homework before Friday.",
+       "nghia": "Giáo viên muốn chúng tôi nộp bài tập trước thứ Sáu."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu ĐÚNG ngữ pháp:",
+       "dung": "She would rather walk than take a taxi.",
+       "sai": [
+        "She would rather walking than taking a taxi.",
+        "She prefers walk to take a taxi.",
+        "She prefers walking than taking a taxi."
+       ],
+       "giai": "would rather V-inf than V-inf. Còn prefer thì đi với V-ing to V-ing.",
+       "en": "She would rather walk than take a taxi.",
+       "nghia": "Cô ấy thà đi bộ còn hơn đi taxi."
+      }
+     ]
+    },
+    {
+     "ten": "Gợi ý, đồng tình",
+     "lt": [
+      "# Gợi ý: Hãy… đi",
+      "= **suggest** + V-ing",
+      "- I suggest going out. | Tôi gợi ý đi chơi.",
+      "= **suggest (that)** + S + (should) + Vo",
+      "- I suggest that we go out. | Tôi gợi ý chúng ta đi chơi.",
+      "= **What about / How about** + V-ing?",
+      "= **Let’s** + Vo",
+      "= **Why don’t we** + Vo?",
+      "= **Shall we** + Vo?",
+      "# Đồng tình với câu khẳng định: cũng vậy",
+      "= **So** + trợ động từ + S",
+      "= = S + trợ động từ, **too**",
+      "= = **Me too**",
+      "- I like tea. → So do I. | Tôi cũng vậy.",
+      "# Đồng tình với câu phủ định: cũng không",
+      "= **Neither** + trợ động từ + S",
+      "= = S + trợ động từ + not, **either**",
+      "= = **Me neither**",
+      "- I don’t like tea. → Neither do I. | Tôi cũng không."
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "He suggests ______ by train to save money and enjoy the scenery.",
+       "dung": "travelling",
+       "sai": [
+        "travel",
+        "to travel",
+        "travelled"
+       ],
+       "giai": "Cấu trúc suggest + V-ing (gợi ý làm gì) → travelling.",
+       "en": "He suggests travelling by train to save money and enjoy the scenery.",
+       "nghia": "Anh ấy gợi ý đi tàu để tiết kiệm tiền và ngắm cảnh."
+      },
+      {
+       "k": "nb",
+       "q": "The doctor suggested that Mr. Nam ______ smoking immediately.",
+       "dung": "stop",
+       "sai": [
+        "stops",
+        "to stop",
+        "stopping"
+       ],
+       "giai": "Trong mệnh đề suggest that + S + (should) + V-inf, với mọi chủ ngữ (kể cả Mr. Nam), động từ luôn ở dạng nguyên thể → stop.",
+       "en": "The doctor suggested that Mr. Nam stop smoking immediately.",
+       "nghia": "Bác sĩ đề nghị ông Nam bỏ thuốc lá ngay."
+      },
+      {
+       "k": "nb",
+       "q": "Let's ______ to the library after class to borrow some reference books.",
+       "dung": "go",
+       "sai": [
+        "going",
+        "to go",
+        "went"
+       ],
+       "giai": "Cấu trúc Let's + V-inf → chọn động từ nguyên thể go.",
+       "en": "Let's go to the library after class to borrow some reference books.",
+       "nghia": "Sau giờ học, chúng ta đến thư viện mượn vài quyển sách tham khảo nhé."
+      },
+      {
+       "k": "nb",
+       "q": "What about ______ a picnic by the lake this Sunday?",
+       "dung": "having",
+       "sai": [
+        "have",
+        "to have",
+        "had"
+       ],
+       "giai": "Cấu trúc What about / How about + V-ing? → chọn having.",
+       "en": "What about having a picnic by the lake this Sunday?",
+       "nghia": "Chủ nhật này đi dã ngoại bên hồ thì sao?"
+      },
+      {
+       "k": "nb",
+       "q": "Why don't we ______ our grandparents this weekend?",
+       "dung": "visit",
+       "sai": [
+        "visiting",
+        "to visit",
+        "visited"
+       ],
+       "giai": "Cấu trúc Why don't we + V-inf? → chọn visit.",
+       "en": "Why don't we visit our grandparents this weekend?",
+       "nghia": "Sao cuối tuần này chúng ta không đi thăm ông bà nhỉ?"
+      },
+      {
+       "k": "nb",
+       "q": "Shall we ______ the living room before the guests arrive?",
+       "dung": "tidy",
+       "sai": [
+        "tidying",
+        "to tidy",
+        "tidied"
+       ],
+       "giai": "Cấu trúc Shall we + V-inf? → chọn động từ nguyên thể tidy.",
+       "en": "Shall we tidy the living room before the guests arrive?",
+       "nghia": "Chúng ta dọn phòng khách trước khi khách đến nhé?"
+      },
+      {
+       "k": "nb",
+       "q": "How about ______ some photos in front of the old pagoda?",
+       "dung": "taking",
+       "sai": [
+        "take",
+        "to take",
+        "taken"
+       ],
+       "giai": "Cấu trúc How about + V-ing? → chọn taking.",
+       "en": "How about taking some photos in front of the old pagoda?",
+       "nghia": "Chụp vài tấm ảnh trước ngôi chùa cổ thì sao?"
+      },
+      {
+       "k": "vl",
+       "q": "Why don't we plant more trees around the school?",
+       "dung": "Hoa suggested planting more trees around the school.",
+       "sai": [
+        "Hoa suggested to plant more trees around the school.",
+        "Hoa suggested plant more trees around the school.",
+        "Hoa suggested us planting more trees around the school."
+       ],
+       "giai": "Lời đề nghị Why don't we + V-inf? viết lại bằng suggest + V-ing → Hoa suggested planting... (không dùng suggest to V hay suggest sb doing).",
+       "en": "Hoa suggested planting more trees around the school.",
+       "nghia": "Hoa gợi ý trồng thêm cây quanh trường."
+      },
+      {
+       "k": "nb",
+       "q": "My teacher suggested that she ______ more carefully before the final exam.",
+       "dung": "revise",
+       "sai": [
+        "revises",
+        "to revise",
+        "revising"
+       ],
+       "giai": "Sau suggest that + S, động từ giữ nguyên thể với mọi chủ ngữ, kể cả she → revise.",
+       "en": "My teacher suggested that she revise more carefully before the final exam.",
+       "nghia": "Giáo viên của tôi đề nghị cô ấy ôn kỹ hơn trước kỳ thi cuối kỳ."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu SAI ngữ pháp:",
+       "dung": "What about go to the cinema tonight?",
+       "sai": [
+        "Let's go to the cinema tonight.",
+        "Why don't we go to the cinema tonight?",
+        "Shall we go to the cinema tonight?"
+       ],
+       "giai": "Sau What about phải là V-ing (going), không được dùng go nguyên thể.",
+       "en": "What about going to the cinema tonight?",
+       "nghia": "Tối nay đi xem phim thì sao? (câu đã sửa)"
+      },
+      {
+       "k": "nb",
+       "q": "– Hoa loves traditional Vietnamese music.\n– ______.",
+       "dung": "So do I",
+       "sai": [
+        "Neither do I",
+        "I don't either",
+        "So am I"
+       ],
+       "giai": "Câu khẳng định với động từ thường loves (hiện tại đơn) → đồng tình dùng So do I.",
+       "en": "Hoa loves traditional Vietnamese music. — “So do I.”",
+       "nghia": "Hoa rất thích nhạc truyền thống Việt Nam. Tôi cũng vậy."
+      },
+      {
+       "k": "nb",
+       "q": "– Peter didn't break that glass vase yesterday.\n– ______.",
+       "dung": "Neither did I",
+       "sai": [
+        "Neither didn't I",
+        "So did I",
+        "I did, either"
+       ],
+       "giai": "Câu phủ định quá khứ đơn (didn't break) → đồng tình dùng Neither did I (sau Neither không có not).",
+       "en": "Peter didn't break that glass vase yesterday. — “Neither did I.”",
+       "nghia": "Hôm qua Peter không làm vỡ bình thủy tinh đó. Tôi cũng không."
+      },
+      {
+       "k": "nb",
+       "q": "My sister can swim very fast, and ______ my brother.",
+       "dung": "so can",
+       "sai": [
+        "so is",
+        "so does",
+        "neither can"
+       ],
+       "giai": "Câu khẳng định dùng modal verb can → đồng tình giữ nguyên modal verb: so can.",
+       "en": "My sister can swim very fast, and so can my brother.",
+       "nghia": "Chị tôi bơi rất nhanh, và anh tôi cũng vậy."
+      },
+      {
+       "k": "nb",
+       "q": "– I'm not interested in horror movies.\n– I'm not, ______.",
+       "dung": "either",
+       "sai": [
+        "too",
+        "so",
+        "neither"
+       ],
+       "giai": "Đồng tình với câu phủ định, dạng S + to be + not, either → either.",
+       "en": "I'm not interested in horror movies. — “I'm not, either.”",
+       "nghia": "Tôi không thích phim kinh dị. Tôi cũng không."
+      },
+      {
+       "k": "nb",
+       "q": "– Tuấn is going to Da Nang next week.\n– Lan is, ______.",
+       "dung": "too",
+       "sai": [
+        "either",
+        "neither",
+        "so"
+       ],
+       "giai": "Đồng tình với câu khẳng định, dạng S + to be, too → too.",
+       "en": "Tuấn is going to Da Nang next week. — “Lan is, too.”",
+       "nghia": "Tuần sau Tuấn đi Đà Nẵng. Lan cũng vậy."
+      },
+      {
+       "k": "nb",
+       "q": "They haven't finished the report yet, and ______ we.",
+       "dung": "neither have",
+       "sai": [
+        "so have",
+        "neither haven't",
+        "either have"
+       ],
+       "giai": "Câu phủ định dùng trợ động từ haven't → Neither + have + S (không thêm not).",
+       "en": "They haven't finished the report yet, and neither have we.",
+       "nghia": "Họ chưa làm xong báo cáo, và chúng tôi cũng chưa."
+      },
+      {
+       "k": "nb",
+       "q": "– I love eating mangoes!\n– ______! (nói ngắn gọn)",
+       "dung": "Me too",
+       "sai": [
+        "Me neither",
+        "Me either",
+        "So me"
+       ],
+       "giai": "Đồng tình với câu khẳng định, chủ ngữ là I, nói ngắn gọn là Me too.",
+       "en": "I love eating mangoes! — Me too!",
+       "nghia": "Tôi rất thích ăn xoài! Tôi cũng vậy!"
+      },
+      {
+       "k": "nb",
+       "q": "– I didn’t understand that Math exercise.\n– ______. (nói ngắn gọn)",
+       "dung": "Me neither",
+       "sai": [
+        "Me too",
+        "Me so",
+        "So neither"
+       ],
+       "giai": "Đồng tình phủ định khi chủ ngữ là I có thể nói ngắn gọn là Me neither.",
+       "en": "I didn’t understand that Math exercise. — Me neither.",
+       "nghia": "Tôi không hiểu bài toán đó. Tôi cũng không."
+      },
+      {
+       "k": "nb",
+       "q": "My father won't attend the meeting tomorrow, and my uncle won't, ______.",
+       "dung": "either",
+       "sai": [
+        "too",
+        "neither",
+        "so"
+       ],
+       "giai": "Phủ định ở cuối mệnh đề với won't (= will not) → dùng either.",
+       "en": "My father won't attend the meeting tomorrow, and my uncle won't, either.",
+       "nghia": "Ngày mai bố tôi không dự cuộc họp, và chú tôi cũng không."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn lời đáp đồng tình ĐÚNG cho câu:\nShe was at the library at 5 p.m.",
+       "dung": "So was he.",
+       "sai": [
+        "So did he.",
+        "Neither was he.",
+        "He does, too."
+       ],
+       "giai": "Câu gốc khẳng định dùng to be ở quá khứ đơn (was) → đồng tình phải dùng cùng động từ was: So was he.",
+       "en": "She was at the library at 5 p.m. So was he.",
+       "nghia": "Cô ấy ở thư viện lúc 5 giờ chiều. Anh ấy cũng vậy."
+      }
+     ]
+    },
+    {
+     "ten": "Câu với tính từ",
+     "lt": [
+      "# Trật tự tính từ: OSASCOMP",
+      "* **O**, ý kiến: beautiful",
+      "* **S**, kích cỡ: big",
+      "* **A**, tuổi: old",
+      "* **S**, hình dáng: round",
+      "* **C**, màu sắc: red",
+      "* **O**, xuất xứ: Japanese",
+      "* **M**, chất liệu: wooden",
+      "* **P**, mục đích: sleeping (bag)",
+      "! Mẹo nhớ: **Ô**ng **S**áu **Ă**n **S**úp **C**ua **Ô**ng **M**ập **P**hì.",
+      "# Thật … để làm gì",
+      "= **It’s** + adj + (for sb) + **to Vo**",
+      "- It’s hard for me to sleep.",
+      "= = S + **find it** + adj + **to Vo**",
+      "- I find it hard to sleep. | Tôi thấy khó ngủ.",
+      "# Thấy cái gì thế nào",
+      "= S + **find** + sth + adj",
+      "- I find this book interesting. | Tôi thấy quyển sách này hay.",
+      "! Khen, chê tính cách thì dùng **of**. | It’s kind of you to help."
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "She bought a ______ dress for the party.",
+       "dung": "beautiful red silk",
+       "sai": [
+        "red beautiful silk",
+        "silk red beautiful",
+        "beautiful silk red"
+       ],
+       "giai": "OSASCOMP: beautiful (Opinion) → red (Color) → silk (Material).",
+       "en": "She bought a beautiful red silk dress for the party.",
+       "nghia": "Cô ấy mua một chiếc váy lụa đỏ đẹp cho bữa tiệc."
+      },
+      {
+       "k": "nb",
+       "q": "There is a ______ table in the middle of the room.",
+       "dung": "large round wooden",
+       "sai": [
+        "wooden round large",
+        "round large wooden",
+        "large wooden round"
+       ],
+       "giai": "OSASCOMP: large (Size) → round (Shape) → wooden (Material).",
+       "en": "There is a large round wooden table in the middle of the room.",
+       "nghia": "Giữa phòng có một chiếc bàn gỗ tròn to."
+      },
+      {
+       "k": "nb",
+       "q": "He is wearing a pair of ______ shoes.",
+       "dung": "new black leather",
+       "sai": [
+        "black new leather",
+        "leather black new",
+        "new leather black"
+       ],
+       "giai": "OSASCOMP: new (Age) → black (Color) → leather (Material).",
+       "en": "He is wearing a pair of new black leather shoes.",
+       "nghia": "Anh ấy đang đi một đôi giày da đen mới."
+      },
+      {
+       "k": "nb",
+       "q": "We stayed in a ______ house by the sea.",
+       "dung": "small old wooden",
+       "sai": [
+        "wooden old small",
+        "old small wooden",
+        "small wooden old"
+       ],
+       "giai": "OSASCOMP: small (Size) → old (Age) → wooden (Material).",
+       "en": "We stayed in a small old wooden house by the sea.",
+       "nghia": "Chúng tôi ở trong một ngôi nhà gỗ cũ nhỏ bên biển."
+      },
+      {
+       "k": "nb",
+       "q": "My aunt gave me a ______ bag.",
+       "dung": "lovely blue sleeping",
+       "sai": [
+        "blue lovely sleeping",
+        "sleeping lovely blue",
+        "lovely sleeping blue"
+       ],
+       "giai": "OSASCOMP: lovely (Opinion) → blue (Color) → sleeping (Purpose — túi ngủ).",
+       "en": "My aunt gave me a lovely blue sleeping bag.",
+       "nghia": "Dì tặng tôi một chiếc túi ngủ màu xanh xinh xắn."
+      },
+      {
+       "k": "nb",
+       "q": "They exported ______ vases to Europe.",
+       "dung": "ancient Chinese glass",
+       "sai": [
+        "Chinese ancient glass",
+        "glass ancient Chinese",
+        "ancient glass Chinese"
+       ],
+       "giai": "OSASCOMP: ancient (Age) → Chinese (Origin) → glass (Material).",
+       "en": "They exported ancient Chinese glass vases to Europe.",
+       "nghia": "Họ xuất khẩu bình thủy tinh cổ của Trung Quốc sang châu Âu."
+      },
+      {
+       "k": "nb",
+       "q": "Look at that ______ car parked outside!",
+       "dung": "big red Japanese",
+       "sai": [
+        "red big Japanese",
+        "Japanese red big",
+        "big Japanese red"
+       ],
+       "giai": "OSASCOMP: big (Size) → red (Color) → Japanese (Origin).",
+       "en": "Look at that big red Japanese car parked outside!",
+       "nghia": "Hãy nhìn chiếc ô tô Nhật to màu đỏ đỗ ngoài kia!"
+      },
+      {
+       "k": "nb",
+       "q": "Grandma likes sitting on her ______ chair.",
+       "dung": "ugly old wooden",
+       "sai": [
+        "wooden old ugly",
+        "old ugly wooden",
+        "ugly wooden old"
+       ],
+       "giai": "OSASCOMP: ugly (Opinion) → old (Age) → wooden (Material).",
+       "en": "Grandma likes sitting on her ugly old wooden chair.",
+       "nghia": "Bà thích ngồi trên chiếc ghế gỗ cũ xấu xí của mình."
+      },
+      {
+       "k": "nb",
+       "q": "Mom bought a ______ machine last Sunday.",
+       "dung": "modern white washing",
+       "sai": [
+        "white modern washing",
+        "washing white modern",
+        "modern washing white"
+       ],
+       "giai": "OSASCOMP: modern (Age) → white (Color) → washing (Purpose — máy giặt).",
+       "en": "Mom bought a modern white washing machine last Sunday.",
+       "nghia": "Chủ nhật trước mẹ mua một chiếc máy giặt trắng hiện đại."
+      },
+      {
+       "k": "nb",
+       "q": "Chọn trật tự tính từ ĐÚNG theo OSASCOMP:\nShe hung a ______ mirror on the wall.",
+       "dung": "pretty small oval French",
+       "sai": [
+        "small pretty oval French",
+        "pretty oval small French",
+        "French pretty small oval"
+       ],
+       "giai": "OSASCOMP: pretty (Opinion) → small (Size) → oval (Shape) → French (Origin).",
+       "en": "She hung a pretty small oval French mirror on the wall.",
+       "nghia": "Cô ấy treo một chiếc gương Pháp nhỏ hình bầu dục xinh xắn lên tường."
+      },
+      {
+       "k": "nb",
+       "q": "It is really difficult ______ him to pass the entrance exam.",
+       "dung": "for",
+       "sai": [
+        "to",
+        "with",
+        "at"
+       ],
+       "giai": "Áp dụng cấu trúc It + to be + adj + for sb + to V → giới từ for.",
+       "en": "It is really difficult for him to pass the entrance exam.",
+       "nghia": "Anh ấy rất khó đỗ kỳ thi đầu vào."
+      },
+      {
+       "k": "nb",
+       "q": "I found this puppy very ______.",
+       "dung": "cute",
+       "sai": [
+        "cutely",
+        "cuteness",
+        "cuterly"
+       ],
+       "giai": "Áp dụng cấu trúc Sb find sth + adj → dùng tính từ cute (không dùng trạng từ hay danh từ).",
+       "en": "I found this puppy very cute.",
+       "nghia": "Tôi thấy chú chó con này rất dễ thương."
+      },
+      {
+       "k": "hoi",
+       "q": "It's important ______ us ______ a healthy diet every day.",
+       "dung": "for / to keep",
+       "sai": [
+        "to / keep",
+        "for / keeping",
+        "of / to keep"
+       ],
+       "giai": "Cấu trúc It + be + adj + for sb + to V → for / to keep.",
+       "en": "It's important for us to keep a healthy diet every day.",
+       "nghia": "Việc giữ chế độ ăn lành mạnh mỗi ngày rất quan trọng với chúng ta."
+      },
+      {
+       "k": "nb",
+       "q": "Many students find it hard ______ all the new vocabulary in one night.",
+       "dung": "to remember",
+       "sai": [
+        "remember",
+        "remembering",
+        "remembered"
+       ],
+       "giai": "Cấu trúc find it + adj + to V → sau tính từ hard cần to remember.",
+       "en": "Many students find it hard to remember all the new vocabulary in one night.",
+       "nghia": "Nhiều học sinh thấy khó nhớ hết từ mới trong một đêm."
+      },
+      {
+       "k": "vl",
+       "q": "Learning to play the guitar is interesting for Nam.",
+       "dung": "It is interesting for Nam to learn to play the guitar.",
+       "sai": [
+        "It is interesting for Nam learning to play the guitar.",
+        "It is interested for Nam to learn to play the guitar.",
+        "It is interesting of Nam to learn to play the guitar."
+       ],
+       "giai": "Dùng chủ ngữ giả It is + adj (interesting) + for sb + to V → to learn to play the guitar.",
+       "en": "It is interesting for Nam to learn to play the guitar.",
+       "nghia": "Với Nam, học chơi ghi-ta rất thú vị."
+      },
+      {
+       "k": "nb",
+       "q": "It was easy for me ______ the task with my partner's help.",
+       "dung": "to complete",
+       "sai": [
+        "completing",
+        "complete",
+        "completed"
+       ],
+       "giai": "Sau It was + adj + for me luôn là to V → to complete.",
+       "en": "It was easy for me to complete the task with my partner's help.",
+       "nghia": "Tôi hoàn thành nhiệm vụ dễ dàng nhờ bạn cùng nhóm giúp."
+      },
+      {
+       "k": "nb",
+       "q": "She finds the new movie really ______ because it has a great plot.",
+       "dung": "exciting",
+       "sai": [
+        "excite",
+        "excitement",
+        "excited"
+       ],
+       "giai": "Sau find + sth cần tính từ. Bộ phim gây ra sự hào hứng nên dùng tính từ đuôi -ing → exciting.",
+       "en": "She finds the new movie really exciting because it has a great plot.",
+       "nghia": "Cô ấy thấy bộ phim mới rất hấp dẫn vì cốt truyện hay."
+      },
+      {
+       "k": "vl",
+       "q": "I think this exercise is very easy.",
+       "dung": "I find this exercise very easy.",
+       "sai": [
+        "I find this exercise is easily.",
+        "I find this exercise very easily.",
+        "I found for this exercise very easy."
+       ],
+       "giai": "Cấu trúc S + find + sth + adj → I find this exercise very easy.",
+       "en": "I find this exercise very easy.",
+       "nghia": "Tôi thấy bài tập này rất dễ."
+      },
+      {
+       "k": "nb",
+       "q": "It is dangerous ______ children to play near the busy road.",
+       "dung": "for",
+       "sai": [
+        "to",
+        "with",
+        "about"
+       ],
+       "giai": "Cấu trúc It is + adj (dangerous) + for sb + to V → chọn for.",
+       "en": "It is dangerous for children to play near the busy road.",
+       "nghia": "Trẻ em chơi gần đường đông xe thì rất nguy hiểm."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu ĐÚNG ngữ pháp:",
+       "dung": "He found it impossible to solve the puzzle alone.",
+       "sai": [
+        "It is easy for he to pass the test.",
+        "I found the book very bored.",
+        "It is necessary for you wearing a helmet."
+       ],
+       "giai": "find it + adj + to V. Các câu kia phải sửa thành for him to pass, very boring, for you to wear.",
+       "en": "He found it impossible to solve the puzzle alone.",
+       "nghia": "Anh ấy thấy không thể tự giải câu đố một mình."
+      }
+     ]
+    },
+    {
+     "ten": "What, too, how to",
+     "lt": [
+      "# Câu cảm thán",
+      "= **What** + (a/an) + adj + N!",
+      "- What a beautiful girl! | Cô gái đẹp quá!",
+      "= **How** + adj/adv + S + V!",
+      "- How beautiful the girl is! | Cô gái đẹp quá!",
+      "# Quá… / Đủ…",
+      "= **so** + adj/adv + **that** + S + V",
+      "= **such** + (a/an) + adj + N + **that** + S + V",
+      "= **too** + adj + (for sb) + **to Vo**",
+      "= adj + **enough** + (for sb) + **to Vo**",
+      "= **enough** + N + **to Vo**",
+      "! Không nhắc lại tân ngữ. | This box is too heavy to lift (không thêm it).",
+      "# Từ để hỏi + to Vo",
+      "= **what/where/when/who/which/how** + **to Vo**",
+      "- I don’t know what to do. | Tôi không biết phải làm gì.",
+      "! Không có **why** + to Vo."
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "______ beautiful weather we are having today!",
+       "dung": "What",
+       "sai": [
+        "How",
+        "What a",
+        "How a"
+       ],
+       "giai": "weather là danh từ không đếm được nên dùng What + adj + N! (không có a/an) → What.",
+       "en": "What beautiful weather we are having today!",
+       "nghia": "Thời tiết hôm nay đẹp quá!"
+      },
+      {
+       "k": "nb",
+       "q": "______ cute the puppy is!",
+       "dung": "How",
+       "sai": [
+        "What",
+        "What a",
+        "How a"
+       ],
+       "giai": "Cấu trúc How + adj + S + V! (cute = adj, the puppy = S, is = V) → How.",
+       "en": "How cute the puppy is!",
+       "nghia": "Chú chó con dễ thương quá!"
+      },
+      {
+       "k": "nb",
+       "q": "What ______ interesting movie!\nI want to watch it again.",
+       "dung": "an",
+       "sai": [
+        "a",
+        "Ø (không mạo từ)",
+        "the"
+       ],
+       "giai": "movie là danh từ đếm được số ít và interesting bắt đầu bằng nguyên âm → dùng an.",
+       "en": "What an interesting movie! I want to watch it again.",
+       "nghia": "Bộ phim hay quá! Tôi muốn xem lại."
+      },
+      {
+       "k": "nb",
+       "q": "How ______ the exam was!",
+       "dung": "difficult",
+       "sai": [
+        "difficulty",
+        "difficulties",
+        "difficultly"
+       ],
+       "giai": "Cấu trúc How + adj + S + V! → cần tính từ difficult.",
+       "en": "How difficult the exam was!",
+       "nghia": "Bài thi khó quá!"
+      },
+      {
+       "k": "nb",
+       "q": "______ delicious soup your mother cooked!",
+       "dung": "What",
+       "sai": [
+        "How",
+        "How a",
+        "What an"
+       ],
+       "giai": "soup là danh từ không đếm được, đi kèm cụm danh từ delicious soup → dùng What (không có a/an).",
+       "en": "What delicious soup your mother cooked!",
+       "nghia": "Món súp mẹ bạn nấu ngon quá!"
+      },
+      {
+       "k": "nb",
+       "q": "______ tall those coconut trees are!",
+       "dung": "How",
+       "sai": [
+        "What",
+        "What a",
+        "How a"
+       ],
+       "giai": "Phía sau có adj (tall) + S (those coconut trees) + V (are) → dùng How.",
+       "en": "How tall those coconut trees are!",
+       "nghia": "Những cây dừa kia cao quá!"
+      },
+      {
+       "k": "ct",
+       "q": "This is a very lovely garden.",
+       "dung": "What a lovely garden!",
+       "sai": [
+        "What lovely garden!",
+        "How lovely garden is!",
+        "What a lovely garden is!"
+       ],
+       "giai": "garden là danh từ đếm được số ít → What a lovely garden!",
+       "en": "What a lovely garden!",
+       "nghia": "Khu vườn đáng yêu quá!"
+      },
+      {
+       "k": "ct",
+       "q": "The test is extremely easy.",
+       "dung": "How easy the test is!",
+       "sai": [
+        "What easy the test is!",
+        "How an easy test!",
+        "How the test is easy!"
+       ],
+       "giai": "Áp dụng đúng trật tự: How + adj (easy) + S (the test) + V (is)!",
+       "en": "How easy the test is!",
+       "nghia": "Bài kiểm tra dễ quá!"
+      },
+      {
+       "k": "nb",
+       "q": "What ______ nice shoes you are wearing!",
+       "dung": "Ø (không mạo từ)",
+       "sai": [
+        "a",
+        "an",
+        "much"
+       ],
+       "giai": "shoes là danh từ số nhiều nên KHÔNG dùng a/an → chọn Ø (không mạo từ).",
+       "en": "What nice shoes you are wearing!",
+       "nghia": "Bạn đang đi đôi giày đẹp quá!"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu cảm thán SAI ngữ pháp:",
+       "dung": "How a wonderful day it is!",
+       "sai": [
+        "What a wonderful day!",
+        "How wonderful the day is!",
+        "What wonderful weather!"
+       ],
+       "giai": "Sau How là tính từ, không có a/an + N. Phải viết How wonderful the day is! hoặc What a wonderful day!",
+       "en": "What a wonderful day it is!",
+       "nghia": "Một ngày thật tuyệt vời! (câu đã sửa)"
+      },
+      {
+       "k": "nb",
+       "q": "He is strong ______ to lift that heavy suitcase by himself.",
+       "dung": "enough",
+       "sai": [
+        "too",
+        "so",
+        "such"
+       ],
+       "giai": "Cấu trúc adj + enough + to V (đủ khỏe để nâng chiếc vali) → enough.",
+       "en": "He is strong enough to lift that heavy suitcase by himself.",
+       "nghia": "Anh ấy đủ khỏe để tự nâng chiếc vali nặng đó."
+      },
+      {
+       "k": "nb",
+       "q": "John doesn't have ______ to buy that new sports car.",
+       "dung": "enough money",
+       "sai": [
+        "money enough",
+        "too money",
+        "so money"
+       ],
+       "giai": "enough đứng trước danh từ: enough + N → enough money.",
+       "en": "John doesn't have enough money to buy that new sports car.",
+       "nghia": "John không có đủ tiền mua chiếc xe thể thao mới đó."
+      },
+      {
+       "k": "nb",
+       "q": "He is ______ short to reach the top shelf.",
+       "dung": "too",
+       "sai": [
+        "enough",
+        "so",
+        "such"
+       ],
+       "giai": "too + adj + to V: quá thấp nên không với tới.",
+       "en": "He is too short to reach the top shelf.",
+       "nghia": "Anh ấy quá thấp nên không với tới kệ trên cùng."
+      },
+      {
+       "k": "nb",
+       "q": "This box is too heavy for me ______.",
+       "dung": "to lift",
+       "sai": [
+        "to lift it",
+        "lifting",
+        "lift"
+       ],
+       "giai": "Không lặp lại it (chỉ this box) sau to V trong cấu trúc too, enough → to lift.",
+       "en": "This box is too heavy for me to lift.",
+       "nghia": "Chiếc hộp này quá nặng, tôi không nâng được."
+      },
+      {
+       "k": "nb",
+       "q": "The movie was ______ entertaining that I watched it twice.",
+       "dung": "so",
+       "sai": [
+        "such",
+        "too",
+        "enough"
+       ],
+       "giai": "Sau chỗ trống chỉ có tính từ (entertaining) + that → dùng so + adj + that.",
+       "en": "The movie was so entertaining that I watched it twice.",
+       "nghia": "Bộ phim hay đến mức tôi xem hai lần."
+      },
+      {
+       "k": "nb",
+       "q": "This was ______ an interesting book that I finished it in one day.",
+       "dung": "such",
+       "sai": [
+        "so",
+        "too",
+        "very"
+       ],
+       "giai": "Sau chỗ trống là cụm danh từ an interesting book + that → dùng such + (a/an) + adj + N + that.",
+       "en": "This was such an interesting book that I finished it in one day.",
+       "nghia": "Quyển sách thú vị đến mức tôi đọc xong trong một ngày."
+      },
+      {
+       "k": "nb",
+       "q": "The coffee is too hot ______ right now.",
+       "dung": "to drink",
+       "sai": [
+        "to drink it",
+        "drinking",
+        "drink it"
+       ],
+       "giai": "Cấu trúc too + adj + to V và không lặp lại it chỉ lại The coffee → chọn to drink.",
+       "en": "The coffee is too hot to drink right now.",
+       "nghia": "Cà phê quá nóng, chưa uống ngay được."
+      },
+      {
+       "k": "vl",
+       "q": "The water is so cold that we can't swim in it.",
+       "dung": "The water is too cold for us to swim in.",
+       "sai": [
+        "The water is too cold for us to swim in it.",
+        "The water is enough cold for us to swim in.",
+        "The water is too cold for we to swim in."
+       ],
+       "giai": "Chuyển từ so...that...can't sang too + adj + for sb + to V và bỏ tân ngữ “it” lặp lại → for us to swim in.",
+       "en": "The water is too cold for us to swim in.",
+       "nghia": "Nước quá lạnh, chúng tôi không bơi được."
+      },
+      {
+       "k": "vl",
+       "q": "She is too young to drive a car.",
+       "dung": "She isn't old enough to drive a car.",
+       "sai": [
+        "She isn't enough old to drive a car.",
+        "She is old enough to drive a car.",
+        "She is so young to drive a car."
+       ],
+       "giai": "too young (quá trẻ) = not old enough (không đủ lớn). Chú ý enough đứng sau tính từ old.",
+       "en": "She isn't old enough to drive a car.",
+       "nghia": "Cô ấy chưa đủ tuổi lái ô tô."
+      },
+      {
+       "k": "nb",
+       "q": "They are ______ friendly neighbours that everyone in the street loves them.",
+       "dung": "such",
+       "sai": [
+        "so",
+        "such a",
+        "too"
+       ],
+       "giai": "friendly neighbours là cụm danh từ số nhiều → dùng such (không thêm a/an).",
+       "en": "They are such friendly neighbours that everyone in the street loves them.",
+       "nghia": "Họ là những người hàng xóm thân thiện đến mức cả phố ai cũng quý."
+      },
+      {
+       "k": "nb",
+       "q": "I don't know ______ to do to fix this broken printer.",
+       "dung": "what",
+       "sai": [
+        "how",
+        "why",
+        "when"
+       ],
+       "giai": "Động từ do thiếu tân ngữ (làm cái gì) → dùng what to do.",
+       "en": "I don't know what to do to fix this broken printer.",
+       "nghia": "Tôi không biết phải làm gì để sửa chiếc máy in hỏng này."
+      },
+      {
+       "k": "nb",
+       "q": "Can you tell me ______ to go to find the nearest bus stop?",
+       "dung": "where",
+       "sai": [
+        "who",
+        "what",
+        "why"
+       ],
+       "giai": "Chỉ nơi chốn (đi đâu để tìm trạm xe buýt) → dùng where to go.",
+       "en": "Can you tell me where to go to find the nearest bus stop?",
+       "nghia": "Bạn chỉ cho tôi đi đâu để tìm trạm xe buýt gần nhất được không?"
+      },
+      {
+       "k": "nb",
+       "q": "She showed us ______ to solve the difficult geometry problem.",
+       "dung": "how",
+       "sai": [
+        "who",
+        "what",
+        "why"
+       ],
+       "giai": "Chỉ cách thức (làm thế nào để giải bài hình học) → dùng how to solve.",
+       "en": "She showed us how to solve the difficult geometry problem.",
+       "nghia": "Cô ấy chỉ cho chúng tôi cách giải bài hình học khó."
+      },
+      {
+       "k": "nb",
+       "q": "They haven't decided ______ to start the charity project yet.",
+       "dung": "when",
+       "sai": [
+        "what",
+        "why",
+        "who"
+       ],
+       "giai": "Chỉ thời điểm (khi nào bắt đầu dự án) → dùng when to start.",
+       "en": "They haven't decided when to start the charity project yet.",
+       "nghia": "Họ chưa quyết định khi nào bắt đầu dự án từ thiện."
+      },
+      {
+       "k": "nb",
+       "q": "I'm confused about ______ dress to wear for the graduation ceremony — the blue one or the white one.",
+       "dung": "which",
+       "sai": [
+        "why",
+        "who",
+        "where"
+       ],
+       "giai": "Khi có sự lựa chọn giữa 2 phương án cụ thể (chiếc xanh hay chiếc trắng) → dùng which + N + to V.",
+       "en": "I'm confused about which dress to wear for the graduation ceremony — the blue one or the white one.",
+       "nghia": "Tôi phân vân nên mặc chiếc váy nào đến lễ tốt nghiệp, chiếc xanh hay chiếc trắng."
+      },
+      {
+       "k": "hoi",
+       "q": "Từ để hỏi nào KHÔNG được dùng trong cấu trúc “Wh- + to V”?",
+       "dung": "why",
+       "sai": [
+        "where",
+        "which",
+        "how"
+       ],
+       "giai": "Không có why + to V.",
+       "en": "I don't know why I should go.",
+       "nghia": "Tôi không biết vì sao tôi nên đi. (không nói why to go)"
+      },
+      {
+       "k": "vl",
+       "q": "I don't know what I should buy for her birthday.",
+       "dung": "I don't know what to buy for her birthday.",
+       "sai": [
+        "I don't know what buying for her birthday.",
+        "I don't know what buy for her birthday.",
+        "I don't know how to buy for her birthday."
+       ],
+       "giai": "Rút gọn what I should buy thành what to buy (giữ nguyên từ để hỏi + to V).",
+       "en": "I don't know what to buy for her birthday.",
+       "nghia": "Tôi không biết nên mua gì cho sinh nhật cô ấy."
+      },
+      {
+       "k": "vl",
+       "q": "Could you tell me who I should contact?",
+       "dung": "Could you tell me who to contact?",
+       "sai": [
+        "Could you tell me who contact?",
+        "Could you tell me why to contact?",
+        "Could you tell me who contacting?"
+       ],
+       "giai": "Rút gọn who I should contact thành who to contact.",
+       "en": "Could you tell me who to contact?",
+       "nghia": "Bạn cho tôi biết cần liên hệ ai được không?"
+      },
+      {
+       "k": "nb",
+       "q": "My mom taught me ______ to make spring rolls when I was twelve.",
+       "dung": "how",
+       "sai": [
+        "what",
+        "where",
+        "why"
+       ],
+       "giai": "dạy tôi cách làm nem rán → dùng how to make.",
+       "en": "My mom taught me how to make spring rolls when I was twelve.",
+       "nghia": "Mẹ dạy tôi cách làm nem rán khi tôi mười hai tuổi."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu SAI ngữ pháp:",
+       "dung": "Nobody understands why to cancel the trip.",
+       "sai": [
+        "Nobody knows where to go.",
+        "He forgot what to bring.",
+        "We asked her when to leave."
+       ],
+       "giai": "Không có cấu trúc why + to V.",
+       "en": "Nobody understands why we should cancel the trip.",
+       "nghia": "Không ai hiểu vì sao chúng ta nên hủy chuyến đi. (câu đã sửa)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

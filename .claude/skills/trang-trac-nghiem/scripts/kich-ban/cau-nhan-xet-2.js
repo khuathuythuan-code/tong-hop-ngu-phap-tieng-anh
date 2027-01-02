@@ -1,0 +1,8 @@
+// Chạy ngay sau cau-nhan-xet.js: đã sang chuyên đề khác, có nút quay lại bài đang làm
+var ngu=ms=>new Promise(r=>setTimeout(r,ms)),$=s=>document.querySelector(s),L=[],OK=(t,b)=>L.push((b?'ok ':'SAI ')+t);addEventListener('error',e=>L.push('LỖI '+e.message));
+var THU='trac-nghiem-thu',nhan=async m=>{const d=JSON.parse(localStorage.getItem(THU)),id=JSON.parse(localStorage.getItem(THU+'-ma'));d.chat=d.chat||{};(d.chat[id]=d.chat[id]||{})['m'+Date.now()]={tu:'gv',nd:'xem lại câu này',t:Date.now(),s:1,bai:'Chuyên đề thử',de:'đề',...m};localStorage.setItem(THU,JSON.stringify(d));new BroadcastChannel(THU).postMessage(1);await ngu(300)};
+var bamCuoi=async()=>{if($('.kc').hidden)$('.kcNut').click();await ngu(300);const q=document.querySelectorAll('button.kcQ');q[q.length-1].click();await ngu(1800)};
+var KEY=Object.keys(localStorage).find(k=>{try{return 'stars' in JSON.parse(localStorage[k])}catch(e){return 0}}),D=()=>JSON.parse(localStorage.getItem(KEY)||'{}'),T=()=>KEY=KEY||Object.keys(localStorage).find(k=>{try{return 'stars' in JSON.parse(localStorage[k])}catch(e){return 0}});
+var vaoKt=async p=>{document.querySelectorAll('.node')[p].click();await ngu(400);$('#lstKt').click();await ngu(400);$('#ktD button[value=ok]').click();await ngu(700);T()};
+var thay=id=>{const e=document.querySelector(`.kq[data-w="${id}"]`);if(!e)return 0;const r=e.getBoundingClientRect();return r.top>=100&&r.top<300&&e.classList.contains('nhay')};
+(async()=>{await ngu(500);OK('đã sang mạo từ',/mao-tu/.test(location.href)&&!!document.querySelector('.kq[data-w="1|3"]'));const a=$('.kfoot a');OK('có nút quay lại',!!a);L.push(a&&a.getAttribute('href'));setTimeout(()=>a.click(),2500);window.KQX=L;})().catch(e=>window.KQX=['NÉM '+e.message,...L]);1

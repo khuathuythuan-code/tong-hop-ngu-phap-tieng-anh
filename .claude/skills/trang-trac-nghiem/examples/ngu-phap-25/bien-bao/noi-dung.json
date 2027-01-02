@@ -1,0 +1,335 @@
+{
+ "tieu_de": "Chuyên đề 23: Biển báo, thông báo",
+ "h1": "Biển báo, thông báo",
+ "mo_ta": "Trang luyện signs notices vào 10 với 20 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd23_bien_bao_v1",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi soạn mới cho trang này, theo các dạng câu của đề thi vào lớp 10 môn Tiếng Anh, Hà Nội, năm 2026.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Biển báo, thông báo",
+   "phu": "Chuyên đề 23",
+   "tranh": "bien-bao",
+   "mau": "hong",
+   "phan": [
+    {
+     "ten": "Hiểu biển báo",
+     "lt": [
+      "# Cấm",
+      "= **NO** + N/V-ing",
+      "= **DO NOT** + Vo",
+      "= **KEEP OFF** + N",
+      "- NO PARKING | Cấm đỗ xe",
+      "# Bắt buộc",
+      "= N + **MUST** + Vo",
+      "= N + **MUST BE** + V3/ed",
+      "# Chỉ dành cho",
+      "= N + **ONLY**",
+      "- STAFF ONLY | Chỉ dành cho nhân viên",
+      "# Coi chừng",
+      "= **CAUTION / WARNING**",
+      "= **BEWARE OF** + N",
+      "# Từ hay gặp",
+      "* **out of order**: bị hỏng",
+      "* **sold out**: bán hết",
+      "* **for sale**: để bán",
+      "* **free entry**: vào cửa miễn phí",
+      "* **fragile**: dễ vỡ",
+      "* **in case of**: trong trường hợp có",
+      "* **in progress**: đang diễn ra",
+      "* **closed until**: đóng cửa đến khi",
+      "~ Cách làm",
+      "* Tìm từ chính trên biển",
+      "* Loại đáp án **ngược nghĩa**",
+      "* Loại đáp án **không có** trong biển"
+     ],
+     "cau": [
+      {
+       "k": "bb",
+       "q": "NO SMOKING",
+       "dung": "You mustn’t smoke here.",
+       "sai": [
+        "You can smoke here.",
+        "You don’t have to smoke here.",
+        "Smoking is free here."
+       ],
+       "giai": "NO + V-ing: cấm.",
+       "en": "You mustn’t smoke here.",
+       "nghia": "Biển: Cấm hút thuốc."
+      },
+      {
+       "k": "bb",
+       "q": "KEEP OFF THE GRASS",
+       "dung": "Don’t walk on the grass.",
+       "sai": [
+        "Cut the grass.",
+        "Sit on the grass.",
+        "Water the grass."
+       ],
+       "giai": "KEEP OFF: không giẫm lên.",
+       "en": "Don’t walk on the grass.",
+       "nghia": "Biển: Không giẫm lên cỏ."
+      },
+      {
+       "k": "bb",
+       "q": "STAFF ONLY",
+       "dung": "Only workers can enter.",
+       "sai": [
+        "Everyone can enter.",
+        "Workers can’t enter.",
+        "We need more workers."
+       ],
+       "giai": "ONLY: chỉ dành cho.",
+       "en": "Only workers can enter.",
+       "nghia": "Biển: Chỉ dành cho nhân viên."
+      },
+      {
+       "k": "bb",
+       "q": "OUT OF ORDER",
+       "dung": "This machine isn’t working.",
+       "sai": [
+        "You can order here.",
+        "This machine is new.",
+        "Wait for your order."
+       ],
+       "giai": "OUT OF ORDER: bị hỏng.",
+       "en": "This machine isn’t working.",
+       "nghia": "Biển: Máy hỏng."
+      },
+      {
+       "k": "bb",
+       "q": "CAUTION! WET FLOOR",
+       "dung": "Walk carefully here.",
+       "sai": [
+        "Swim here.",
+        "Wash the floor.",
+        "Don’t drink water."
+       ],
+       "giai": "CAUTION: cẩn thận.",
+       "en": "Walk carefully here.",
+       "nghia": "Biển: Cẩn thận! Sàn ướt."
+      },
+      {
+       "k": "bb",
+       "q": "NO PARKING",
+       "dung": "You can’t leave your car here.",
+       "sai": [
+        "This isn’t a park.",
+        "You can park here.",
+        "Cars are sold here."
+       ],
+       "giai": "NO + V-ing: cấm. parking: đỗ xe.",
+       "en": "You can’t leave your car here.",
+       "nghia": "Biển: Cấm đỗ xe."
+      },
+      {
+       "k": "bb",
+       "q": "BUY ONE, GET ONE FREE",
+       "dung": "You pay for one and get two.",
+       "sai": [
+        "You pay for two and get one.",
+        "Everything is free.",
+        "You can buy only one."
+       ],
+       "giai": "FREE: miễn phí.",
+       "en": "You pay for one and get two.",
+       "nghia": "Biển: Mua một tặng một."
+      },
+      {
+       "k": "bb",
+       "q": "SILENCE! EXAM IN PROGRESS",
+       "dung": "Be quiet. Students are taking a test.",
+       "sai": [
+        "The test is over.",
+        "Talk about the exam.",
+        "The exam is cancelled."
+       ],
+       "giai": "IN PROGRESS: đang diễn ra.",
+       "en": "Be quiet. Students are taking a test.",
+       "nghia": "Biển: Im lặng! Đang thi."
+      },
+      {
+       "k": "bb",
+       "q": "TURN OFF THE LIGHTS WHEN YOU LEAVE",
+       "dung": "Switch off the lights before you go.",
+       "sai": [
+        "Leave the lights on.",
+        "Turn on the lights.",
+        "Don’t leave the room."
+       ],
+       "giai": "turn off = switch off: tắt.",
+       "en": "Switch off the lights before you go.",
+       "nghia": "Biển: Tắt đèn khi ra về."
+      },
+      {
+       "k": "bb",
+       "q": "FRAGILE! HANDLE WITH CARE",
+       "dung": "This can break easily.",
+       "sai": [
+        "This is very heavy.",
+        "This is very hot.",
+        "This isn’t for sale."
+       ],
+       "giai": "FRAGILE: dễ vỡ.",
+       "en": "This can break easily.",
+       "nghia": "Biển: Hàng dễ vỡ! Nhẹ tay."
+      },
+      {
+       "k": "bb",
+       "q": "HELMETS MUST BE WORN HERE",
+       "dung": "You have to wear a helmet.",
+       "sai": [
+        "You can buy helmets here.",
+        "Take off your helmet.",
+        "You don’t need a helmet."
+       ],
+       "giai": "MUST: bắt buộc.",
+       "en": "You have to wear a helmet.",
+       "nghia": "Biển: Phải đội mũ bảo hiểm ở đây."
+      },
+      {
+       "k": "bb",
+       "q": "NO FOOD OR DRINK IN THE LIBRARY",
+       "dung": "Don’t eat or drink in the library.",
+       "sai": [
+        "The library sells food.",
+        "Eat before you read.",
+        "You can only bring drinks."
+       ],
+       "giai": "NO + N: cấm.",
+       "en": "Don’t eat or drink in the library.",
+       "nghia": "Biển: Không ăn uống trong thư viện."
+      },
+      {
+       "k": "bb",
+       "q": "CLOSED FOR REPAIRS UNTIL MONDAY",
+       "dung": "It will open again on Monday.",
+       "sai": [
+        "It will close on Monday.",
+        "It is open now.",
+        "It only opens on Mondays."
+       ],
+       "giai": "UNTIL: cho đến khi.",
+       "en": "It will open again on Monday.",
+       "nghia": "Biển: Đóng cửa sửa chữa đến thứ Hai."
+      },
+      {
+       "k": "bb",
+       "q": "CHILDREN UNDER 6: FREE ENTRY",
+       "dung": "A five-year-old doesn’t pay.",
+       "sai": [
+        "Only children can enter.",
+        "A seven-year-old enters free.",
+        "Children under 6 can’t enter."
+       ],
+       "giai": "FREE ENTRY: vào cửa miễn phí.",
+       "en": "A five-year-old doesn’t pay.",
+       "nghia": "Biển: Trẻ dưới 6 tuổi: vào cửa miễn phí."
+      },
+      {
+       "k": "bb",
+       "q": "DO NOT FEED THE ANIMALS",
+       "dung": "Don’t give food to the animals.",
+       "sai": [
+        "Don’t touch the animals.",
+        "The animals are hungry.",
+        "You can buy animal food."
+       ],
+       "giai": "feed: cho ăn.",
+       "en": "Don’t give food to the animals.",
+       "nghia": "Biển: Không cho động vật ăn."
+      },
+      {
+       "k": "bb",
+       "q": "TICKETS SOLD OUT",
+       "dung": "There are no tickets left.",
+       "sai": [
+        "Tickets are cheap today.",
+        "You can get tickets now.",
+        "Tickets are free today."
+       ],
+       "giai": "SOLD OUT: bán hết.",
+       "en": "There are no tickets left.",
+       "nghia": "Biển: Hết vé."
+      },
+      {
+       "k": "bb",
+       "q": "BEWARE OF THE DOG",
+       "dung": "Be careful. There is a dog here.",
+       "sai": [
+        "Dogs can’t enter.",
+        "The dog is lost.",
+        "The dog is friendly."
+       ],
+       "giai": "BEWARE OF: coi chừng.",
+       "en": "Be careful. There is a dog here.",
+       "nghia": "Biển: Coi chừng chó."
+      },
+      {
+       "k": "bb",
+       "q": "IN CASE OF FIRE, USE THE STAIRS",
+       "dung": "Take the stairs if there is a fire.",
+       "sai": [
+        "The stairs are on fire.",
+        "Never use the stairs.",
+        "Take the lift if there is a fire."
+       ],
+       "giai": "IN CASE OF: trong trường hợp có.",
+       "en": "Take the stairs if there is a fire.",
+       "nghia": "Biển: Khi có cháy, đi cầu thang bộ."
+      },
+      {
+       "k": "bb",
+       "q": "DOGS MUST BE KEPT ON A LEAD",
+       "dung": "Your dog has to be on a lead.",
+       "sai": [
+        "Dogs can’t come here.",
+        "Dogs can run freely.",
+        "You can buy dogs here."
+       ],
+       "giai": "MUST: bắt buộc. lead: dây dắt.",
+       "en": "Your dog has to be on a lead.",
+       "nghia": "Biển: Chó phải được giữ bằng dây dắt."
+      },
+      {
+       "k": "bb",
+       "q": "LOST: BLACK CAT. PLEASE CALL LAN",
+       "dung": "Lan wants to find her cat.",
+       "sai": [
+        "Lan has found a cat.",
+        "Lan wants to sell a cat.",
+        "Lan wants to buy a cat."
+       ],
+       "giai": "LOST: bị lạc, bị mất.",
+       "en": "Lan wants to find her cat.",
+       "nghia": "Biển: Lạc mất mèo đen. Hãy gọi cho Lan."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2041 @@
+{
+ "tieu_de": "Chuyên đề 8: Các thì tiếng Anh",
+ "h1": "Các thì tiếng Anh",
+ "mo_ta": "Trang luyện Các thì tiếng Anh (9 thì + 30 câu tổng hợp) với 140 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd08_cac_thi_v4",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi dựa trên tài liệu “thì.docx” của chủ trang, đã soát, sửa lại và viết thêm câu mới.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Các thì tiếng Anh",
+   "phu": "Chuyên đề 8",
+   "tranh": "vu-tru",
+   "mau": "cham",
+   "phan": [
+    {
+     "ten": "Các thì hiện tại",
+     "lt": [
+      "# 1. Hiện tại đơn (HTĐ): lặp lại",
+      "~ Dấu hiệu",
+      "* **always**: luôn luôn",
+      "* **usually**: thường xuyên",
+      "* **often**: hay",
+      "* **sometimes**: thỉnh thoảng",
+      "* **seldom**: hiếm khi",
+      "* **never**: không bao giờ",
+      "* **every/each** + thời gian: mỗi",
+      "* **twice a week**: hai lần một tuần",
+      "* Sự thật hiển nhiên",
+      "* Lịch trình cố định",
+      "~ Động từ thường",
+      "= KĐ: I/you/we/they + Vo",
+      "= KĐ: He/she/it + **Vs/es**",
+      "= PĐ: S + **don’t/doesn’t** + Vo",
+      "= NV: **Do/Does** + S + Vo?",
+      "~ To be",
+      "= KĐ: S + **am/is/are** + adj/N",
+      "= PĐ: S + **am/is/are** + **not** + adj/N",
+      "= NV: **Am/Is/Are** + S + adj/N?",
+      "# 2. Hiện tại tiếp diễn (HTTD): đang xảy ra",
+      "~ Dấu hiệu",
+      "* **now**: bây giờ",
+      "* **at present**: hiện tại",
+      "* **at the moment**: lúc này",
+      "* **Look!**: nhìn kìa",
+      "* **Listen!**: nghe kìa",
+      "* **Watch out!**: coi chừng",
+      "= KĐ: S + **am/is/are** + **V-ing**",
+      "= PĐ: S + **am/is/are** + **not** + V-ing",
+      "= NV: **Am/Is/Are** + S + V-ing?",
+      "! **know, like, want, need** không chia tiếp diễn.",
+      "# 3. Hiện tại hoàn thành (HTHT): đã xảy ra, còn liên quan đến nay",
+      "~ Dấu hiệu",
+      "* **since** + điểm thời gian: kể từ",
+      "* **for** + khoảng thời gian: trong (bao lâu)",
+      "* **just**: vừa mới",
+      "* **already**: đã … rồi",
+      "* **recently, lately**: gần đây",
+      "* **so far, up to now**: cho đến nay",
+      "* **yet**: chưa (phủ định, nghi vấn)",
+      "* **ever**: đã từng",
+      "* **never**: chưa bao giờ",
+      "* **once, twice, three times**: số lần",
+      "* **before** (cuối câu): trước đây",
+      "* **the first time**: lần đầu tiên",
+      "= KĐ: S + **have/has** + **V3/ed**",
+      "= PĐ: S + **have/has** + **not** + V3/ed",
+      "= NV: **Have/Has** + S + V3/ed?"
+     ],
+     "cau": [
+      {
+       "k": "hoi",
+       "q": "Công thức khẳng định đúng của thì Hiện tại đơn với động từ thường (chủ ngữ số ít) là:",
+       "dung": "S + Vs/Ves",
+       "sai": [
+        "S + am/is/are + V-ing",
+        "S + is + Vo",
+        "S + Vo"
+       ],
+       "giai": "Với chủ ngữ số ít ở thì Hiện tại đơn, động từ thường thêm -s/-es.",
+       "en": "She walks to school.",
+       "nghia": "Cô ấy đi bộ đến trường."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức phủ định đúng của thì Hiện tại đơn với động từ thường là:",
+       "dung": "S + don’t/doesn’t + Vo",
+       "sai": [
+        "S + don’t/doesn’t + Vs",
+        "S + am/is/are + not + Vo",
+        "S + didn’t + Vo"
+       ],
+       "giai": "Phủ định HTĐ với động từ thường: S + don’t/doesn’t + Vo.",
+       "en": "He doesn’t like coffee.",
+       "nghia": "Anh ấy không thích cà phê."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức nghi vấn đúng của thì Hiện tại đơn với động từ thường là:",
+       "dung": "Do/Does + S + Vo?",
+       "sai": [
+        "Are/Is + S + Vo?",
+        "Do/Does + S + Vs?",
+        "Did + S + Vo?"
+       ],
+       "giai": "Nghi vấn HTĐ với động từ thường: Do/Does + S + Vo?",
+       "en": "Do you play football?",
+       "nghia": "Bạn có chơi bóng đá không?"
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức khẳng định của thì Hiện tại đơn với động từ to be là:",
+       "dung": "S + am/is/are + adj/N",
+       "sai": [
+        "S + was/were + adj/N",
+        "S + do/does + adj/N",
+        "S + am/is/are + Vo"
+       ],
+       "giai": "HTĐ với to be: S + am/is/are + adj/N.",
+       "en": "They are students.",
+       "nghia": "Họ là học sinh."
+      },
+      {
+       "k": "hoi",
+       "q": "Nhóm từ nào sau đây là dấu hiệu nhận biết của thì Hiện tại đơn?",
+       "dung": "always, usually, sometimes, seldom, never",
+       "sai": [
+        "yesterday, last week, ago, in 2000",
+        "since, for, yet, already, just",
+        "now, at the moment, Look!, Listen!"
+       ],
+       "giai": "Các trạng từ tần suất (always, usually, often, sometimes, seldom, never) là dấu hiệu của HTĐ.",
+       "en": "I always get up early.",
+       "nghia": "Tôi luôn dậy sớm."
+      },
+      {
+       "k": "hoi",
+       "q": "Cụm từ nào sau đây KHÔNG phải là dấu hiệu của thì Hiện tại đơn?",
+       "dung": "at present",
+       "sai": [
+        "on Mondays",
+        "every day",
+        "twice a week"
+       ],
+       "giai": "at present là dấu hiệu của thì Hiện tại tiếp diễn.",
+       "en": "I am studying at present.",
+       "nghia": "Hiện giờ tôi đang học. (Hiện tại tiếp diễn)"
+      },
+      {
+       "k": "hoi",
+       "q": "Trường hợp nào sau đây dùng thì Hiện tại đơn?",
+       "dung": "Sự thật hiển nhiên & lịch trình cố định",
+       "sai": [
+        "Hành động đang xảy ra ngay lúc nói",
+        "Hành động đã kết thúc trong quá khứ",
+        "Hành động xảy ra trước 1 hành động quá khứ"
+       ],
+       "giai": "HTĐ dùng cho thói quen lặp lại, sự thật hiển nhiên và lịch trình, thời gian biểu cố định.",
+       "en": "The sun rises in the east.",
+       "nghia": "Mặt trời mọc ở hướng đông."
+      },
+      {
+       "k": "hoi",
+       "q": "Trạng từ “seldom” (dấu hiệu HTĐ) có nghĩa là gì?",
+       "dung": "hiếm khi",
+       "sai": [
+        "thường xuyên",
+        "không bao giờ",
+        "luôn luôn"
+       ],
+       "giai": "seldom = hiếm khi (always: luôn luôn, usually/often: thường, never: không bao giờ).",
+       "en": "He seldom eats meat.",
+       "nghia": "Anh ấy hiếm khi ăn thịt."
+      },
+      {
+       "k": "hoi",
+       "q": "Trợ động từ dùng với chủ ngữ He / She / It ở câu phủ định và nghi vấn HTĐ là:",
+       "dung": "does / doesn’t",
+       "sai": [
+        "do / don’t",
+        "is / isn’t",
+        "did / didn’t"
+       ],
+       "giai": "Chủ ngữ số ít (He/She/It) đi với does / doesn’t (+ Vo).",
+       "en": "Does she live here? No, she doesn’t.",
+       "nghia": "Cô ấy có sống ở đây không? Không."
+      },
+      {
+       "k": "hoi",
+       "q": "Cụm “three times a month” là dấu hiệu nhận biết của thì nào?",
+       "dung": "Hiện tại đơn",
+       "sai": [
+        "Quá khứ đơn",
+        "Hiện tại tiếp diễn",
+        "Tương lai đơn"
+       ],
+       "giai": "Các cụm chỉ tần suất (once/twice/three times a week/month) là dấu hiệu của Hiện tại đơn.",
+       "en": "I swim three times a month.",
+       "nghia": "Tôi đi bơi ba lần một tháng."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức khẳng định đúng của thì Hiện tại tiếp diễn là:",
+       "dung": "S + am/is/are + V-ing",
+       "sai": [
+        "S + was/were + V-ing",
+        "S + have/has + V-ing",
+        "S + am/is/are + Vo"
+       ],
+       "giai": "KĐ HTTD: S + am/is/are + V-ing.",
+       "en": "I am reading a book.",
+       "nghia": "Tôi đang đọc sách."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức phủ định đúng của thì Hiện tại tiếp diễn là:",
+       "dung": "S + am/is/are + not + V-ing",
+       "sai": [
+        "S + don’t/doesn’t + V-ing",
+        "S + wasn’t/weren’t + V-ing",
+        "S + am/is/are + not + Vo"
+       ],
+       "giai": "PĐ HTTD: S + am/is/are + not + V-ing.",
+       "en": "He isn’t sleeping.",
+       "nghia": "Anh ấy không đang ngủ."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức nghi vấn đúng của thì Hiện tại tiếp diễn là:",
+       "dung": "Am/Is/Are + S + V-ing?",
+       "sai": [
+        "Am/Is/Are + S + Vo?",
+        "Do/Does + S + V-ing?",
+        "Was/Were + S + V-ing?"
+       ],
+       "giai": "NV HTTD: Am/Is/Are + S + V-ing?",
+       "en": "Are you listening?",
+       "nghia": "Bạn có đang nghe không?"
+      },
+      {
+       "k": "hoi",
+       "q": "Nhóm từ nào sau đây là dấu hiệu nhận biết của thì Hiện tại tiếp diễn?",
+       "dung": "now, at present, at the moment",
+       "sai": [
+        "since, for, yet, just",
+        "always, usually, often",
+        "yesterday, last week, ago"
+       ],
+       "giai": "now, at present, at the moment đều mang nghĩa “bây giờ” → dấu hiệu HTTD.",
+       "en": "She is cooking at the moment.",
+       "nghia": "Lúc này cô ấy đang nấu ăn."
+      },
+      {
+       "k": "hoi",
+       "q": "Nhóm câu cảm thán nào là dấu hiệu của thì Hiện tại tiếp diễn?",
+       "dung": "Listen! / Look! / Watch out!",
+       "sai": [
+        "Thank you!",
+        "Sorry!",
+        "Congratulations!"
+       ],
+       "giai": "Listen!, Look!, Watch out! cảnh báo hành động đang xảy ra ngay lúc nói.",
+       "en": "Look! The bus is coming.",
+       "nghia": "Nhìn kìa! Xe buýt đang đến."
+      },
+      {
+       "k": "hoi",
+       "q": "Từ nào sau đây KHÔNG phải dấu hiệu của thì Hiện tại tiếp diễn?",
+       "dung": "this time yesterday",
+       "sai": [
+        "now",
+        "at present",
+        "at the moment"
+       ],
+       "giai": "this time yesterday là dấu hiệu của thì Quá khứ tiếp diễn.",
+       "en": "This time yesterday, I was sleeping.",
+       "nghia": "Giờ này hôm qua tôi đang ngủ. (Quá khứ tiếp diễn)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chức năng chính của thì Hiện tại tiếp diễn là:",
+       "dung": "Hành động đang xảy ra ở hiện tại",
+       "sai": [
+        "Hành động xảy ra trước một mốc tương lai",
+        "Hành động lặp lại hằng ngày",
+        "Hành động đã chấm dứt trong quá khứ"
+       ],
+       "giai": "HTTD diễn tả hành động đang diễn ra ngay tại hiện tại / thời điểm nói.",
+       "en": "They are playing football now.",
+       "nghia": "Bây giờ họ đang chơi bóng đá."
+      },
+      {
+       "k": "hoi",
+       "q": "Trong thì Hiện tại tiếp diễn, chủ ngữ I đi với động từ to be nào?",
+       "dung": "am",
+       "sai": [
+        "was",
+        "is",
+        "are"
+       ],
+       "giai": "I + am + V-ing.",
+       "en": "I am waiting for you.",
+       "nghia": "Tôi đang đợi bạn."
+      },
+      {
+       "k": "hoi",
+       "q": "Cụm từ “Watch out!” trong dấu hiệu HTTD có nghĩa là gì?",
+       "dung": "Coi chừng!",
+       "sai": [
+        "Tạm biệt!",
+        "Cảm ơn!",
+        "Đi ngủ đi!"
+       ],
+       "giai": "Watch out! = Coi chừng! (cảnh báo việc đang diễn ra).",
+       "en": "Watch out! A car is coming.",
+       "nghia": "Coi chừng! Có ô tô đang đến."
+      },
+      {
+       "k": "nb",
+       "q": "Dạng động từ cần điền vào công thức HTTD sau là:\nAre they ______?",
+       "dung": "V-ing",
+       "sai": [
+        "V2/Ved",
+        "Vo",
+        "V3"
+       ],
+       "giai": "HTTD luôn dùng động từ thêm -ing.",
+       "en": "Are they dancing?",
+       "nghia": "Họ có đang nhảy múa không?"
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức khẳng định đúng của thì Hiện tại hoàn thành là:",
+       "dung": "S + have/has + V3/Ved",
+       "sai": [
+        "S + have/has + V-ing",
+        "S + had + V3/Ved",
+        "S + have/has + Vo"
+       ],
+       "giai": "KĐ HTHT: S + have/has + V3/Ved.",
+       "en": "I have lost my key.",
+       "nghia": "Tôi làm mất chìa khóa rồi."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức phủ định đúng của thì Hiện tại hoàn thành là:",
+       "dung": "S + haven’t/hasn’t + V3/Ved",
+       "sai": [
+        "S + don’t have + V3",
+        "S + hasn’t + Vo",
+        "S + hadn’t + V3/Ved"
+       ],
+       "giai": "PĐ HTHT: S + have/has + not (haven’t/hasn’t) + V3/Ved.",
+       "en": "She hasn’t finished yet.",
+       "nghia": "Cô ấy vẫn chưa xong."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức nghi vấn đúng của thì Hiện tại hoàn thành là:",
+       "dung": "Have/Has + S + V3/Ved?",
+       "sai": [
+        "Have/Has + S + Vo?",
+        "Do/Does + S + have + V3?",
+        "Had + S + V3/Ved?"
+       ],
+       "giai": "NV HTHT: Have/Has + S + V3/Ved?",
+       "en": "Have you eaten?",
+       "nghia": "Bạn ăn chưa?"
+      },
+      {
+       "k": "hoi",
+       "q": "Phân biệt since và for trong thì HTHT:",
+       "dung": "since + điểm TG · for + khoảng TG",
+       "sai": [
+        "Cả hai chỉ dùng với QKĐ",
+        "Cả hai chỉ dùng với khoảng TG",
+        "since + khoảng TG · for + điểm TG"
+       ],
+       "giai": "since + điểm/mốc thời gian (kể từ) · for + khoảng thời gian (trong khoảng).",
+       "en": "I have lived here since 2015, for many years.",
+       "nghia": "Tôi sống ở đây từ năm 2015, đã nhiều năm."
+      },
+      {
+       "k": "hoi",
+       "q": "Từ yet trong thì Hiện tại hoàn thành thường dùng trong loại câu nào?",
+       "dung": "Câu phủ định và nghi vấn",
+       "sai": [
+        "Chỉ câu mệnh lệnh",
+        "Chỉ câu cảm thán",
+        "Chỉ câu khẳng định"
+       ],
+       "giai": "yet đứng cuối câu phủ định và nghi vấn.",
+       "en": "Have you done it yet?",
+       "nghia": "Bạn làm việc đó chưa?"
+      },
+      {
+       "k": "hoi",
+       "q": "Nhóm từ nào sau đây đều là dấu hiệu của thì Hiện tại hoàn thành?",
+       "dung": "just, already, recently, so far, lately, up to now",
+       "sai": [
+        "now, at present, Listen!",
+        "tomorrow, next month, in the future",
+        "yesterday, last week, ago"
+       ],
+       "giai": "Tất cả đều mang nghĩa “vừa mới / gần đây / cho tới nay” → dấu hiệu HTHT.",
+       "en": "He has just left.",
+       "nghia": "Anh ấy vừa mới đi."
+      },
+      {
+       "k": "hoi",
+       "q": "Từ before là dấu hiệu của thì HTHT khi đứng ở vị trí nào?",
+       "dung": "Cuối câu",
+       "sai": [
+        "Đầu câu trước mệnh đề",
+        "Giữa S và will",
+        "Sau giới từ in"
+       ],
+       "giai": "Theo tài liệu: before (trước đây) đặt ở cuối câu là dấu hiệu HTHT.",
+       "en": "I have seen this film before.",
+       "nghia": "Tôi đã xem phim này trước đây."
+      },
+      {
+       "k": "hoi",
+       "q": "Cụm từ nào sau đây là dấu hiệu của thì Hiện tại hoàn thành?",
+       "dung": "This is the first time…",
+       "sai": [
+        "Next Sunday",
+        "Every morning",
+        "At 8 o’clock yesterday"
+       ],
+       "giai": "first/second/third time… là dấu hiệu đặc trưng của HTHT.",
+       "en": "This is the first time I have flown.",
+       "nghia": "Đây là lần đầu tiên tôi đi máy bay."
+      },
+      {
+       "k": "hoi",
+       "q": "Cặp nghĩa đúng của ever / never trong HTHT là:",
+       "dung": "ever: đã từng · never: chưa bao giờ",
+       "sai": [
+        "ever: ngày mai · never: hôm qua",
+        "ever: thường · never: luôn luôn",
+        "ever: chưa bao giờ · never: đã từng"
+       ],
+       "giai": "ever = đã từng; never = chưa bao giờ.",
+       "en": "Have you ever been to Hue? No, I have never been there.",
+       "nghia": "Bạn đã từng đến Huế chưa? Chưa, tôi chưa bao giờ đến đó."
+      },
+      {
+       "k": "hoi",
+       "q": "Từ nào sau đây KHÔNG phải dấu hiệu của thì Hiện tại hoàn thành?",
+       "dung": "last year",
+       "sai": [
+        "up to now",
+        "so far",
+        "lately"
+       ],
+       "giai": "last year là dấu hiệu của Quá khứ đơn.",
+       "en": "I met her last year.",
+       "nghia": "Tôi gặp cô ấy năm ngoái. (Quá khứ đơn)"
+      }
+     ]
+    },
+    {
+     "ten": "Các thì quá khứ",
+     "lt": [
+      "# 1. Quá khứ đơn (QKĐ): đã kết thúc",
+      "~ Dấu hiệu",
+      "* **last** + thời gian: … trước",
+      "* thời gian + **ago**: … trước",
+      "* **yesterday**: hôm qua",
+      "* **in the past**: trong quá khứ",
+      "* Năm ở quá khứ: in 2000",
+      "~ Động từ thường",
+      "= KĐ: S + **V2/ed**",
+      "= PĐ: S + **didn’t** + Vo",
+      "= NV: **Did** + S + Vo?",
+      "~ To be",
+      "= KĐ: S + **was/were** + adj/N",
+      "= PĐ: S + **was/were** + **not** + adj/N",
+      "= NV: **Was/Were** + S + adj/N?",
+      "# 2. Quá khứ tiếp diễn (QKTD): đang xảy ra ở quá khứ",
+      "~ Dấu hiệu",
+      "* **while**: trong khi",
+      "* **giờ** + thời gian quá khứ: at 8 p.m. last night",
+      "* **this time** + thời gian quá khứ: this time yesterday",
+      "= KĐ: S + **was/were** + **V-ing**",
+      "= PĐ: S + **was/were** + **not** + V-ing",
+      "= NV: **Was/Were** + S + V-ing?",
+      "# 3. Quá khứ hoàn thành (QKHT): xảy ra trước việc khác ở quá khứ",
+      "~ Dấu hiệu",
+      "* **before**: trước khi",
+      "* **by** + thời gian: trước lúc",
+      "* **by the time** + mệnh đề: trước khi",
+      "* **after**: sau khi",
+      "= KĐ: S + **had** + **V3/ed**",
+      "= PĐ: S + **had** + **not** + V3/ed",
+      "= NV: **Had** + S + V3/ed?",
+      "~ Kết hợp",
+      "= **Before** + QKĐ, QKHT",
+      "= **After** + QKHT, QKĐ"
+     ],
+     "cau": [
+      {
+       "k": "hoi",
+       "q": "Công thức khẳng định đúng của thì Quá khứ đơn với động từ thường là:",
+       "dung": "S + V2 / Ved",
+       "sai": [
+        "S + was/were + V-ing",
+        "S + had + V3",
+        "S + Vo / Vs"
+       ],
+       "giai": "KĐ Quá khứ đơn với động từ thường: S + V2/Ved.",
+       "en": "We visited Hue last year.",
+       "nghia": "Năm ngoái chúng tôi đến thăm Huế."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức phủ định đúng của thì Quá khứ đơn với động từ thường là:",
+       "dung": "S + didn’t + Vo",
+       "sai": [
+        "S + didn’t + V2/Ved",
+        "S + don’t + Vo",
+        "S + wasn’t/weren’t + Vo"
+       ],
+       "giai": "PĐ Quá khứ đơn: S + didn’t + Vo (động từ đưa về nguyên mẫu).",
+       "en": "I didn’t see him yesterday.",
+       "nghia": "Hôm qua tôi không gặp anh ấy."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức nghi vấn đúng của thì Quá khứ đơn với động từ thường là:",
+       "dung": "Did + S + Vo?",
+       "sai": [
+        "Was/Were + S + Vo?",
+        "Do/Does + S + Vo?",
+        "Did + S + V2/Ved?"
+       ],
+       "giai": "NV Quá khứ đơn: Did + S + Vo?",
+       "en": "Did you call me last night?",
+       "nghia": "Tối qua bạn có gọi cho tôi không?"
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức khẳng định của thì Quá khứ đơn với động từ to be là:",
+       "dung": "S + was/were + adj/N",
+       "sai": [
+        "S + am/is/are + adj/N",
+        "S + been + adj/N",
+        "S + did + adj/N"
+       ],
+       "giai": "To be ở Quá khứ đơn là was / were.",
+       "en": "She was a teacher.",
+       "nghia": "Cô ấy từng là giáo viên."
+      },
+      {
+       "k": "hoi",
+       "q": "Nhóm từ nào sau đây là dấu hiệu nhận biết của thì Quá khứ đơn?",
+       "dung": "yesterday, last week, 2 days ago, in 2000",
+       "sai": [
+        "now, at present, Listen!",
+        "just, already, recently, so far",
+        "tomorrow, next week, in the future"
+       ],
+       "giai": "yesterday, last…, …ago, in the past, mốc năm quá khứ là dấu hiệu QKĐ.",
+       "en": "He left two days ago.",
+       "nghia": "Anh ấy rời đi hai ngày trước."
+      },
+      {
+       "k": "hoi",
+       "q": "Từ nào sau đây KHÔNG phải dấu hiệu của thì Quá khứ đơn?",
+       "dung": "up to now",
+       "sai": [
+        "in the past",
+        "last night",
+        "two months ago"
+       ],
+       "giai": "up to now là dấu hiệu của thì Hiện tại hoàn thành.",
+       "en": "Up to now, I have read ten books.",
+       "nghia": "Đến nay tôi đã đọc mười quyển sách. (Hiện tại hoàn thành)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chủ ngữ nào sau đây đi với was trong thì Quá khứ đơn?",
+       "dung": "I / He / She / It / Danh từ số ít",
+       "sai": [
+        "Mọi chủ ngữ",
+        "Chỉ We / They",
+        "You / We / They"
+       ],
+       "giai": "was đi với I, He, She, It và danh từ số ít; were đi với You, We, They.",
+       "en": "He was tired yesterday.",
+       "nghia": "Hôm qua anh ấy mệt."
+      },
+      {
+       "k": "hoi",
+       "q": "Dấu hiệu nhận biết thì trong câu sau là:\nI didn’t go to school yesterday.",
+       "dung": "yesterday",
+       "sai": [
+        "go",
+        "I",
+        "school"
+       ],
+       "giai": "yesterday (hôm qua) là dấu hiệu rõ ràng của QKĐ.",
+       "en": "I didn’t go to school yesterday.",
+       "nghia": "Hôm qua tôi không đi học."
+      },
+      {
+       "k": "hoi",
+       "q": "Chức năng chính của thì Quá khứ đơn là:",
+       "dung": "Diễn tả hành động đã kết thúc trong quá khứ",
+       "sai": [
+        "Diễn tả hành động đang xảy ra bây giờ",
+        "Diễn tả thói quen lặp lại ở hiện tại",
+        "Diễn tả dự đoán cho tương lai"
+       ],
+       "giai": "QKĐ diễn tả hành động đã xảy ra và kết thúc hoàn toàn trong quá khứ.",
+       "en": "They moved here in 2000.",
+       "nghia": "Họ chuyển đến đây năm 2000."
+      },
+      {
+       "k": "nb",
+       "q": "Dạng động từ điền vào công thức sau là:\nS + didn’t + ______",
+       "dung": "Vo (nguyên mẫu)",
+       "sai": [
+        "V2 / Ved",
+        "V-ing",
+        "V3"
+       ],
+       "giai": "Sau trợ động từ didn’t (hoặc Did) luôn dùng Vo.",
+       "en": "She didn’t eat breakfast.",
+       "nghia": "Cô ấy đã không ăn sáng."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức khẳng định đúng của thì Quá khứ tiếp diễn là:",
+       "dung": "S + was/were + V-ing",
+       "sai": [
+        "S + had + V-ing",
+        "S + am/is/are + V-ing",
+        "S + was/were + V3"
+       ],
+       "giai": "KĐ QKTD: S + was/were + V-ing.",
+       "en": "She was singing.",
+       "nghia": "Lúc đó cô ấy đang hát."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức phủ định đúng của thì Quá khứ tiếp diễn là:",
+       "dung": "S + was/were + not + V-ing",
+       "sai": [
+        "S + wasn’t/weren’t + Vo",
+        "S + didn’t + V-ing",
+        "S + hadn’t + V-ing"
+       ],
+       "giai": "PĐ QKTD: S + was/were + not + V-ing.",
+       "en": "We weren’t sleeping at 9 p.m. yesterday.",
+       "nghia": "Lúc 9 giờ tối qua chúng tôi không ngủ."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức nghi vấn đúng của thì Quá khứ tiếp diễn là:",
+       "dung": "Was/Were + S + V-ing?",
+       "sai": [
+        "Had + S + V-ing?",
+        "Am/Is/Are + S + V-ing?",
+        "Did + S + V-ing?"
+       ],
+       "giai": "NV QKTD: Was/Were + S + V-ing?",
+       "en": "Were you studying at that time?",
+       "nghia": "Lúc đó bạn có đang học không?"
+      },
+      {
+       "k": "hoi",
+       "q": "Cụm từ nào sau đây là dấu hiệu nhận biết của thì Quá khứ tiếp diễn?",
+       "dung": "this time yesterday",
+       "sai": [
+        "next Monday",
+        "at the moment",
+        "this time tomorrow"
+       ],
+       "giai": "this time + thời gian quá khứ (this time yesterday) là dấu hiệu QKTD.",
+       "en": "This time yesterday, we were flying to Hue.",
+       "nghia": "Giờ này hôm qua chúng tôi đang bay đến Huế."
+      },
+      {
+       "k": "hoi",
+       "q": "Liên từ nào sau đây thường đi trực tiếp với thì Quá khứ tiếp diễn?",
+       "dung": "While",
+       "sai": [
+        "Always",
+        "Ever",
+        "Tomorrow"
+       ],
+       "giai": "Theo tài liệu: While + QKTD (trong khi…).",
+       "en": "While I was playing, my mother was cooking.",
+       "nghia": "Trong khi tôi đang chơi thì mẹ đang nấu ăn."
+      },
+      {
+       "k": "hoi",
+       "q": "Cụm “at 11 o’clock last Monday” là dấu hiệu của thì nào?",
+       "dung": "Quá khứ tiếp diễn",
+       "sai": [
+        "Hiện tại tiếp diễn",
+        "Tương lai tiếp diễn",
+        "Hiện tại hoàn thành"
+       ],
+       "giai": "Có giờ cụ thể + thời gian quá khứ → Quá khứ tiếp diễn.",
+       "en": "At 11 o’clock last Monday, I was working.",
+       "nghia": "Lúc 11 giờ thứ Hai tuần trước, tôi đang làm việc."
+      },
+      {
+       "k": "hoi",
+       "q": "Dấu hiệu nào sau đây KHÔNG phải của thì Quá khứ tiếp diễn?",
+       "dung": "by the time next year",
+       "sai": [
+        "this time last week",
+        "at 8 p.m. yesterday",
+        "while"
+       ],
+       "giai": "by the time next year là dấu hiệu của Tương lai hoàn thành.",
+       "en": "By the time next year comes, I will have moved.",
+       "nghia": "Khi sang năm, tôi đã chuyển nhà rồi. (Tương lai hoàn thành)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chức năng chính của thì Quá khứ tiếp diễn là:",
+       "dung": "Hành động đang xảy ra tại một thời điểm trong quá khứ",
+       "sai": [
+        "Thói quen lặp lại",
+        "Sự thật hiển nhiên",
+        "Hành động sẽ hoàn tất trước một mốc tương lai"
+       ],
+       "giai": "QKTD diễn tả hành động đang diễn ra tại một thời điểm/giờ cụ thể ở quá khứ.",
+       "en": "He was reading at 8 p.m. yesterday.",
+       "nghia": "Lúc 8 giờ tối qua anh ấy đang đọc sách."
+      },
+      {
+       "k": "hoi",
+       "q": "Chủ ngữ You / We / They trong thì Quá khứ tiếp diễn đi với:",
+       "dung": "were + V-ing",
+       "sai": [
+        "are + V-ing",
+        "did + V-ing",
+        "was + V-ing"
+       ],
+       "giai": "You / We / They + were + V-ing.",
+       "en": "They were waiting for us.",
+       "nghia": "Lúc đó họ đang đợi chúng tôi."
+      },
+      {
+       "k": "hoi",
+       "q": "Hai cụm sau khác nhau ở thì nào?\nthis time + thời gian ở quá khứ\nthis time + thời gian ở tương lai",
+       "dung": "QKTD vs TLTD",
+       "sai": [
+        "QKĐ vs TLĐ",
+        "HTHT vs TLHT",
+        "HTĐ vs HTTD"
+       ],
+       "giai": "this time + QK → QKTD; this time + TL → TLTD.",
+       "en": "This time yesterday I was swimming; this time tomorrow I will be flying.",
+       "nghia": "Giờ này hôm qua tôi đang bơi, giờ này ngày mai tôi sẽ đang bay."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức khẳng định đúng của thì Quá khứ hoàn thành là:",
+       "dung": "S + had + V3/Ved",
+       "sai": [
+        "S + had + Vo",
+        "S + have/has + V3/Ved",
+        "S + was/were + V3"
+       ],
+       "giai": "KĐ QKHT: S + had + V3/Ved (dùng had cho mọi chủ ngữ).",
+       "en": "They had left before I came.",
+       "nghia": "Họ đã đi trước khi tôi đến."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức phủ định đúng của thì Quá khứ hoàn thành là:",
+       "dung": "S + had + not + V3/Ved",
+       "sai": [
+        "S + didn’t + V3",
+        "S + hadn’t + Vo",
+        "S + haven’t + V3"
+       ],
+       "giai": "PĐ QKHT: S + had + not (hadn’t) + V3/Ved.",
+       "en": "I hadn’t met him before that day.",
+       "nghia": "Trước hôm đó tôi chưa gặp anh ấy."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức nghi vấn đúng của thì Quá khứ hoàn thành là:",
+       "dung": "Had + S + V3/Ved?",
+       "sai": [
+        "Have + S + V3/Ved?",
+        "Did + S + had + V3?",
+        "Had + S + Vo?"
+       ],
+       "giai": "NV QKHT: Had + S + V3/Ved?",
+       "en": "Had you eaten before you came?",
+       "nghia": "Trước khi đến bạn đã ăn chưa?"
+      },
+      {
+       "k": "hoi",
+       "q": "Chức năng chính của thì Quá khứ hoàn thành là:",
+       "dung": "Hành động xảy ra trước 1 hành động khác ở quá khứ",
+       "sai": [
+        "Hành động xảy ra trước 1 mốc tương lai",
+        "Hành động đang xảy ra ngay bây giờ",
+        "Hành động lặp lại hằng ngày"
+       ],
+       "giai": "QKHT diễn tả hành động xảy ra trước một hành động/mốc thời gian ở quá khứ.",
+       "en": "The film had started when we arrived.",
+       "nghia": "Phim đã bắt đầu khi chúng tôi đến."
+      },
+      {
+       "k": "hoi",
+       "q": "Nhóm từ nào đều mang ý “trước (khi)” và hay đi với QKHT?",
+       "dung": "before, by, by the time",
+       "sai": [
+        "since, for, yet",
+        "after, while, when",
+        "already, just, ever"
+       ],
+       "giai": "by + thời gian, by the time + mệnh đề, before dùng được cả hai.",
+       "en": "By the time I got home, he had gone.",
+       "nghia": "Lúc tôi về đến nhà thì anh ấy đã đi."
+      },
+      {
+       "k": "hoi",
+       "q": "Từ nào sau đây mang nghĩa “sau khi” và thường đi với QKHT?",
+       "dung": "After",
+       "sai": [
+        "Now",
+        "Tomorrow",
+        "Before"
+       ],
+       "giai": "After + QKHT, QKĐ.",
+       "en": "After he had eaten, he went out.",
+       "nghia": "Sau khi ăn xong, anh ấy ra ngoài."
+      },
+      {
+       "k": "hoi",
+       "q": "Với chủ ngữ số ít He / She / It, trợ động từ của QKHT là:",
+       "dung": "had",
+       "sai": [
+        "has",
+        "have",
+        "did"
+       ],
+       "giai": "QKHT dùng duy nhất trợ động từ had cho tất cả các ngôi.",
+       "en": "She had finished the work.",
+       "nghia": "Cô ấy đã làm xong việc."
+      },
+      {
+       "k": "nb",
+       "q": "Vế còn lại trong công thức sau thường chia thì:\nBefore + QKĐ, ______",
+       "dung": "Quá khứ hoàn thành",
+       "sai": [
+        "Hiện tại tiếp diễn",
+        "Hiện tại đơn",
+        "Tương lai đơn"
+       ],
+       "giai": "Before + QKĐ, QKHT (hành động xảy ra trước chia QKHT).",
+       "en": "Before I went to bed, I had locked the door.",
+       "nghia": "Trước khi đi ngủ, tôi đã khóa cửa."
+      },
+      {
+       "k": "hoi",
+       "q": "Cụm “By 2010” là dấu hiệu nhận biết của thì nào?",
+       "dung": "Quá khứ hoàn thành",
+       "sai": [
+        "Hiện tại đơn",
+        "Tương lai hoàn thành",
+        "Hiện tại tiếp diễn"
+       ],
+       "giai": "By + mốc thời gian quá khứ (2010) → Quá khứ hoàn thành.",
+       "en": "By 2010, he had moved to Hue.",
+       "nghia": "Trước năm 2010, anh ấy đã chuyển đến Huế."
+      },
+      {
+       "k": "hoi",
+       "q": "Dấu hiệu nào sau đây KHÔNG phải của thì Quá khứ hoàn thành?",
+       "dung": "by the time + HTĐ (mốc TL)",
+       "sai": [
+        "before + QKĐ",
+        "by the time + QKĐ",
+        "after + QKHT"
+       ],
+       "giai": "by the time + HTĐ (mốc tương lai) là dấu hiệu của Tương lai hoàn thành.",
+       "en": "By the time you arrive, I will have cooked.",
+       "nghia": "Lúc bạn đến thì tôi đã nấu xong. (Tương lai hoàn thành)"
+      }
+     ]
+    },
+    {
+     "ten": "Các thì tương lai",
+     "lt": [
+      "~ Dấu hiệu chung của tương lai",
+      "* **next** + thời gian: … sau",
+      "* **tomorrow**: ngày mai",
+      "* **in the future**: trong tương lai",
+      "# 1. Tương lai đơn (TLĐ): không chắc",
+      "= KĐ: S + **will** + Vo",
+      "= PĐ: S + **won’t** + Vo",
+      "= NV: **Will** + S + Vo?",
+      "~ Dùng khi",
+      "* Đoán theo **ý mình** (think: nghĩ, guess: đoán)",
+      "- I think it will rain. | Tôi nghĩ trời sẽ mưa.",
+      "* **promise**: hứa",
+      "* Việc **đột xuất**, quyết định ngay lúc nói",
+      "* Lời đề nghị: I will help you.",
+      "# 2. Tương lai gần (TLG): chắc chắn",
+      "= KĐ: S + **am/is/are going to** + Vo",
+      "= PĐ: S + **am/is/are not going to** + Vo",
+      "= NV: **Am/Is/Are** + S + **going to** + Vo?",
+      "~ Dùng khi",
+      "* Đoán có **dấu hiệu, bằng chứng**",
+      "- Look at the dark clouds! It is going to rain. | Mây đen kìa! Trời sắp mưa.",
+      "* **Kế hoạch** đã lên từ trước",
+      "! Lịch đã hẹn chắc có thể dùng HTTD. | I am meeting Lan tonight.",
+      "# 3. Tương lai tiếp diễn (TLTD): đang xảy ra ở tương lai",
+      "~ Dấu hiệu",
+      "* **giờ** + thời gian tương lai: at 8 p.m. tomorrow",
+      "* **this time** + thời gian tương lai: this time tomorrow",
+      "= KĐ: S + **will be** + **V-ing**",
+      "= PĐ: S + **won’t be** + V-ing",
+      "= NV: **Will** + S + **be** + V-ing?",
+      "# 4. Tương lai hoàn thành (TLHT): xong trước một mốc ở tương lai",
+      "~ Dấu hiệu",
+      "* **by** + thời gian: by 2030",
+      "* **by the time** + HTĐ: trước khi",
+      "= KĐ: S + **will have** + **V3/ed**",
+      "= PĐ: S + **won’t have** + V3/ed",
+      "= NV: **Will** + S + **have** + V3/ed?"
+     ],
+     "cau": [
+      {
+       "k": "hoi",
+       "q": "Công thức khẳng định của thì Tương lai đơn là:",
+       "dung": "S + will + Vo",
+       "sai": [
+        "S + will have + V3",
+        "S + will + V-ing",
+        "S + am/is/are + going to + Vo"
+       ],
+       "giai": "Tương lai đơn: S + will + Vo.",
+       "en": "I will help you.",
+       "nghia": "Tôi sẽ giúp bạn."
+      },
+      {
+       "k": "hoi",
+       "q": "Dạng viết tắt đúng của will not là:",
+       "dung": "won’t",
+       "sai": [
+        "weren’t",
+        "want",
+        "willn’t"
+       ],
+       "giai": "will not = won’t.",
+       "en": "I won’t be late.",
+       "nghia": "Tôi sẽ không đến muộn."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức khẳng định của thì Tương lai gần là:",
+       "dung": "S + am/is/are + going to + Vo",
+       "sai": [
+        "S + will + going to + Vo",
+        "S + going to + Vo",
+        "S + am/is/are + V-ing + to"
+       ],
+       "giai": "Tương lai gần: S + am/is/are + going to + Vo.",
+       "en": "She is going to buy a car.",
+       "nghia": "Cô ấy định mua ô tô."
+      },
+      {
+       "k": "hoi",
+       "q": "Nhóm dấu hiệu chung của thì Tương lai là:",
+       "dung": "next…, tomorrow, in the future",
+       "sai": [
+        "since, for, yet, already",
+        "now, at the moment, Look!",
+        "last…, ago, yesterday"
+       ],
+       "giai": "next + thời gian, tomorrow, in the future là dấu hiệu của tương lai.",
+       "en": "We will meet tomorrow.",
+       "nghia": "Ngày mai chúng ta sẽ gặp nhau."
+      },
+      {
+       "k": "hoi",
+       "q": "Khi dự đoán có bằng chứng, dấu hiệu rõ ràng, ta dùng:\nVD: Look at the dark clouds!",
+       "dung": "Tương lai gần (be going to)",
+       "sai": [
+        "Tương lai đơn (will)",
+        "Hiện tại hoàn thành",
+        "Quá khứ đơn"
+       ],
+       "giai": "Dự đoán có dấu hiệu/bằng chứng dùng be going to + Vo.",
+       "en": "Look at the dark clouds! It is going to rain.",
+       "nghia": "Nhìn mây đen kìa! Trời sắp mưa rồi."
+      },
+      {
+       "k": "hoi",
+       "q": "Khi diễn tả ý kiến cá nhân (think, guess, promise) hoặc quyết định đột xuất, ta dùng:",
+       "dung": "Tương lai đơn (will)",
+       "sai": [
+        "Tương lai gần (be going to)",
+        "Hiện tại đơn",
+        "Quá khứ tiếp diễn"
+       ],
+       "giai": "think, guess, promise và quyết định đột xuất dùng will + Vo.",
+       "en": "I think she will win.",
+       "nghia": "Tôi nghĩ cô ấy sẽ thắng."
+      },
+      {
+       "k": "hoi",
+       "q": "Khi diễn tả kế hoạch đã lên từ trước, ta dùng:\nVD: đã mua vé trước",
+       "dung": "be going to + Vo",
+       "sai": [
+        "will + Vo",
+        "V2/Ved",
+        "had + V3"
+       ],
+       "giai": "Kế hoạch đã có dự định từ trước dùng be going to.",
+       "en": "I have the tickets. I am going to see a concert.",
+       "nghia": "Tôi có vé rồi. Tôi sẽ đi xem hòa nhạc."
+      },
+      {
+       "k": "hoi",
+       "q": "Kế hoạch đã hẹn chắc có thể dùng thì nào thay cho be going to?",
+       "dung": "Hiện tại tiếp diễn",
+       "sai": [
+        "Quá khứ đơn",
+        "Hiện tại hoàn thành",
+        "Quá khứ tiếp diễn"
+       ],
+       "giai": "Lịch đã hẹn chắc: I am meeting Lan tonight. Còn be about to nghĩa là sắp làm ngay bây giờ, không thay được.",
+       "en": "I am meeting Lan tonight.",
+       "nghia": "Tối nay tôi gặp Lan (đã hẹn rồi)."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức nghi vấn đúng của thì Tương lai đơn là:",
+       "dung": "Will + S + Vo?",
+       "sai": [
+        "Will + S + V-ing?",
+        "Do + S + will + Vo?",
+        "Are + S + will + Vo?"
+       ],
+       "giai": "NV Tương lai đơn: Will + S + Vo?",
+       "en": "Will they come?",
+       "nghia": "Họ có đến không?"
+      },
+      {
+       "k": "hoi",
+       "q": "Câu sau là cách dùng nào của will?\nWill you help me?",
+       "dung": "Lời nhờ giúp đỡ",
+       "sai": [
+        "Sự thật hiển nhiên",
+        "Kế hoạch đã lên từ trước",
+        "Dự đoán có bằng chứng"
+       ],
+       "giai": "Will you + Vo? dùng để nhờ ai làm gì.",
+       "en": "Will you help me?",
+       "nghia": "Bạn giúp tôi nhé?"
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức khẳng định đúng của thì Tương lai tiếp diễn là:",
+       "dung": "S + will be + V-ing",
+       "sai": [
+        "S + will + V-ing",
+        "S + will have + V-ing",
+        "S + be + V-ing"
+       ],
+       "giai": "KĐ TLTD: S + will be + V-ing.",
+       "en": "I will be working then.",
+       "nghia": "Lúc đó tôi sẽ đang làm việc."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức phủ định đúng của thì Tương lai tiếp diễn là:",
+       "dung": "S + will not be + V-ing",
+       "sai": [
+        "S + am not going to + V-ing",
+        "S + don’t be + V-ing",
+        "S + will not + V-ing"
+       ],
+       "giai": "PĐ TLTD: S + will not (won’t) be + V-ing.",
+       "en": "She won’t be sleeping at 9 p.m.",
+       "nghia": "Lúc 9 giờ tối cô ấy sẽ chưa ngủ."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức nghi vấn đúng của thì Tương lai tiếp diễn là:",
+       "dung": "Will + S + be + V-ing?",
+       "sai": [
+        "Will + S + V-ing?",
+        "Will + be + S + Vo?",
+        "Be + S + will + V-ing?"
+       ],
+       "giai": "NV TLTD: Will + S + be + V-ing?",
+       "en": "Will you be studying at 8 p.m. tonight?",
+       "nghia": "8 giờ tối nay bạn có đang học không?"
+      },
+      {
+       "k": "hoi",
+       "q": "Cụm từ nào sau đây là dấu hiệu nhận biết của thì Tương lai tiếp diễn?",
+       "dung": "this time tomorrow",
+       "sai": [
+        "this time yesterday",
+        "last Monday",
+        "at the moment"
+       ],
+       "giai": "this time + thời gian tương lai (this time tomorrow) là dấu hiệu TLTD.",
+       "en": "This time tomorrow, I will be swimming.",
+       "nghia": "Giờ này ngày mai tôi sẽ đang bơi."
+      },
+      {
+       "k": "hoi",
+       "q": "Cụm “at 11 o’clock next Monday” là dấu hiệu của thì nào?",
+       "dung": "Tương lai tiếp diễn",
+       "sai": [
+        "Quá khứ tiếp diễn",
+        "Quá khứ hoàn thành",
+        "Hiện tại đơn"
+       ],
+       "giai": "Có giờ cụ thể + thời gian tương lai → Tương lai tiếp diễn.",
+       "en": "At 11 o’clock next Monday, we will be taking a test.",
+       "nghia": "Lúc 11 giờ thứ Hai tới, chúng tôi sẽ đang làm bài kiểm tra."
+      },
+      {
+       "k": "hoi",
+       "q": "Từ nào sau đây KHÔNG phải dấu hiệu của thì Tương lai tiếp diễn?",
+       "dung": "at 8 a.m. yesterday",
+       "sai": [
+        "at 9 p.m. tomorrow",
+        "at 8 a.m. next Friday",
+        "this time next week"
+       ],
+       "giai": "at 8 a.m. yesterday là dấu hiệu của Quá khứ tiếp diễn.",
+       "en": "At 8 a.m. yesterday, I was driving.",
+       "nghia": "Lúc 8 giờ sáng qua tôi đang lái xe. (Quá khứ tiếp diễn)"
+      },
+      {
+       "k": "nb",
+       "q": "Từ còn thiếu trong công thức sau là:\nS + will ______ + V-ing",
+       "dung": "be",
+       "sai": [
+        "to",
+        "been",
+        "have"
+       ],
+       "giai": "TLTD luôn phải có trợ động từ be đứng giữa will và V-ing.",
+       "en": "He will be waiting for you.",
+       "nghia": "Anh ấy sẽ đang đợi bạn."
+      },
+      {
+       "k": "hoi",
+       "q": "Chức năng chính của thì Tương lai tiếp diễn là:",
+       "dung": "Hành động đang xảy ra tại một thời điểm trong tương lai",
+       "sai": [
+        "Thói quen lặp lại mỗi ngày",
+        "Hành động đã hoàn thành trong quá khứ",
+        "Sự thật hiển nhiên"
+       ],
+       "giai": "TLTD diễn tả hành động đang diễn ra tại một giờ/thời điểm xác định ở tương lai.",
+       "en": "At noon tomorrow, they will be having lunch.",
+       "nghia": "Trưa mai họ sẽ đang ăn trưa."
+      },
+      {
+       "k": "nb",
+       "q": "Dạng động từ đúng trong công thức sau là:\nWill you be ______ at 8 p.m. tonight?",
+       "dung": "V-ing",
+       "sai": [
+        "Vo",
+        "V2",
+        "V3"
+       ],
+       "giai": "Sau will … be ở TLTD luôn là V-ing.",
+       "en": "Will you be sleeping at 8 p.m. tonight?",
+       "nghia": "8 giờ tối nay bạn có đang ngủ không?"
+      },
+      {
+       "k": "hoi",
+       "q": "Cặp dấu hiệu – thì nào dưới đây ghép ĐÚNG?",
+       "dung": "this time next year → Tương lai tiếp diễn",
+       "sai": [
+        "two days ago → Tương lai tiếp diễn",
+        "this time yesterday → Tương lai tiếp diễn",
+        "usually → Tương lai tiếp diễn"
+       ],
+       "giai": "this time next year có mốc tương lai → Tương lai tiếp diễn.",
+       "en": "This time next year, I will be living in Hanoi.",
+       "nghia": "Giờ này sang năm tôi sẽ đang sống ở Hà Nội."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức khẳng định đúng của thì Tương lai hoàn thành là:",
+       "dung": "S + will have + V3/Ved",
+       "sai": [
+        "S + will be + V-ing",
+        "S + had + V3/Ved",
+        "S + will + V3/Ved"
+       ],
+       "giai": "KĐ TLHT: S + will have + V3/Ved.",
+       "en": "I will have finished by noon.",
+       "nghia": "Trước trưa tôi sẽ làm xong."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức phủ định đúng của thì Tương lai hoàn thành là:",
+       "dung": "S + will not have + V3/Ved",
+       "sai": [
+        "S + haven’t will + V3",
+        "S + will not be + V3/Ved",
+        "S + won’t + V3/Ved"
+       ],
+       "giai": "PĐ TLHT: S + will not (won’t) have + V3/Ved.",
+       "en": "He won’t have arrived by six.",
+       "nghia": "Trước sáu giờ anh ấy sẽ chưa đến nơi."
+      },
+      {
+       "k": "hoi",
+       "q": "Công thức nghi vấn đúng của thì Tương lai hoàn thành là:",
+       "dung": "Will + S + have + V3/Ved?",
+       "sai": [
+        "Have + S + will + V3/Ved?",
+        "Will + S + be + V3/Ved?",
+        "Will + S + has + V3/Ved?"
+       ],
+       "giai": "NV TLHT: Will + S + have + V3/Ved? (luôn dùng have, không dùng has).",
+       "en": "Will you have finished by Friday?",
+       "nghia": "Trước thứ Sáu bạn sẽ xong chưa?"
+      },
+      {
+       "k": "hoi",
+       "q": "Chức năng chính của thì Tương lai hoàn thành là:",
+       "dung": "Hành động xảy ra trước 1 hành động / mốc thời gian trong tương lai",
+       "sai": [
+        "Hành động xảy ra trước 1 hành động quá khứ",
+        "Hành động đang xảy ra bây giờ",
+        "Hành động lặp lại mỗi ngày"
+       ],
+       "giai": "TLHT nhấn mạnh việc đã hoàn tất trước một thời điểm/hành động trong tương lai.",
+       "en": "She will have left before you come.",
+       "nghia": "Cô ấy sẽ đi rồi trước khi bạn đến."
+      },
+      {
+       "k": "hoi",
+       "q": "Cụm từ nào sau đây là dấu hiệu của thì Tương lai hoàn thành?",
+       "dung": "by the time + mốc tương lai / HTĐ",
+       "sai": [
+        "at the moment",
+        "two years ago",
+        "this time yesterday"
+       ],
+       "giai": "before / by / by the time + mốc tương lai là dấu hiệu TLHT.",
+       "en": "By the time he comes, we will have eaten.",
+       "nghia": "Lúc anh ấy đến thì chúng tôi đã ăn xong."
+      },
+      {
+       "k": "hoi",
+       "q": "Cụm “By 2030” là dấu hiệu nhận biết của thì nào?",
+       "dung": "Tương lai hoàn thành",
+       "sai": [
+        "Quá khứ hoàn thành",
+        "Quá khứ đơn",
+        "Hiện tại tiếp diễn"
+       ],
+       "giai": "By + mốc thời gian tương lai (2030) → Tương lai hoàn thành.",
+       "en": "By 2030, they will have built a new bridge.",
+       "nghia": "Trước năm 2030, họ sẽ xây xong cây cầu mới."
+      },
+      {
+       "k": "hoi",
+       "q": "Với chủ ngữ số ít She, công thức khẳng định TLHT đúng là:",
+       "dung": "She will have + V3",
+       "sai": [
+        "She will had + V3",
+        "She has will + V3",
+        "She will has + V3"
+       ],
+       "giai": "Sau will luôn giữ nguyên mẫu have (không bao giờ chia has).",
+       "en": "She will have graduated by then.",
+       "nghia": "Đến lúc đó cô ấy sẽ tốt nghiệp rồi."
+      },
+      {
+       "k": "nb",
+       "q": "Nói về tương lai, vế sau trong công thức này chia thì:\nBefore / By the time + HTĐ, ______",
+       "dung": "Tương lai hoàn thành",
+       "sai": [
+        "Hiện tại tiếp diễn",
+        "Quá khứ đơn",
+        "Quá khứ hoàn thành"
+       ],
+       "giai": "Before / By the time + HTĐ, TLHT.",
+       "en": "Before it rains, I will have got home.",
+       "nghia": "Trước khi trời mưa, tôi sẽ về đến nhà rồi."
+      },
+      {
+       "k": "hoi",
+       "q": "Cặp công thức – tên thì nào dưới đây ghép SAI?",
+       "dung": "S + will have + V3 → TLTD",
+       "sai": [
+        "S + had + V3 → QKHT",
+        "S + will be + V-ing → TLTD",
+        "S + will have + V3 → TLHT"
+       ],
+       "giai": "S + will have + V3 là TLHT, không phải TLTD.",
+       "en": "I will have done it by Monday.",
+       "nghia": "Trước thứ Hai tôi sẽ làm xong việc đó."
+      },
+      {
+       "k": "hoi",
+       "q": "So sánh dấu hiệu QKHT và TLHT:",
+       "dung": "Đều có before/by/by the time, nhưng QKHT gắn mốc QK còn TLHT gắn mốc TL",
+       "sai": [
+        "QKHT dùng now, TLHT dùng yesterday",
+        "Không có sự khác nhau",
+        "Cả hai đều chỉ dùng with since/for"
+       ],
+       "giai": "Cả hai đều dùng before / by / by the time, khác nhau ở mốc thời gian (quá khứ vs tương lai).",
+       "en": "He had left by 2010; he will have returned by 2030.",
+       "nghia": "Anh ấy đã đi trước năm 2010; anh ấy sẽ quay về trước năm 2030."
+      }
+     ]
+    },
+    {
+     "ten": "Trộn các thì",
+     "lt": [
+      "# Bảng tóm tắt các thì",
+      "| Thì | Công thức | Dấu hiệu",
+      "| **HTĐ** | Vo, Vs/es | always, every",
+      "| **HTTD** | am/is/are + V-ing | now, Look!",
+      "| **HTHT** | have/has + V3 | since, for, just",
+      "| **QKĐ** | V2/ed | yesterday, ago",
+      "| **QKTD** | was/were + V-ing | while, giờ + QK",
+      "| **QKHT** | had + V3 | before, by + QK",
+      "| **TLĐ** | will + Vo | tomorrow, I think",
+      "| **TLG** | be going to + Vo | bằng chứng, kế hoạch",
+      "| **TLTD** | will be + V-ing | giờ + TL",
+      "| **TLHT** | will have + V3 | by + TL",
+      "! **QK**: thời gian quá khứ.",
+      "! **TL**: thời gian tương lai."
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "My sister usually ______ to school by bicycle.",
+       "dung": "goes",
+       "sai": [
+        "go",
+        "is going",
+        "went"
+       ],
+       "giai": "usually + chủ ngữ số ít → HTĐ: goes.",
+       "en": "My sister usually goes to school by bicycle.",
+       "nghia": "Chị tôi thường đi học bằng xe đạp."
+      },
+      {
+       "k": "nb",
+       "q": "Listen!\nSomeone ______ at the front door.",
+       "dung": "is knocking",
+       "sai": [
+        "knocks",
+        "has knocked",
+        "knocked"
+       ],
+       "giai": "Listen! → HTTD: is knocking.",
+       "en": "Listen! Someone is knocking at the front door.",
+       "nghia": "Nghe kìa! Có ai đang gõ cửa trước."
+      },
+      {
+       "k": "nb",
+       "q": "We ______ our grandparents in the countryside last weekend.",
+       "dung": "visited",
+       "sai": [
+        "will visit",
+        "have visited",
+        "visit"
+       ],
+       "giai": "last weekend → QKĐ: visited.",
+       "en": "We visited our grandparents in the countryside last weekend.",
+       "nghia": "Cuối tuần trước chúng tôi về quê thăm ông bà."
+      },
+      {
+       "k": "nb",
+       "q": "Look at those dark clouds!\nIt ______ rain soon.",
+       "dung": "is going to",
+       "sai": [
+        "rained",
+        "will",
+        "rains"
+       ],
+       "giai": "Dự đoán có bằng chứng (mây đen) → TLG: is going to.",
+       "en": "Look at those dark clouds! It is going to rain soon.",
+       "nghia": "Nhìn những đám mây đen kia! Trời sắp mưa rồi."
+      },
+      {
+       "k": "nb",
+       "q": "– I left my pen at home.\n– Don’t worry, I ______ lend you mine.",
+       "dung": "will",
+       "sai": [
+        "was",
+        "have",
+        "am going to"
+       ],
+       "giai": "Quyết định đột xuất tại lúc nói → TLĐ: will.",
+       "en": "I left my pen at home. — Don’t worry, I will lend you mine.",
+       "nghia": "“Tôi để quên bút ở nhà.” “Đừng lo, tôi sẽ cho bạn mượn bút của tôi.”"
+      },
+      {
+       "k": "nb",
+       "q": "At 8 o’clock yesterday evening, I ______ my homework.",
+       "dung": "was doing",
+       "sai": [
+        "will do",
+        "am doing",
+        "have done"
+       ],
+       "giai": "Giờ cụ thể + quá khứ → QKTD: was doing.",
+       "en": "At 8 o’clock yesterday evening, I was doing my homework.",
+       "nghia": "Lúc 8 giờ tối qua, tôi đang làm bài tập."
+      },
+      {
+       "k": "nb",
+       "q": "This time tomorrow, we ______ on the beach in Da Nang.",
+       "dung": "will be relaxing",
+       "sai": [
+        "relaxed",
+        "have relaxed",
+        "are relaxing"
+       ],
+       "giai": "This time tomorrow → TLTD: will be relaxing.",
+       "en": "This time tomorrow, we will be relaxing on the beach in Da Nang.",
+       "nghia": "Giờ này ngày mai chúng tôi sẽ đang thư giãn trên bãi biển Đà Nẵng."
+      },
+      {
+       "k": "nb",
+       "q": "She ______ in Hanoi since 2018.",
+       "dung": "has lived",
+       "sai": [
+        "lived",
+        "had lived",
+        "lives"
+       ],
+       "giai": "since + mốc thời gian → HTHT: has lived.",
+       "en": "She has lived in Hanoi since 2018.",
+       "nghia": "Cô ấy sống ở Hà Nội từ năm 2018."
+      },
+      {
+       "k": "nb",
+       "q": "By the time we arrived at the station, the train ______.",
+       "dung": "had left",
+       "sai": [
+        "leaves",
+        "will leave",
+        "has left"
+       ],
+       "giai": "By the time + QKĐ → QKHT: had left.",
+       "en": "By the time we arrived at the station, the train had left.",
+       "nghia": "Lúc chúng tôi đến ga thì tàu đã chạy rồi."
+      },
+      {
+       "k": "nb",
+       "q": "By the time you arrive tonight, I ______ cooking dinner.",
+       "dung": "will have finished",
+       "sai": [
+        "finish",
+        "had finished",
+        "finished"
+       ],
+       "giai": "By the time + HTĐ (mốc TL) → TLHT: will have finished.",
+       "en": "By the time you arrive tonight, I will have finished cooking dinner.",
+       "nghia": "Lúc bạn đến tối nay thì tôi đã nấu xong bữa tối."
+      },
+      {
+       "k": "nb",
+       "q": "Have you finished your science project ______?",
+       "dung": "yet",
+       "sai": [
+        "ago",
+        "just",
+        "since"
+       ],
+       "giai": "yet đứng cuối câu nghi vấn HTHT.",
+       "en": "Have you finished your science project yet?",
+       "nghia": "Bạn đã làm xong dự án khoa học chưa?"
+      },
+      {
+       "k": "nb",
+       "q": "Water ______ at 100 degrees Celsius.",
+       "dung": "boils",
+       "sai": [
+        "is boiling",
+        "boil",
+        "boiled"
+       ],
+       "giai": "Sự thật hiển nhiên → HTĐ: boils.",
+       "en": "Water boils at 100 degrees Celsius.",
+       "nghia": "Nước sôi ở 100 độ C."
+      },
+      {
+       "k": "nb",
+       "q": "Watch out!\nThat car ______ very fast!",
+       "dung": "is driving",
+       "sai": [
+        "drives",
+        "has driven",
+        "drove"
+       ],
+       "giai": "Watch out! → HTTD: is driving.",
+       "en": "Watch out! That car is driving very fast!",
+       "nghia": "Coi chừng! Chiếc ô tô kia đang chạy rất nhanh!"
+      },
+      {
+       "k": "nb",
+       "q": "He ______ to Japan two years ago.",
+       "dung": "went",
+       "sai": [
+        "goes",
+        "has gone",
+        "had gone"
+       ],
+       "giai": "two years ago → QKĐ: went.",
+       "en": "He went to Japan two years ago.",
+       "nghia": "Anh ấy đến Nhật hai năm trước."
+      },
+      {
+       "k": "nb",
+       "q": "I think our team ______ the championship next month.",
+       "dung": "will win",
+       "sai": [
+        "won",
+        "wins",
+        "is winning"
+       ],
+       "giai": "I think (ý kiến cá nhân) + next month → TLĐ: will win.",
+       "en": "I think our team will win the championship next month.",
+       "nghia": "Tôi nghĩ tháng sau đội mình sẽ vô địch."
+      },
+      {
+       "k": "nb",
+       "q": "We already bought the tickets.\nWe ______ see a movie tonight.",
+       "dung": "are going to",
+       "sai": [
+        "saw",
+        "going to",
+        "have seen"
+       ],
+       "giai": "Kế hoạch đã lên từ trước (đã mua vé) → TLG: are going to.",
+       "en": "We already bought the tickets. We are going to see a movie tonight.",
+       "nghia": "Chúng tôi mua vé rồi. Tối nay chúng tôi sẽ đi xem phim."
+      },
+      {
+       "k": "nb",
+       "q": "While my dad was reading a newspaper, my mom ______ dinner.",
+       "dung": "was cooking",
+       "sai": [
+        "is cooking",
+        "cooks",
+        "has cooked"
+       ],
+       "giai": "Hai hành động song song trong QK → QKTD: was cooking.",
+       "en": "While my dad was reading a newspaper, my mom was cooking dinner.",
+       "nghia": "Trong khi bố tôi đang đọc báo thì mẹ tôi đang nấu bữa tối."
+      },
+      {
+       "k": "nb",
+       "q": "At 9 a.m. next Monday, she ______ an important interview.",
+       "dung": "will be having",
+       "sai": [
+        "had had",
+        "had",
+        "have"
+       ],
+       "giai": "Giờ cụ thể + tương lai → TLTD: will be having.",
+       "en": "At 9 a.m. next Monday, she will be having an important interview.",
+       "nghia": "Lúc 9 giờ sáng thứ Hai tới, cô ấy sẽ đang dự một buổi phỏng vấn quan trọng."
+      },
+      {
+       "k": "nb",
+       "q": "We have known each other ______ ten years.",
+       "dung": "for",
+       "sai": [
+        "ago",
+        "in",
+        "since"
+       ],
+       "giai": "ten years là khoảng thời gian → for.",
+       "en": "We have known each other for ten years.",
+       "nghia": "Chúng tôi quen nhau đã mười năm."
+      },
+      {
+       "k": "nb",
+       "q": "After he ______ his homework, he went straight to bed.",
+       "dung": "had finished",
+       "sai": [
+        "will finish",
+        "finishes",
+        "has finished"
+       ],
+       "giai": "After + QKHT, QKĐ → had finished.",
+       "en": "After he had finished his homework, he went straight to bed.",
+       "nghia": "Sau khi làm xong bài tập, anh ấy đi ngủ ngay."
+      },
+      {
+       "k": "nb",
+       "q": "By 2030, scientists ______ many new clean energy sources.",
+       "dung": "will have discovered",
+       "sai": [
+        "discovered",
+        "had discovered",
+        "discover"
+       ],
+       "giai": "By + mốc tương lai (2030) → TLHT: will have discovered.",
+       "en": "By 2030, scientists will have discovered many new clean energy sources.",
+       "nghia": "Trước năm 2030, các nhà khoa học sẽ tìm ra nhiều nguồn năng lượng sạch mới."
+      },
+      {
+       "k": "nb",
+       "q": "______ your brother play badminton every afternoon?",
+       "dung": "Does",
+       "sai": [
+        "Did",
+        "Do",
+        "Is"
+       ],
+       "giai": "every afternoon + your brother (số ít) + play → Does.",
+       "en": "Does your brother play badminton every afternoon?",
+       "nghia": "Chiều nào anh trai bạn cũng chơi cầu lông à?"
+      },
+      {
+       "k": "nb",
+       "q": "She ______ her keys yesterday morning and couldn’t open the door.",
+       "dung": "lost",
+       "sai": [
+        "has lost",
+        "loses",
+        "was losing"
+       ],
+       "giai": "yesterday morning → QKĐ: lost.",
+       "en": "She lost her keys yesterday morning and couldn’t open the door.",
+       "nghia": "Sáng hôm qua cô ấy làm mất chìa khóa nên không mở được cửa."
+      },
+      {
+       "k": "nb",
+       "q": "Right now, the students ______ for their final exam.",
+       "dung": "are studying",
+       "sai": [
+        "study",
+        "studied",
+        "have studied"
+       ],
+       "giai": "Right now → HTTD: are studying.",
+       "en": "Right now, the students are studying for their final exam.",
+       "nghia": "Ngay lúc này các học sinh đang ôn thi cuối kỳ."
+      },
+      {
+       "k": "nb",
+       "q": "This is the first time I ______ Ha Long Bay.",
+       "dung": "have visited",
+       "sai": [
+        "had visited",
+        "visit",
+        "visited"
+       ],
+       "giai": "This is the first time → HTHT: have visited.",
+       "en": "This is the first time I have visited Ha Long Bay.",
+       "nghia": "Đây là lần đầu tiên tôi đến Vịnh Hạ Long."
+      },
+      {
+       "k": "nb",
+       "q": "Before 2015, my family ______ in a small town.",
+       "dung": "had lived",
+       "sai": [
+        "lives",
+        "has lived",
+        "will have lived"
+       ],
+       "giai": "Before + mốc QK (2015) → QKHT: had lived.",
+       "en": "Before 2015, my family had lived in a small town.",
+       "nghia": "Trước năm 2015, gia đình tôi sống ở một thị trấn nhỏ."
+      },
+      {
+       "k": "nb",
+       "q": "Don’t call me at 7 p.m. tomorrow because I ______ dinner with my family.",
+       "dung": "will be eating",
+       "sai": [
+        "eat",
+        "ate",
+        "have eaten"
+       ],
+       "giai": "Đang xảy ra tại 7 p.m. ngày mai → TLTD: will be eating.",
+       "en": "Don’t call me at 7 p.m. tomorrow because I will be eating dinner with my family.",
+       "nghia": "Đừng gọi cho tôi lúc 7 giờ tối mai vì lúc đó tôi đang ăn tối với gia đình."
+      },
+      {
+       "k": "nb",
+       "q": "I promise I ______ tell anyone your secret.",
+       "dung": "won’t",
+       "sai": [
+        "am not",
+        "didn’t",
+        "don’t"
+       ],
+       "giai": "Lời hứa (I promise) → TLĐ phủ định: won’t.",
+       "en": "I promise I won’t tell anyone your secret.",
+       "nghia": "Tôi hứa sẽ không nói với ai bí mật của bạn."
+      },
+      {
+       "k": "nb",
+       "q": "By the end of this week, we ______ all the exercises.",
+       "dung": "will have finished",
+       "sai": [
+        "had finished",
+        "finish",
+        "finished"
+       ],
+       "giai": "By the end of this week (mốc TL) → TLHT: will have finished.",
+       "en": "By the end of this week, we will have finished all the exercises.",
+       "nghia": "Trước cuối tuần này, chúng tôi sẽ làm xong tất cả bài tập."
+      },
+      {
+       "k": "nb",
+       "q": "So far, she ______ three novels by that author.",
+       "dung": "has read",
+       "sai": [
+        "reads",
+        "is reading",
+        "had read"
+       ],
+       "giai": "So far (cho tới nay) → HTHT: has read.",
+       "en": "So far, she has read three novels by that author.",
+       "nghia": "Đến nay cô ấy đã đọc ba tiểu thuyết của tác giả đó."
+      }
+     ]
+    },
+    {
+     "ten": "Dạng đề vào 10",
+     "lt": [
+      "# Cách làm câu chia thì",
+      "* Tìm **dấu hiệu** thời gian",
+      "* Chọn **thì**",
+      "* Nhìn **chủ ngữ** số ít hay số nhiều",
+      "~ Không có dấu hiệu",
+      "* Nhìn thì của **động từ còn lại** trong câu",
+      "- When I was young, I **lived** in Hue. | Hồi nhỏ, tôi sống ở Huế.",
+      "! **from 2010 to 2015** đã kết thúc → QKĐ.",
+      "! **since 2010** còn đến nay → HTHT."
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "When my grandma was young, she ______ to school on foot.",
+       "dung": "went",
+       "sai": [
+        "goes",
+        "has gone",
+        "will go"
+       ],
+       "giai": "Việc trong quá khứ (was young) → QKĐ.",
+       "en": "When my grandma was young, she went to school on foot.",
+       "nghia": "Hồi trẻ, bà tôi đi bộ đến trường."
+      },
+      {
+       "k": "nb",
+       "q": "My brother ______ this phone since 2023.",
+       "dung": "has had",
+       "sai": [
+        "had",
+        "has",
+        "is having"
+       ],
+       "giai": "since 2023 → HTHT.",
+       "en": "My brother has had this phone since 2023.",
+       "nghia": "Anh tôi có chiếc điện thoại này từ năm 2023."
+      },
+      {
+       "k": "nb",
+       "q": "Look!\nThe bus ______.",
+       "dung": "is coming",
+       "sai": [
+        "comes",
+        "came",
+        "come"
+       ],
+       "giai": "Look! → HTTD.",
+       "en": "Look! The bus is coming.",
+       "nghia": "Nhìn kìa! Xe buýt đang đến."
+      },
+      {
+       "k": "nb",
+       "q": "I ______ TV when the phone rang.",
+       "dung": "was watching",
+       "sai": [
+        "watched",
+        "am watching",
+        "have watched"
+       ],
+       "giai": "Đang xem thì điện thoại reo → QKTD.",
+       "en": "I was watching TV when the phone rang.",
+       "nghia": "Tôi đang xem tivi thì điện thoại reo."
+      },
+      {
+       "k": "nb",
+       "q": "We ______ to Da Nang three times so far.",
+       "dung": "have been",
+       "sai": [
+        "were",
+        "are",
+        "had been"
+       ],
+       "giai": "so far → HTHT.",
+       "en": "We have been to Da Nang three times so far.",
+       "nghia": "Đến nay chúng tôi đã đến Đà Nẵng ba lần."
+      },
+      {
+       "k": "nb",
+       "q": "The sun ______ in the east.",
+       "dung": "rises",
+       "sai": [
+        "rise",
+        "is rising",
+        "rose"
+       ],
+       "giai": "Sự thật hiển nhiên → HTĐ.",
+       "en": "The sun rises in the east.",
+       "nghia": "Mặt trời mọc ở hướng đông."
+      },
+      {
+       "k": "nb",
+       "q": "She ______ her homework yet.",
+       "dung": "hasn’t finished",
+       "sai": [
+        "didn’t finish",
+        "doesn’t finish",
+        "won’t finish"
+       ],
+       "giai": "yet → HTHT phủ định.",
+       "en": "She hasn’t finished her homework yet.",
+       "nghia": "Cô ấy chưa làm xong bài tập."
+      },
+      {
+       "k": "nb",
+       "q": "They ______ a new bridge two years ago.",
+       "dung": "built",
+       "sai": [
+        "have built",
+        "build",
+        "are building"
+       ],
+       "giai": "two years ago → QKĐ.",
+       "en": "They built a new bridge two years ago.",
+       "nghia": "Họ xây một cây cầu mới hai năm trước."
+      },
+      {
+       "k": "nb",
+       "q": "I think it ______ tomorrow.",
+       "dung": "will rain",
+       "sai": [
+        "rained",
+        "has rained",
+        "raining"
+       ],
+       "giai": "think, tomorrow → TLĐ.",
+       "en": "I think it will rain tomorrow.",
+       "nghia": "Tôi nghĩ ngày mai trời sẽ mưa."
+      },
+      {
+       "k": "nb",
+       "q": "By 2030, we ______ this road.",
+       "dung": "will have finished",
+       "sai": [
+        "finish",
+        "have finished",
+        "are finishing"
+       ],
+       "giai": "By + tương lai → TLHT.",
+       "en": "By 2030, we will have finished this road.",
+       "nghia": "Đến năm 2030, chúng tôi sẽ làm xong con đường này."
+      },
+      {
+       "k": "nb",
+       "q": "My parents usually ______ up at 6.",
+       "dung": "get",
+       "sai": [
+        "gets",
+        "getting",
+        "is getting"
+       ],
+       "giai": "usually → HTĐ, chủ ngữ số nhiều + Vo.",
+       "en": "My parents usually get up at 6.",
+       "nghia": "Bố mẹ tôi thường dậy lúc 6 giờ."
+      },
+      {
+       "k": "nb",
+       "q": "It’s the first time I ______ sushi.",
+       "dung": "have eaten",
+       "sai": [
+        "ate",
+        "eat",
+        "am eating"
+       ],
+       "giai": "It’s the first time + HTHT.",
+       "en": "It’s the first time I have eaten sushi.",
+       "nghia": "Đây là lần đầu tôi ăn sushi."
+      },
+      {
+       "k": "nb",
+       "q": "– How long ______ English?\n– For 5 years now.",
+       "dung": "have you learnt",
+       "sai": [
+        "do you learn",
+        "did you learn",
+        "are you learning"
+       ],
+       "giai": "For 5 years now → HTHT.",
+       "en": "“How long have you learnt English?” “For 5 years now.”",
+       "nghia": "“Bạn học tiếng Anh bao lâu rồi?” “Được 5 năm rồi.”"
+      },
+      {
+       "k": "nb",
+       "q": "When I got there, the train ______.",
+       "dung": "had left",
+       "sai": [
+        "has left",
+        "leaves",
+        "will leave"
+       ],
+       "giai": "Tàu đi trước khi tôi đến → QKHT.",
+       "en": "When I got there, the train had left.",
+       "nghia": "Khi tôi đến nơi, tàu đã chạy rồi."
+      },
+      {
+       "k": "nb",
+       "q": "They ______ football at 5 p.m. yesterday.",
+       "dung": "were playing",
+       "sai": [
+        "are playing",
+        "play",
+        "have played"
+       ],
+       "giai": "Giờ + quá khứ → QKTD.",
+       "en": "They were playing football at 5 p.m. yesterday.",
+       "nghia": "Lúc 5 giờ chiều qua họ đang chơi bóng."
+      },
+      {
+       "k": "nb",
+       "q": "I promise I ______ you tomorrow.",
+       "dung": "will call",
+       "sai": [
+        "called",
+        "have called",
+        "calling"
+       ],
+       "giai": "promise, tomorrow → TLĐ.",
+       "en": "I promise I will call you tomorrow.",
+       "nghia": "Tôi hứa mai sẽ gọi cho bạn."
+      },
+      {
+       "k": "nb",
+       "q": "Ice ______ when it is hot.",
+       "dung": "melts",
+       "sai": [
+        "melt",
+        "is melting",
+        "melting"
+       ],
+       "giai": "Sự thật hiển nhiên → HTĐ.",
+       "en": "Ice melts when it is hot.",
+       "nghia": "Đá tan khi trời nóng."
+      },
+      {
+       "k": "nb",
+       "q": "My father ______ here from 2010 to 2015.",
+       "dung": "worked",
+       "sai": [
+        "has worked",
+        "works",
+        "is working"
+       ],
+       "giai": "from 2010 to 2015 đã kết thúc → QKĐ.",
+       "en": "My father worked here from 2010 to 2015.",
+       "nghia": "Bố tôi làm việc ở đây từ 2010 đến 2015."
+      },
+      {
+       "k": "nb",
+       "q": "He ______ to music while I was reading.",
+       "dung": "was listening",
+       "sai": [
+        "listens",
+        "has listened",
+        "is listening"
+       ],
+       "giai": "while + hai việc song song → QKTD.",
+       "en": "He was listening to music while I was reading.",
+       "nghia": "Anh ấy nghe nhạc trong khi tôi đọc sách."
+      },
+      {
+       "k": "nb",
+       "q": "Nobody ______ at home now.",
+       "dung": "is",
+       "sai": [
+        "are",
+        "was",
+        "were"
+       ],
+       "giai": "now → hiện tại, nobody tính số ít.",
+       "en": "Nobody is at home now.",
+       "nghia": "Bây giờ không có ai ở nhà."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

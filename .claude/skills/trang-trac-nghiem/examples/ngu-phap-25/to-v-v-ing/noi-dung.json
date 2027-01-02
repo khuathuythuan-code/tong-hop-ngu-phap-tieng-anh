@@ -1,0 +1,629 @@
+{
+ "tieu_de": "Chuyên đề 20: to V hay V-ing",
+ "h1": "to V hay V-ing",
+ "mo_ta": "Trang luyện gerund infinitive vào 10 với 40 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd20_to_v_v_ing_v1",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi soạn mới cho trang này, theo các dạng câu của đề thi vào lớp 10 môn Tiếng Anh, Hà Nội, năm 2026.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "to V hay V-ing",
+   "phu": "Chuyên đề 20",
+   "tranh": "nga-ba",
+   "mau": "xanh-la",
+   "phan": [
+    {
+     "ten": "Sau động từ",
+     "lt": [
+      "# Động từ + to Vo",
+      "* **want**: muốn",
+      "* **decide**: quyết định",
+      "* **plan**: dự định",
+      "* **hope**: hy vọng",
+      "* **agree**: đồng ý",
+      "* **promise**: hứa",
+      "* **refuse**: từ chối",
+      "* **learn**: học",
+      "# Động từ + V-ing",
+      "* **enjoy**: thích",
+      "* **avoid**: tránh",
+      "* **finish**: làm xong",
+      "* **keep**: tiếp tục",
+      "* **mind**: phiền",
+      "* **practise**: luyện tập",
+      "* **suggest**: gợi ý",
+      "* **give up**: từ bỏ",
+      "* **look forward to**: mong chờ",
+      "# Đi với cả hai, khác nghĩa",
+      "= **remember** + to Vo",
+      "> nhớ phải làm",
+      "= **remember** + V-ing",
+      "> nhớ đã làm",
+      "= **forget** + to Vo",
+      "> quên phải làm",
+      "= **stop** + to Vo",
+      "> dừng lại để làm",
+      "= **stop** + V-ing",
+      "> thôi không làm nữa",
+      "! **like, love, hate, start, begin** đi với cả hai, nghĩa như nhau."
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "Lan wants ______ a doctor.",
+       "dung": "to become",
+       "sai": [
+        "become",
+        "becoming",
+        "became"
+       ],
+       "giai": "want + to Vo.",
+       "en": "Lan wants to become a doctor.",
+       "nghia": "Lan muốn trở thành bác sĩ."
+      },
+      {
+       "k": "nb",
+       "q": "My father enjoys ______ coffee in the morning.",
+       "dung": "drinking",
+       "sai": [
+        "to drink",
+        "drink",
+        "drinks"
+       ],
+       "giai": "enjoy + V-ing.",
+       "en": "My father enjoys drinking coffee in the morning.",
+       "nghia": "Bố tôi thích uống cà phê vào buổi sáng."
+      },
+      {
+       "k": "nb",
+       "q": "They decided ______ by bus.",
+       "dung": "to go",
+       "sai": [
+        "going",
+        "go",
+        "went"
+       ],
+       "giai": "decide + to Vo.",
+       "en": "They decided to go by bus.",
+       "nghia": "Họ quyết định đi bằng xe buýt."
+      },
+      {
+       "k": "nb",
+       "q": "You should avoid ______ out late at night.",
+       "dung": "going",
+       "sai": [
+        "to go",
+        "go",
+        "goes"
+       ],
+       "giai": "avoid + V-ing.",
+       "en": "You should avoid going out late at night.",
+       "nghia": "Bạn nên tránh ra ngoài khuya."
+      },
+      {
+       "k": "nb",
+       "q": "We plan ______ trees this weekend.",
+       "dung": "to plant",
+       "sai": [
+        "planting",
+        "plant",
+        "planted"
+       ],
+       "giai": "plan + to Vo.",
+       "en": "We plan to plant trees this weekend.",
+       "nghia": "Chúng tôi dự định trồng cây cuối tuần này."
+      },
+      {
+       "k": "nb",
+       "q": "Has Nam finished ______ his room?",
+       "dung": "cleaning",
+       "sai": [
+        "to clean",
+        "clean",
+        "cleaned"
+       ],
+       "giai": "finish + V-ing.",
+       "en": "Has Nam finished cleaning his room?",
+       "nghia": "Nam đã dọn phòng xong chưa?"
+      },
+      {
+       "k": "nb",
+       "q": "She promised ______ me with my homework.",
+       "dung": "to help",
+       "sai": [
+        "helping",
+        "help",
+        "helped"
+       ],
+       "giai": "promise + to Vo.",
+       "en": "She promised to help me with my homework.",
+       "nghia": "Cô ấy hứa giúp tôi làm bài tập."
+      },
+      {
+       "k": "nb",
+       "q": "Do you mind ______ the window?",
+       "dung": "opening",
+       "sai": [
+        "to open",
+        "open",
+        "opened"
+       ],
+       "giai": "mind + V-ing.",
+       "en": "Do you mind opening the window?",
+       "nghia": "Bạn có phiền mở cửa sổ không?"
+      },
+      {
+       "k": "nb",
+       "q": "I hope ______ you again soon.",
+       "dung": "to see",
+       "sai": [
+        "seeing",
+        "see",
+        "seen"
+       ],
+       "giai": "hope + to Vo.",
+       "en": "I hope to see you again soon.",
+       "nghia": "Tôi hy vọng sớm gặp lại bạn."
+      },
+      {
+       "k": "nb",
+       "q": "Minh practises ______ English every day.",
+       "dung": "speaking",
+       "sai": [
+        "to speak",
+        "speak",
+        "speaks"
+       ],
+       "giai": "practise + V-ing.",
+       "en": "Minh practises speaking English every day.",
+       "nghia": "Minh luyện nói tiếng Anh mỗi ngày."
+      },
+      {
+       "k": "nb",
+       "q": "He agreed ______ us his car.",
+       "dung": "to lend",
+       "sai": [
+        "lending",
+        "lend",
+        "lent"
+       ],
+       "giai": "agree + to Vo.",
+       "en": "He agreed to lend us his car.",
+       "nghia": "Anh ấy đồng ý cho chúng tôi mượn xe."
+      },
+      {
+       "k": "nb",
+       "q": "My grandfather gave up ______ two years ago.",
+       "dung": "smoking",
+       "sai": [
+        "to smoke",
+        "smoke",
+        "smoked"
+       ],
+       "giai": "give up + V-ing.",
+       "en": "My grandfather gave up smoking two years ago.",
+       "nghia": "Ông tôi bỏ thuốc lá hai năm trước."
+      },
+      {
+       "k": "nb",
+       "q": "I am looking forward to ______ you.",
+       "dung": "meeting",
+       "sai": [
+        "meet",
+        "met",
+        "to meet"
+       ],
+       "giai": "look forward to + V-ing.",
+       "en": "I am looking forward to meeting you.",
+       "nghia": "Tôi mong được gặp bạn."
+      },
+      {
+       "k": "nb",
+       "q": "The boy refused ______ his vegetables.",
+       "dung": "to eat",
+       "sai": [
+        "eating",
+        "eat",
+        "ate"
+       ],
+       "giai": "refuse + to Vo.",
+       "en": "The boy refused to eat his vegetables.",
+       "nghia": "Cậu bé không chịu ăn rau."
+      },
+      {
+       "k": "nb",
+       "q": "Keep ______, and you will succeed.",
+       "dung": "trying",
+       "sai": [
+        "to try",
+        "try",
+        "tried"
+       ],
+       "giai": "keep + V-ing: tiếp tục làm.",
+       "en": "Keep trying, and you will succeed.",
+       "nghia": "Cứ cố gắng, bạn sẽ thành công."
+      },
+      {
+       "k": "nb",
+       "q": "Remember ______ the door when you leave.",
+       "dung": "to lock",
+       "sai": [
+        "locking",
+        "lock",
+        "locked"
+       ],
+       "giai": "remember + to Vo: nhớ phải làm.",
+       "en": "Remember to lock the door when you leave.",
+       "nghia": "Nhớ khóa cửa khi bạn đi."
+      },
+      {
+       "k": "nb",
+       "q": "I remember ______ her at a party last year.",
+       "dung": "meeting",
+       "sai": [
+        "to meet",
+        "meet",
+        "met"
+       ],
+       "giai": "remember + V-ing: nhớ đã làm (last year).",
+       "en": "I remember meeting her at a party last year.",
+       "nghia": "Tôi nhớ đã gặp cô ấy ở một bữa tiệc năm ngoái."
+      },
+      {
+       "k": "nb",
+       "q": "We were hungry, so we stopped ______ lunch.",
+       "dung": "to have",
+       "sai": [
+        "having",
+        "have",
+        "had"
+       ],
+       "giai": "stop + to Vo: dừng lại để làm việc khác.",
+       "en": "We were hungry, so we stopped to have lunch.",
+       "nghia": "Chúng tôi đói nên dừng lại để ăn trưa."
+      },
+      {
+       "k": "nb",
+       "q": "You look tired.\nYou should stop ______ so hard.",
+       "dung": "working",
+       "sai": [
+        "to work",
+        "work",
+        "worked"
+       ],
+       "giai": "stop + V-ing: thôi không làm nữa.",
+       "en": "You look tired. You should stop working so hard.",
+       "nghia": "Trông bạn mệt. Bạn nên thôi làm việc quá sức."
+      },
+      {
+       "k": "nb",
+       "q": "It’s raining.\nDon’t forget ______ your umbrella.",
+       "dung": "to bring",
+       "sai": [
+        "bringing",
+        "bring",
+        "brought"
+       ],
+       "giai": "forget + to Vo: quên phải làm.",
+       "en": "It’s raining. Don’t forget to bring your umbrella.",
+       "nghia": "Trời đang mưa. Đừng quên mang ô."
+      }
+     ]
+    },
+    {
+     "ten": "Cho phép, mục đích",
+     "lt": [
+      "# Động từ + người + to Vo",
+      "= **allow** + sb + **to Vo**",
+      "> cho phép",
+      "= **enable** + sb + **to Vo**",
+      "> giúp có thể",
+      "= **encourage** + sb + **to Vo**",
+      "> khuyến khích",
+      "= **ask / tell / want / advise** + sb + **to Vo**",
+      "# Động từ + người + Vo",
+      "= **let** + sb + **Vo**",
+      "> để cho",
+      "= **make** + sb + **Vo**",
+      "> bắt, làm cho",
+      "= **help** + sb + **(to) Vo**",
+      "> giúp",
+      "# V-ing làm chủ ngữ",
+      "= **V-ing** + … + **Vs/es**",
+      "- Reading helps me relax. | Đọc sách giúp tôi thư giãn.",
+      "# Để làm gì",
+      "= S + V + **to Vo**",
+      "- I got up early to study. | Tôi dậy sớm để học bài.",
+      "# Sau giới từ",
+      "= in, on, at, of, without, before, after + **V-ing**"
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "My parents allow me ______ games on Sundays.",
+       "dung": "to play",
+       "sai": [
+        "playing",
+        "play",
+        "played"
+       ],
+       "giai": "allow + sb + to Vo.",
+       "en": "My parents allow me to play games on Sundays.",
+       "nghia": "Bố mẹ cho phép tôi chơi trò chơi vào Chủ nhật."
+      },
+      {
+       "k": "nb",
+       "q": "______ books every day improves your vocabulary.",
+       "dung": "Reading",
+       "sai": [
+        "Read",
+        "Reads",
+        "To reading"
+       ],
+       "giai": "V-ing làm chủ ngữ.",
+       "en": "Reading books every day improves your vocabulary.",
+       "nghia": "Đọc sách mỗi ngày giúp tăng vốn từ của bạn."
+      },
+      {
+       "k": "nb",
+       "q": "Mom lets me ______ up late on Saturdays.",
+       "dung": "stay",
+       "sai": [
+        "to stay",
+        "staying",
+        "stayed"
+       ],
+       "giai": "let + sb + Vo.",
+       "en": "Mom lets me stay up late on Saturdays.",
+       "nghia": "Mẹ cho tôi thức khuya vào thứ Bảy."
+      },
+      {
+       "k": "nb",
+       "q": "The film made us ______.",
+       "dung": "cry",
+       "sai": [
+        "to cry",
+        "crying",
+        "cried"
+       ],
+       "giai": "make + sb + Vo.",
+       "en": "The film made us cry.",
+       "nghia": "Bộ phim làm chúng tôi khóc."
+      },
+      {
+       "k": "nb",
+       "q": "She is good at ______ pictures.",
+       "dung": "drawing",
+       "sai": [
+        "draw",
+        "to draw",
+        "drew"
+       ],
+       "giai": "Sau giới từ (at) + V-ing.",
+       "en": "She is good at drawing pictures.",
+       "nghia": "Cô ấy vẽ tranh giỏi."
+      },
+      {
+       "k": "nb",
+       "q": "He went to the library ______ some books.",
+       "dung": "to borrow",
+       "sai": [
+        "borrow",
+        "borrowed",
+        "for borrow"
+       ],
+       "giai": "to Vo chỉ mục đích: để mượn.",
+       "en": "He went to the library to borrow some books.",
+       "nghia": "Anh ấy đến thư viện để mượn vài quyển sách."
+      },
+      {
+       "k": "nb",
+       "q": "The teacher encouraged us ______ more questions.",
+       "dung": "to ask",
+       "sai": [
+        "asking",
+        "ask",
+        "asked"
+       ],
+       "giai": "encourage + sb + to Vo.",
+       "en": "The teacher encouraged us to ask more questions.",
+       "nghia": "Cô giáo khuyến khích chúng tôi hỏi nhiều hơn."
+      },
+      {
+       "k": "nb",
+       "q": "Online maps help us ______ the way easily.",
+       "dung": "find",
+       "sai": [
+        "finding",
+        "finds",
+        "found"
+       ],
+       "giai": "help + sb + (to) Vo.",
+       "en": "Online maps help us find the way easily.",
+       "nghia": "Bản đồ trên mạng giúp chúng ta tìm đường dễ dàng."
+      },
+      {
+       "k": "nb",
+       "q": "______ up early is good for your health.",
+       "dung": "Getting",
+       "sai": [
+        "Get",
+        "Gets",
+        "Got"
+       ],
+       "giai": "V-ing làm chủ ngữ.",
+       "en": "Getting up early is good for your health.",
+       "nghia": "Dậy sớm tốt cho sức khỏe."
+      },
+      {
+       "k": "nb",
+       "q": "This app enables students ______ new words.",
+       "dung": "to learn",
+       "sai": [
+        "learning",
+        "learn",
+        "learnt"
+       ],
+       "giai": "enable + sb + to Vo.",
+       "en": "This app enables students to learn new words.",
+       "nghia": "Ứng dụng này giúp học sinh học được từ mới."
+      },
+      {
+       "k": "nb",
+       "q": "Are you interested in ______ history?",
+       "dung": "learning",
+       "sai": [
+        "learn",
+        "to learn",
+        "learned"
+       ],
+       "giai": "Sau giới từ (in) + V-ing.",
+       "en": "Are you interested in learning history?",
+       "nghia": "Bạn có thích học lịch sử không?"
+      },
+      {
+       "k": "nb",
+       "q": "He left without ______ goodbye.",
+       "dung": "saying",
+       "sai": [
+        "say",
+        "to say",
+        "said"
+       ],
+       "giai": "Sau giới từ (without) + V-ing.",
+       "en": "He left without saying goodbye.",
+       "nghia": "Anh ấy đi mà không chào tạm biệt."
+      },
+      {
+       "k": "nb",
+       "q": "My mother asked me ______ the dishes.",
+       "dung": "to wash",
+       "sai": [
+        "washing",
+        "wash",
+        "washed"
+       ],
+       "giai": "ask + sb + to Vo.",
+       "en": "My mother asked me to wash the dishes.",
+       "nghia": "Mẹ bảo tôi rửa bát."
+      },
+      {
+       "k": "nb",
+       "q": "Swimming in this river ______ dangerous.",
+       "dung": "is",
+       "sai": [
+        "are",
+        "be",
+        "being"
+       ],
+       "giai": "V-ing làm chủ ngữ → động từ số ít.",
+       "en": "Swimming in this river is dangerous.",
+       "nghia": "Bơi ở con sông này nguy hiểm."
+      },
+      {
+       "k": "nb",
+       "q": "Eating vegetables ______ us healthy.",
+       "dung": "keeps",
+       "sai": [
+        "keep",
+        "keeping",
+        "to keep"
+       ],
+       "giai": "V-ing làm chủ ngữ → động từ số ít: keeps.",
+       "en": "Eating vegetables keeps us healthy.",
+       "nghia": "Ăn rau giúp chúng ta khỏe mạnh."
+      },
+      {
+       "k": "nb",
+       "q": "We planted trees ______ our school greener.",
+       "dung": "to make",
+       "sai": [
+        "make",
+        "made",
+        "for make"
+       ],
+       "giai": "to Vo chỉ mục đích: để làm cho.",
+       "en": "We planted trees to make our school greener.",
+       "nghia": "Chúng tôi trồng cây để trường xanh hơn."
+      },
+      {
+       "k": "nb",
+       "q": "The doctor advised him ______ more exercise.",
+       "dung": "to do",
+       "sai": [
+        "doing",
+        "do",
+        "did"
+       ],
+       "giai": "advise + sb + to Vo.",
+       "en": "The doctor advised him to do more exercise.",
+       "nghia": "Bác sĩ khuyên anh ấy tập thể dục nhiều hơn."
+      },
+      {
+       "k": "nb",
+       "q": "Before ______ to bed, I brush my teeth.",
+       "dung": "going",
+       "sai": [
+        "go",
+        "to go",
+        "goes"
+       ],
+       "giai": "Sau before + V-ing.",
+       "en": "Before going to bed, I brush my teeth.",
+       "nghia": "Trước khi đi ngủ, tôi đánh răng."
+      },
+      {
+       "k": "nb",
+       "q": "My sister wants me ______ her to school.",
+       "dung": "to take",
+       "sai": [
+        "taking",
+        "take",
+        "takes"
+       ],
+       "giai": "want + sb + to Vo.",
+       "en": "My sister wants me to take her to school.",
+       "nghia": "Em tôi muốn tôi đưa em đến trường."
+      },
+      {
+       "k": "nb",
+       "q": "Recycling helps ______ rubbish.",
+       "dung": "reduce",
+       "sai": [
+        "reducing",
+        "reduces",
+        "reduced"
+       ],
+       "giai": "help + (to) Vo.",
+       "en": "Recycling helps reduce rubbish.",
+       "nghia": "Tái chế giúp giảm rác."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,632 @@
+{
+ "tieu_de": "Chuyên đề 21: Cụm động từ, cụm từ",
+ "h1": "Cụm động từ, cụm từ",
+ "mo_ta": "Trang luyện phrasal verbs collocations vào 10 với 40 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd21_cum_dong_tu_v1",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi soạn mới cho trang này, theo các dạng câu của đề thi vào lớp 10 môn Tiếng Anh, Hà Nội, năm 2026.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Cụm động từ, cụm từ",
+   "phu": "Chuyên đề 21",
+   "tranh": "chia-khoa",
+   "mau": "ngoc",
+   "phan": [
+    {
+     "ten": "Cụm động từ",
+     "lt": [
+      "# turn",
+      "* **turn on**: bật",
+      "* **turn off**: tắt",
+      "* **turn up**: vặn to, xuất hiện",
+      "* **turn down**: vặn nhỏ, từ chối",
+      "# look",
+      "* **look for**: tìm kiếm",
+      "* **look after**: chăm sóc",
+      "* **look up**: tra cứu",
+      "* **look forward to**: mong chờ",
+      "# take",
+      "* **take off**: cởi ra, cất cánh",
+      "* **take up**: bắt đầu sở thích mới",
+      "* **take after**: giống (người thân)",
+      "# put, get, give, grow",
+      "* **put on**: mặc vào",
+      "* **put off**: hoãn",
+      "* **get up**: thức dậy",
+      "* **get on with**: hòa hợp với",
+      "* **give up**: từ bỏ",
+      "* **grow up**: lớn lên",
+      "# Từ khác",
+      "* **set up**: thành lập",
+      "* **carry out**: tiến hành",
+      "* **find out**: tìm ra",
+      "* **run out of**: hết",
+      "* **cut down on**: cắt giảm",
+      "* **break down**: bị hỏng",
+      "* **pass down**: truyền lại",
+      "* **throw away**: vứt đi",
+      "* **keep up with**: theo kịp"
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "It’s dark here.\nPlease ______ the light.",
+       "dung": "turn on",
+       "sai": [
+        "turn off",
+        "turn down",
+        "turn into"
+       ],
+       "giai": "turn on: bật.",
+       "en": "It’s dark here. Please turn on the light.",
+       "nghia": "Ở đây tối. Hãy bật đèn lên."
+      },
+      {
+       "k": "nb",
+       "q": "The baby is sleeping.\nPlease ______ the music.",
+       "dung": "turn down",
+       "sai": [
+        "turn up",
+        "put on",
+        "look for"
+       ],
+       "giai": "turn down: vặn nhỏ.",
+       "en": "The baby is sleeping. Please turn down the music.",
+       "nghia": "Em bé đang ngủ. Hãy vặn nhỏ nhạc."
+      },
+      {
+       "k": "nb",
+       "q": "My aunt ______ her little son when he is ill.",
+       "dung": "looks after",
+       "sai": [
+        "looks for",
+        "looks up",
+        "looks like"
+       ],
+       "giai": "look after: chăm sóc.",
+       "en": "My aunt looks after her little son when he is ill.",
+       "nghia": "Cô tôi chăm sóc con trai nhỏ khi bé ốm."
+      },
+      {
+       "k": "nb",
+       "q": "I can’t find my keys.\nI am ______ them.",
+       "dung": "looking for",
+       "sai": [
+        "looking after",
+        "looking up",
+        "taking off"
+       ],
+       "giai": "look for: tìm kiếm.",
+       "en": "I can’t find my keys. I am looking for them.",
+       "nghia": "Tôi không thấy chìa khóa. Tôi đang tìm chúng."
+      },
+      {
+       "k": "nb",
+       "q": "You can ______ new words in a dictionary.",
+       "dung": "look up",
+       "sai": [
+        "look like",
+        "look after",
+        "give up"
+       ],
+       "giai": "look up: tra cứu.",
+       "en": "You can look up new words in a dictionary.",
+       "nghia": "Bạn có thể tra từ mới trong từ điển."
+      },
+      {
+       "k": "nb",
+       "q": "Never ______!\nYou will succeed.",
+       "dung": "give up",
+       "sai": [
+        "get up",
+        "put on",
+        "turn off"
+       ],
+       "giai": "give up: bỏ cuộc.",
+       "en": "Never give up! You will succeed.",
+       "nghia": "Đừng bao giờ bỏ cuộc! Bạn sẽ thành công."
+      },
+      {
+       "k": "nb",
+       "q": "To stay healthy, we should ______ sugar.",
+       "dung": "cut down on",
+       "sai": [
+        "look forward to",
+        "get on with",
+        "run out of"
+       ],
+       "giai": "cut down on: cắt giảm.",
+       "en": "To stay healthy, we should cut down on sugar.",
+       "nghia": "Để khỏe mạnh, chúng ta nên ăn ít đường đi."
+      },
+      {
+       "k": "nb",
+       "q": "Please ______ your shoes before you come in.",
+       "dung": "take off",
+       "sai": [
+        "take after",
+        "turn off",
+        "give up"
+       ],
+       "giai": "take off: cởi ra.",
+       "en": "Please take off your shoes before you come in.",
+       "nghia": "Hãy cởi giày trước khi vào."
+      },
+      {
+       "k": "nb",
+       "q": "It rained, so the match was ______.",
+       "dung": "put off",
+       "sai": [
+        "put on",
+        "looked after",
+        "grown up"
+       ],
+       "giai": "put off: hoãn lại.",
+       "en": "It rained, so the match was put off.",
+       "nghia": "Trời mưa nên trận đấu bị hoãn."
+      },
+      {
+       "k": "nb",
+       "q": "They ______ a green club last year.",
+       "dung": "set up",
+       "sai": [
+        "got up",
+        "grew up",
+        "ran out of"
+       ],
+       "giai": "set up: thành lập.",
+       "en": "They set up a green club last year.",
+       "nghia": "Họ lập một câu lạc bộ xanh năm ngoái."
+      },
+      {
+       "k": "nb",
+       "q": "We have ______ milk.\nLet’s buy some.",
+       "dung": "run out of",
+       "sai": [
+        "got on with",
+        "looked forward to",
+        "kept up with"
+       ],
+       "giai": "run out of: hết.",
+       "en": "We have run out of milk. Let’s buy some.",
+       "nghia": "Chúng ta hết sữa rồi. Đi mua thôi."
+      },
+      {
+       "k": "nb",
+       "q": "This craft is ______ from parents to children.",
+       "dung": "passed down",
+       "sai": [
+        "turned down",
+        "broken down",
+        "put off"
+       ],
+       "giai": "pass down: truyền lại.",
+       "en": "This craft is passed down from parents to children.",
+       "nghia": "Nghề này được truyền từ cha mẹ sang con cái."
+      },
+      {
+       "k": "nb",
+       "q": "He was born and ______ in Hue.",
+       "dung": "grew up",
+       "sai": [
+        "gave up",
+        "set up",
+        "got up"
+       ],
+       "giai": "grow up: lớn lên.",
+       "en": "He was born and grew up in Hue.",
+       "nghia": "Anh ấy sinh ra và lớn lên ở Huế."
+      },
+      {
+       "k": "nb",
+       "q": "The students ______ a survey on clean water.",
+       "dung": "carried out",
+       "sai": [
+        "ran out",
+        "grew up",
+        "got on"
+       ],
+       "giai": "carry out: tiến hành.",
+       "en": "The students carried out a survey on clean water.",
+       "nghia": "Các học sinh tiến hành khảo sát về nước sạch."
+      },
+      {
+       "k": "nb",
+       "q": "I want to ______ who broke the window.",
+       "dung": "find out",
+       "sai": [
+        "carry out",
+        "set up",
+        "put on"
+       ],
+       "giai": "find out: tìm ra.",
+       "en": "I want to find out who broke the window.",
+       "nghia": "Tôi muốn tìm ra ai làm vỡ cửa sổ."
+      },
+      {
+       "k": "nb",
+       "q": "Does Lan ______ her classmates?",
+       "dung": "get on with",
+       "sai": [
+        "get up",
+        "run out of",
+        "cut down on"
+       ],
+       "giai": "get on with: hòa hợp với.",
+       "en": "Does Lan get on with her classmates?",
+       "nghia": "Lan có hòa hợp với các bạn cùng lớp không?"
+      },
+      {
+       "k": "nb",
+       "q": "Our bus ______ on the way to Da Lat.",
+       "dung": "broke down",
+       "sai": [
+        "turned down",
+        "put off",
+        "cut down"
+       ],
+       "giai": "break down: hỏng (xe, máy).",
+       "en": "Our bus broke down on the way to Da Lat.",
+       "nghia": "Xe buýt của chúng tôi bị hỏng trên đường đi Đà Lạt."
+      },
+      {
+       "k": "nb",
+       "q": "Don’t ______ the old bottles.\nWe can reuse them.",
+       "dung": "throw away",
+       "sai": [
+        "put on",
+        "turn on",
+        "look like"
+       ],
+       "giai": "throw away: vứt đi.",
+       "en": "Don’t throw away the old bottles. We can reuse them.",
+       "nghia": "Đừng vứt chai cũ. Chúng ta có thể dùng lại."
+      },
+      {
+       "k": "nb",
+       "q": "The pay was low, so she ______ the job.",
+       "dung": "turned down",
+       "sai": [
+        "turned on",
+        "turned up",
+        "turned into"
+       ],
+       "giai": "turn down: từ chối.",
+       "en": "The pay was low, so she turned down the job.",
+       "nghia": "Lương thấp nên cô ấy từ chối công việc."
+      },
+      {
+       "k": "nb",
+       "q": "Hoa ______ cooking when she was ten.",
+       "dung": "took up",
+       "sai": [
+        "took off",
+        "looked up",
+        "turned down"
+       ],
+       "giai": "take up: bắt đầu một sở thích.",
+       "en": "Hoa took up cooking when she was ten.",
+       "nghia": "Hoa bắt đầu học nấu ăn khi 10 tuổi."
+      }
+     ]
+    },
+    {
+     "ten": "do, make, giới từ",
+     "lt": [
+      "# do, make, have, take",
+      "* **do** homework: làm bài tập",
+      "* **do** your best: cố hết sức",
+      "* **make** a mistake: mắc lỗi",
+      "* **make** friends: kết bạn",
+      "* **have** a good time: vui vẻ",
+      "* **take** a break: nghỉ giải lao",
+      "* **take** a photo: chụp ảnh",
+      "* **take** part in: tham gia",
+      "# Từ khác",
+      "* **pay** attention to: chú ý",
+      "* **save** water: tiết kiệm nước",
+      "* **raise** money: gây quỹ",
+      "* **set** a goal: đặt mục tiêu",
+      "* **achieve** a goal: đạt mục tiêu",
+      "# Tính từ + giới từ",
+      "* interested **in**: quan tâm đến",
+      "* good **at**: giỏi về",
+      "* famous **for**: nổi tiếng về",
+      "* bad **for**: có hại cho",
+      "* afraid **of**: sợ",
+      "* fond **of**: thích",
+      "# Động từ, danh từ + giới từ",
+      "* depend **on**: phụ thuộc vào",
+      "* effect **on**: ảnh hưởng đến",
+      "* connection **to**: sự kết nối với"
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "You should ______ your homework before dinner.",
+       "dung": "do",
+       "sai": [
+        "make",
+        "take",
+        "pay"
+       ],
+       "giai": "do homework: làm bài tập.",
+       "en": "You should do your homework before dinner.",
+       "nghia": "Bạn nên làm bài tập trước bữa tối."
+      },
+      {
+       "k": "nb",
+       "q": "I often ______ mistakes in spelling.",
+       "dung": "make",
+       "sai": [
+        "do",
+        "take",
+        "pay"
+       ],
+       "giai": "make a mistake: mắc lỗi.",
+       "en": "I often make mistakes in spelling.",
+       "nghia": "Tôi hay mắc lỗi chính tả."
+      },
+      {
+       "k": "nb",
+       "q": "Students should ______ attention to the teacher.",
+       "dung": "pay",
+       "sai": [
+        "do",
+        "make",
+        "take"
+       ],
+       "giai": "pay attention to: chú ý đến.",
+       "en": "Students should pay attention to the teacher.",
+       "nghia": "Học sinh nên chú ý nghe cô giáo."
+      },
+      {
+       "k": "nb",
+       "q": "I’m tired.\nLet’s ______ a break.",
+       "dung": "take",
+       "sai": [
+        "do",
+        "make",
+        "pay"
+       ],
+       "giai": "take a break: nghỉ giải lao.",
+       "en": "I’m tired. Let’s take a break.",
+       "nghia": "Tôi mệt rồi. Nghỉ một lát đi."
+      },
+      {
+       "k": "nb",
+       "q": "Don’t worry.\nJust ______ your best.",
+       "dung": "do",
+       "sai": [
+        "make",
+        "take",
+        "have"
+       ],
+       "giai": "do your best: cố hết sức.",
+       "en": "Don’t worry. Just do your best.",
+       "nghia": "Đừng lo. Cứ cố hết sức."
+      },
+      {
+       "k": "nb",
+       "q": "We ______ a good time at the beach last summer.",
+       "dung": "had",
+       "sai": [
+        "made",
+        "did",
+        "took"
+       ],
+       "giai": "have a good time: vui vẻ.",
+       "en": "We had a good time at the beach last summer.",
+       "nghia": "Hè trước chúng tôi đã rất vui ở biển."
+      },
+      {
+       "k": "nb",
+       "q": "They ______ part in a cooking contest.",
+       "dung": "took",
+       "sai": [
+        "had",
+        "made",
+        "did"
+       ],
+       "giai": "take part in: tham gia.",
+       "en": "They took part in a cooking contest.",
+       "nghia": "Họ tham gia một cuộc thi nấu ăn."
+      },
+      {
+       "k": "nb",
+       "q": "Take short showers to ______ water.",
+       "dung": "save",
+       "sai": [
+        "waste",
+        "spend",
+        "lose"
+       ],
+       "giai": "save water: tiết kiệm nước.",
+       "en": "Take short showers to save water.",
+       "nghia": "Hãy tắm nhanh để tiết kiệm nước."
+      },
+      {
+       "k": "nb",
+       "q": "She worked hard to ______ her goal.",
+       "dung": "achieve",
+       "sai": [
+        "make",
+        "do",
+        "take"
+       ],
+       "giai": "achieve a goal: đạt mục tiêu.",
+       "en": "She worked hard to achieve her goal.",
+       "nghia": "Cô ấy làm việc chăm chỉ để đạt mục tiêu."
+      },
+      {
+       "k": "nb",
+       "q": "My brother ______ friends easily.",
+       "dung": "makes",
+       "sai": [
+        "does",
+        "takes",
+        "pays"
+       ],
+       "giai": "make friends: kết bạn.",
+       "en": "My brother makes friends easily.",
+       "nghia": "Anh tôi dễ kết bạn."
+      },
+      {
+       "k": "nb",
+       "q": "He wants to ______ a photo of the bridge.",
+       "dung": "take",
+       "sai": [
+        "make",
+        "do",
+        "pay"
+       ],
+       "giai": "take a photo: chụp ảnh.",
+       "en": "He wants to take a photo of the bridge.",
+       "nghia": "Anh ấy muốn chụp ảnh cây cầu."
+      },
+      {
+       "k": "nb",
+       "q": "The club wants to ______ money for poor children.",
+       "dung": "raise",
+       "sai": [
+        "rise",
+        "grow",
+        "lift"
+       ],
+       "giai": "raise money: gây quỹ. rise không có tân ngữ.",
+       "en": "The club wants to raise money for poor children.",
+       "nghia": "Câu lạc bộ muốn gây quỹ cho trẻ em nghèo."
+      },
+      {
+       "k": "nb",
+       "q": "I’m interested ______ history.",
+       "dung": "in",
+       "sai": [
+        "on",
+        "at",
+        "with"
+       ],
+       "giai": "interested in: thích, quan tâm.",
+       "en": "I’m interested in history.",
+       "nghia": "Tôi thích lịch sử."
+      },
+      {
+       "k": "nb",
+       "q": "Ha Long Bay is famous ______ its islands.",
+       "dung": "for",
+       "sai": [
+        "with",
+        "in",
+        "at"
+       ],
+       "giai": "famous for: nổi tiếng về.",
+       "en": "Ha Long Bay is famous for its islands.",
+       "nghia": "Vịnh Hạ Long nổi tiếng về các hòn đảo."
+      },
+      {
+       "k": "nb",
+       "q": "She is good ______ maths.",
+       "dung": "at",
+       "sai": [
+        "in",
+        "on",
+        "of"
+       ],
+       "giai": "good at: giỏi về.",
+       "en": "She is good at maths.",
+       "nghia": "Cô ấy giỏi toán."
+      },
+      {
+       "k": "nb",
+       "q": "He is afraid ______ snakes.",
+       "dung": "of",
+       "sai": [
+        "from",
+        "with",
+        "to"
+       ],
+       "giai": "afraid of: sợ.",
+       "en": "He is afraid of snakes.",
+       "nghia": "Anh ấy sợ rắn."
+      },
+      {
+       "k": "nb",
+       "q": "Are you fond ______ music?",
+       "dung": "of",
+       "sai": [
+        "in",
+        "at",
+        "on"
+       ],
+       "giai": "fond of: thích.",
+       "en": "Are you fond of music?",
+       "nghia": "Bạn có thích âm nhạc không?"
+      },
+      {
+       "k": "nb",
+       "q": "Fast food is bad ______ your health.",
+       "dung": "for",
+       "sai": [
+        "to",
+        "with",
+        "at"
+       ],
+       "giai": "bad for: có hại cho.",
+       "en": "Fast food is bad for your health.",
+       "nghia": "Đồ ăn nhanh có hại cho sức khỏe."
+      },
+      {
+       "k": "nb",
+       "q": "The weather has a big effect ______ farmers.",
+       "dung": "on",
+       "sai": [
+        "for",
+        "at",
+        "with"
+       ],
+       "giai": "effect on: ảnh hưởng đến.",
+       "en": "The weather has a big effect on farmers.",
+       "nghia": "Thời tiết ảnh hưởng lớn đến nông dân."
+      },
+      {
+       "k": "nb",
+       "q": "It depends ______ the weather.",
+       "dung": "on",
+       "sai": [
+        "in",
+        "of",
+        "at"
+       ],
+       "giai": "depend on: phụ thuộc vào.",
+       "en": "It depends on the weather.",
+       "nghia": "Điều đó phụ thuộc vào thời tiết."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

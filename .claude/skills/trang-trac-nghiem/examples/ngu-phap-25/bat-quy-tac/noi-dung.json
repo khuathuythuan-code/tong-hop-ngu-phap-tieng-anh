@@ -1,0 +1,671 @@
+{
+ "tieu_de": "Chuyên đề 7: Động từ bất quy tắc",
+ "h1": "Động từ bất quy tắc",
+ "mo_ta": "Trang luyện Động từ bất quy tắc (Irregular Verbs) với 40 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd07_bat_quy_tac_v3",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi dựa trên tài liệu “Bất Quy Tắc.docx” của chủ trang, đã soát, sửa lại và viết thêm câu mới.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Động từ bất quy tắc",
+   "phu": "Chuyên đề 7",
+   "tranh": "the-thao",
+   "mau": "hong",
+   "phan": [
+    {
+     "ten": "V2 giống V3",
+     "lt": [
+      "# Nhóm 1: V1 = V2 = V3",
+      "| V1 | V2 | V3 | Nghĩa",
+      "| cost | **cost** | **cost** | có giá",
+      "| cut | **cut** | **cut** | cắt",
+      "| hit | **hit** | **hit** | đánh",
+      "| hurt | **hurt** | **hurt** | làm đau",
+      "| let | **let** | **let** | để cho",
+      "| put | **put** | **put** | đặt",
+      "| read | **read** | **read** | đọc",
+      "| set | **set** | **set** | đặt, lập",
+      "! **read** ở V2, V3 viết như cũ nhưng đọc là /red/.",
+      "# Nhóm 2: V2 = V3",
+      "| V1 | V2 = V3 | Nghĩa",
+      "| buy | **bought** | mua",
+      "| catch | **caught** | bắt",
+      "| fight | **fought** | đánh nhau",
+      "| find | **found** | tìm thấy",
+      "| have | **had** | có",
+      "| lead | **led** | dẫn",
+      "| lose | **lost** | mất, thua",
+      "| make | **made** | làm",
+      "| meet | **met** | gặp",
+      "| pay | **paid** | trả tiền",
+      "| say | **said** | nói",
+      "| sell | **sold** | bán",
+      "| shoot | **shot** | bắn",
+      "| sit | **sat** | ngồi",
+      "| stand | **stood** | đứng",
+      "| stick | **stuck** | dán",
+      "| teach | **taught** | dạy",
+      "| tell | **told** | kể",
+      "| think | **thought** | nghĩ",
+      "| understand | **understood** | hiểu",
+      "| win | **won** | thắng",
+      "# Nhóm 3: V2 = V3, đuôi -t",
+      "| V1 | V2 = V3 | Nghĩa",
+      "| burn | **burnt** | đốt",
+      "| deal | **dealt** | giải quyết",
+      "| dream | **dreamt** | mơ",
+      "| feel | **felt** | cảm thấy",
+      "| keep | **kept** | giữ",
+      "| learn | **learnt** | học",
+      "| leave | **left** | rời đi",
+      "| lend | **lent** | cho mượn",
+      "| mean | **meant** | có nghĩa",
+      "| send | **sent** | gửi",
+      "| sleep | **slept** | ngủ",
+      "| spend | **spent** | tiêu, dành",
+      "| sweep | **swept** | quét",
+      "| weep | **wept** | khóc",
+      "! **burn, dream, learn** thêm -ed cũng đúng: burned, dreamed, learned."
+     ],
+     "cau": [
+      {
+       "k": "hoi",
+       "q": "Dạng V2 và V3 đúng của buy (mua) là:",
+       "dung": "bought – bought",
+       "sai": [
+        "brought – brought",
+        "bough – bough",
+        "buyed – buyed"
+       ],
+       "giai": "buy – bought – bought (khác với bring – brought – brought).",
+       "en": "I bought a new book.",
+       "nghia": "Tôi đã mua một quyển sách mới."
+      },
+      {
+       "k": "hoi",
+       "q": "Dạng V2 và V3 đúng của teach (dạy) là:",
+       "dung": "taught – taught",
+       "sai": [
+        "teached – teached",
+        "thought – thought",
+        "tought – tought"
+       ],
+       "giai": "teach – taught – taught. thought là của think.",
+       "en": "She taught me English.",
+       "nghia": "Cô ấy đã dạy tôi tiếng Anh."
+      },
+      {
+       "k": "nb",
+       "q": "Yesterday, my brother ______ his wallet on the bus.",
+       "dung": "lost",
+       "sai": [
+        "losed",
+        "lose",
+        "loses"
+       ],
+       "giai": "lose – lost – lost (QKĐ).",
+       "en": "Yesterday, my brother lost his wallet on the bus.",
+       "nghia": "Hôm qua anh tôi làm mất ví trên xe buýt."
+      },
+      {
+       "k": "nb",
+       "q": "She ______ her keys under the sofa two hours ago.",
+       "dung": "found",
+       "sai": [
+        "finded",
+        "find",
+        "founded"
+       ],
+       "giai": "find – found – found (tìm thấy).",
+       "en": "She found her keys under the sofa two hours ago.",
+       "nghia": "Cô ấy tìm thấy chìa khóa dưới ghế sofa hai tiếng trước."
+      },
+      {
+       "k": "nb",
+       "q": "They ______ the football match 3–1 last night.",
+       "dung": "won",
+       "sai": [
+        "winned",
+        "wane",
+        "win"
+       ],
+       "giai": "win – won – won (chiến thắng).",
+       "en": "They won the football match 3–1 last night.",
+       "nghia": "Tối qua họ thắng trận bóng đá 3–1."
+      },
+      {
+       "k": "nb",
+       "q": "He ______ me a funny story this morning.",
+       "dung": "told",
+       "sai": [
+        "tell",
+        "tought",
+        "telled"
+       ],
+       "giai": "tell – told – told (kể).",
+       "en": "He told me a funny story this morning.",
+       "nghia": "Sáng nay anh ấy kể cho tôi một câu chuyện vui."
+      },
+      {
+       "k": "nb",
+       "q": "I have already ______ for the tickets.",
+       "dung": "paid",
+       "sai": [
+        "payed",
+        "pait",
+        "pay"
+       ],
+       "giai": "pay – paid – paid (trả tiền).",
+       "en": "I have already paid for the tickets.",
+       "nghia": "Tôi đã trả tiền vé rồi."
+      },
+      {
+       "k": "hoi",
+       "q": "Động từ nào sau đây có cả 3 cột V1 = V2 = V3?",
+       "dung": "cut",
+       "sai": [
+        "sell",
+        "win",
+        "buy"
+       ],
+       "giai": "cut – cut – cut (giống hệt nhau cả 3 cột).",
+       "en": "Yesterday I cut the cake.",
+       "nghia": "Hôm qua tôi đã cắt bánh. (V2 vẫn là cut)"
+      },
+      {
+       "k": "nb",
+       "q": "Mr. Nam ______ his old motorbike last week.",
+       "dung": "sold",
+       "sai": [
+        "sell",
+        "seld",
+        "selled"
+       ],
+       "giai": "sell – sold – sold (bán).",
+       "en": "Mr. Nam sold his old motorbike last week.",
+       "nghia": "Tuần trước ông Nam bán chiếc xe máy cũ."
+      },
+      {
+       "k": "nb",
+       "q": "We ______ the difficult math problem after the teacher explained it.",
+       "dung": "understood",
+       "sai": [
+        "understand",
+        "understanded",
+        "understant"
+       ],
+       "giai": "understand – understood – understood (hiểu).",
+       "en": "We understood the difficult math problem after the teacher explained it.",
+       "nghia": "Chúng tôi hiểu bài toán khó sau khi giáo viên giải thích."
+      },
+      {
+       "k": "hoi",
+       "q": "Cặp V2 – V3 nào sau đây viết SAI?",
+       "dung": "keep – keeped – keeped",
+       "sai": [
+        "spend – spent – spent",
+        "sleep – slept – slept",
+        "leave – left – left"
+       ],
+       "giai": "Dạng đúng là keep – kept – kept.",
+       "en": "I kept your letter.",
+       "nghia": "Tôi đã giữ lá thư của bạn."
+      },
+      {
+       "k": "nb",
+       "q": "Last night, I ______ for nine hours because I was very tired.",
+       "dung": "slept",
+       "sai": [
+        "sleeped",
+        "sleep",
+        "slopt"
+       ],
+       "giai": "sleep – slept – slept.",
+       "en": "Last night, I slept for nine hours because I was very tired.",
+       "nghia": "Tối qua tôi ngủ chín tiếng vì rất mệt."
+      },
+      {
+       "k": "nb",
+       "q": "We ______ two weeks in Da Nang last summer.",
+       "dung": "spent",
+       "sai": [
+        "spended",
+        "spend",
+        "spant"
+       ],
+       "giai": "spend – spent – spent.",
+       "en": "We spent two weeks in Da Nang last summer.",
+       "nghia": "Hè năm ngoái chúng tôi ở Đà Nẵng hai tuần."
+      },
+      {
+       "k": "nb",
+       "q": "She ______ me an email about the schedule yesterday.",
+       "dung": "sent",
+       "sai": [
+        "sended",
+        "send",
+        "sendt"
+       ],
+       "giai": "send – sent – sent.",
+       "en": "She sent me an email about the schedule yesterday.",
+       "nghia": "Hôm qua cô ấy gửi cho tôi email về lịch trình."
+      },
+      {
+       "k": "nb",
+       "q": "He ______ the floor before his parents arrived.",
+       "dung": "swept",
+       "sai": [
+        "sweeped",
+        "swep",
+        "sweep"
+       ],
+       "giai": "sweep – swept – swept (quét nhà).",
+       "en": "He swept the floor before his parents arrived.",
+       "nghia": "Anh ấy quét nhà trước khi bố mẹ về đến."
+      },
+      {
+       "k": "hoi",
+       "q": "Dạng V2 – V3 đúng của feel (cảm thấy) là:",
+       "dung": "felt – felt",
+       "sai": [
+        "felt – fellen",
+        "fell – fallen",
+        "feeled – feeled"
+       ],
+       "giai": "feel – felt – felt (khác với fall – fell – fallen: ngã).",
+       "en": "I felt tired yesterday.",
+       "nghia": "Hôm qua tôi thấy mệt."
+      },
+      {
+       "k": "nb",
+       "q": "They ______ the house early to avoid the traffic jam.",
+       "dung": "left",
+       "sai": [
+        "leaved",
+        "lefted",
+        "leave"
+       ],
+       "giai": "leave – left – left (rời đi).",
+       "en": "They left the house early to avoid the traffic jam.",
+       "nghia": "Họ rời nhà sớm để tránh kẹt xe."
+      },
+      {
+       "k": "nb",
+       "q": "My friend ______ me his dictionary for the test.",
+       "dung": "lent",
+       "sai": [
+        "lend",
+        "lended",
+        "lendt"
+       ],
+       "giai": "lend – lent – lent (cho mượn).",
+       "en": "My friend lent me his dictionary for the test.",
+       "nghia": "Bạn tôi cho tôi mượn từ điển để làm bài kiểm tra."
+      },
+      {
+       "k": "nb",
+       "q": "– What did you mean when you said that?\n– I ______ that we should hurry.",
+       "dung": "meant",
+       "sai": [
+        "mean",
+        "meaned",
+        "ment"
+       ],
+       "giai": "mean – meant – meant.",
+       "en": "I meant that we should hurry.",
+       "nghia": "Bạn nói vậy là có ý gì? Ý tôi là chúng ta nên nhanh lên."
+      },
+      {
+       "k": "nb",
+       "q": "She has ______ with many difficult customers before.",
+       "dung": "dealt",
+       "sai": [
+        "dealed",
+        "deal",
+        "delt"
+       ],
+       "giai": "deal – dealt – dealt (giải quyết/ứng xử).",
+       "en": "She has dealt with many difficult customers before.",
+       "nghia": "Trước đây cô ấy đã xử lý nhiều khách hàng khó tính."
+      }
+     ]
+    },
+    {
+     "ten": "V2 khác V3",
+     "lt": [
+      "# Nhóm 1: V3 đuôi -en, -n",
+      "| V1 | V2 | V3 | Nghĩa",
+      "| awake | **awoke** | **awoken** | thức dậy",
+      "| bear | **bore** | **borne / born** | chịu, sinh",
+      "| beat | **beat** | **beaten** | đánh bại",
+      "| bite | **bit** | **bitten** | cắn",
+      "| blow | **blew** | **blown** | thổi",
+      "| break | **broke** | **broken** | làm vỡ",
+      "| choose | **chose** | **chosen** | chọn",
+      "| draw | **drew** | **drawn** | vẽ",
+      "| drive | **drove** | **driven** | lái xe",
+      "| eat | **ate** | **eaten** | ăn",
+      "| fall | **fell** | **fallen** | ngã",
+      "| forbid | **forbade** | **forbidden** | cấm",
+      "| forget | **forgot** | **forgotten** | quên",
+      "| forgive | **forgave** | **forgiven** | tha thứ",
+      "| get | **got** | **got / gotten** | lấy, được",
+      "| give | **gave** | **given** | cho",
+      "| hide | **hid** | **hidden** | trốn",
+      "| ride | **rode** | **ridden** | cưỡi, đi xe",
+      "| rise | **rose** | **risen** | mọc, tăng",
+      "| see | **saw** | **seen** | nhìn thấy",
+      "| shake | **shook** | **shaken** | lắc",
+      "| show | **showed** | **shown / showed** | cho xem",
+      "| speak | **spoke** | **spoken** | nói",
+      "| steal | **stole** | **stolen** | ăn trộm",
+      "| swear | **swore** | **sworn** | thề",
+      "| take | **took** | **taken** | lấy",
+      "| throw | **threw** | **thrown** | ném",
+      "| wear | **wore** | **worn** | mặc",
+      "| write | **wrote** | **written** | viết",
+      "# Nhóm 2: i → a → u",
+      "| V1 | V2 | V3 | Nghĩa",
+      "| begin | **began** | **begun** | bắt đầu",
+      "| drink | **drank** | **drunk** | uống",
+      "| sing | **sang** | **sung** | hát",
+      "| sink | **sank** | **sunk** | chìm",
+      "| swim | **swam** | **swum** | bơi",
+      "# Nhóm 3: còn lại",
+      "| V1 | V2 | V3 | Nghĩa",
+      "| be | **was / were** | **been** | thì, là, ở",
+      "| become | **became** | **become** | trở thành",
+      "| come | **came** | **come** | đến",
+      "| go | **went** | **gone** | đi",
+      "| run | **ran** | **run** | chạy"
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "I have ______ a lot of letters to my friend.",
+       "dung": "written",
+       "sai": [
+        "write",
+        "writed",
+        "wrote"
+       ],
+       "giai": "Sau have dùng V3: write – wrote – written.",
+       "en": "I have written a lot of letters to my friend.",
+       "nghia": "Tôi đã viết nhiều thư cho bạn mình."
+      },
+      {
+       "k": "nb",
+       "q": "She has never ______ a horse before.",
+       "dung": "ridden",
+       "sai": [
+        "rode",
+        "ride",
+        "rided"
+       ],
+       "giai": "ride – rode – ridden.",
+       "en": "She has never ridden a horse before.",
+       "nghia": "Trước đây cô ấy chưa bao giờ cưỡi ngựa."
+      },
+      {
+       "k": "nb",
+       "q": "The window was ______ by the strong wind last night.",
+       "dung": "broken",
+       "sai": [
+        "broke",
+        "breaked",
+        "break"
+       ],
+       "giai": "Bị động (was + V3): break – broke – broken.",
+       "en": "The window was broken by the strong wind last night.",
+       "nghia": "Cửa sổ bị gió mạnh làm vỡ tối qua."
+      },
+      {
+       "k": "nb",
+       "q": "Have you ever ______ sushi?",
+       "dung": "eaten",
+       "sai": [
+        "eat",
+        "ate",
+        "eated"
+       ],
+       "giai": "eat – ate – eaten.",
+       "en": "Have you ever eaten sushi?",
+       "nghia": "Bạn đã bao giờ ăn sushi chưa?"
+      },
+      {
+       "k": "hoi",
+       "q": "Dạng V2 – V3 đúng của speak (nói) là:",
+       "dung": "spoke – spoken",
+       "sai": [
+        "spoken – spoke",
+        "speaked – speaked",
+        "spake – spoken"
+       ],
+       "giai": "speak – spoke – spoken.",
+       "en": "He has spoken to me.",
+       "nghia": "Anh ấy đã nói chuyện với tôi."
+      },
+      {
+       "k": "nb",
+       "q": "My bicycle was ______ outside the supermarket.",
+       "dung": "stolen",
+       "sai": [
+        "steal",
+        "stole",
+        "stealed"
+       ],
+       "giai": "steal – stole – stolen.",
+       "en": "My bicycle was stolen outside the supermarket.",
+       "nghia": "Xe đạp của tôi bị trộm ở ngoài siêu thị."
+      },
+      {
+       "k": "nb",
+       "q": "I have ______ my umbrella at home again!",
+       "dung": "forgotten",
+       "sai": [
+        "forgot",
+        "forgeted",
+        "forget"
+       ],
+       "giai": "forget – forgot – forgotten.",
+       "en": "I have forgotten my umbrella at home again!",
+       "nghia": "Tôi lại để quên ô ở nhà rồi!"
+      },
+      {
+       "k": "nb",
+       "q": "She ______ a beautiful picture of her hometown yesterday.",
+       "dung": "drew",
+       "sai": [
+        "drawed",
+        "draw",
+        "drawn"
+       ],
+       "giai": "Có yesterday (QKĐ) → dùng V2: draw – drew – drawn.",
+       "en": "She drew a beautiful picture of her hometown yesterday.",
+       "nghia": "Hôm qua cô ấy vẽ một bức tranh đẹp về quê hương."
+      },
+      {
+       "k": "nb",
+       "q": "He has ______ the same red jacket for three days.",
+       "dung": "worn",
+       "sai": [
+        "wear",
+        "wore",
+        "weared"
+       ],
+       "giai": "wear – wore – worn.",
+       "en": "He has worn the same red jacket for three days.",
+       "nghia": "Anh ấy mặc cùng một chiếc áo khoác đỏ ba ngày nay."
+      },
+      {
+       "k": "nb",
+       "q": "The teacher ______ us a lot of homework last week.",
+       "dung": "gave",
+       "sai": [
+        "gived",
+        "give",
+        "given"
+       ],
+       "giai": "last week (QKĐ) → dùng V2: give – gave – given.",
+       "en": "The teacher gave us a lot of homework last week.",
+       "nghia": "Tuần trước giáo viên giao cho chúng tôi nhiều bài tập."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn dãy V1 – V2 – V3 viết ĐÚNG hoàn toàn:",
+       "dung": "swim – swam – swum",
+       "sai": [
+        "sing – sung – sang",
+        "drink – drunk – drank",
+        "run – run – ran"
+       ],
+       "giai": "Quy luật i – a – u: swim–swam–swum, drink–drank–drunk, sing–sang–sung.",
+       "en": "I swam in the sea yesterday.",
+       "nghia": "Hôm qua tôi đã bơi ở biển."
+      },
+      {
+       "k": "nb",
+       "q": "He ______ to the beach with his family last summer.",
+       "dung": "went",
+       "sai": [
+        "gone",
+        "go",
+        "goed"
+       ],
+       "giai": "QKĐ của go là V2: went.",
+       "en": "He went to the beach with his family last summer.",
+       "nghia": "Hè năm ngoái anh ấy đi biển cùng gia đình."
+      },
+      {
+       "k": "nb",
+       "q": "She has ______ a famous singer.",
+       "dung": "become",
+       "sai": [
+        "becomed",
+        "becoming",
+        "became"
+       ],
+       "giai": "become – became – become (V3 giống V1).",
+       "en": "She has become a famous singer.",
+       "nghia": "Cô ấy đã trở thành ca sĩ nổi tiếng."
+      },
+      {
+       "k": "nb",
+       "q": "They ______ three cups of orange juice after the match.",
+       "dung": "drank",
+       "sai": [
+        "drink",
+        "drunk",
+        "drinked"
+       ],
+       "giai": "Hành động đã xảy ra trong quá khứ (V2): drink – drank – drunk.",
+       "en": "They drank three cups of orange juice after the match.",
+       "nghia": "Họ uống ba cốc nước cam sau trận đấu."
+      },
+      {
+       "k": "nb",
+       "q": "The ship ______ in the storm many years ago.",
+       "dung": "sank",
+       "sai": [
+        "sunk",
+        "sinked",
+        "sink"
+       ],
+       "giai": "QKĐ dùng V2: sink – sank – sunk.",
+       "en": "The ship sank in the storm many years ago.",
+       "nghia": "Con tàu chìm trong cơn bão nhiều năm trước."
+      },
+      {
+       "k": "hoi",
+       "q": "Dạng V3 (quá khứ phân từ) của động từ be là:",
+       "dung": "been",
+       "sai": [
+        "being",
+        "were",
+        "was"
+       ],
+       "giai": "be (am/is/are) – was/were – been.",
+       "en": "I have been to Hue.",
+       "nghia": "Tôi đã từng đến Huế."
+      },
+      {
+       "k": "nb",
+       "q": "Tom ______ home late last night.",
+       "dung": "came",
+       "sai": [
+        "come",
+        "comed",
+        "coming"
+       ],
+       "giai": "come – came – come (V2 = came).",
+       "en": "Tom came home late last night.",
+       "nghia": "Tối qua Tom về nhà muộn."
+      },
+      {
+       "k": "nb",
+       "q": "She has ______ us all her photos from Japan.",
+       "dung": "shown",
+       "sai": [
+        "show",
+        "showing",
+        "shew"
+       ],
+       "giai": "Sau has dùng V3: show – showed – shown.",
+       "en": "She has shown us all her photos from Japan.",
+       "nghia": "Cô ấy đã cho chúng tôi xem hết ảnh chụp ở Nhật."
+      },
+      {
+       "k": "nb",
+       "q": "We ______ across the pool yesterday afternoon.",
+       "dung": "swam",
+       "sai": [
+        "swimmed",
+        "swum",
+        "swim"
+       ],
+       "giai": "QKĐ dùng V2: swim – swam – swum.",
+       "en": "We swam across the pool yesterday afternoon.",
+       "nghia": "Chiều hôm qua chúng tôi bơi qua hồ bơi."
+      },
+      {
+       "k": "hoi",
+       "q": "The boys ______ around the park every morning, but yesterday they ______ faster.",
+       "dung": "run / ran",
+       "sai": [
+        "ran / run",
+        "run / runned",
+        "ran / ran"
+       ],
+       "giai": "HTĐ: run; QKĐ (yesterday): V2 = ran.",
+       "en": "The boys run around the park every morning, but yesterday they ran faster.",
+       "nghia": "Sáng nào các cậu bé cũng chạy quanh công viên, nhưng hôm qua họ chạy nhanh hơn."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

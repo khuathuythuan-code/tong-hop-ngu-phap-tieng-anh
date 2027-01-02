@@ -1,0 +1,620 @@
+{
+ "tieu_de": "Chuyên đề 9: Kết hợp thì",
+ "h1": "Kết hợp thì",
+ "mo_ta": "Trang luyện Kết hợp thì & Ứng dụng HTHT với 40 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd09_ket_hop_thi_v3",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi dựa trên tài liệu “Kết hợp thì.docx” của chủ trang, đã soát, sửa lại và viết thêm câu mới.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Kết hợp thì",
+   "phu": "Chuyên đề 9",
+   "tranh": "giao-thong",
+   "mau": "xanh-duong",
+   "phan": [
+    {
+     "ten": "Tương lai, quá khứ",
+     "lt": [
+      "~ Từ nối",
+      "* **when**: khi",
+      "* **as soon as = once**: ngay khi",
+      "* **before**: trước khi",
+      "* **by the time**: trước khi, đến lúc",
+      "* **after**: sau khi",
+      "# 1. Xảy ra trong tương lai",
+      "= **When** HTĐ, TLĐ",
+      "> việc này rồi tới việc kia",
+      "= **When** HTĐ, TLTD",
+      "> đang xảy ra, việc khác xen vào",
+      "= **Before / By the time** HTĐ, TLHT",
+      "> xong trước việc khác",
+      "= **After** HTĐ/HTHT, TLĐ",
+      "- When he comes, I will tell him. | Khi anh ấy đến, tôi sẽ nói.",
+      "! Ngay sau **when, before, after, by the time** không dùng **will**.",
+      "# 2. Xảy ra trong quá khứ",
+      "= **When** QKĐ, QKĐ",
+      "> việc này rồi tới việc kia",
+      "= **When** QKĐ, QKTD",
+      "> đang xảy ra, việc khác xen vào",
+      "= **When / Before / By the time** QKĐ, QKHT",
+      "> đã xong trước việc khác",
+      "= **After** QKHT, QKĐ",
+      "- When I came, she was singing. | Khi tôi đến, cô ấy đang hát."
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "As soon as she ______ home, she will call you.",
+       "dung": "arrives",
+       "sai": [
+        "arrived",
+        "arriving",
+        "will arrive"
+       ],
+       "giai": "Mệnh đề as soon as chỉ tương lai chia HTĐ (arrives).",
+       "en": "As soon as she arrives home, she will call you.",
+       "nghia": "Ngay khi về đến nhà, cô ấy sẽ gọi cho bạn."
+      },
+      {
+       "k": "nb",
+       "q": "When I ______ my homework tonight, I will watch TV.",
+       "dung": "finish",
+       "sai": [
+        "finished",
+        "will finish",
+        "am finishing"
+       ],
+       "giai": "when HTĐ, TLĐ → finish.",
+       "en": "When I finish my homework tonight, I will watch TV.",
+       "nghia": "Tối nay khi làm xong bài tập, tôi sẽ xem tivi."
+      },
+      {
+       "k": "nb",
+       "q": "When he arrives tomorrow, we ______ dinner.",
+       "dung": "will be having",
+       "sai": [
+        "had",
+        "were having",
+        "have"
+       ],
+       "giai": "Đang xảy ra trong tương lai khi HĐ khác xen vào: when HTĐ, TLTD.",
+       "en": "When he arrives tomorrow, we will be having dinner.",
+       "nghia": "Ngày mai khi anh ấy đến, chúng tôi sẽ đang ăn tối."
+      },
+      {
+       "k": "nb",
+       "q": "By the time you get back, I ______ the room.",
+       "dung": "will have cleaned",
+       "sai": [
+        "had cleaned",
+        "cleaned",
+        "clean"
+       ],
+       "giai": "by the time HTĐ, TLHT → will have cleaned.",
+       "en": "By the time you get back, I will have cleaned the room.",
+       "nghia": "Lúc bạn quay về thì tôi đã dọn xong phòng."
+      },
+      {
+       "k": "nb",
+       "q": "Before the train leaves, we ______ our tickets.",
+       "dung": "will have bought",
+       "sai": [
+        "buying",
+        "had bought",
+        "bought"
+       ],
+       "giai": "before HTĐ, TLHT → will have bought.",
+       "en": "Before the train leaves, we will have bought our tickets.",
+       "nghia": "Trước khi tàu chạy, chúng tôi sẽ mua xong vé."
+      },
+      {
+       "k": "nb",
+       "q": "Once it ______ raining, we will go for a walk.",
+       "dung": "stops",
+       "sai": [
+        "stopped",
+        "will stop",
+        "is stopping"
+       ],
+       "giai": "once (= when) HTĐ, TLĐ → stops.",
+       "en": "Once it stops raining, we will go for a walk.",
+       "nghia": "Khi mưa tạnh, chúng ta sẽ đi dạo."
+      },
+      {
+       "k": "nb",
+       "q": "I will send you a message as soon as I ______ to Hanoi.",
+       "dung": "get",
+       "sai": [
+        "will get",
+        "had got",
+        "got"
+       ],
+       "giai": "Không dùng will sau as soon as → chia HTĐ (get).",
+       "en": "I will send you a message as soon as I get to Hanoi.",
+       "nghia": "Tôi sẽ nhắn tin cho bạn ngay khi đến Hà Nội."
+      },
+      {
+       "k": "nb",
+       "q": "When my dad ______ home at 7 p.m. tonight, my mom will be cooking.",
+       "dung": "comes",
+       "sai": [
+        "will come",
+        "had come",
+        "came"
+       ],
+       "giai": "when HTĐ, TLTD → comes.",
+       "en": "When my dad comes home at 7 p.m. tonight, my mom will be cooking.",
+       "nghia": "Khi bố tôi về nhà lúc 7 giờ tối nay, mẹ tôi sẽ đang nấu ăn."
+      },
+      {
+       "k": "nb",
+       "q": "Before she ______ twenty-five, she will have traveled to ten countries.",
+       "dung": "turns",
+       "sai": [
+        "will turn",
+        "had turned",
+        "turned"
+       ],
+       "giai": "before HTĐ, TLHT → turns.",
+       "en": "Before she turns twenty-five, she will have traveled to ten countries.",
+       "nghia": "Trước khi tròn hai mươi lăm tuổi, cô ấy sẽ đi được mười nước."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu kết hợp thì ĐÚNG:",
+       "dung": "When she comes, I will tell her.",
+       "sai": [
+        "When she comes, I told her.",
+        "When she came, I will tell her.",
+        "When she will come, I will tell her."
+       ],
+       "giai": "Công thức chuẩn: when HTĐ, TLĐ.",
+       "en": "When she comes, I will tell her.",
+       "nghia": "Khi cô ấy đến, tôi sẽ nói với cô ấy."
+      },
+      {
+       "k": "nb",
+       "q": "When I came in, my sister ______ to music.",
+       "dung": "was listening",
+       "sai": [
+        "is listening",
+        "listens",
+        "has listened"
+       ],
+       "giai": "1 HĐ đang diễn ra, 1 HĐ xen vào: when QKĐ, QKTD.",
+       "en": "When I came in, my sister was listening to music.",
+       "nghia": "Khi tôi bước vào, chị tôi đang nghe nhạc."
+      },
+      {
+       "k": "nb",
+       "q": "Before we arrived at the station, the train ______.",
+       "dung": "had left",
+       "sai": [
+        "will leave",
+        "has left",
+        "leaves"
+       ],
+       "giai": "before QKĐ, QKHT → had left.",
+       "en": "Before we arrived at the station, the train had left.",
+       "nghia": "Trước khi chúng tôi đến ga thì tàu đã chạy."
+      },
+      {
+       "k": "nb",
+       "q": "After he ______ his homework, he went to bed.",
+       "dung": "had finished",
+       "sai": [
+        "finishes",
+        "will finish",
+        "has finished"
+       ],
+       "giai": "after QKHT, QKĐ → had finished.",
+       "en": "After he had finished his homework, he went to bed.",
+       "nghia": "Sau khi làm xong bài tập, anh ấy đi ngủ."
+      },
+      {
+       "k": "nb",
+       "q": "When the bell rang, the students ______ out of the classroom.",
+       "dung": "ran",
+       "sai": [
+        "run",
+        "are running",
+        "will run"
+       ],
+       "giai": "Hai hành động nối tiếp nhau trong quá khứ: when QKĐ, QKĐ.",
+       "en": "When the bell rang, the students ran out of the classroom.",
+       "nghia": "Khi chuông reo, học sinh chạy ra khỏi lớp."
+      },
+      {
+       "k": "nb",
+       "q": "By the time the police arrived, the thief ______ away.",
+       "dung": "had run",
+       "sai": [
+        "runs",
+        "will run",
+        "has run"
+       ],
+       "giai": "by the time QKĐ, QKHT → had run.",
+       "en": "By the time the police arrived, the thief had run away.",
+       "nghia": "Lúc cảnh sát đến thì tên trộm đã chạy mất."
+      },
+      {
+       "k": "nb",
+       "q": "When I saw Nam yesterday, he ______ a new blue jacket.",
+       "dung": "was wearing",
+       "sai": [
+        "has worn",
+        "will wear",
+        "wears"
+       ],
+       "giai": "Hành động đang diễn ra tại thời điểm nhìn thấy trong QK → was wearing.",
+       "en": "When I saw Nam yesterday, he was wearing a new blue jacket.",
+       "nghia": "Hôm qua khi tôi gặp Nam, cậu ấy đang mặc chiếc áo khoác xanh mới."
+      },
+      {
+       "k": "nb",
+       "q": "After they ______ dinner, they went for a walk.",
+       "dung": "had eaten",
+       "sai": [
+        "eat",
+        "have eaten",
+        "will eat"
+       ],
+       "giai": "after QKHT, QKĐ → had eaten.",
+       "en": "After they had eaten dinner, they went for a walk.",
+       "nghia": "Sau khi ăn tối xong, họ đi dạo."
+      },
+      {
+       "k": "nb",
+       "q": "Before she moved to Hue, she ______ in Da Nang for five years.",
+       "dung": "had lived",
+       "sai": [
+        "has lived",
+        "lives",
+        "is living"
+       ],
+       "giai": "before QKĐ, QKHT → had lived.",
+       "en": "Before she moved to Hue, she had lived in Da Nang for five years.",
+       "nghia": "Trước khi chuyển đến Huế, cô ấy đã sống ở Đà Nẵng năm năm."
+      },
+      {
+       "k": "nb",
+       "q": "When he opened the door, the cat ______ out.",
+       "dung": "jumped",
+       "sai": [
+        "will jump",
+        "jumps",
+        "is jumping"
+       ],
+       "giai": "Hai hành động liên tiếp nhau trong quá khứ: when QKĐ, QKĐ.",
+       "en": "When he opened the door, the cat jumped out.",
+       "nghia": "Khi anh ấy mở cửa, con mèo nhảy ra ngoài."
+      },
+      {
+       "k": "nb",
+       "q": "She ______ already left when I got to the office.",
+       "dung": "had",
+       "sai": [
+        "has",
+        "was",
+        "did"
+       ],
+       "giai": "Rời đi trước khi tôi tới văn phòng → had already left.",
+       "en": "She had already left when I got to the office.",
+       "nghia": "Cô ấy đã đi rồi khi tôi đến văn phòng."
+      }
+     ]
+    },
+    {
+     "ten": "while, until, HTHT",
+     "lt": [
+      "# 1. while: trong khi",
+      "= **While** QKTD, QKTD",
+      "> hai việc song song",
+      "= **While** QKTD, QKĐ",
+      "> một việc đang xảy ra, một việc xen vào",
+      "# 2. till/until: cho tới khi",
+      "= TLĐ **until** HTĐ",
+      "= QKĐ **until** QKĐ",
+      "# 3. Bắt đầu làm gì",
+      "= S + **started** + V-ing + thời gian + **ago**",
+      "= = S + **have/has** + V3 + **for** + khoảng thời gian",
+      "- I started learning English 5 years ago.",
+      "- = I have learnt English for 5 years. | Tôi học tiếng Anh được 5 năm.",
+      "# 4. Lần đầu",
+      "= **This is the first time** + S + **have/has** + V3",
+      "= = S + **have/has never** + V3 + **before**",
+      "# 5. Lần cuối",
+      "= **The last time** + S + V2/ed + **was** + thời gian",
+      "= = S + **haven’t/hasn’t** + V3 + **since** + điểm thời gian",
+      "= = S + **haven’t/hasn’t** + V3 + **for** + khoảng thời gian"
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "While I was studying, my brother ______ video games.",
+       "dung": "was playing",
+       "sai": [
+        "plays",
+        "has played",
+        "will play"
+       ],
+       "giai": "Hai HĐ song song trong quá khứ: while QKTD, QKTD.",
+       "en": "While I was studying, my brother was playing video games.",
+       "nghia": "Trong khi tôi đang học thì em trai tôi đang chơi điện tử."
+      },
+      {
+       "k": "nb",
+       "q": "While she was walking to school, she ______ her old teacher.",
+       "dung": "met",
+       "sai": [
+        "was meeting",
+        "meets",
+        "has met"
+       ],
+       "giai": "1 HĐ đang diễn ra, 1 HĐ xen vào: while QKTD, QKĐ.",
+       "en": "While she was walking to school, she met her old teacher.",
+       "nghia": "Trong khi đang đi bộ đến trường, cô ấy gặp lại giáo viên cũ."
+      },
+      {
+       "k": "nb",
+       "q": "I will wait here until you ______ back.",
+       "dung": "come",
+       "sai": [
+        "had come",
+        "came",
+        "will come"
+       ],
+       "giai": "TLĐ until HTĐ → come.",
+       "en": "I will wait here until you come back.",
+       "nghia": "Tôi sẽ đợi ở đây cho đến khi bạn quay lại."
+      },
+      {
+       "k": "nb",
+       "q": "We stayed at the café until the rain ______.",
+       "dung": "stopped",
+       "sai": [
+        "will stop",
+        "stops",
+        "is stopping"
+       ],
+       "giai": "QKĐ until QKĐ → stopped.",
+       "en": "We stayed at the café until the rain stopped.",
+       "nghia": "Chúng tôi ở lại quán cà phê cho đến khi mưa tạnh."
+      },
+      {
+       "k": "nb",
+       "q": "While my dad was reading a newspaper, my mom ______ dinner.",
+       "dung": "was cooking",
+       "sai": [
+        "will cook",
+        "has cooked",
+        "cooks"
+       ],
+       "giai": "Hai HĐ song song trong quá khứ → was cooking.",
+       "en": "While my dad was reading a newspaper, my mom was cooking dinner.",
+       "nghia": "Trong khi bố tôi đang đọc báo thì mẹ tôi đang nấu bữa tối."
+      },
+      {
+       "k": "nb",
+       "q": "He won’t go out until he ______ his homework.",
+       "dung": "finishes",
+       "sai": [
+        "will finish",
+        "finished",
+        "had finished"
+       ],
+       "giai": "TLĐ until HTĐ → finishes.",
+       "en": "He won’t go out until he finishes his homework.",
+       "nghia": "Anh ấy sẽ không ra ngoài cho đến khi làm xong bài tập."
+      },
+      {
+       "k": "nb",
+       "q": "While they ______ football, it suddenly started to rain.",
+       "dung": "were playing",
+       "sai": [
+        "are playing",
+        "have played",
+        "play"
+       ],
+       "giai": "Sau While dùng QKTD (were playing).",
+       "en": "While they were playing football, it suddenly started to rain.",
+       "nghia": "Trong khi họ đang chơi bóng đá thì trời bỗng đổ mưa."
+      },
+      {
+       "k": "nb",
+       "q": "She kept practicing until she ______ the song perfectly.",
+       "dung": "played",
+       "sai": [
+        "is playing",
+        "plays",
+        "will play"
+       ],
+       "giai": "QKĐ until QKĐ → played.",
+       "en": "She kept practicing until she played the song perfectly.",
+       "nghia": "Cô ấy tập mãi cho đến khi chơi được bài hát thật hoàn hảo."
+      },
+      {
+       "k": "nb",
+       "q": "Don’t leave the room till the teacher ______ you.",
+       "dung": "allows",
+       "sai": [
+        "is allowing",
+        "will allow",
+        "allowed"
+       ],
+       "giai": "Câu mệnh lệnh/tương lai + till + HTĐ → allows.",
+       "en": "Don’t leave the room till the teacher allows you.",
+       "nghia": "Đừng rời khỏi phòng cho đến khi giáo viên cho phép."
+      },
+      {
+       "k": "nb",
+       "q": "While I was cooking, I accidentally ______ my finger.",
+       "dung": "cut",
+       "sai": [
+        "cuts",
+        "is cutting",
+        "will cut"
+       ],
+       "giai": "Hành động xen vào bất ngờ → QKĐ (cut – cut – cut).",
+       "en": "While I was cooking, I accidentally cut my finger.",
+       "nghia": "Trong khi đang nấu ăn, tôi lỡ cắt vào tay."
+      },
+      {
+       "k": "vl",
+       "q": "I started learning English 5 years ago.",
+       "dung": "I have learned English for 5 years.",
+       "sai": [
+        "I have never learned English before.",
+        "I have learned English since 5 years.",
+        "I learned English for 5 years ago."
+       ],
+       "giai": "5 years là khoảng thời gian → dùng for.",
+       "en": "I have learned English for 5 years.",
+       "nghia": "Tôi học tiếng Anh được 5 năm rồi."
+      },
+      {
+       "k": "vl",
+       "q": "This is the first time I have eaten sushi.",
+       "dung": "I have never eaten sushi before.",
+       "sai": [
+        "The last time I ate sushi was a year ago.",
+        "I didn’t eat sushi before.",
+        "I have eaten sushi many times."
+       ],
+       "giai": "This is the first time… = S + have/has + never + V3 + before.",
+       "en": "I have never eaten sushi before.",
+       "nghia": "Trước đây tôi chưa bao giờ ăn sushi."
+      },
+      {
+       "k": "vl",
+       "q": "The last time we met was 2 years ago.",
+       "dung": "We haven’t met for 2 years.",
+       "sai": [
+        "We didn’t meet for 2 years.",
+        "We haven’t met since 2 years.",
+        "We have met for 2 years."
+       ],
+       "giai": "S + haven’t + V3 + for + khoảng thời gian.",
+       "en": "We haven’t met for 2 years.",
+       "nghia": "Đã 2 năm chúng tôi chưa gặp nhau."
+      },
+      {
+       "k": "nb",
+       "q": "He has played the piano ______ he was five years old.",
+       "dung": "since",
+       "sai": [
+        "for",
+        "in",
+        "during"
+       ],
+       "giai": "since + mệnh đề QKĐ (điểm thời gian).",
+       "en": "He has played the piano since he was five years old.",
+       "nghia": "Anh ấy chơi piano từ khi năm tuổi."
+      },
+      {
+       "k": "vl",
+       "q": "She started living here in 2019.",
+       "dung": "She has lived here since 2019.",
+       "sai": [
+        "She hasn’t lived here since 2019.",
+        "She lived here since 2019.",
+        "She has lived here for 2019."
+       ],
+       "giai": "2019 là điểm thời gian → has lived here since 2019.",
+       "en": "She has lived here since 2019.",
+       "nghia": "Cô ấy sống ở đây từ năm 2019."
+      },
+      {
+       "k": "vl",
+       "q": "I haven’t seen my cousin for 3 months.",
+       "dung": "The last time I saw my cousin was 3 months ago.",
+       "sai": [
+        "I started seeing my cousin 3 months ago.",
+        "I saw my cousin for 3 months.",
+        "This is the first time I have seen my cousin."
+       ],
+       "giai": "Đổi ngược lại công thức The last time + S + V2 + was + time ago.",
+       "en": "The last time I saw my cousin was 3 months ago.",
+       "nghia": "Lần cuối tôi gặp anh họ là 3 tháng trước."
+      },
+      {
+       "k": "vl",
+       "q": "This is the first time he has driven a car.",
+       "dung": "He has not driven a car before.",
+       "sai": [
+        "He has driven a car before.",
+        "The last time he drove a car was last week.",
+        "He started driving a car yesterday."
+       ],
+       "giai": "This is the first time… = S + haven’t/hasn’t + V3 + before.",
+       "en": "He has not driven a car before.",
+       "nghia": "Trước đây anh ấy chưa lái ô tô bao giờ."
+      },
+      {
+       "k": "nb",
+       "q": "They ______ each other since they left high school.",
+       "dung": "haven’t seen",
+       "sai": [
+        "don’t see",
+        "didn’t see",
+        "won’t see"
+       ],
+       "giai": "since + QKĐ → vế chính chia HTHT (haven’t seen).",
+       "en": "They haven’t seen each other since they left high school.",
+       "nghia": "Họ chưa gặp nhau từ khi ra trường cấp ba."
+      },
+      {
+       "k": "nb",
+       "q": "This is the second time I ______ this museum.",
+       "dung": "have visited",
+       "sai": [
+        "had visited",
+        "visited",
+        "visit"
+       ],
+       "giai": "This is the first/second/third time → HTHT (have visited).",
+       "en": "This is the second time I have visited this museum.",
+       "nghia": "Đây là lần thứ hai tôi đến bảo tàng này."
+      },
+      {
+       "k": "nb",
+       "q": "The last time I ______ ice cream was two weeks ago.",
+       "dung": "ate",
+       "sai": [
+        "eaten",
+        "have eaten",
+        "eat"
+       ],
+       "giai": "Sau The last time + S chia QKĐ (V2) → ate.",
+       "en": "The last time I ate ice cream was two weeks ago.",
+       "nghia": "Lần cuối tôi ăn kem là hai tuần trước."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

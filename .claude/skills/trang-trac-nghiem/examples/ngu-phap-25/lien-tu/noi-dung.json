@@ -1,0 +1,1012 @@
+{
+ "tieu_de": "Chuyên đề 14: Liên từ",
+ "h1": "Liên từ",
+ "mo_ta": "Trang luyện Liên từ & Các cấu trúc nối câu với 70 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd14_lien_tu_v3",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi dựa trên tài liệu “Liên từ.docx” của chủ trang, đã soát, sửa lại và viết thêm câu mới.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Liên từ",
+   "phu": "Chuyên đề 14",
+   "tranh": "cay-cau",
+   "mau": "cam",
+   "phan": [
+    {
+     "ten": "Nối câu, vì, mặc dù",
+     "lt": [
+      "# Nối 2 câu",
+      "| Nối | Bằng | Nghĩa",
+      "| **and** | ; **moreover**, | và, hơn nữa",
+      "| **but** | ; **however**, | nhưng",
+      "| **or** | ; **otherwise**, | hoặc, nếu không",
+      "| **so** | ; **therefore**, | vậy nên",
+      "- He is rich; however, he is unhappy. | Anh ấy giàu nhưng không hạnh phúc.",
+      "# Mặc dù",
+      "= **although/though/even though** + S + V",
+      "= = **despite / in spite of** + N/V-ing",
+      "# Bởi vì",
+      "= **because/since/as** + S + V",
+      "= = **because of/due to/owing to** + N/V-ing"
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "It rained heavily; ______, we still went to the concert.",
+       "dung": "however",
+       "sai": [
+        "otherwise",
+        "moreover",
+        "therefore"
+       ],
+       "giai": "Hai vế tương phản nghĩa sau dấu chấm phẩy → however (= but).",
+       "en": "It rained heavily; however, we still went to the concert.",
+       "nghia": "Trời mưa to; tuy nhiên chúng tôi vẫn đi xem hòa nhạc."
+      },
+      {
+       "k": "nb",
+       "q": "You must leave now; ______, you will miss the bus.",
+       "dung": "otherwise",
+       "sai": [
+        "therefore",
+        "moreover",
+        "however"
+       ],
+       "giai": "; otherwise, = nếu không thì (= or).",
+       "en": "You must leave now; otherwise, you will miss the bus.",
+       "nghia": "Bạn phải đi ngay; nếu không bạn sẽ lỡ xe buýt."
+      },
+      {
+       "k": "nb",
+       "q": "He studied very hard; ______, he got the highest score.",
+       "dung": "therefore",
+       "sai": [
+        "otherwise",
+        "but",
+        "however"
+       ],
+       "giai": "Chỉ kết quả → therefore (= so).",
+       "en": "He studied very hard; therefore, he got the highest score.",
+       "nghia": "Anh ấy học rất chăm; vì thế anh ấy đạt điểm cao nhất."
+      },
+      {
+       "k": "nb",
+       "q": "She plays the piano well; ______, she can sing beautifully.",
+       "dung": "moreover",
+       "sai": [
+        "otherwise",
+        "however",
+        "so"
+       ],
+       "giai": "Bổ sung thêm ý → moreover (= and).",
+       "en": "She plays the piano well; moreover, she can sing beautifully.",
+       "nghia": "Cô ấy chơi piano giỏi; hơn nữa cô ấy còn hát hay."
+      },
+      {
+       "k": "nb",
+       "q": "I like apples, bananas, ______ oranges.",
+       "dung": "and",
+       "sai": [
+        "however",
+        "therefore",
+        "moreover"
+       ],
+       "giai": "Liệt kê các danh từ → dùng liên từ and.",
+       "en": "I like apples, bananas, and oranges.",
+       "nghia": "Tôi thích táo, chuối và cam."
+      },
+      {
+       "k": "nb",
+       "q": "He was tired, ______ he went to bed early.",
+       "dung": "so",
+       "sai": [
+        "or",
+        "however",
+        "but"
+       ],
+       "giai": "Chỉ kết quả (nối bằng dấu phẩy) → so.",
+       "en": "He was tired, so he went to bed early.",
+       "nghia": "Anh ấy mệt nên đi ngủ sớm."
+      },
+      {
+       "k": "nb",
+       "q": "Study harder, ______ you will fail the exam.",
+       "dung": "or",
+       "sai": [
+        "so",
+        "moreover",
+        "and"
+       ],
+       "giai": "Chỉ hậu quả ngược lại (= nếu không thì) → or.",
+       "en": "Study harder, or you will fail the exam.",
+       "nghia": "Học chăm hơn đi, nếu không bạn sẽ trượt kỳ thi."
+      },
+      {
+       "k": "nb",
+       "q": "She wanted to buy the dress, ______ she didn’t have enough money.",
+       "dung": "but",
+       "sai": [
+        "so",
+        "therefore",
+        "and"
+       ],
+       "giai": "Hai vế tương phản nối bằng dấu phẩy → but.",
+       "en": "She wanted to buy the dress, but she didn’t have enough money.",
+       "nghia": "Cô ấy muốn mua chiếc váy nhưng không đủ tiền."
+      },
+      {
+       "k": "hoi",
+       "q": "Từ nào đồng nghĩa với ; therefore,?",
+       "dung": "so",
+       "sai": [
+        "but",
+        "and",
+        "or"
+       ],
+       "giai": "so = ; therefore, (vậy nên).",
+       "en": "It was late, so we went home.",
+       "nghia": "Đã muộn nên chúng tôi về nhà."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu dùng dấu câu ĐÚNG:",
+       "dung": "He is rich; however, he is unhappy.",
+       "sai": [
+        "He is rich however, he is unhappy.",
+        "He is rich; however he is unhappy.",
+        "He is rich, however he is unhappy."
+       ],
+       "giai": "Trạng từ liên kết chuẩn: ; however, hoặc . However,.",
+       "en": "He is rich; however, he is unhappy.",
+       "nghia": "Anh ấy giàu; tuy nhiên anh ấy không hạnh phúc."
+      },
+      {
+       "k": "nb",
+       "q": "______ it was very cold, they went swimming.",
+       "dung": "Although",
+       "sai": [
+        "Because of",
+        "In spite of",
+        "Despite"
+       ],
+       "giai": "Sau chỗ trống là mệnh đề (S + V) → dùng Although.",
+       "en": "Although it was very cold, they went swimming.",
+       "nghia": "Mặc dù trời rất lạnh, họ vẫn đi bơi."
+      },
+      {
+       "k": "nb",
+       "q": "______ the heavy traffic, we arrived on time.",
+       "dung": "Despite",
+       "sai": [
+        "Though",
+        "Although",
+        "Even though"
+       ],
+       "giai": "the heavy traffic là cụm danh từ → dùng Despite.",
+       "en": "Despite the heavy traffic, we arrived on time.",
+       "nghia": "Mặc dù đường đông, chúng tôi vẫn đến đúng giờ."
+      },
+      {
+       "k": "nb",
+       "q": "In spite of ______ tired, she finished her homework.",
+       "dung": "being",
+       "sai": [
+        "she was",
+        "be",
+        "was"
+       ],
+       "giai": "Sau In spite of dùng N / V-ing (being).",
+       "en": "In spite of being tired, she finished her homework.",
+       "nghia": "Mặc dù mệt, cô ấy vẫn làm xong bài tập."
+      },
+      {
+       "k": "nb",
+       "q": "______ he had a lot of money, he wasn’t happy.",
+       "dung": "Even though",
+       "sai": [
+        "In spite of",
+        "Despite",
+        "Because of"
+       ],
+       "giai": "Sau chỗ trống là mệnh đề he had… → dùng Even though.",
+       "en": "Even though he had a lot of money, he wasn’t happy.",
+       "nghia": "Mặc dù có nhiều tiền, anh ấy không hạnh phúc."
+      },
+      {
+       "k": "nb",
+       "q": "She went to school ______ her bad headache.",
+       "dung": "in spite of",
+       "sai": [
+        "though",
+        "even though",
+        "although"
+       ],
+       "giai": "her bad headache là cụm danh từ → dùng in spite of.",
+       "en": "She went to school in spite of her bad headache.",
+       "nghia": "Cô ấy vẫn đi học dù đau đầu nặng."
+      },
+      {
+       "k": "nb",
+       "q": "______ feeling sick, Tom attended the meeting.",
+       "dung": "Despite",
+       "sai": [
+        "Although",
+        "Though",
+        "Even though"
+       ],
+       "giai": "Sau chỗ trống là V-ing (feeling) → dùng Despite.",
+       "en": "Despite feeling sick, Tom attended the meeting.",
+       "nghia": "Mặc dù thấy không khỏe, Tom vẫn dự cuộc họp."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu ĐÚNG ngữ pháp:",
+       "dung": "Although it rained, we went out.",
+       "sai": [
+        "Although the rain, we went out.",
+        "Despite it rained, we went out.",
+        "In spite it rained, we went out."
+       ],
+       "giai": "Although + S + V là cấu trúc đúng.",
+       "en": "Although it rained, we went out.",
+       "nghia": "Mặc dù trời mưa, chúng tôi vẫn ra ngoài."
+      },
+      {
+       "k": "hoi",
+       "q": "Cụm từ nào sau đây luôn đi với N / V-ing?",
+       "dung": "in spite of",
+       "sai": [
+        "although",
+        "even though",
+        "though"
+       ],
+       "giai": "in spite of / despite + N / V-ing.",
+       "en": "In spite of the rain, we went out.",
+       "nghia": "Mặc dù trời mưa, chúng tôi vẫn ra ngoài."
+      },
+      {
+       "k": "nb",
+       "q": "He didn’t buy the jacket ______ it was very cheap.",
+       "dung": "though",
+       "sai": [
+        "in spite of",
+        "despite",
+        "because of"
+       ],
+       "giai": "Sau chỗ trống là mệnh đề it was very cheap → though.",
+       "en": "He didn’t buy the jacket though it was very cheap.",
+       "nghia": "Anh ấy không mua chiếc áo khoác dù nó rất rẻ."
+      },
+      {
+       "k": "vl",
+       "q": "Although she is young, she is very wise.",
+       "dung": "Despite her youth, she is very wise.",
+       "sai": [
+        "Despite she is young, she is very wise.",
+        "In spite of she is young, she is very wise.",
+        "Although her youth, she is very wise."
+       ],
+       "giai": "Đổi mệnh đề thành cụm danh từ (her youth) đi với Despite.",
+       "en": "Despite her youth, she is very wise.",
+       "nghia": "Mặc dù còn trẻ, cô ấy rất khôn ngoan."
+      },
+      {
+       "k": "nb",
+       "q": "The outdoor event was cancelled ______ the bad weather.",
+       "dung": "because of",
+       "sai": [
+        "since",
+        "because",
+        "as"
+       ],
+       "giai": "the bad weather là cụm danh từ → dùng because of.",
+       "en": "The outdoor event was cancelled because of the bad weather.",
+       "nghia": "Sự kiện ngoài trời bị hủy vì thời tiết xấu."
+      },
+      {
+       "k": "nb",
+       "q": "We stayed home ______ it was raining heavily.",
+       "dung": "because",
+       "sai": [
+        "due to",
+        "owing to",
+        "because of"
+       ],
+       "giai": "Sau chỗ trống là mệnh đề S + V → dùng because.",
+       "en": "We stayed home because it was raining heavily.",
+       "nghia": "Chúng tôi ở nhà vì trời đang mưa to."
+      },
+      {
+       "k": "nb",
+       "q": "The flight was delayed ______ thick fog.",
+       "dung": "due to",
+       "sai": [
+        "because",
+        "since",
+        "as"
+       ],
+       "giai": "thick fog là cụm danh từ → dùng due to.",
+       "en": "The flight was delayed due to thick fog.",
+       "nghia": "Chuyến bay bị hoãn do sương mù dày."
+      },
+      {
+       "k": "nb",
+       "q": "______ she studied hard, she passed the exam easily.",
+       "dung": "Since",
+       "sai": [
+        "Because of",
+        "Owing to",
+        "Due to"
+       ],
+       "giai": "Sau chỗ trống là mệnh đề → dùng Since (= because / as).",
+       "en": "Since she studied hard, she passed the exam easily.",
+       "nghia": "Vì học chăm, cô ấy thi đỗ dễ dàng."
+      },
+      {
+       "k": "nb",
+       "q": "He failed the test ______ being careless.",
+       "dung": "owing to",
+       "sai": [
+        "because",
+        "as",
+        "since"
+       ],
+       "giai": "Sau chỗ trống là V-ing (being careless) → dùng owing to.",
+       "en": "He failed the test owing to being careless.",
+       "nghia": "Anh ấy trượt bài kiểm tra vì bất cẩn."
+      },
+      {
+       "k": "nb",
+       "q": "______ I was late, I took a taxi to work.",
+       "dung": "As",
+       "sai": [
+        "Owing to",
+        "Because of",
+        "Due to"
+       ],
+       "giai": "As = because = since + S + V.",
+       "en": "As I was late, I took a taxi to work.",
+       "nghia": "Vì bị muộn, tôi đi taxi đến chỗ làm."
+      },
+      {
+       "k": "hoi",
+       "q": "Cụm nào sau đây KHÔNG đi với mệnh đề (S + V)?",
+       "dung": "due to",
+       "sai": [
+        "as",
+        "because",
+        "since"
+       ],
+       "giai": "due to / owing to / because of + N / V-ing.",
+       "en": "We were late due to the traffic.",
+       "nghia": "Chúng tôi đến muộn do kẹt xe."
+      },
+      {
+       "k": "nb",
+       "q": "She couldn’t sleep ______ the loud noise outside.",
+       "dung": "because of",
+       "sai": [
+        "since",
+        "because",
+        "as"
+       ],
+       "giai": "the loud noise là cụm danh từ → because of.",
+       "en": "She couldn’t sleep because of the loud noise outside.",
+       "nghia": "Cô ấy không ngủ được vì tiếng ồn lớn bên ngoài."
+      },
+      {
+       "k": "vl",
+       "q": "Because he was sick, he didn’t go to school.",
+       "dung": "Because of his sickness, he didn’t go to school.",
+       "sai": [
+        "Because his sickness, he didn’t go to school.",
+        "Owing to he was sick, he didn’t go to school.",
+        "Due to he was sick, he didn’t go to school."
+       ],
+       "giai": "Because of + N (his sickness).",
+       "en": "Because of his sickness, he didn’t go to school.",
+       "nghia": "Vì bị ốm, anh ấy không đi học."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu ĐÚNG:",
+       "dung": "Due to being tired, she slept.",
+       "sai": [
+        "Because of she was tired, she slept.",
+        "As her tiredness, she slept.",
+        "Because being tired, she slept."
+       ],
+       "giai": "Due to + V-ing (being tired) là chính xác.",
+       "en": "Due to being tired, she slept.",
+       "nghia": "Vì mệt, cô ấy đã ngủ."
+      }
+     ]
+    },
+    {
+     "ten": "Quá, đủ, mục đích",
+     "lt": [
+      "# Quá: so / such / too",
+      "= **so** + adj/adv + **that** + S + V",
+      "= **such** + (a/an) + adj + N + **that** + S + V",
+      "> quá … đến nỗi",
+      "= **too** + adj/adv + **to Vo**",
+      "> quá … nên không thể",
+      "- He is so tired that he can’t walk. | Anh ấy mệt đến nỗi không đi nổi.",
+      "- He is too tired to walk. | Anh ấy quá mệt để đi bộ.",
+      "# Đủ: enough",
+      "= adj/adv + **enough** + **to Vo**",
+      "= **enough** + N + **to Vo**",
+      "# Để làm gì",
+      "= **in order to = so as to** + Vo",
+      "= **in order not to = so as not to** + Vo",
+      "= **so that = in order that** + S + **can/could/will/would** + Vo"
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "The coffee was ______ hot that I couldn’t drink it.",
+       "dung": "so",
+       "sai": [
+        "such",
+        "enough",
+        "too"
+       ],
+       "giai": "so + adj + that + mệnh đề.",
+       "en": "The coffee was so hot that I couldn’t drink it.",
+       "nghia": "Cà phê nóng đến mức tôi không uống được."
+      },
+      {
+       "k": "nb",
+       "q": "She is ______ a kind teacher that everyone loves her.",
+       "dung": "such",
+       "sai": [
+        "so",
+        "too",
+        "enough"
+       ],
+       "giai": "such + a/an + adj + N + that + mệnh đề.",
+       "en": "She is such a kind teacher that everyone loves her.",
+       "nghia": "Cô ấy là một giáo viên tốt bụng đến mức ai cũng yêu quý."
+      },
+      {
+       "k": "nb",
+       "q": "He is ______ young to drive a car.",
+       "dung": "too",
+       "sai": [
+        "such",
+        "enough",
+        "so"
+       ],
+       "giai": "too + adj + to Vo.",
+       "en": "He is too young to drive a car.",
+       "nghia": "Anh ấy còn quá trẻ để lái ô tô."
+      },
+      {
+       "k": "nb",
+       "q": "Is the room ______ for all of us?",
+       "dung": "big enough",
+       "sai": [
+        "enough big",
+        "so big",
+        "too big"
+       ],
+       "giai": "adj + enough (đứng sau tính từ).",
+       "en": "Is the room big enough for all of us?",
+       "nghia": "Căn phòng có đủ rộng cho tất cả chúng ta không?"
+      },
+      {
+       "k": "nb",
+       "q": "I don’t have ______ to buy that new phone.",
+       "dung": "enough money",
+       "sai": [
+        "money enough",
+        "so money",
+        "too money"
+       ],
+       "giai": "enough + N (đứng trước danh từ).",
+       "en": "I don’t have enough money to buy that new phone.",
+       "nghia": "Tôi không có đủ tiền mua chiếc điện thoại mới đó."
+      },
+      {
+       "k": "nb",
+       "q": "It was ______ a boring movie that we left early.",
+       "dung": "such",
+       "sai": [
+        "so",
+        "too",
+        "enough"
+       ],
+       "giai": "Có cụm a boring movie + that → dùng such.",
+       "en": "It was such a boring movie that we left early.",
+       "nghia": "Bộ phim chán đến mức chúng tôi bỏ về sớm."
+      },
+      {
+       "k": "nb",
+       "q": "The box is ______ heavy for me to lift.",
+       "dung": "too",
+       "sai": [
+        "so",
+        "such",
+        "enough"
+       ],
+       "giai": "too + adj + (for sb) + to Vo.",
+       "en": "The box is too heavy for me to lift.",
+       "nghia": "Chiếc hộp quá nặng, tôi không nâng được."
+      },
+      {
+       "k": "nb",
+       "q": "She ran ______ fast that nobody could catch her.",
+       "dung": "so",
+       "sai": [
+        "such",
+        "enough",
+        "too"
+       ],
+       "giai": "so + adj/adv + that + mệnh đề.",
+       "en": "She ran so fast that nobody could catch her.",
+       "nghia": "Cô ấy chạy nhanh đến mức không ai đuổi kịp."
+      },
+      {
+       "k": "nb",
+       "q": "They are old ______ to make their own decisions.",
+       "dung": "enough",
+       "sai": [
+        "so",
+        "such",
+        "too"
+       ],
+       "giai": "adj + enough + to Vo.",
+       "en": "They are old enough to make their own decisions.",
+       "nghia": "Họ đủ lớn để tự quyết định."
+      },
+      {
+       "k": "vl",
+       "q": "The tea is too hot to drink.",
+       "dung": "The tea is so hot that I can’t drink it.",
+       "sai": [
+        "The tea is too hot that I can’t drink it.",
+        "The tea is such hot that I can’t drink it.",
+        "The tea is enough hot to drink."
+       ],
+       "giai": "too + adj + to Vo = so + adj + that + S + can’t + V.",
+       "en": "The tea is so hot that I can’t drink it.",
+       "nghia": "Trà nóng đến mức tôi không uống được."
+      },
+      {
+       "k": "nb",
+       "q": "I save money every month ______ buy a new bicycle.",
+       "dung": "in order to",
+       "sai": [
+        "so that",
+        "in order that",
+        "because of"
+       ],
+       "giai": "Sau chỗ trống là động từ nguyên mẫu (buy) → in order to + Vo.",
+       "en": "I save money every month in order to buy a new bicycle.",
+       "nghia": "Tháng nào tôi cũng tiết kiệm tiền để mua xe đạp mới."
+      },
+      {
+       "k": "nb",
+       "q": "She spoke loudly ______ everyone could hear her.",
+       "dung": "so that",
+       "sai": [
+        "so as to",
+        "in order to",
+        "to"
+       ],
+       "giai": "Sau chỗ trống là mệnh đề (everyone could hear) → so that.",
+       "en": "She spoke loudly so that everyone could hear her.",
+       "nghia": "Cô ấy nói to để mọi người nghe được."
+      },
+      {
+       "k": "nb",
+       "q": "He woke up early ______ miss the train.",
+       "dung": "in order not to",
+       "sai": [
+        "so that not",
+        "in order not",
+        "so as not"
+       ],
+       "giai": "Phủ định chỉ mục đích: in order not to + Vo / so as not to + Vo.",
+       "en": "He woke up early in order not to miss the train.",
+       "nghia": "Anh ấy dậy sớm để không lỡ tàu."
+      },
+      {
+       "k": "nb",
+       "q": "I turn off the lights ______ save electricity.",
+       "dung": "so as to",
+       "sai": [
+        "in order that",
+        "because",
+        "so that"
+       ],
+       "giai": "Sau chỗ trống là Vo (save) → so as to + Vo.",
+       "en": "I turn off the lights so as to save electricity.",
+       "nghia": "Tôi tắt đèn để tiết kiệm điện."
+      },
+      {
+       "k": "nb",
+       "q": "We study hard ______ we can pass the final exam.",
+       "dung": "in order that",
+       "sai": [
+        "to",
+        "in order to",
+        "so as to"
+       ],
+       "giai": "Sau chỗ trống là mệnh đề S + V → in order that.",
+       "en": "We study hard in order that we can pass the final exam.",
+       "nghia": "Chúng tôi học chăm để có thể đỗ kỳ thi cuối kỳ."
+      },
+      {
+       "k": "hoi",
+       "q": "Cụm từ nào đồng nghĩa với so as to + Vo?",
+       "dung": "in order to",
+       "sai": [
+        "in order that",
+        "because of",
+        "so that"
+       ],
+       "giai": "so as to + Vo = in order to + Vo.",
+       "en": "He ran in order to catch the bus.",
+       "nghia": "Anh ấy chạy để kịp xe buýt."
+      },
+      {
+       "k": "nb",
+       "q": "She wears glasses ______ see the board clearly.",
+       "dung": "in order to",
+       "sai": [
+        "due to",
+        "in order that",
+        "so that"
+       ],
+       "giai": "Trước Vo (see) → in order to.",
+       "en": "She wears glasses in order to see the board clearly.",
+       "nghia": "Cô ấy đeo kính để nhìn rõ bảng."
+      },
+      {
+       "k": "nb",
+       "q": "He hurried ______ he wouldn’t be late for the interview.",
+       "dung": "so that",
+       "sai": [
+        "in order to",
+        "because of",
+        "so as to"
+       ],
+       "giai": "Trước mệnh đề he wouldn’t be late → so that.",
+       "en": "He hurried so that he wouldn’t be late for the interview.",
+       "nghia": "Anh ấy đi vội để không trễ buổi phỏng vấn."
+      },
+      {
+       "k": "nb",
+       "q": "They took a taxi ______ arrive on time.",
+       "dung": "so as to",
+       "sai": [
+        "in order that",
+        "because",
+        "so that"
+       ],
+       "giai": "Trước Vo (arrive) → so as to.",
+       "en": "They took a taxi so as to arrive on time.",
+       "nghia": "Họ đi taxi để đến đúng giờ."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu ĐÚNG:",
+       "dung": "I study hard in order that I can get good marks.",
+       "sai": [
+        "I study hard so that get good marks.",
+        "I study hard so as to I get good marks.",
+        "I study hard in order to I get good marks."
+       ],
+       "giai": "in order that + S + can/could + V.",
+       "en": "I study hard in order that I can get good marks.",
+       "nghia": "Tôi học chăm để có thể đạt điểm cao."
+      }
+     ]
+    },
+    {
+     "ten": "Dạng đề vào 10",
+     "lt": [
+      "# Cách làm câu chọn từ nối",
+      "* Dịch **hai vế**",
+      "* Hai vế **ngược** nhau: but, however, although, despite",
+      "* Hai vế **nguyên nhân, kết quả**: because, so, therefore",
+      "* **Thêm ý**: and, moreover, in addition",
+      "# Nhìn phía sau chỗ trống",
+      "| Phía sau là | Chọn",
+      "| S + V | **because, although, so that**",
+      "| N/V-ing | **because of, despite, in spite of**",
+      "| dấu phẩy | **However, Therefore, In addition**",
+      "! Đã có **although** thì không dùng **but**.",
+      "! Đã có **because** thì không dùng **so**."
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "It was raining, ______ we stayed at home.",
+       "dung": "so",
+       "sai": [
+        "because",
+        "but",
+        "although"
+       ],
+       "giai": "so: vậy nên.",
+       "en": "It was raining, so we stayed at home.",
+       "nghia": "Trời mưa nên chúng tôi ở nhà."
+      },
+      {
+       "k": "nb",
+       "q": "______ he is rich, he isn’t happy.",
+       "dung": "Although",
+       "sai": [
+        "Because",
+        "So",
+        "But"
+       ],
+       "giai": "Although: mặc dù.",
+       "en": "Although he is rich, he isn’t happy.",
+       "nghia": "Mặc dù giàu, anh ấy không hạnh phúc."
+      },
+      {
+       "k": "nb",
+       "q": "She was ill; ______, she went to school.",
+       "dung": "however",
+       "sai": [
+        "therefore",
+        "so",
+        "because"
+       ],
+       "giai": "however: tuy nhiên, đứng giữa ; và dấu phẩy.",
+       "en": "She was ill; however, she went to school.",
+       "nghia": "Cô ấy ốm; tuy nhiên, cô ấy vẫn đi học."
+      },
+      {
+       "k": "nb",
+       "q": "We couldn’t go out ______ the storm.",
+       "dung": "because of",
+       "sai": [
+        "because",
+        "although",
+        "despite"
+       ],
+       "giai": "because of + N.",
+       "en": "We couldn’t go out because of the storm.",
+       "nghia": "Chúng tôi không thể ra ngoài vì cơn bão."
+      },
+      {
+       "k": "nb",
+       "q": "______ the rain, they continued the game.",
+       "dung": "Despite",
+       "sai": [
+        "Although",
+        "Because of",
+        "Because"
+       ],
+       "giai": "Despite + N: mặc dù.",
+       "en": "Despite the rain, they continued the game.",
+       "nghia": "Mặc dù trời mưa, họ vẫn chơi tiếp."
+      },
+      {
+       "k": "nb",
+       "q": "He studied hard; ______, he passed the exam.",
+       "dung": "therefore",
+       "sai": [
+        "however",
+        "but",
+        "although"
+       ],
+       "giai": "therefore: do đó.",
+       "en": "He studied hard; therefore, he passed the exam.",
+       "nghia": "Anh ấy học chăm; do đó, anh ấy thi đỗ."
+      },
+      {
+       "k": "nb",
+       "q": "Would you like tea ______ coffee?",
+       "dung": "or",
+       "sai": [
+        "but",
+        "so",
+        "because"
+       ],
+       "giai": "or: hoặc.",
+       "en": "Would you like tea or coffee?",
+       "nghia": "Bạn muốn uống trà hay cà phê?"
+      },
+      {
+       "k": "nb",
+       "q": "The soup was ______ hot that I couldn’t eat it.",
+       "dung": "so",
+       "sai": [
+        "such",
+        "too",
+        "very"
+       ],
+       "giai": "so + adj + that.",
+       "en": "The soup was so hot that I couldn’t eat it.",
+       "nghia": "Món súp nóng đến nỗi tôi không ăn được."
+      },
+      {
+       "k": "nb",
+       "q": "It was ______ a good film that I saw it twice.",
+       "dung": "such",
+       "sai": [
+        "so",
+        "too",
+        "very"
+       ],
+       "giai": "such + a + adj + N + that.",
+       "en": "It was such a good film that I saw it twice.",
+       "nghia": "Phim hay đến nỗi tôi xem hai lần."
+      },
+      {
+       "k": "nb",
+       "q": "I turned off the TV ______ the baby could sleep.",
+       "dung": "so that",
+       "sai": [
+        "because",
+        "although",
+        "in order to"
+       ],
+       "giai": "so that + S + could + Vo: để.",
+       "en": "I turned off the TV so that the baby could sleep.",
+       "nghia": "Tôi tắt tivi để em bé ngủ được."
+      },
+      {
+       "k": "nb",
+       "q": "She likes singing ______ dancing.",
+       "dung": "and",
+       "sai": [
+        "but",
+        "so",
+        "because"
+       ],
+       "giai": "and: và, nối hai thứ giống nhau.",
+       "en": "She likes singing and dancing.",
+       "nghia": "Cô ấy thích hát và nhảy."
+      },
+      {
+       "k": "nb",
+       "q": "He ran fast, ______ he missed the bus.",
+       "dung": "but",
+       "sai": [
+        "so",
+        "because",
+        "or"
+       ],
+       "giai": "but: nhưng.",
+       "en": "He ran fast, but he missed the bus.",
+       "nghia": "Anh ấy chạy nhanh nhưng vẫn lỡ xe buýt."
+      },
+      {
+       "k": "nb",
+       "q": "Hurry up, ______ you will be late.",
+       "dung": "or",
+       "sai": [
+        "so",
+        "because",
+        "but"
+       ],
+       "giai": "or: nếu không.",
+       "en": "Hurry up, or you will be late.",
+       "nghia": "Nhanh lên, nếu không bạn sẽ muộn."
+      },
+      {
+       "k": "nb",
+       "q": "I was reading ______ my sister was cooking.",
+       "dung": "while",
+       "sai": [
+        "until",
+        "so that",
+        "unless"
+       ],
+       "giai": "while: trong khi.",
+       "en": "I was reading while my sister was cooking.",
+       "nghia": "Tôi đọc sách trong khi chị tôi nấu ăn."
+      },
+      {
+       "k": "nb",
+       "q": "We waited ______ the rain stopped.",
+       "dung": "until",
+       "sai": [
+        "although",
+        "unless",
+        "so that"
+       ],
+       "giai": "until: cho đến khi.",
+       "en": "We waited until the rain stopped.",
+       "nghia": "Chúng tôi đợi cho đến khi tạnh mưa."
+      },
+      {
+       "k": "nb",
+       "q": "______ I have a test tomorrow, I must study tonight.",
+       "dung": "Because",
+       "sai": [
+        "Although",
+        "But",
+        "So"
+       ],
+       "giai": "Because: bởi vì.",
+       "en": "Because I have a test tomorrow, I must study tonight.",
+       "nghia": "Vì mai có bài kiểm tra, tối nay tôi phải học."
+      },
+      {
+       "k": "nb",
+       "q": "The city is modern.\n______, it is very noisy.",
+       "dung": "However",
+       "sai": [
+        "Therefore",
+        "Because",
+        "Although"
+       ],
+       "giai": "However: tuy nhiên, có dấu phẩy phía sau.",
+       "en": "The city is modern. However, it is very noisy.",
+       "nghia": "Thành phố hiện đại. Tuy nhiên, nó rất ồn."
+      },
+      {
+       "k": "nb",
+       "q": "Eat more fruit.\n______, exercise every day.",
+       "dung": "In addition",
+       "sai": [
+        "Otherwise",
+        "Because",
+        "Although"
+       ],
+       "giai": "In addition: ngoài ra.",
+       "en": "Eat more fruit. In addition, exercise every day.",
+       "nghia": "Hãy ăn nhiều trái cây hơn. Ngoài ra, hãy tập thể dục mỗi ngày."
+      },
+      {
+       "k": "nb",
+       "q": "He is old enough ______ a motorbike.",
+       "dung": "to ride",
+       "sai": [
+        "riding",
+        "ride",
+        "rides"
+       ],
+       "giai": "adj + enough + to Vo.",
+       "en": "He is old enough to ride a motorbike.",
+       "nghia": "Anh ấy đủ tuổi để đi xe máy."
+      },
+      {
+       "k": "nb",
+       "q": "In spite of ______ tired, she helped me.",
+       "dung": "being",
+       "sai": [
+        "is",
+        "was",
+        "she was"
+       ],
+       "giai": "in spite of + V-ing.",
+       "en": "In spite of being tired, she helped me.",
+       "nghia": "Mặc dù mệt, cô ấy vẫn giúp tôi."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

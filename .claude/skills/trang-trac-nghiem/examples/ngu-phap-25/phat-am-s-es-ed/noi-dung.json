@@ -1,0 +1,597 @@
+{
+ "tieu_de": "Chuyên đề 6: Phát âm -s, -es, -ed",
+ "h1": "Phát âm -s, -es, -ed",
+ "mo_ta": "Trang luyện Phát âm đuôi -s/-es và -ed với 40 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd06_phat_am_v3",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi dựa trên tài liệu “phát âm đuôi s_es.docx” của chủ trang, đã soát, sửa lại và viết thêm câu mới.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Phát âm -s, -es, -ed",
+   "phu": "Chuyên đề 6",
+   "tranh": "the-gioi",
+   "mau": "cam",
+   "phan": [
+    {
+     "ten": "Đuôi -s, -es",
+     "lt": [
+      "# Đuôi -s / -es",
+      "| Đọc | Âm cuối của từ gốc",
+      "| **/ɪz/** | s, x, z, ch, sh, ge, ce, se",
+      "| **/s/** | p, t, k, f, ph, th, gh (đọc /f/)",
+      "| **/z/** | còn lại",
+      "- watches | đọc /ɪz/",
+      "- books | đọc /s/",
+      "- dogs | đọc /z/",
+      "! Xét **âm cuối**, không xét chữ cuối: likes có âm cuối /k/ → đọc /s/.",
+      "! **gh câm** thì đọc /z/: weighs."
+     ],
+     "cau": [
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -s/-es phát âm khác:",
+       "dung": "dogs",
+       "sai": [
+        "stops",
+        "cats",
+        "books"
+       ],
+       "giai": "books, cats, stops đọc /s/. dogs đọc /z/.",
+       "en": "dogs",
+       "nghia": "những con chó (đọc /z/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -s/-es phát âm là /ɪz/:",
+       "dung": "watches",
+       "sai": [
+        "plays",
+        "pens",
+        "cups"
+       ],
+       "giai": "watch tận cùng ch → đọc /ɪz/.",
+       "en": "watches",
+       "nghia": "đồng hồ đeo tay (đọc /ɪz/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -s/-es phát âm khác:",
+       "dung": "loves",
+       "sai": [
+        "changes",
+        "boxes",
+        "washes"
+       ],
+       "giai": "washes, boxes, changes đọc /ɪz/. loves đọc /z/.",
+       "en": "loves",
+       "nghia": "yêu thích (đọc /z/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -s/-es phát âm khác:",
+       "dung": "runs",
+       "sai": [
+        "laughs",
+        "walks",
+        "roofs"
+       ],
+       "giai": "laughs, roofs, walks đọc /s/. runs đọc /z/.",
+       "en": "runs",
+       "nghia": "chạy (đọc /z/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -s/-es phát âm khác:",
+       "dung": "trees",
+       "sai": [
+        "nurses",
+        "places",
+        "houses"
+       ],
+       "giai": "places, nurses, houses (ce/se) đọc /ɪz/. trees đọc /z/.",
+       "en": "trees",
+       "nghia": "những cái cây (đọc /z/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -s/-es phát âm là /s/:",
+       "dung": "desks",
+       "sai": [
+        "tables",
+        "chairs",
+        "rooms"
+       ],
+       "giai": "desk tận cùng k → đọc /s/. Các từ còn lại đọc /z/.",
+       "en": "desks",
+       "nghia": "những chiếc bàn học (đọc /s/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -s/-es phát âm khác:",
+       "dung": "opens",
+       "sai": [
+        "misses",
+        "fixes",
+        "brushes"
+       ],
+       "giai": "misses, fixes, brushes đọc /ɪz/. opens đọc /z/.",
+       "en": "opens",
+       "nghia": "mở (đọc /z/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Đuôi -s trong từ “months” phát âm là:",
+       "dung": "/s/",
+       "sai": [
+        "/ɪd/",
+        "/z/",
+        "/ɪz/"
+       ],
+       "giai": "month tận cùng âm vô thanh th → đọc /s/.",
+       "en": "months",
+       "nghia": "những tháng (đọc /s/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -s/-es phát âm là /z/:",
+       "dung": "calls",
+       "sai": [
+        "hits",
+        "cooks",
+        "hopes"
+       ],
+       "giai": "call tận cùng l (âm hữu thanh) → đọc /z/.",
+       "en": "calls",
+       "nghia": "gọi (đọc /z/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -s/-es phát âm khác:",
+       "dung": "bags",
+       "sai": [
+        "bridges",
+        "oranges",
+        "dances"
+       ],
+       "giai": "dances, oranges, bridges (ce/ge) đọc /ɪz/. bags đọc /z/.",
+       "en": "bags",
+       "nghia": "những chiếc túi (đọc /z/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -s/-es phát âm khác:",
+       "dung": "cars",
+       "sai": [
+        "maps",
+        "lakes",
+        "shops"
+       ],
+       "giai": "maps, lakes, shops đọc /s/. cars đọc /z/.",
+       "en": "cars",
+       "nghia": "những chiếc ô tô (đọc /z/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -s/-es phát âm khác:",
+       "dung": "watches",
+       "sai": [
+        "hands",
+        "rooms",
+        "eggs"
+       ],
+       "giai": "hands, rooms, eggs đọc /z/. watches đọc /ɪz/.",
+       "en": "watches",
+       "nghia": "đồng hồ đeo tay (đọc /ɪz/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -s/-es phát âm khác:",
+       "dung": "months",
+       "sai": [
+        "beds",
+        "cows",
+        "bees"
+       ],
+       "giai": "beds, cows, bees đọc /z/. months đọc /s/ vì âm cuối là /θ/.",
+       "en": "months",
+       "nghia": "những tháng (đọc /s/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -s/-es phát âm là /ɪz/:",
+       "dung": "buses",
+       "sai": [
+        "cars",
+        "hats",
+        "cows"
+       ],
+       "giai": "bus tận cùng là âm /s/ → buses đọc /ɪz/.",
+       "en": "buses",
+       "nghia": "những chiếc xe buýt (đọc /ɪz/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -s/-es phát âm là /s/:",
+       "dung": "stamps",
+       "sai": [
+        "towns",
+        "keys",
+        "roses"
+       ],
+       "giai": "stamp tận cùng p → đọc /s/.",
+       "en": "stamps",
+       "nghia": "những con tem (đọc /s/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -s/-es phát âm khác:",
+       "dung": "pages",
+       "sai": [
+        "ideas",
+        "shoes",
+        "cities"
+       ],
+       "giai": "ideas, shoes, cities đọc /z/. pages (ge) đọc /ɪz/.",
+       "en": "pages",
+       "nghia": "những trang giấy (đọc /ɪz/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Đuôi -s trong từ “judges” phát âm là:",
+       "dung": "/ɪz/",
+       "sai": [
+        "/s/",
+        "/z/",
+        "/ɪd/"
+       ],
+       "giai": "judge tận cùng ge → đọc /ɪz/.",
+       "en": "judges",
+       "nghia": "những giám khảo (đọc /ɪz/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -s/-es phát âm là /z/:",
+       "dung": "photos",
+       "sai": [
+        "cakes",
+        "boxes",
+        "coughs"
+       ],
+       "giai": "photo tận cùng là nguyên âm → đọc /z/.",
+       "en": "photos",
+       "nghia": "những bức ảnh (đọc /z/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -s/-es phát âm khác:",
+       "dung": "coughs",
+       "sai": [
+        "weighs",
+        "sees",
+        "knows"
+       ],
+       "giai": "gh trong cough đọc /f/ → coughs đọc /s/. gh trong weigh câm → weighs đọc /z/.",
+       "en": "coughs",
+       "nghia": "ho (đọc /s/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Đuôi -s trong từ “likes” phát âm là:",
+       "dung": "/s/",
+       "sai": [
+        "/z/",
+        "/ɪz/",
+        "/ɪd/"
+       ],
+       "giai": "Chữ cuối là e nhưng âm cuối là /k/ → đọc /s/.",
+       "en": "likes",
+       "nghia": "thích (đọc /s/)"
+      }
+     ]
+    },
+    {
+     "ten": "Đuôi -ed",
+     "lt": [
+      "# Đuôi -ed",
+      "| Đọc | Âm cuối của từ gốc",
+      "| **/ɪd/** | t, d",
+      "| **/t/** | p, k, f, ph, s, x, ch, sh, ce, gh (đọc /f/)",
+      "| **/d/** | còn lại",
+      "- wanted | đọc /ɪd/",
+      "- washed | đọc /t/",
+      "- played | đọc /d/",
+      "~ Từ có đuôi se",
+      "* se đọc /z/ → **/d/**: used",
+      "* se đọc /s/ → **/t/**: increased",
+      "! Tính từ luôn đọc **/ɪd/**: naked, wicked, sacred."
+     ],
+     "cau": [
+      {
+       "k": "hoi",
+       "q": "Đuôi -ed trong từ “decided” được phát âm là:",
+       "dung": "/ɪd/",
+       "sai": [
+        "/z/",
+        "/d/",
+        "/t/"
+       ],
+       "giai": "decide tận cùng bằng âm /d/ → đọc /ɪd/.",
+       "en": "decided",
+       "nghia": "đã quyết định (đọc /ɪd/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -ed phát âm khác:",
+       "dung": "stopped",
+       "sai": [
+        "needed",
+        "wanted",
+        "visited"
+       ],
+       "giai": "wanted, needed, visited đọc /ɪd/. stopped (p) đọc /t/.",
+       "en": "stopped",
+       "nghia": "đã dừng lại (đọc /t/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -ed phát âm là /t/:",
+       "dung": "washed",
+       "sai": [
+        "lived",
+        "cleaned",
+        "played"
+       ],
+       "giai": "wash tận cùng sh → đọc /t/.",
+       "en": "washed",
+       "nghia": "đã rửa (đọc /t/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -ed phát âm khác:",
+       "dung": "opened",
+       "sai": [
+        "watched",
+        "helped",
+        "worked"
+       ],
+       "giai": "worked, helped, watched đọc /t/. opened (n) đọc /d/.",
+       "en": "opened",
+       "nghia": "đã mở (đọc /d/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -ed phát âm là /d/:",
+       "dung": "used",
+       "sai": [
+        "laughed",
+        "fixed",
+        "danced"
+       ],
+       "giai": "used tận cùng se (âm /z/ hữu thanh) → đọc /d/.",
+       "en": "used",
+       "nghia": "đã dùng (đọc /d/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -ed phát âm khác:",
+       "dung": "liked",
+       "sai": [
+        "painted",
+        "started",
+        "invited"
+       ],
+       "giai": "started, painted, invited đọc /ɪd/. liked (k) đọc /t/.",
+       "en": "liked",
+       "nghia": "đã thích (đọc /t/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -ed phát âm là /ɪd/:",
+       "dung": "added",
+       "sai": [
+        "pushed",
+        "listened",
+        "enjoyed"
+       ],
+       "giai": "add tận cùng d → added đọc /ɪd/.",
+       "en": "added",
+       "nghia": "đã thêm (đọc /ɪd/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -ed phát âm khác:",
+       "dung": "called",
+       "sai": [
+        "cooked",
+        "missed",
+        "booked"
+       ],
+       "giai": "cooked, booked, missed đọc /t/. called (l) đọc /d/.",
+       "en": "called",
+       "nghia": "đã gọi (đọc /d/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -ed phát âm là /t/:",
+       "dung": "fixed",
+       "sai": [
+        "smiled",
+        "moved",
+        "loved"
+       ],
+       "giai": "fix tận cùng x → fixed đọc /t/.",
+       "en": "fixed",
+       "nghia": "đã sửa (đọc /t/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -ed phát âm khác:",
+       "dung": "laughed",
+       "sai": [
+        "answered",
+        "rained",
+        "snowed"
+       ],
+       "giai": "rained, snowed, answered đọc /d/. laughed (gh=/f/) đọc /t/.",
+       "en": "laughed",
+       "nghia": "đã cười (đọc /t/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -ed phát âm khác:",
+       "dung": "stayed",
+       "sai": [
+        "baked",
+        "kissed",
+        "hoped"
+       ],
+       "giai": "baked, kissed, hoped đọc /t/. stayed đọc /d/.",
+       "en": "stayed",
+       "nghia": "đã ở lại (đọc /d/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -ed phát âm khác:",
+       "dung": "ended",
+       "sai": [
+        "turned",
+        "agreed",
+        "loved"
+       ],
+       "giai": "turned, agreed, loved đọc /d/. ended đọc /ɪd/ vì end tận cùng d.",
+       "en": "ended",
+       "nghia": "đã kết thúc (đọc /ɪd/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -ed phát âm là /ɪd/:",
+       "dung": "invited",
+       "sai": [
+        "played",
+        "jumped",
+        "cried"
+       ],
+       "giai": "invite tận cùng là âm /t/ → invited đọc /ɪd/.",
+       "en": "invited",
+       "nghia": "đã mời (đọc /ɪd/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -ed phát âm là /t/:",
+       "dung": "asked",
+       "sai": [
+        "begged",
+        "changed",
+        "planned"
+       ],
+       "giai": "ask tận cùng k → đọc /t/.",
+       "en": "asked",
+       "nghia": "đã hỏi (đọc /t/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -ed phát âm là /d/:",
+       "dung": "arrived",
+       "sai": [
+        "missed",
+        "waited",
+        "brushed"
+       ],
+       "giai": "arrive tận cùng là âm /v/ → đọc /d/.",
+       "en": "arrived",
+       "nghia": "đã đến nơi (đọc /d/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Đuôi -ed trong từ “looked” phát âm là:",
+       "dung": "/t/",
+       "sai": [
+        "/d/",
+        "/ɪd/",
+        "/ɪz/"
+       ],
+       "giai": "look tận cùng k → đọc /t/.",
+       "en": "looked",
+       "nghia": "đã nhìn (đọc /t/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -ed phát âm khác:",
+       "dung": "increased",
+       "sai": [
+        "raised",
+        "closed",
+        "pleased"
+       ],
+       "giai": "se trong raise, close, please đọc /z/ → /d/. se trong increase đọc /s/ → /t/.",
+       "en": "increased",
+       "nghia": "đã tăng (đọc /t/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -ed phát âm khác:",
+       "dung": "collected",
+       "sai": [
+        "cooked",
+        "coughed",
+        "reached"
+       ],
+       "giai": "cooked, coughed, reached đọc /t/. collected đọc /ɪd/.",
+       "en": "collected",
+       "nghia": "đã sưu tập (đọc /ɪd/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Tính từ “naked” có đuôi -ed phát âm là:",
+       "dung": "/ɪd/",
+       "sai": [
+        "/t/",
+        "/d/",
+        "/ɪz/"
+       ],
+       "giai": "naked là tính từ đặc biệt, luôn đọc /ɪd/.",
+       "en": "naked",
+       "nghia": "trần trụi (đọc /ɪd/)"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn từ có đuôi -ed phát âm khác:",
+       "dung": "borrowed",
+       "sai": [
+        "mixed",
+        "passed",
+        "stopped"
+       ],
+       "giai": "mixed, passed, stopped đọc /t/. borrowed đọc /d/.",
+       "en": "borrowed",
+       "nghia": "đã mượn (đọc /d/)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

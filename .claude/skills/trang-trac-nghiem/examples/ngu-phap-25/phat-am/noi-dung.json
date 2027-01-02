@@ -1,0 +1,624 @@
+{
+ "tieu_de": "Chuyên đề 19: Nguyên âm, phụ âm",
+ "h1": "Nguyên âm, phụ âm",
+ "mo_ta": "Trang luyện phát âm pronunciation silent vào 10 với 40 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd19_phat_am_v1",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi soạn mới cho trang này, theo các dạng câu của đề thi vào lớp 10 môn Tiếng Anh, Hà Nội, năm 2026.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Nguyên âm, phụ âm",
+   "phu": "Chuyên đề 19",
+   "tranh": "mi-cro",
+   "mau": "tim",
+   "phan": [
+    {
+     "ten": "Nguyên âm",
+     "lt": [
+      "# Một chữ, nhiều cách đọc",
+      "| Chữ | Đọc | Ví dụ",
+      "| **a** | /æ/ | hat",
+      "| **a** | /eɪ/ | cake",
+      "| **a** | /ɔː/ | ball",
+      "| **e** | /e/ | pen",
+      "| **e** | /iː/ | me",
+      "| **i** | /ɪ/ | fish",
+      "| **i** | /aɪ/ | bike",
+      "| **o** | /ɒ/ | stop",
+      "| **o** | /əʊ/ | home",
+      "| **o** | /ʌ/ | mother",
+      "| **u** | /ʌ/ | sun",
+      "| **u** | /ʊ/ | put",
+      "| **u** | /juː/ | music",
+      "! Có **e câm** ở cuối thì đọc như tên chữ: cake, bike, home.",
+      "# Hai nguyên âm đi cùng nhau",
+      "| Chữ | Hay đọc | Ngoại lệ",
+      "| **ea** | /iː/ teach | /e/ head, /eɪ/ great",
+      "| **oo** | /uː/ food | /ʊ/ book, /ʌ/ blood",
+      "| **ou** | /aʊ/ house | /ʌ/ young",
+      "| **ow** | /aʊ/ town | /əʊ/ snow",
+      "| **ai** | /eɪ/ rain | /e/ said",
+      "| **ie** | /iː/ field | /e/ friend",
+      "! **a** không nhận trọng âm thường đọc /ə/: ago."
+     ],
+     "cau": [
+      {
+       "k": "am",
+       "q": "Chữ “a” trong từ nào đọc khác?",
+       "dung": "cake",
+       "sai": [
+        "hat",
+        "map",
+        "bag"
+       ],
+       "giai": "“a” trong cake đọc /eɪ/, ba từ kia đọc /æ/.",
+       "en": "cake",
+       "nghia": "bánh ngọt (“a” đọc /eɪ/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “i” trong từ nào đọc khác?",
+       "dung": "bike",
+       "sai": [
+        "fish",
+        "milk",
+        "sister"
+       ],
+       "giai": "“i” trong bike đọc /aɪ/, ba từ kia đọc /ɪ/.",
+       "en": "bike",
+       "nghia": "xe đạp (“i” đọc /aɪ/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “o” trong từ nào đọc khác?",
+       "dung": "home",
+       "sai": [
+        "stop",
+        "shop",
+        "clock"
+       ],
+       "giai": "“o” trong home đọc /əʊ/, ba từ kia đọc /ɒ/.",
+       "en": "home",
+       "nghia": "nhà (“o” đọc /əʊ/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “u” trong từ nào đọc khác?",
+       "dung": "music",
+       "sai": [
+        "sun",
+        "lunch",
+        "study"
+       ],
+       "giai": "“u” trong music đọc /juː/, ba từ kia đọc /ʌ/.",
+       "en": "music",
+       "nghia": "âm nhạc (“u” đọc /juː/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “e” trong từ nào đọc khác?",
+       "dung": "me",
+       "sai": [
+        "pen",
+        "red",
+        "help"
+       ],
+       "giai": "“e” trong me đọc /iː/, ba từ kia đọc /e/.",
+       "en": "me",
+       "nghia": "tôi (“e” đọc /iː/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “ea” trong từ nào đọc khác?",
+       "dung": "bread",
+       "sai": [
+        "teach",
+        "clean",
+        "meat"
+       ],
+       "giai": "“ea” trong bread đọc /e/, ba từ kia đọc /iː/.",
+       "en": "bread",
+       "nghia": "bánh mì (“ea” đọc /e/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “oo” trong từ nào đọc khác?",
+       "dung": "book",
+       "sai": [
+        "food",
+        "school",
+        "moon"
+       ],
+       "giai": "“oo” trong book đọc /ʊ/, ba từ kia đọc /uː/.",
+       "en": "book",
+       "nghia": "quyển sách (“oo” đọc /ʊ/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “ou” trong từ nào đọc khác?",
+       "dung": "young",
+       "sai": [
+        "house",
+        "loud",
+        "mouth"
+       ],
+       "giai": "“ou” trong young đọc /ʌ/, ba từ kia đọc /aʊ/.",
+       "en": "young",
+       "nghia": "trẻ (“ou” đọc /ʌ/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “ow” trong từ nào đọc khác?",
+       "dung": "snow",
+       "sai": [
+        "town",
+        "flower",
+        "brown"
+       ],
+       "giai": "“ow” trong snow đọc /əʊ/, ba từ kia đọc /aʊ/.",
+       "en": "snow",
+       "nghia": "tuyết (“ow” đọc /əʊ/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “a” trong từ nào đọc khác?",
+       "dung": "village",
+       "sai": [
+        "happy",
+        "carry",
+        "travel"
+       ],
+       "giai": "“a” trong village đọc /ɪ/, ba từ kia đọc /æ/.",
+       "en": "village",
+       "nghia": "ngôi làng (“a” đọc /ɪ/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “a” trong từ nào đọc khác?",
+       "dung": "ago",
+       "sai": [
+        "apple",
+        "angry",
+        "active"
+       ],
+       "giai": "“a” trong ago đọc /ə/, ba từ kia đọc /æ/.",
+       "en": "ago",
+       "nghia": "cách đây (“a” đọc /ə/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “i” trong từ nào đọc khác?",
+       "dung": "mind",
+       "sai": [
+        "window",
+        "dinner",
+        "listen"
+       ],
+       "giai": "“i” trong mind đọc /aɪ/, ba từ kia đọc /ɪ/.",
+       "en": "mind",
+       "nghia": "tâm trí (“i” đọc /aɪ/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “o” trong từ nào đọc khác?",
+       "dung": "mother",
+       "sai": [
+        "hobby",
+        "copy",
+        "holiday"
+       ],
+       "giai": "“o” trong mother đọc /ʌ/, ba từ kia đọc /ɒ/.",
+       "en": "mother",
+       "nghia": "mẹ (“o” đọc /ʌ/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “u” trong từ nào đọc khác?",
+       "dung": "put",
+       "sai": [
+        "bus",
+        "cut",
+        "much"
+       ],
+       "giai": "“u” trong put đọc /ʊ/, ba từ kia đọc /ʌ/.",
+       "en": "put",
+       "nghia": "đặt (“u” đọc /ʊ/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “ea” trong từ nào đọc khác?",
+       "dung": "great",
+       "sai": [
+        "head",
+        "weather",
+        "breakfast"
+       ],
+       "giai": "“ea” trong great đọc /eɪ/, ba từ kia đọc /e/.",
+       "en": "great",
+       "nghia": "tuyệt vời (“ea” đọc /eɪ/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “ai” trong từ nào đọc khác?",
+       "dung": "said",
+       "sai": [
+        "rain",
+        "train",
+        "wait"
+       ],
+       "giai": "“ai” trong said đọc /e/, ba từ kia đọc /eɪ/.",
+       "en": "said",
+       "nghia": "đã nói (“ai” đọc /e/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “a” trong từ nào đọc khác?",
+       "dung": "ball",
+       "sai": [
+        "late",
+        "name",
+        "table"
+       ],
+       "giai": "“a” trong ball đọc /ɔː/, ba từ kia đọc /eɪ/.",
+       "en": "ball",
+       "nghia": "quả bóng (“a” đọc /ɔː/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “e” trong từ nào đọc khác?",
+       "dung": "pretty",
+       "sai": [
+        "lesson",
+        "desk",
+        "spell"
+       ],
+       "giai": "“e” trong pretty đọc /ɪ/, ba từ kia đọc /e/.",
+       "en": "pretty",
+       "nghia": "xinh xắn (“e” đọc /ɪ/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “oo” trong từ nào đọc khác?",
+       "dung": "blood",
+       "sai": [
+        "foot",
+        "good",
+        "cook"
+       ],
+       "giai": "“oo” trong blood đọc /ʌ/, ba từ kia đọc /ʊ/.",
+       "en": "blood",
+       "nghia": "máu (“oo” đọc /ʌ/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “ie” trong từ nào đọc khác?",
+       "dung": "friend",
+       "sai": [
+        "field",
+        "piece",
+        "believe"
+       ],
+       "giai": "“ie” trong friend đọc /e/, ba từ kia đọc /iː/.",
+       "en": "friend",
+       "nghia": "bạn bè (“ie” đọc /e/)"
+      }
+     ]
+    },
+    {
+     "ten": "Phụ âm, âm câm",
+     "lt": [
+      "# Một chữ, nhiều cách đọc",
+      "| Chữ | Đọc | Khi nào, ví dụ",
+      "| **c** | /s/ | trước e, i, y: city",
+      "| **c** | /k/ | còn lại: cake",
+      "| **g** | /dʒ/ | hay gặp trước e, i, y: gym",
+      "| **g** | /ɡ/ | còn lại: game",
+      "| **ch** | /tʃ/ | chair",
+      "| **ch** | /k/ | school, chemistry",
+      "| **ch** | /ʃ/ | machine",
+      "| **th** | /θ/ | think, bath",
+      "| **th** | /ð/ | this, mother",
+      "| **s** | /s/ | sing",
+      "| **s** | /z/ | music",
+      "| **s** | /ʃ/ | sugar, sure",
+      "! **get, give, girl** vẫn đọc /ɡ/.",
+      "# Âm câm: có viết, không đọc",
+      "* **h**: hour, honest",
+      "* **k** trước n: know, knife",
+      "* **w** trước r: write, wrong",
+      "* **b** sau m: climb, comb",
+      "* **l**: walk, talk, half",
+      "* **t**: listen, castle",
+      "* **gh**: night, high",
+      "! **gh** đọc /f/: laugh, enough."
+     ],
+     "cau": [
+      {
+       "k": "am",
+       "q": "Chữ “c” trong từ nào đọc khác?",
+       "dung": "city",
+       "sai": [
+        "cake",
+        "cook",
+        "cut"
+       ],
+       "giai": "“c” trong city đọc /s/, ba từ kia đọc /k/.",
+       "en": "city",
+       "nghia": "thành phố (“c” đọc /s/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “g” trong từ nào đọc khác?",
+       "dung": "gym",
+       "sai": [
+        "game",
+        "goal",
+        "garden"
+       ],
+       "giai": "“g” trong gym đọc /dʒ/, ba từ kia đọc /ɡ/.",
+       "en": "gym",
+       "nghia": "phòng tập (“g” đọc /dʒ/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “ch” trong từ nào đọc khác?",
+       "dung": "school",
+       "sai": [
+        "chair",
+        "teach",
+        "lunch"
+       ],
+       "giai": "“ch” trong school đọc /k/, ba từ kia đọc /tʃ/.",
+       "en": "school",
+       "nghia": "trường học (“ch” đọc /k/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “ch” trong từ nào đọc khác?",
+       "dung": "machine",
+       "sai": [
+        "kitchen",
+        "cheap",
+        "cheese"
+       ],
+       "giai": "“ch” trong machine đọc /ʃ/, ba từ kia đọc /tʃ/.",
+       "en": "machine",
+       "nghia": "máy móc (“ch” đọc /ʃ/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “th” trong từ nào đọc khác?",
+       "dung": "this",
+       "sai": [
+        "think",
+        "month",
+        "thank"
+       ],
+       "giai": "“th” trong this đọc /ð/, ba từ kia đọc /θ/.",
+       "en": "this",
+       "nghia": "cái này (“th” đọc /ð/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “th” trong từ nào đọc khác?",
+       "dung": "bath",
+       "sai": [
+        "mother",
+        "weather",
+        "brother"
+       ],
+       "giai": "“th” trong bath đọc /θ/, ba từ kia đọc /ð/.",
+       "en": "bath",
+       "nghia": "bồn tắm (“th” đọc /θ/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “h” trong từ nào đọc khác?",
+       "dung": "hour",
+       "sai": [
+        "house",
+        "happy",
+        "hand"
+       ],
+       "giai": "“h” trong hour câm, ba từ kia đọc /h/.",
+       "en": "hour",
+       "nghia": "giờ (“h” câm)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “k” trong từ nào đọc khác?",
+       "dung": "know",
+       "sai": [
+        "kite",
+        "milk",
+        "speak"
+       ],
+       "giai": "“k” trong know câm, ba từ kia đọc /k/.",
+       "en": "know",
+       "nghia": "biết (“k” câm)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “w” trong từ nào đọc khác?",
+       "dung": "write",
+       "sai": [
+        "wait",
+        "water",
+        "winter"
+       ],
+       "giai": "“w” trong write câm, ba từ kia đọc /w/.",
+       "en": "write",
+       "nghia": "viết (“w” câm)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “b” trong từ nào đọc khác?",
+       "dung": "climb",
+       "sai": [
+        "table",
+        "number",
+        "about"
+       ],
+       "giai": "“b” trong climb câm, ba từ kia đọc /b/.",
+       "en": "climb",
+       "nghia": "leo trèo (“b” câm)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “l” trong từ nào đọc khác?",
+       "dung": "walk",
+       "sai": [
+        "help",
+        "milk",
+        "cold"
+       ],
+       "giai": "“l” trong walk câm, ba từ kia đọc /l/.",
+       "en": "walk",
+       "nghia": "đi bộ (“l” câm)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “t” trong từ nào đọc khác?",
+       "dung": "listen",
+       "sai": [
+        "winter",
+        "sister",
+        "after"
+       ],
+       "giai": "“t” trong listen câm, ba từ kia đọc /t/.",
+       "en": "listen",
+       "nghia": "nghe (“t” câm)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “s” trong từ nào đọc khác?",
+       "dung": "sugar",
+       "sai": [
+        "sing",
+        "sport",
+        "soup"
+       ],
+       "giai": "“s” trong sugar đọc /ʃ/, ba từ kia đọc /s/.",
+       "en": "sugar",
+       "nghia": "đường (“s” đọc /ʃ/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “s” trong từ nào đọc khác?",
+       "dung": "music",
+       "sai": [
+        "basic",
+        "person",
+        "taste"
+       ],
+       "giai": "“s” trong music đọc /z/, ba từ kia đọc /s/.",
+       "en": "music",
+       "nghia": "âm nhạc (“s” đọc /z/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “gh” trong từ nào đọc khác?",
+       "dung": "laugh",
+       "sai": [
+        "night",
+        "high",
+        "daughter"
+       ],
+       "giai": "“gh” trong laugh đọc /f/, ba từ kia câm.",
+       "en": "laugh",
+       "nghia": "cười (“gh” đọc /f/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “ch” trong từ nào đọc khác?",
+       "dung": "chemistry",
+       "sai": [
+        "change",
+        "children",
+        "choose"
+       ],
+       "giai": "“ch” trong chemistry đọc /k/, ba từ kia đọc /tʃ/.",
+       "en": "chemistry",
+       "nghia": "hóa học (“ch” đọc /k/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “c” trong từ nào đọc khác?",
+       "dung": "ocean",
+       "sai": [
+        "dance",
+        "face",
+        "pencil"
+       ],
+       "giai": "“c” trong ocean đọc /ʃ/, ba từ kia đọc /s/.",
+       "en": "ocean",
+       "nghia": "đại dương (“c” đọc /ʃ/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “g” trong từ nào đọc khác?",
+       "dung": "get",
+       "sai": [
+        "general",
+        "village",
+        "orange"
+       ],
+       "giai": "“g” trong get đọc /ɡ/, ba từ kia đọc /dʒ/.",
+       "en": "get",
+       "nghia": "lấy (“g” đọc /ɡ/)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “h” trong từ nào đọc khác?",
+       "dung": "honest",
+       "sai": [
+        "hotel",
+        "behind",
+        "perhaps"
+       ],
+       "giai": "“h” trong honest câm, ba từ kia đọc /h/.",
+       "en": "honest",
+       "nghia": "thật thà (“h” câm)"
+      },
+      {
+       "k": "am",
+       "q": "Chữ “x” trong từ nào đọc khác?",
+       "dung": "exam",
+       "sai": [
+        "box",
+        "next",
+        "taxi"
+       ],
+       "giai": "“x” trong exam đọc /ɡz/, ba từ kia đọc /ks/.",
+       "en": "exam",
+       "nghia": "kỳ thi (“x” đọc /ɡz/)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

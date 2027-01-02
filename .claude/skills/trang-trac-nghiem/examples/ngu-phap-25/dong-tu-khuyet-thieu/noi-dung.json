@@ -1,0 +1,467 @@
+{
+ "tieu_de": "Chuyên đề 10: Động từ khuyết thiếu",
+ "h1": "Động từ khuyết thiếu",
+ "mo_ta": "Trang luyện Động từ khuyết thiếu (Modal Verbs) với 30 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd10_modal_verbs_v3",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi dựa trên tài liệu “động từ khuyết thiếu.docx” của chủ trang, đã soát, sửa lại và viết thêm câu mới.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Động từ khuyết thiếu",
+   "phu": "Chuyên đề 10",
+   "tranh": "nghe-nghiep",
+   "mau": "do",
+   "phan": [
+    {
+     "ten": "Tổng hợp",
+     "lt": [
+      "# Công thức chung",
+      "= Động từ khuyết thiếu + **Vo**",
+      "# Bắt buộc",
+      "* **must**: phải (tự thấy cần)",
+      "* **have to**: phải (do luật, quy định)",
+      "# Cấm",
+      "* **mustn’t**: không được phép",
+      "# Không cần",
+      "= **don’t have to** + Vo",
+      "= = **don’t need to** + Vo",
+      "= = **needn’t** + Vo",
+      "# Khuyên",
+      "* **should = ought to**: nên",
+      "* **had better**: nên (nếu không sẽ có hậu quả)",
+      "* **shouldn’t = ought not to**: không nên",
+      "* **had better not**: không nên",
+      "# Khả năng",
+      "* **can = be able to**: có thể",
+      "* **could**: đã có thể",
+      "* **may / might**: có lẽ",
+      "# Đề nghị, xin phép",
+      "* **will**: sẽ, để tôi … cho",
+      "* **may**: có thể (xin phép)",
+      "= **May** + I + Vo?",
+      "# Mời, nhờ lịch sự",
+      "= **Would you mind** + **V-ing**?",
+      "> Bạn có phiền …?",
+      "= **Would you like/love** + **to Vo**?",
+      "> Bạn có muốn …?"
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "You ______ touch that electric wire; it is very dangerous!",
+       "dung": "mustn’t",
+       "sai": [
+        "have to",
+        "needn’t",
+        "don’t have to"
+       ],
+       "giai": "Cấm đoán vì nguy hiểm → mustn’t (không được phép).",
+       "en": "You mustn’t touch that electric wire; it is very dangerous!",
+       "nghia": "Bạn không được chạm vào dây điện đó, rất nguy hiểm!"
+      },
+      {
+       "k": "nb",
+       "q": "Tomorrow is Sunday, so I ______ wake up early.",
+       "dung": "don’t have to",
+       "sai": [
+        "must",
+        "mustn’t",
+        "can’t"
+       ],
+       "giai": "Không cần thiết phải làm → don’t have to.",
+       "en": "Tomorrow is Sunday, so I don’t have to wake up early.",
+       "nghia": "Mai là Chủ nhật nên tôi không cần dậy sớm."
+      },
+      {
+       "k": "nb",
+       "q": "All drivers ______ stop when the traffic light turns red.",
+       "dung": "have to",
+       "sai": [
+        "don’t need to",
+        "needn’t",
+        "mustn’t"
+       ],
+       "giai": "Bắt buộc do luật lệ / ngoại cảnh → have to.",
+       "en": "All drivers have to stop when the traffic light turns red.",
+       "nghia": "Mọi tài xế phải dừng lại khi đèn chuyển đỏ."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn cụm từ đồng nghĩa với “needn’t go”:",
+       "dung": "don’t have to go",
+       "sai": [
+        "shouldn’t go",
+        "mustn’t go",
+        "can’t go"
+       ],
+       "giai": "needn’t Vo = don’t need to Vo = don’t have to Vo.",
+       "en": "You don’t have to go.",
+       "nghia": "Bạn không cần phải đi."
+      },
+      {
+       "k": "nb",
+       "q": "Students ______ bring phones into the exam room.",
+       "dung": "mustn’t",
+       "sai": [
+        "needn’t",
+        "don’t have to",
+        "have to"
+       ],
+       "giai": "Quy định cấm → mustn’t.",
+       "en": "Students mustn’t bring phones into the exam room.",
+       "nghia": "Học sinh không được mang điện thoại vào phòng thi."
+      },
+      {
+       "k": "nb",
+       "q": "You ______ buy any more milk; there are three bottles in the fridge.",
+       "dung": "needn’t",
+       "sai": [
+        "have to",
+        "must",
+        "needn’t to"
+       ],
+       "giai": "Không cần mua thêm → needn’t + Vo.",
+       "en": "You needn’t buy any more milk; there are three bottles in the fridge.",
+       "nghia": "Bạn không cần mua thêm sữa, trong tủ lạnh có ba chai rồi."
+      },
+      {
+       "k": "nb",
+       "q": "I ______ study harder for my final exam next week.",
+       "dung": "must",
+       "sai": [
+        "don’t have to",
+        "needn’t",
+        "mustn’t"
+       ],
+       "giai": "Cảm thấy tự bản thân cần thiết → must.",
+       "en": "I must study harder for my final exam next week.",
+       "nghia": "Tôi phải học chăm hơn cho kỳ thi cuối kỳ tuần sau."
+      },
+      {
+       "k": "nb",
+       "q": "You ______ pay to enter the museum; admission is free today.",
+       "dung": "don’t need to",
+       "sai": [
+        "mustn’t",
+        "have to",
+        "must"
+       ],
+       "giai": "Miễn phí → không cần trả tiền → don’t need to.",
+       "en": "You don’t need to pay to enter the museum; admission is free today.",
+       "nghia": "Bạn không cần trả tiền vào bảo tàng, hôm nay miễn phí."
+      },
+      {
+       "k": "nb",
+       "q": "She ______ wear a uniform at her company because it’s the rule.",
+       "dung": "has to",
+       "sai": [
+        "don’t have to",
+        "mustn’t",
+        "needn’t"
+       ],
+       "giai": "Chủ ngữ She + quy định công ty → has to.",
+       "en": "She has to wear a uniform at her company because it’s the rule.",
+       "nghia": "Cô ấy phải mặc đồng phục ở công ty vì đó là quy định."
+      },
+      {
+       "k": "hoi",
+       "q": "Sau động từ khuyết thiếu luôn là dạng động từ nào?",
+       "dung": "Vo (nguyên mẫu)",
+       "sai": [
+        "V-ing",
+        "to Vo",
+        "V3/Ved"
+       ],
+       "giai": "Quy tắc chung: Modal verb + Vo.",
+       "en": "You must stop here.",
+       "nghia": "Bạn phải dừng ở đây. (must + stop)"
+      },
+      {
+       "k": "nb",
+       "q": "You look tired.\nYou had better ______ a rest.",
+       "dung": "take",
+       "sai": [
+        "took",
+        "to take",
+        "taking"
+       ],
+       "giai": "had better + Vo (= should / ought to).",
+       "en": "You look tired. You had better take a rest.",
+       "nghia": "Trông bạn mệt quá. Bạn nên nghỉ ngơi đi."
+      },
+      {
+       "k": "nb",
+       "q": "When I was five years old, I ______ swim very fast.",
+       "dung": "could",
+       "sai": [
+        "may",
+        "should",
+        "can"
+       ],
+       "giai": "Khả năng trong quá khứ → could.",
+       "en": "When I was five years old, I could swim very fast.",
+       "nghia": "Lúc năm tuổi, tôi có thể bơi rất nhanh."
+      },
+      {
+       "k": "nb",
+       "q": "She is ______ solve this difficult math problem.",
+       "dung": "able to",
+       "sai": [
+        "can",
+        "may",
+        "should"
+       ],
+       "giai": "Sau is (to be) dùng able to (= can).",
+       "en": "She is able to solve this difficult math problem.",
+       "nghia": "Cô ấy có thể giải bài toán khó này."
+      },
+      {
+       "k": "nb",
+       "q": "You ______ stay up too late before the exam.",
+       "dung": "ought not to",
+       "sai": [
+        "are able to",
+        "ought to",
+        "able to"
+       ],
+       "giai": "Lời khuyên phủ định: ought not to + Vo.",
+       "en": "You ought not to stay up too late before the exam.",
+       "nghia": "Bạn không nên thức quá khuya trước kỳ thi."
+      },
+      {
+       "k": "nb",
+       "q": "______ I borrow your dictionary for a minute?",
+       "dung": "May",
+       "sai": [
+        "Able",
+        "Ought",
+        "Had better"
+       ],
+       "giai": "Xin phép lịch sự → dùng May.",
+       "en": "May I borrow your dictionary for a minute?",
+       "nghia": "Cho tôi mượn từ điển của bạn một lát được không?"
+      },
+      {
+       "k": "nb",
+       "q": "It looks cloudy.\nIt ______ rain later this afternoon.",
+       "dung": "may",
+       "sai": [
+        "should to",
+        "ought",
+        "mustn’t"
+       ],
+       "giai": "Dự đoán có lẽ sẽ xảy ra → may.",
+       "en": "It looks cloudy. It may rain later this afternoon.",
+       "nghia": "Trời nhiều mây. Chiều nay có thể sẽ mưa."
+      },
+      {
+       "k": "nb",
+       "q": "You ______ eat more vegetables to stay healthy.",
+       "dung": "should",
+       "sai": [
+        "should to",
+        "might to",
+        "ought"
+       ],
+       "giai": "Lời khuyên: should + Vo (không có to).",
+       "en": "You should eat more vegetables to stay healthy.",
+       "nghia": "Bạn nên ăn nhiều rau hơn để khỏe mạnh."
+      },
+      {
+       "k": "nb",
+       "q": "He said he ______ come to the party, but he wasn’t sure.",
+       "dung": "might",
+       "sai": [
+        "may",
+        "will",
+        "can"
+       ],
+       "giai": "Trong ngữ cảnh quá khứ (said, wasn’t sure), may lùi thành might.",
+       "en": "He said he might come to the party, but he wasn’t sure.",
+       "nghia": "Anh ấy nói có thể sẽ đến bữa tiệc, nhưng chưa chắc."
+      },
+      {
+       "k": "nb",
+       "q": "We ______ visit Grandma this weekend; she misses us.",
+       "dung": "ought to",
+       "sai": [
+        "able to",
+        "ought",
+        "should to"
+       ],
+       "giai": "ought to + Vo (= should + Vo).",
+       "en": "We ought to visit Grandma this weekend; she misses us.",
+       "nghia": "Cuối tuần này chúng ta nên đi thăm bà, bà nhớ chúng ta."
+      },
+      {
+       "k": "nb",
+       "q": "My brother ______ speak three languages fluently.",
+       "dung": "can",
+       "sai": [
+        "is able",
+        "may to",
+        "ought"
+       ],
+       "giai": "Khả năng ở hiện tại: can + Vo.",
+       "en": "My brother can speak three languages fluently.",
+       "nghia": "Anh tôi nói trôi chảy được ba thứ tiếng."
+      },
+      {
+       "k": "nb",
+       "q": "Would you mind ______ the window?\nIt’s very hot in here.",
+       "dung": "opening",
+       "sai": [
+        "opened",
+        "open",
+        "to open"
+       ],
+       "giai": "Would you mind + V-ing?",
+       "en": "Would you mind opening the window? It’s very hot in here.",
+       "nghia": "Bạn mở cửa sổ giúp được không? Ở đây nóng quá."
+      },
+      {
+       "k": "nb",
+       "q": "Would you like ______ to the cinema with us tonight?",
+       "dung": "to go",
+       "sai": [
+        "going",
+        "go",
+        "went"
+       ],
+       "giai": "Would you like / love + to Vo?",
+       "en": "Would you like to go to the cinema with us tonight?",
+       "nghia": "Tối nay bạn muốn đi xem phim với chúng tôi không?"
+      },
+      {
+       "k": "nb",
+       "q": "______ you mind turning down the music a bit?",
+       "dung": "Would",
+       "sai": [
+        "Can",
+        "Are",
+        "Should"
+       ],
+       "giai": "Cấu trúc chuẩn: Would you mind + V-ing?",
+       "en": "Would you mind turning down the music a bit?",
+       "nghia": "Bạn vặn nhỏ nhạc một chút được không?"
+      },
+      {
+       "k": "nb",
+       "q": "Would you love ______ a cup of hot tea?",
+       "dung": "to have",
+       "sai": [
+        "had",
+        "have",
+        "having"
+       ],
+       "giai": "Would you love + to Vo?",
+       "en": "Would you love to have a cup of hot tea?",
+       "nghia": "Bạn có muốn uống một tách trà nóng không?"
+      },
+      {
+       "k": "hoi",
+       "q": "Trong câu sau, will mang nghĩa:\nI’ll help you with your homework.",
+       "dung": "Lời đề nghị giúp đỡ",
+       "sai": [
+        "Cấm đoán",
+        "Khả năng quá khứ",
+        "Không cần thiết"
+       ],
+       "giai": "will dùng để diễn đạt sự sẵn lòng / lời đề nghị.",
+       "en": "I’ll help you with your homework.",
+       "nghia": "Để tôi giúp bạn làm bài tập."
+      },
+      {
+       "k": "nb",
+       "q": "Would you mind ______ smoking in this area?",
+       "dung": "stopping",
+       "sai": [
+        "to stop",
+        "stopped",
+        "stop"
+       ],
+       "giai": "Sau Would you mind luôn là V-ing.",
+       "en": "Would you mind stopping smoking in this area?",
+       "nghia": "Bạn vui lòng không hút thuốc ở khu vực này được không?"
+      },
+      {
+       "k": "nb",
+       "q": "Would you like ______ us for dinner on Friday?",
+       "dung": "to join",
+       "sai": [
+        "joining",
+        "joined",
+        "join"
+       ],
+       "giai": "Sau Would you like dùng to Vo.",
+       "en": "Would you like to join us for dinner on Friday?",
+       "nghia": "Bạn có muốn ăn tối với chúng tôi vào thứ Sáu không?"
+      },
+      {
+       "k": "nb",
+       "q": "She promised she ______ call me when she arrived.",
+       "dung": "would",
+       "sai": [
+        "can",
+        "will",
+        "may"
+       ],
+       "giai": "Quá khứ của will (sau promised) là would.",
+       "en": "She promised she would call me when she arrived.",
+       "nghia": "Cô ấy hứa sẽ gọi cho tôi khi đến nơi."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu nhờ vả ĐÚNG ngữ pháp:",
+       "dung": "Would you mind closing the door?",
+       "sai": [
+        "Would you mind close the door?",
+        "Would you mind to close the door?",
+        "Would you like closing the door?"
+       ],
+       "giai": "Would you mind + V-ing là cấu trúc đúng.",
+       "en": "Would you mind closing the door?",
+       "nghia": "Bạn đóng cửa giúp được không?"
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu mời ĐÚNG ngữ pháp:",
+       "dung": "Would you like to go out?",
+       "sai": [
+        "Would you love going out?",
+        "Would you mind to go out?",
+        "Would you like going out?"
+       ],
+       "giai": "Would you like/love + to Vo? là cấu trúc đúng.",
+       "en": "Would you like to go out?",
+       "nghia": "Bạn có muốn đi chơi không?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

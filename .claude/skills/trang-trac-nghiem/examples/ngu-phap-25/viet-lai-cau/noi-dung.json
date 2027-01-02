@@ -1,0 +1,610 @@
+{
+ "tieu_de": "Chuyên đề 24: Viết lại câu, dựng câu",
+ "h1": "Viết lại câu, dựng câu",
+ "mo_ta": "Trang luyện sentence transformation vào 10 với 40 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd24_viet_lai_cau_v1",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi soạn mới cho trang này, theo các dạng câu của đề thi vào lớp 10 môn Tiếng Anh, Hà Nội, năm 2026.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Viết lại câu, dựng câu",
+   "phu": "Chuyên đề 24",
+   "tranh": "but-vo",
+   "mau": "cham",
+   "phan": [
+    {
+     "ten": "Câu cùng nghĩa",
+     "lt": [
+      "# Các cặp câu cùng nghĩa",
+      "| Câu gốc | Viết lại",
+      "| A hơn B | B **not as … as** A",
+      "| so … that … can’t | **too** … to Vo",
+      "| because + S + V | **because of** + N/V-ing",
+      "| although + S + V | **despite** + N/V-ing",
+      "| It takes … to Vo | **spend** … V-ing",
+      "| started … ago | **have/has + V3** … for",
+      "| It’s a pity | **I wish** + lùi thì",
+      "| Vo … or … | **If … don’t** …",
+      "| no … taller than | **the tallest**",
+      "| V-ing + is + adj | **It is** + adj + to Vo",
+      "| mustn’t | **not allowed to**",
+      "~ Từ lời nói",
+      "| Lời nói | Viết lại",
+      "| Don’t forget to … | **remind** sb to Vo",
+      "| Let’s … | **suggest** + V-ing",
+      "| You should … | **advise** sb to Vo",
+      "~ Cách làm",
+      "* Loại câu **sai ngữ pháp**",
+      "* Loại câu **khác nghĩa**"
+     ],
+     "cau": [
+      {
+       "k": "vl",
+       "q": "Lan is taller than Mai.",
+       "dung": "Mai is not as tall as Lan.",
+       "sai": [
+        "Mai is as tall as Lan.",
+        "Lan is not as tall as Mai.",
+        "Mai is taller than Lan."
+       ],
+       "giai": "A hơn B = B không bằng A.",
+       "en": "Mai is not as tall as Lan.",
+       "nghia": "Mai không cao bằng Lan."
+      },
+      {
+       "k": "vl",
+       "q": "Nam runs faster than Ba.",
+       "dung": "Ba runs more slowly than Nam.",
+       "sai": [
+        "Ba runs more slower than Nam.",
+        "Ba runs slow than Nam.",
+        "Nam runs more slowly than Ba."
+       ],
+       "giai": "Đổi vế thì dùng từ trái nghĩa: faster → more slowly.",
+       "en": "Ba runs more slowly than Nam.",
+       "nghia": "Ba chạy chậm hơn Nam."
+      },
+      {
+       "k": "vl",
+       "q": "“Don’t forget to lock the door,” Mom said.",
+       "dung": "Mom reminded me to lock the door.",
+       "sai": [
+        "Mom reminded me locking the door.",
+        "Mom reminded me lock the door.",
+        "Mom told me not to lock the door."
+       ],
+       "giai": "Don’t forget to … → remind + sb + to Vo.",
+       "en": "Mom reminded me to lock the door.",
+       "nghia": "Mẹ nhắc tôi khóa cửa."
+      },
+      {
+       "k": "vl",
+       "q": "“Let’s play chess,” said Tom.",
+       "dung": "Tom suggested playing chess.",
+       "sai": [
+        "Tom suggested to play chess.",
+        "Tom asked playing chess.",
+        "Tom suggested play chess."
+       ],
+       "giai": "Let’s + Vo → suggest + V-ing.",
+       "en": "Tom suggested playing chess.",
+       "nghia": "Tom rủ chơi cờ."
+      },
+      {
+       "k": "vl",
+       "q": "Because it rained, we stayed at home.",
+       "dung": "We stayed at home because of the rain.",
+       "sai": [
+        "We stayed at home because the rain.",
+        "We stayed at home despite the rain.",
+        "We stayed at home because of it rained."
+       ],
+       "giai": "because + S + V = because of + N.",
+       "en": "We stayed at home because of the rain.",
+       "nghia": "Chúng tôi ở nhà vì trời mưa."
+      },
+      {
+       "k": "vl",
+       "q": "Although he was tired, he kept working.",
+       "dung": "Despite being tired, he kept working.",
+       "sai": [
+        "Despite he was tired, he kept working.",
+        "Because he was tired, he kept working.",
+        "Despite tired, he kept working."
+       ],
+       "giai": "although + S + V = despite + V-ing.",
+       "en": "Despite being tired, he kept working.",
+       "nghia": "Mặc dù mệt, anh ấy vẫn làm việc tiếp."
+      },
+      {
+       "k": "vl",
+       "q": "The box is so heavy that I can’t lift it.",
+       "dung": "The box is too heavy for me to lift.",
+       "sai": [
+        "The box is too heavy for me to lift it.",
+        "The box is not heavy enough to lift.",
+        "The box is so heavy for me to lift."
+       ],
+       "giai": "so … that … can’t = too … to Vo, bỏ it.",
+       "en": "The box is too heavy for me to lift.",
+       "nghia": "Cái hộp quá nặng, tôi không nhấc được."
+      },
+      {
+       "k": "vl",
+       "q": "I started living here five years ago.",
+       "dung": "I have lived here for five years.",
+       "sai": [
+        "I have lived here since five years.",
+        "I have lived here five years ago.",
+        "I live here for five years."
+       ],
+       "giai": "started + V-ing + ago = HTHT + for.",
+       "en": "I have lived here for five years.",
+       "nghia": "Tôi sống ở đây được năm năm."
+      },
+      {
+       "k": "vl",
+       "q": "I don’t have a bike, so I can’t go there.",
+       "dung": "If I had a bike, I could go there.",
+       "sai": [
+        "If I have a bike, I can go there.",
+        "If I had a bike, I can go there.",
+        "If I don’t have a bike, I could go there."
+       ],
+       "giai": "Trái với hiện tại → loại 2, đổi phủ định thành khẳng định.",
+       "en": "If I had a bike, I could go there.",
+       "nghia": "Nếu có xe đạp, tôi đã có thể đến đó."
+      },
+      {
+       "k": "vl",
+       "q": "Study hard or you will fail.",
+       "dung": "If you don’t study hard, you will fail.",
+       "sai": [
+        "If you study hard, you will fail.",
+        "Unless you don’t study hard, you will fail.",
+        "If you didn’t study hard, you will fail."
+       ],
+       "giai": "Vo … or … = If you don’t …",
+       "en": "If you don’t study hard, you will fail.",
+       "nghia": "Nếu không học chăm, bạn sẽ trượt."
+      },
+      {
+       "k": "vl",
+       "q": "It’s a pity I can’t swim.",
+       "dung": "I wish I could swim.",
+       "sai": [
+        "I wish I can swim.",
+        "I wish I could swam.",
+        "I wish I can’t swim."
+       ],
+       "giai": "Tiếc ở hiện tại → wish + could + Vo.",
+       "en": "I wish I could swim.",
+       "nghia": "Tôi ước mình biết bơi."
+      },
+      {
+       "k": "vl",
+       "q": "Reading books is interesting.",
+       "dung": "It is interesting to read books.",
+       "sai": [
+        "It is interesting read books.",
+        "It is interested to read books.",
+        "It is interesting reads books."
+       ],
+       "giai": "V-ing + is + adj = It is + adj + to Vo.",
+       "en": "It is interesting to read books.",
+       "nghia": "Đọc sách rất thú vị."
+      },
+      {
+       "k": "vl",
+       "q": "It took me two hours to do the test.",
+       "dung": "I spent two hours doing the test.",
+       "sai": [
+        "I spent two hours to do the test.",
+        "I spent two hours do the test.",
+        "I spend two hours doing the test."
+       ],
+       "giai": "It takes … to Vo = spend … V-ing.",
+       "en": "I spent two hours doing the test.",
+       "nghia": "Tôi mất hai tiếng làm bài kiểm tra."
+      },
+      {
+       "k": "vl",
+       "q": "My father smoked before, but now he doesn’t.",
+       "dung": "My father used to smoke.",
+       "sai": [
+        "My father is used to smoking.",
+        "My father used to smoking.",
+        "My father didn’t use to smoke."
+       ],
+       "giai": "Đã từng, nay không còn → used to + Vo.",
+       "en": "My father used to smoke.",
+       "nghia": "Bố tôi từng hút thuốc."
+      },
+      {
+       "k": "vl",
+       "q": "No student in my class is taller than Nam.",
+       "dung": "Nam is the tallest student in my class.",
+       "sai": [
+        "Nam is taller student in my class.",
+        "Nam is the taller student in my class.",
+        "Nam isn’t the tallest student in my class."
+       ],
+       "giai": "Không ai hơn = nhất.",
+       "en": "Nam is the tallest student in my class.",
+       "nghia": "Nam là học sinh cao nhất lớp tôi."
+      },
+      {
+       "k": "vl",
+       "q": "“Where do you live?” she asked me.",
+       "dung": "She asked me where I lived.",
+       "sai": [
+        "She asked me where did I live.",
+        "She asked me where do you live.",
+        "She asked me where lived I."
+       ],
+       "giai": "Đổi ngôi you → I, lùi thì live → lived, bỏ do.",
+       "en": "She asked me where I lived.",
+       "nghia": "Cô ấy hỏi tôi sống ở đâu."
+      },
+      {
+       "k": "vl",
+       "q": "I have never seen such a beautiful beach.",
+       "dung": "It is the most beautiful beach I have ever seen.",
+       "sai": [
+        "It is the more beautiful beach I have ever seen.",
+        "It is a beautiful beach I have never seen.",
+        "It is the most beautiful beach I never saw."
+       ],
+       "giai": "Chưa từng … như vậy = nhất … từng.",
+       "en": "It is the most beautiful beach I have ever seen.",
+       "nghia": "Đó là bãi biển đẹp nhất tôi từng thấy."
+      },
+      {
+       "k": "vl",
+       "q": "As he grows older, he becomes wiser.",
+       "dung": "The older he grows, the wiser he becomes.",
+       "sai": [
+        "The more old he grows, the wiser he becomes.",
+        "The older he grows, the wise he becomes.",
+        "Older he grows, wiser he becomes."
+       ],
+       "giai": "Càng … càng …: the + so sánh hơn ở cả hai vế.",
+       "en": "The older he grows, the wiser he becomes.",
+       "nghia": "Càng lớn tuổi, ông ấy càng khôn ngoan."
+      },
+      {
+       "k": "vl",
+       "q": "She cooks well.",
+       "dung": "She is a good cook.",
+       "sai": [
+        "She is a well cook.",
+        "She is a good cooker.",
+        "She cooks good."
+       ],
+       "giai": "V + adv = be + a + adj + N. cook: người nấu, cooker: cái bếp.",
+       "en": "She is a good cook.",
+       "nghia": "Cô ấy nấu ăn giỏi."
+      },
+      {
+       "k": "vl",
+       "q": "You must not park here.",
+       "dung": "You are not allowed to park here.",
+       "sai": [
+        "You are allowed to park here.",
+        "You don’t have to park here.",
+        "You don’t need to park here."
+       ],
+       "giai": "mustn’t = be not allowed to: không được phép.",
+       "en": "You are not allowed to park here.",
+       "nghia": "Bạn không được phép đỗ xe ở đây."
+      }
+     ]
+    },
+    {
+     "ten": "Dựng câu từ gợi ý",
+     "lt": [
+      "# Các bước dựng câu",
+      "* Tìm **chủ ngữ** và **động từ chính**",
+      "* Chọn **thì** theo dấu hiệu thời gian",
+      "* Chia động từ theo **số ít, số nhiều**",
+      "* Thêm **mạo từ, giới từ** còn thiếu",
+      "* Kiểm tra **cấu trúc** của động từ",
+      "- She / like / read. → She likes reading. | Cô ấy thích đọc sách.",
+      "# Lỗi hay gặp trong đáp án sai",
+      "* Thiếu **-s/-es**",
+      "* Thiếu **a/an/the**",
+      "* Nhầm **to Vo** với **V-ing**",
+      "* Dùng **although** với **but**",
+      "* Thừa **it, him, there** trong mệnh đề quan hệ",
+      "* Nhầm **fewer** với **less**"
+     ],
+     "cau": [
+      {
+       "k": "gy",
+       "q": "She / enjoy / listen / music.",
+       "dung": "She enjoys listening to music.",
+       "sai": [
+        "She enjoys listening music.",
+        "She enjoys to listen to music.",
+        "She enjoy listening to music."
+       ],
+       "giai": "enjoy + V-ing, listen to.",
+       "en": "She enjoys listening to music.",
+       "nghia": "Cô ấy thích nghe nhạc."
+      },
+      {
+       "k": "gy",
+       "q": "I / not see / him / since / last week.",
+       "dung": "I haven’t seen him since last week.",
+       "sai": [
+        "I didn’t see him since last week.",
+        "I don’t see him since last week.",
+        "I haven’t saw him since last week."
+       ],
+       "giai": "since → HTHT: haven’t + V3.",
+       "en": "I haven’t seen him since last week.",
+       "nghia": "Tôi chưa gặp anh ấy từ tuần trước."
+      },
+      {
+       "k": "gy",
+       "q": "The book / I / buy / yesterday / be / good.",
+       "dung": "The book I bought yesterday is good.",
+       "sai": [
+        "The book I buy yesterday is good.",
+        "The book I bought it yesterday is good.",
+        "The book I bought yesterday are good."
+       ],
+       "giai": "Bỏ it, chủ ngữ The book → is.",
+       "en": "The book I bought yesterday is good.",
+       "nghia": "Quyển sách tôi mua hôm qua rất hay."
+      },
+      {
+       "k": "gy",
+       "q": "It / take / me / an hour / cook / dinner.",
+       "dung": "It takes me an hour to cook dinner.",
+       "sai": [
+        "It takes me an hour cooking dinner.",
+        "It take me an hour to cook dinner.",
+        "It takes me an hour cook dinner."
+       ],
+       "giai": "It takes + sb + thời gian + to Vo.",
+       "en": "It takes me an hour to cook dinner.",
+       "nghia": "Tôi mất một tiếng để nấu bữa tối."
+      },
+      {
+       "k": "gy",
+       "q": "If / it / rain / tomorrow / we / stay / home.",
+       "dung": "If it rains tomorrow, we will stay at home.",
+       "sai": [
+        "If it will rain tomorrow, we stay at home.",
+        "If it rain tomorrow, we will stay at home.",
+        "If it rained tomorrow, we will stay at home."
+       ],
+       "giai": "Loại 1: If + HTĐ, will + Vo.",
+       "en": "If it rains tomorrow, we will stay at home.",
+       "nghia": "Nếu mai mưa, chúng tôi sẽ ở nhà."
+      },
+      {
+       "k": "gy",
+       "q": "My house / be / near / school / than / yours.",
+       "dung": "My house is nearer to school than yours.",
+       "sai": [
+        "My house is more near school than yours.",
+        "My house is nearest to school than yours.",
+        "My house is near to school than yours."
+       ],
+       "giai": "than → so sánh hơn: nearer.",
+       "en": "My house is nearer to school than yours.",
+       "nghia": "Nhà tôi gần trường hơn nhà bạn."
+      },
+      {
+       "k": "gy",
+       "q": "They / build / this school / 10 years ago.",
+       "dung": "They built this school 10 years ago.",
+       "sai": [
+        "They have built this school 10 years ago.",
+        "They build this school 10 years ago.",
+        "They were built this school 10 years ago."
+       ],
+       "giai": "ago → QKĐ: built.",
+       "en": "They built this school 10 years ago.",
+       "nghia": "Họ xây trường này 10 năm trước."
+      },
+      {
+       "k": "gy",
+       "q": "She / be / tired / so / she / go / bed / early.",
+       "dung": "She was tired, so she went to bed early.",
+       "sai": [
+        "She was tired, so she goes to bed early.",
+        "She was tired, so she go to bed early.",
+        "She was tire, so she went to bed early."
+       ],
+       "giai": "Hai vế cùng thì quá khứ, go to bed.",
+       "en": "She was tired, so she went to bed early.",
+       "nghia": "Cô ấy mệt nên đi ngủ sớm."
+      },
+      {
+       "k": "gy",
+       "q": "My teacher / encourage / us / read / more.",
+       "dung": "My teacher encourages us to read more.",
+       "sai": [
+        "My teacher encourages us reading more.",
+        "My teacher encourages us read more.",
+        "My teacher encourage us to read more."
+       ],
+       "giai": "encourage + sb + to Vo.",
+       "en": "My teacher encourages us to read more.",
+       "nghia": "Cô giáo khuyến khích chúng tôi đọc nhiều hơn."
+      },
+      {
+       "k": "gy",
+       "q": "The girl / whose / father / be / doctor / be / my friend.",
+       "dung": "The girl whose father is a doctor is my friend.",
+       "sai": [
+        "The girl whose father is doctor is my friend.",
+        "The girl whose is father a doctor is my friend.",
+        "The girl whose father is a doctor are my friend."
+       ],
+       "giai": "whose + N, a + nghề nghiệp, The girl → is.",
+       "en": "The girl whose father is a doctor is my friend.",
+       "nghia": "Bạn gái có bố là bác sĩ là bạn của tôi."
+      },
+      {
+       "k": "gy",
+       "q": "What / beautiful / day!",
+       "dung": "What a beautiful day!",
+       "sai": [
+        "What beautiful day!",
+        "What beautiful a day!",
+        "What an beautiful day!"
+       ],
+       "giai": "What + a/an + adj + N!",
+       "en": "What a beautiful day!",
+       "nghia": "Một ngày đẹp trời quá!"
+      },
+      {
+       "k": "gy",
+       "q": "We / look forward / meet / you / soon.",
+       "dung": "We are looking forward to meeting you soon.",
+       "sai": [
+        "We are looking forward to meet you soon.",
+        "We are looking forward meeting you soon.",
+        "We are look forward to meeting you soon."
+       ],
+       "giai": "look forward to + V-ing.",
+       "en": "We are looking forward to meeting you soon.",
+       "nghia": "Chúng tôi mong sớm được gặp bạn."
+      },
+      {
+       "k": "gy",
+       "q": "He / speak / English / well / his sister.",
+       "dung": "He speaks English as well as his sister.",
+       "sai": [
+        "He speaks English as good as his sister.",
+        "He speaks English as well his sister.",
+        "He speak English as well as his sister."
+       ],
+       "giai": "Tả động từ speaks → as well as.",
+       "en": "He speaks English as well as his sister.",
+       "nghia": "Anh ấy nói tiếng Anh giỏi bằng chị gái."
+      },
+      {
+       "k": "gy",
+       "q": "You / should / eat / less / sugar.",
+       "dung": "You should eat less sugar.",
+       "sai": [
+        "You should to eat less sugar.",
+        "You should eat fewer sugar.",
+        "You should eating less sugar."
+       ],
+       "giai": "should + Vo, sugar không đếm được → less.",
+       "en": "You should eat less sugar.",
+       "nghia": "Bạn nên ăn ít đường hơn."
+      },
+      {
+       "k": "gy",
+       "q": "There / be / many / people / park / now.",
+       "dung": "There are many people in the park now.",
+       "sai": [
+        "There is many people in the park now.",
+        "There are much people in the park now.",
+        "There are many peoples in the park now."
+       ],
+       "giai": "people là số nhiều → are, many.",
+       "en": "There are many people in the park now.",
+       "nghia": "Bây giờ có nhiều người trong công viên."
+      },
+      {
+       "k": "gy",
+       "q": "Mom / cook / when / I / come / home / yesterday.",
+       "dung": "Mom was cooking when I came home yesterday.",
+       "sai": [
+        "Mom is cooking when I came home yesterday.",
+        "Mom was cooking when I come home yesterday.",
+        "Mom cooks when I came home yesterday."
+       ],
+       "giai": "Đang nấu thì tôi về → QKTD when QKĐ.",
+       "en": "Mom was cooking when I came home yesterday.",
+       "nghia": "Hôm qua mẹ đang nấu ăn khi tôi về nhà."
+      },
+      {
+       "k": "gy",
+       "q": "I / not know / how / use / this machine.",
+       "dung": "I don’t know how to use this machine.",
+       "sai": [
+        "I don’t know how use this machine.",
+        "I don’t know how using this machine.",
+        "I not know how to use this machine."
+       ],
+       "giai": "how + to Vo.",
+       "en": "I don’t know how to use this machine.",
+       "nghia": "Tôi không biết cách dùng cái máy này."
+      },
+      {
+       "k": "gy",
+       "q": "She / wish / she / have / a sister.",
+       "dung": "She wishes she had a sister.",
+       "sai": [
+        "She wishes she has a sister.",
+        "She wish she had a sister.",
+        "She wishes she having a sister."
+       ],
+       "giai": "Ước ở hiện tại: V2/ed.",
+       "en": "She wishes she had a sister.",
+       "nghia": "Cô ấy ước có một người chị em gái."
+      },
+      {
+       "k": "gy",
+       "q": "Ha Noi / be / city / I / born.",
+       "dung": "Ha Noi is the city where I was born.",
+       "sai": [
+        "Ha Noi is the city which I was born.",
+        "Ha Noi is the city where I born.",
+        "Ha Noi is the city where I was born there."
+       ],
+       "giai": "Nơi chốn → where, be born.",
+       "en": "Ha Noi is the city where I was born.",
+       "nghia": "Hà Nội là thành phố nơi tôi sinh ra."
+      },
+      {
+       "k": "gy",
+       "q": "Although / he / be / old / he / still / work.",
+       "dung": "Although he is old, he still works.",
+       "sai": [
+        "Although he is old, but he still works.",
+        "Although he is old, he still work.",
+        "Despite he is old, he still works."
+       ],
+       "giai": "Đã có Although thì không dùng but.",
+       "en": "Although he is old, he still works.",
+       "nghia": "Mặc dù đã già, ông ấy vẫn làm việc."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

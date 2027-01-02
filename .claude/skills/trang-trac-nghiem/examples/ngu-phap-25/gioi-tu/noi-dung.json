@@ -1,0 +1,892 @@
+{
+ "tieu_de": "Chuyên đề 5: Giới từ",
+ "h1": "Giới từ",
+ "mo_ta": "Trang luyện Giới từ chỉ thời gian & nơi chốn (in / on / at) với 60 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd05_gioi_tu_v3",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi dựa trên tài liệu “Giới từ(in,on,at).docx” của chủ trang, đã soát, sửa lại và viết thêm câu mới.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Giới từ",
+   "phu": "Chuyên đề 5",
+   "tranh": "bon-mua",
+   "mau": "ngoc",
+   "phan": [
+    {
+     "ten": "Thời gian",
+     "lt": [
+      "# Mẹo nhớ",
+      "**In** năm, **in** tháng, **in** mùa",
+      "**In** sáng chiều tối, ngày đưa **on** vào",
+      "Đêm, giờ, trưa tính ra sao",
+      "Chỉ cần thêm **at** thế nào cũng xong.",
+      "# Thời gian",
+      "~ in",
+      "* năm: **in** 2020",
+      "* tháng: **in** May",
+      "* mùa: **in** summer",
+      "* buổi: **in** the morning",
+      "~ on",
+      "* thứ: **on** Monday",
+      "* ngày: **on** May 5th",
+      "~ at",
+      "* giờ: **at** 7 o’clock",
+      "* đêm: **at** night",
+      "* trưa: **at** noon",
+      "# Lưu ý",
+      "* Buổi của **một ngày cụ thể** dùng **on**: on Monday morning",
+      "* **at/on** the weekend: cuối tuần",
+      "* **at** + lễ **không có** chữ Day: at Tet, at Christmas",
+      "* **on** + lễ **có** chữ Day: on Teachers’ Day",
+      "# Không điền in, on, at trước",
+      "* **tonight, today, tomorrow, yesterday**",
+      "* **next / last / this / every** + thời gian",
+      "- See you next week. | Hẹn gặp tuần sau."
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "The new school year usually starts ______ September.",
+       "dung": "in",
+       "sai": [
+        "at",
+        "to",
+        "on"
+       ],
+       "giai": "Trước tháng dùng in.",
+       "en": "The new school year usually starts in September.",
+       "nghia": "Năm học mới thường bắt đầu vào tháng Chín."
+      },
+      {
+       "k": "nb",
+       "q": "My father always wakes up ______ 6:00 a.m.",
+       "dung": "at",
+       "sai": [
+        "in",
+        "on",
+        "for"
+       ],
+       "giai": "Trước giờ cụ thể dùng at.",
+       "en": "My father always wakes up at 6:00 a.m.",
+       "nghia": "Bố tôi luôn thức dậy lúc 6 giờ sáng."
+      },
+      {
+       "k": "nb",
+       "q": "We have English classes ______ Monday and Wednesday.",
+       "dung": "on",
+       "sai": [
+        "at",
+        "to",
+        "in"
+       ],
+       "giai": "Trước thứ / ngày trong tuần dùng on.",
+       "en": "We have English classes on Monday and Wednesday.",
+       "nghia": "Chúng tôi có tiết tiếng Anh vào thứ Hai và thứ Tư."
+      },
+      {
+       "k": "nb",
+       "q": "I was born ______ 2012.",
+       "dung": "in",
+       "sai": [
+        "on",
+        "since",
+        "at"
+       ],
+       "giai": "Trước năm dùng in.",
+       "en": "I was born in 2012.",
+       "nghia": "Tôi sinh năm 2012."
+      },
+      {
+       "k": "nb",
+       "q": "It often snows heavily ______ winter in Canada.",
+       "dung": "in",
+       "sai": [
+        "on",
+        "by",
+        "at"
+       ],
+       "giai": "Trước mùa dùng in.",
+       "en": "It often snows heavily in winter in Canada.",
+       "nghia": "Ở Canada trời thường có tuyết dày vào mùa đông."
+      },
+      {
+       "k": "nb",
+       "q": "Her birthday is ______ October 20th.",
+       "dung": "on",
+       "sai": [
+        "of",
+        "in",
+        "at"
+       ],
+       "giai": "Trước ngày tháng cụ thể dùng on.",
+       "en": "Her birthday is on October 20th.",
+       "nghia": "Sinh nhật cô ấy là ngày 20 tháng Mười."
+      },
+      {
+       "k": "nb",
+       "q": "We usually have lunch together ______ noon.",
+       "dung": "at",
+       "sai": [
+        "to",
+        "in",
+        "on"
+       ],
+       "giai": "Trước noon / night / midnight dùng at.",
+       "en": "We usually have lunch together at noon.",
+       "nghia": "Chúng tôi thường ăn trưa cùng nhau vào giữa trưa."
+      },
+      {
+       "k": "nb",
+       "q": "He likes reading books ______ the evening.",
+       "dung": "in",
+       "sai": [
+        "at",
+        "to",
+        "on"
+       ],
+       "giai": "Buổi chung chung (the morning, the afternoon, the evening) dùng in.",
+       "en": "He likes reading books in the evening.",
+       "nghia": "Anh ấy thích đọc sách vào buổi tối."
+      },
+      {
+       "k": "nb",
+       "q": "The stars shine brightly ______ night.",
+       "dung": "at",
+       "sai": [
+        "in",
+        "for",
+        "on"
+       ],
+       "giai": "Cụm cố định: at night (vào ban đêm).",
+       "en": "The stars shine brightly at night.",
+       "nghia": "Các vì sao tỏa sáng rực rỡ vào ban đêm."
+      },
+      {
+       "k": "nb",
+       "q": "The concert will take place ______ Friday.",
+       "dung": "on",
+       "sai": [
+        "at",
+        "in",
+        "to"
+       ],
+       "giai": "Trước thứ trong tuần (Friday) dùng on.",
+       "en": "The concert will take place on Friday.",
+       "nghia": "Buổi hòa nhạc sẽ diễn ra vào thứ Sáu."
+      },
+      {
+       "k": "nb",
+       "q": "We are going to have a picnic ______ Sunday morning.",
+       "dung": "on",
+       "sai": [
+        "in",
+        "at",
+        "Ø (không điền)"
+       ],
+       "giai": "Buổi của ngày cụ thể (Sunday morning) dùng on.",
+       "en": "We are going to have a picnic on Sunday morning.",
+       "nghia": "Chúng tôi sẽ đi dã ngoại vào sáng Chủ nhật."
+      },
+      {
+       "k": "nb",
+       "q": "I will visit my grandparents ______ next week.",
+       "dung": "Ø (không điền)",
+       "sai": [
+        "on",
+        "at",
+        "in"
+       ],
+       "giai": "Trước next / last + thời gian không điền in/on/at.",
+       "en": "I will visit my grandparents next week.",
+       "nghia": "Tuần sau tôi sẽ thăm ông bà."
+      },
+      {
+       "k": "nb",
+       "q": "What do you usually do ______ the weekend?",
+       "dung": "at",
+       "sai": [
+        "of",
+        "to",
+        "in"
+       ],
+       "giai": "Cuối tuần dùng at the weekend hoặc on the weekend. Trong các đáp án chỉ có at.",
+       "en": "What do you usually do at the weekend?",
+       "nghia": "Bạn thường làm gì vào cuối tuần?"
+      },
+      {
+       "k": "nb",
+       "q": "She called me ______ yesterday evening.",
+       "dung": "Ø (không điền)",
+       "sai": [
+        "in",
+        "at",
+        "on"
+       ],
+       "giai": "Trước yesterday không điền giới từ in/on/at.",
+       "en": "She called me yesterday evening.",
+       "nghia": "Cô ấy gọi cho tôi tối hôm qua."
+      },
+      {
+       "k": "nb",
+       "q": "Our family always gathers together ______ Tet.",
+       "dung": "at",
+       "sai": [
+        "in",
+        "to",
+        "on"
+       ],
+       "giai": "at + các ngày lễ không có “day” trong tên (vd: at Tet, at Christmas) → chọn at.",
+       "en": "Our family always gathers together at Tet.",
+       "nghia": "Gia đình tôi luôn sum họp vào dịp Tết."
+      },
+      {
+       "k": "nb",
+       "q": "Let’s go to the cinema ______ tonight.",
+       "dung": "Ø (không điền)",
+       "sai": [
+        "on",
+        "at",
+        "in"
+       ],
+       "giai": "Trước tonight không điền in/on/at.",
+       "en": "Let’s go to the cinema tonight.",
+       "nghia": "Tối nay đi xem phim nhé."
+      },
+      {
+       "k": "nb",
+       "q": "I have an important meeting ______ Friday afternoon.",
+       "dung": "on",
+       "sai": [
+        "at",
+        "in",
+        "Ø (không điền)"
+       ],
+       "giai": "Buổi chiều của thứ Sáu (ngày cụ thể) → dùng on.",
+       "en": "I have an important meeting on Friday afternoon.",
+       "nghia": "Tôi có cuộc họp quan trọng vào chiều thứ Sáu."
+      },
+      {
+       "k": "nb",
+       "q": "They moved to Hanoi ______ last year.",
+       "dung": "Ø (không điền)",
+       "sai": [
+        "in",
+        "on",
+        "at"
+       ],
+       "giai": "Trước last + thời gian không điền giới từ.",
+       "en": "They moved to Hanoi last year.",
+       "nghia": "Họ chuyển đến Hà Nội năm ngoái."
+      },
+      {
+       "k": "nb",
+       "q": "He promised to finish the report ______ tomorrow.",
+       "dung": "Ø (không điền)",
+       "sai": [
+        "on",
+        "at",
+        "in"
+       ],
+       "giai": "Trước tomorrow không điền in/on/at.",
+       "en": "He promised to finish the report tomorrow.",
+       "nghia": "Anh ấy hứa ngày mai sẽ làm xong báo cáo."
+      },
+      {
+       "k": "nb",
+       "q": "I usually drink a glass of warm milk ______ the morning.",
+       "dung": "in",
+       "sai": [
+        "on",
+        "Ø (không điền)",
+        "at"
+       ],
+       "giai": "Chỉ có buổi chung chung (không kèm thứ/ngày) → dùng in.",
+       "en": "I usually drink a glass of warm milk in the morning.",
+       "nghia": "Tôi thường uống một ly sữa ấm vào buổi sáng."
+      }
+     ]
+    },
+    {
+     "ten": "Nơi chốn",
+     "lt": [
+      "# in: bên trong",
+      "* thành phố, nước: **in** Vietnam",
+      "* phòng, hộp: **in** the box",
+      "* ô tô nhỏ, taxi: **in** the car",
+      "* **in** the sky: trên bầu trời",
+      "# on: trên bề mặt",
+      "* bề mặt: **on** the table",
+      "* tầng nhà: **on** the second floor",
+      "* tên đường, phố: **on** Le Loi Street",
+      "* mạng, truyền hình: **on** the website, **on** TV",
+      "* xe đi lại được bên trong: **on** the bus, **on** the train",
+      "# at: ở một điểm",
+      "* vị trí chung: **at** school, **at** home",
+      "* địa chỉ **có số nhà**: **at** 50 Le Loi Street",
+      "* **at** the top of: ở trên đầu",
+      "! **on** + tên đường.",
+      "! **at** + số nhà + tên đường."
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "My cousin lives ______ 50 Dai Dong Street.",
+       "dung": "at",
+       "sai": [
+        "on",
+        "in",
+        "to"
+       ],
+       "giai": "Địa chỉ có số nhà cụ thể dùng at.",
+       "en": "My cousin lives at 50 Dai Dong Street.",
+       "nghia": "Anh họ tôi sống ở số 50 đường Đại Đồng."
+      },
+      {
+       "k": "nb",
+       "q": "There is a nice café ______ Tran Hung Dao Street.",
+       "dung": "on",
+       "sai": [
+        "by",
+        "at",
+        "to"
+       ],
+       "giai": "Trước tên phố / đường (không kèm số nhà) dùng on.",
+       "en": "There is a nice café on Tran Hung Dao Street.",
+       "nghia": "Có một quán cà phê đẹp trên đường Trần Hưng Đạo."
+      },
+      {
+       "k": "nb",
+       "q": "I left my umbrella ______ the bus this morning.",
+       "dung": "on",
+       "sai": [
+        "for",
+        "of",
+        "at"
+       ],
+       "giai": "Phương tiện lớn có thể đi lại trên đó (bus, train, plane) dùng on.",
+       "en": "I left my umbrella on the bus this morning.",
+       "nghia": "Sáng nay tôi để quên ô trên xe buýt."
+      },
+      {
+       "k": "nb",
+       "q": "Don’t leave a child alone ______ a car.",
+       "dung": "in",
+       "sai": [
+        "at",
+        "on",
+        "by"
+       ],
+       "giai": "Trong xe ô tô nhỏ dùng in (in a car).",
+       "en": "Don’t leave a child alone in a car.",
+       "nghia": "Đừng để trẻ em một mình trong ô tô."
+      },
+      {
+       "k": "nb",
+       "q": "Many birds are flying high ______ the sky.",
+       "dung": "in",
+       "sai": [
+        "to",
+        "at",
+        "on"
+       ],
+       "giai": "Cụm cố định: in the sky.",
+       "en": "Many birds are flying high in the sky.",
+       "nghia": "Nhiều con chim đang bay cao trên bầu trời."
+      },
+      {
+       "k": "nb",
+       "q": "She dropped her keys ______ the floor.",
+       "dung": "on",
+       "sai": [
+        "in",
+        "by",
+        "at"
+       ],
+       "giai": "Trên bề mặt phẳng → dùng on (on the floor).",
+       "en": "She dropped her keys on the floor.",
+       "nghia": "Cô ấy làm rơi chìa khóa xuống sàn nhà."
+      },
+      {
+       "k": "nb",
+       "q": "Right now, the students are studying ______ school.",
+       "dung": "at",
+       "sai": [
+        "to",
+        "of",
+        "on"
+       ],
+       "giai": "Vị trí chung (không nhấn mạnh trong hay ngoài tòa nhà) → at school.",
+       "en": "Right now, the students are studying at school.",
+       "nghia": "Ngay lúc này các học sinh đang học ở trường."
+      },
+      {
+       "k": "nb",
+       "q": "Fish live ______ the sea.",
+       "dung": "in",
+       "sai": [
+        "at",
+        "of",
+        "on"
+       ],
+       "giai": "Ở bên trong môi trường nước bao quanh → in the sea.",
+       "en": "Fish live in the sea.",
+       "nghia": "Cá sống ở biển."
+      },
+      {
+       "k": "nb",
+       "q": "My grandparents live in a quiet village ______ Vietnam.",
+       "dung": "in",
+       "sai": [
+        "at",
+        "to",
+        "on"
+       ],
+       "giai": "Trước tên quốc gia / thành phố dùng in.",
+       "en": "My grandparents live in a quiet village in Vietnam.",
+       "nghia": "Ông bà tôi sống ở một ngôi làng yên tĩnh tại Việt Nam."
+      },
+      {
+       "k": "nb",
+       "q": "Please wait for me ______ the bus stop.",
+       "dung": "at",
+       "sai": [
+        "on",
+        "in",
+        "for"
+       ],
+       "giai": "Tại một điểm dừng/vị trí cụ thể → at the bus stop.",
+       "en": "Please wait for me at the bus stop.",
+       "nghia": "Hãy đợi tôi ở trạm xe buýt nhé."
+      },
+      {
+       "k": "nb",
+       "q": "There is some milk ______ the fridge.",
+       "dung": "in",
+       "sai": [
+        "at",
+        "to",
+        "of"
+       ],
+       "giai": "Ở bên trong tủ lạnh → in.",
+       "en": "There is some milk in the fridge.",
+       "nghia": "Trong tủ lạnh có ít sữa."
+      },
+      {
+       "k": "nb",
+       "q": "The picture is hanging ______ the wall.",
+       "dung": "on",
+       "sai": [
+        "in",
+        "at",
+        "to"
+       ],
+       "giai": "Trên bề mặt tường → on.",
+       "en": "The picture is hanging on the wall.",
+       "nghia": "Bức tranh treo trên tường."
+      },
+      {
+       "k": "nb",
+       "q": "Please write your name ______ the top of the page.",
+       "dung": "at",
+       "sai": [
+        "in",
+        "to",
+        "of"
+       ],
+       "giai": "Cụm cố định: at the top of.",
+       "en": "Please write your name at the top of the page.",
+       "nghia": "Hãy viết tên bạn ở đầu trang."
+      },
+      {
+       "k": "nb",
+       "q": "We live ______ the second floor.",
+       "dung": "on",
+       "sai": [
+        "in",
+        "at",
+        "to"
+       ],
+       "giai": "Tầng nhà dùng on.",
+       "en": "We live on the second floor.",
+       "nghia": "Chúng tôi sống ở tầng hai."
+      },
+      {
+       "k": "nb",
+       "q": "My parents are ______ home now.",
+       "dung": "at",
+       "sai": [
+        "in",
+        "on",
+        "to"
+       ],
+       "giai": "Cụm cố định: at home.",
+       "en": "My parents are at home now.",
+       "nghia": "Bây giờ bố mẹ tôi đang ở nhà."
+      },
+      {
+       "k": "nb",
+       "q": "She was born ______ Da Nang.",
+       "dung": "in",
+       "sai": [
+        "on",
+        "at",
+        "to"
+       ],
+       "giai": "Trước tên thành phố dùng in.",
+       "en": "She was born in Da Nang.",
+       "nghia": "Cô ấy sinh ra ở Đà Nẵng."
+      },
+      {
+       "k": "nb",
+       "q": "They are sleeping ______ the train.",
+       "dung": "on",
+       "sai": [
+        "at",
+        "of",
+        "to"
+       ],
+       "giai": "Phương tiện lớn, đi lại được bên trong → on.",
+       "en": "They are sleeping on the train.",
+       "nghia": "Họ đang ngủ trên tàu."
+      },
+      {
+       "k": "nb",
+       "q": "There are four people ______ the taxi.",
+       "dung": "in",
+       "sai": [
+        "at",
+        "to",
+        "of"
+       ],
+       "giai": "Ô tô nhỏ, taxi dùng in.",
+       "en": "There are four people in the taxi.",
+       "nghia": "Có bốn người trong taxi."
+      },
+      {
+       "k": "nb",
+       "q": "He is waiting for us ______ the airport.",
+       "dung": "at",
+       "sai": [
+        "on",
+        "to",
+        "of"
+       ],
+       "giai": "Một điểm đến, một vị trí chung → at.",
+       "en": "He is waiting for us at the airport.",
+       "nghia": "Anh ấy đang đợi chúng tôi ở sân bay."
+      },
+      {
+       "k": "nb",
+       "q": "My school is ______ Le Loi Street.",
+       "dung": "on",
+       "sai": [
+        "at",
+        "to",
+        "of"
+       ],
+       "giai": "Tên đường không có số nhà → on.",
+       "en": "My school is on Le Loi Street.",
+       "nghia": "Trường tôi nằm trên đường Lê Lợi."
+      }
+     ]
+    },
+    {
+     "ten": "Trộn cả hai",
+     "lt": [
+      "# Thời gian hay nơi chốn?",
+      "| Từ | Thời gian | Nơi chốn",
+      "| **in** | năm, tháng, mùa, buổi | bên trong, thành phố, nước",
+      "| **on** | thứ, ngày | bề mặt, tên đường, xe buýt",
+      "| **at** | giờ, đêm, trưa | một điểm, số nhà",
+      "! Câu có 2 chỗ trống: xét **từng chỗ**, nhìn từ **ngay sau** nó."
+     ],
+     "cau": [
+      {
+       "k": "hoi",
+       "q": "We have a party ______ my house ______ Saturday.",
+       "dung": "at / on",
+       "sai": [
+        "on / at",
+        "in / at",
+        "on / in"
+       ],
+       "giai": "at my house: vị trí chung. on + thứ.",
+       "en": "We have a party at my house on Saturday.",
+       "nghia": "Chúng tôi có bữa tiệc ở nhà tôi vào thứ Bảy."
+      },
+      {
+       "k": "hoi",
+       "q": "She was born ______ Hue ______ 2012.",
+       "dung": "in / in",
+       "sai": [
+        "at / on",
+        "on / in",
+        "in / at"
+       ],
+       "giai": "in + thành phố, in + năm.",
+       "en": "She was born in Hue in 2012.",
+       "nghia": "Cô ấy sinh ra ở Huế năm 2012."
+      },
+      {
+       "k": "hoi",
+       "q": "The meeting starts ______ 9 a.m. ______ Monday.",
+       "dung": "at / on",
+       "sai": [
+        "in / on",
+        "on / at",
+        "at / in"
+       ],
+       "giai": "at + giờ, on + thứ.",
+       "en": "The meeting starts at 9 a.m. on Monday.",
+       "nghia": "Cuộc họp bắt đầu lúc 9 giờ sáng thứ Hai."
+      },
+      {
+       "k": "hoi",
+       "q": "I saw him ______ the bus stop ______ noon.",
+       "dung": "at / at",
+       "sai": [
+        "on / at",
+        "at / in",
+        "in / on"
+       ],
+       "giai": "at the bus stop: một điểm. at noon: cụm cố định.",
+       "en": "I saw him at the bus stop at noon.",
+       "nghia": "Tôi thấy anh ấy ở trạm xe buýt lúc giữa trưa."
+      },
+      {
+       "k": "nb",
+       "q": "My family lives ______ 25 Tran Phu Street.",
+       "dung": "at",
+       "sai": [
+        "in",
+        "on",
+        "to"
+       ],
+       "giai": "Địa chỉ có số nhà → at.",
+       "en": "My family lives at 25 Tran Phu Street.",
+       "nghia": "Gia đình tôi sống ở số 25 đường Trần Phú."
+      },
+      {
+       "k": "hoi",
+       "q": "The children play ______ the park ______ the afternoon.",
+       "dung": "in / in",
+       "sai": [
+        "on / in",
+        "at / on",
+        "in / at"
+       ],
+       "giai": "in the park: bên trong. in + buổi.",
+       "en": "The children play in the park in the afternoon.",
+       "nghia": "Bọn trẻ chơi trong công viên vào buổi chiều."
+      },
+      {
+       "k": "hoi",
+       "q": "There are many stars ______ the sky ______ night.",
+       "dung": "in / at",
+       "sai": [
+        "on / at",
+        "in / in",
+        "at / in"
+       ],
+       "giai": "Hai cụm cố định: in the sky, at night.",
+       "en": "There are many stars in the sky at night.",
+       "nghia": "Ban đêm có nhiều sao trên bầu trời."
+      },
+      {
+       "k": "nb",
+       "q": "We went to Da Lat ______ July.",
+       "dung": "in",
+       "sai": [
+        "on",
+        "at",
+        "to"
+       ],
+       "giai": "in + tháng.",
+       "en": "We went to Da Lat in July.",
+       "nghia": "Chúng tôi đi Đà Lạt vào tháng Bảy."
+      },
+      {
+       "k": "nb",
+       "q": "Don’t put your feet ______ the table!",
+       "dung": "on",
+       "sai": [
+        "in",
+        "at",
+        "to"
+       ],
+       "giai": "Trên bề mặt bàn → on.",
+       "en": "Don’t put your feet on the table!",
+       "nghia": "Đừng gác chân lên bàn!"
+      },
+      {
+       "k": "hoi",
+       "q": "The shop opens ______ 8 o’clock ______ the morning.",
+       "dung": "at / in",
+       "sai": [
+        "in / at",
+        "on / in",
+        "at / on"
+       ],
+       "giai": "at + giờ, in + buổi.",
+       "en": "The shop opens at 8 o’clock in the morning.",
+       "nghia": "Cửa hàng mở cửa lúc 8 giờ sáng."
+      },
+      {
+       "k": "nb",
+       "q": "I will see you ______ Sunday evening.",
+       "dung": "on",
+       "sai": [
+        "in",
+        "at",
+        "to"
+       ],
+       "giai": "Buổi của một ngày cụ thể → on.",
+       "en": "I will see you on Sunday evening.",
+       "nghia": "Hẹn gặp bạn tối Chủ nhật."
+      },
+      {
+       "k": "hoi",
+       "q": "He left his bag ______ the bus ______ Monday morning.",
+       "dung": "on / on",
+       "sai": [
+        "at / in",
+        "on / in",
+        "in / at"
+       ],
+       "giai": "on the bus: phương tiện lớn. on + buổi của ngày cụ thể.",
+       "en": "He left his bag on the bus on Monday morning.",
+       "nghia": "Sáng thứ Hai anh ấy để quên túi trên xe buýt."
+      },
+      {
+       "k": "hoi",
+       "q": "It is very hot ______ summer ______ Vietnam.",
+       "dung": "in / in",
+       "sai": [
+        "on / in",
+        "in / at",
+        "at / on"
+       ],
+       "giai": "in + mùa, in + tên nước.",
+       "en": "It is very hot in summer in Vietnam.",
+       "nghia": "Mùa hè ở Việt Nam rất nóng."
+      },
+      {
+       "k": "nb",
+       "q": "My father is working ______ his desk right now.",
+       "dung": "at",
+       "sai": [
+        "in",
+        "to",
+        "of"
+       ],
+       "giai": "Ngồi làm việc tại bàn → at his desk.",
+       "en": "My father is working at his desk right now.",
+       "nghia": "Bố tôi đang ngồi làm việc ở bàn."
+      },
+      {
+       "k": "nb",
+       "q": "We visited our teacher ______ Teachers’ Day.",
+       "dung": "on",
+       "sai": [
+        "in",
+        "at",
+        "to"
+       ],
+       "giai": "Ngày lễ có chữ Day → on.",
+       "en": "We visited our teacher on Teachers’ Day.",
+       "nghia": "Chúng tôi đến thăm cô giáo vào Ngày Nhà giáo."
+      },
+      {
+       "k": "hoi",
+       "q": "The train arrives ______ the station ______ midnight.",
+       "dung": "at / at",
+       "sai": [
+        "on / at",
+        "at / in",
+        "in / on"
+       ],
+       "giai": "at the station: một điểm. at midnight: cụm cố định.",
+       "en": "The train arrives at the station at midnight.",
+       "nghia": "Tàu đến ga lúc nửa đêm."
+      },
+      {
+       "k": "hoi",
+       "q": "They are having lunch ______ school ______ the moment.",
+       "dung": "at / at",
+       "sai": [
+        "on / at",
+        "at / in",
+        "in / on"
+       ],
+       "giai": "Hai cụm cố định: at school, at the moment.",
+       "en": "They are having lunch at school at the moment.",
+       "nghia": "Lúc này họ đang ăn trưa ở trường."
+      },
+      {
+       "k": "nb",
+       "q": "What did you do ______ last weekend?",
+       "dung": "Ø (không điền)",
+       "sai": [
+        "in",
+        "on",
+        "at"
+       ],
+       "giai": "Trước last + thời gian không điền giới từ.",
+       "en": "What did you do last weekend?",
+       "nghia": "Cuối tuần trước bạn đã làm gì?"
+      },
+      {
+       "k": "nb",
+       "q": "There is a nice picture ______ page 10.",
+       "dung": "on",
+       "sai": [
+        "in",
+        "at",
+        "to"
+       ],
+       "giai": "Trên trang giấy → on page 10.",
+       "en": "There is a nice picture on page 10.",
+       "nghia": "Ở trang 10 có một bức tranh đẹp."
+      },
+      {
+       "k": "hoi",
+       "q": "We stayed ______ a small hotel ______ Christmas.",
+       "dung": "in / at",
+       "sai": [
+        "on / at",
+        "to / in",
+        "on / in"
+       ],
+       "giai": "in a hotel: bên trong. at + lễ không có chữ Day.",
+       "en": "We stayed in a small hotel at Christmas.",
+       "nghia": "Chúng tôi ở một khách sạn nhỏ vào dịp Giáng sinh."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

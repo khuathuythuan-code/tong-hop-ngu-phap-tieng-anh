@@ -1,0 +1,616 @@
+{
+ "tieu_de": "Chuyên đề 18: Trọng âm",
+ "h1": "Trọng âm",
+ "mo_ta": "Trang luyện stress vào 10 với 40 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd18_trong_am_v1",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi soạn mới cho trang này, theo các dạng câu của đề thi vào lớp 10 môn Tiếng Anh, Hà Nội, năm 2026.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Trọng âm",
+   "phu": "Chuyên đề 18",
+   "tranh": "trong",
+   "mau": "do",
+   "phan": [
+    {
+     "ten": "Từ 2 âm tiết",
+     "lt": [
+      "# Từ 2 âm tiết",
+      "= **Danh từ, tính từ** → âm **1**",
+      "- **stu**dent, **hap**py",
+      "= **Động từ** → âm **2**",
+      "- de**cide**, en**joy**",
+      "# Động từ nhấn âm 1",
+      "* Đuôi **-er**: answer, offer",
+      "* Đuôi **-en**: listen, open",
+      "* Đuôi **-ow**: follow, borrow",
+      "* Đuôi **-ish**: finish",
+      "# Danh từ, tính từ nhấn âm 2",
+      "* **hotel**: khách sạn",
+      "* **police**: cảnh sát",
+      "* **machine**: máy móc",
+      "* **mistake**: lỗi sai",
+      "* **advice**: lời khuyên",
+      "* **event**: sự kiện",
+      "* **success**: thành công",
+      "* **polite**: lịch sự",
+      "* **correct**: đúng",
+      "! Từ bắt đầu bằng **a-** đọc /ə/ thì nhấn âm 2: ago, alone, about."
+     ],
+     "cau": [
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "decide",
+       "sai": [
+        "teacher",
+        "mother",
+        "happy"
+       ],
+       "giai": "Động từ 2 âm tiết thường nhấn âm 2. decide nhấn âm 2, ba từ kia nhấn âm 1.",
+       "en": "decide",
+       "nghia": "quyết định (nhấn âm 2)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "doctor",
+       "sai": [
+        "enjoy",
+        "begin",
+        "agree"
+       ],
+       "giai": "Danh từ 2 âm tiết thường nhấn âm 1. doctor nhấn âm 1, ba từ kia nhấn âm 2.",
+       "en": "doctor",
+       "nghia": "bác sĩ (nhấn âm 1)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "hotel",
+       "sai": [
+        "city",
+        "river",
+        "market"
+       ],
+       "giai": "hotel là danh từ ngoại lệ. hotel nhấn âm 2, ba từ kia nhấn âm 1.",
+       "en": "hotel",
+       "nghia": "khách sạn (nhấn âm 2)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "visit",
+       "sai": [
+        "invite",
+        "relax",
+        "prefer"
+       ],
+       "giai": "visit là động từ ngoại lệ. visit nhấn âm 1, ba từ kia nhấn âm 2.",
+       "en": "visit",
+       "nghia": "thăm (nhấn âm 1)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "machine",
+       "sai": [
+        "kitchen",
+        "garden",
+        "window"
+       ],
+       "giai": "machine là danh từ ngoại lệ. machine nhấn âm 2, ba từ kia nhấn âm 1.",
+       "en": "machine",
+       "nghia": "máy móc (nhấn âm 2)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "student",
+       "sai": [
+        "attract",
+        "reduce",
+        "protect"
+       ],
+       "giai": "Danh từ 2 âm tiết thường nhấn âm 1. student nhấn âm 1, ba từ kia nhấn âm 2.",
+       "en": "student",
+       "nghia": "học sinh (nhấn âm 1)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "police",
+       "sai": [
+        "village",
+        "culture",
+        "language"
+       ],
+       "giai": "police là danh từ ngoại lệ. police nhấn âm 2, ba từ kia nhấn âm 1.",
+       "en": "police",
+       "nghia": "cảnh sát (nhấn âm 2)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "answer",
+       "sai": [
+        "repeat",
+        "explain",
+        "arrive"
+       ],
+       "giai": "Động từ đuôi -er thường nhấn âm 1. answer nhấn âm 1, ba từ kia nhấn âm 2.",
+       "en": "answer",
+       "nghia": "trả lời (nhấn âm 1)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "polite",
+       "sai": [
+        "careful",
+        "modern",
+        "lovely"
+       ],
+       "giai": "polite là tính từ ngoại lệ. polite nhấn âm 2, ba từ kia nhấn âm 1.",
+       "en": "polite",
+       "nghia": "lịch sự (nhấn âm 2)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "listen",
+       "sai": [
+        "admire",
+        "collect",
+        "prepare"
+       ],
+       "giai": "Động từ đuôi -en thường nhấn âm 1. listen nhấn âm 1, ba từ kia nhấn âm 2.",
+       "en": "listen",
+       "nghia": "nghe (nhấn âm 1)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "ago",
+       "sai": [
+        "often",
+        "never",
+        "early"
+       ],
+       "giai": "Từ bắt đầu bằng a- không nhấn thường nhấn âm 2. ago nhấn âm 2, ba từ kia nhấn âm 1.",
+       "en": "ago",
+       "nghia": "cách đây (nhấn âm 2)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "follow",
+       "sai": [
+        "complete",
+        "provide",
+        "suggest"
+       ],
+       "giai": "Động từ đuôi -ow thường nhấn âm 1. follow nhấn âm 1, ba từ kia nhấn âm 2.",
+       "en": "follow",
+       "nghia": "theo sau (nhấn âm 1)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "mistake",
+       "sai": [
+        "problem",
+        "lesson",
+        "answer"
+       ],
+       "giai": "mistake là danh từ ngoại lệ. mistake nhấn âm 2, ba từ kia nhấn âm 1.",
+       "en": "mistake",
+       "nghia": "lỗi sai (nhấn âm 2)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "finish",
+       "sai": [
+        "allow",
+        "avoid",
+        "become"
+       ],
+       "giai": "Động từ đuôi -ish thường nhấn âm 1. finish nhấn âm 1, ba từ kia nhấn âm 2.",
+       "en": "finish",
+       "nghia": "hoàn thành (nhấn âm 1)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "alone",
+       "sai": [
+        "busy",
+        "lucky",
+        "quiet"
+       ],
+       "giai": "Từ bắt đầu bằng a- không nhấn thường nhấn âm 2. alone nhấn âm 2, ba từ kia nhấn âm 1.",
+       "en": "alone",
+       "nghia": "một mình (nhấn âm 2)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "artist",
+       "sai": [
+        "design",
+        "support",
+        "maintain"
+       ],
+       "giai": "Danh từ 2 âm tiết thường nhấn âm 1. artist nhấn âm 1, ba từ kia nhấn âm 2.",
+       "en": "artist",
+       "nghia": "họa sĩ (nhấn âm 1)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "traffic",
+       "sai": [
+        "advice",
+        "event",
+        "success"
+       ],
+       "giai": "advice, event, success là danh từ ngoại lệ. traffic nhấn âm 1, ba từ kia nhấn âm 2.",
+       "en": "traffic",
+       "nghia": "giao thông (nhấn âm 1)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "forget",
+       "sai": [
+        "open",
+        "enter",
+        "borrow"
+       ],
+       "giai": "Động từ đuôi -en, -er, -ow nhấn âm 1, còn lại thường nhấn âm 2. forget nhấn âm 2, ba từ kia nhấn âm 1.",
+       "en": "forget",
+       "nghia": "quên (nhấn âm 2)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "offer",
+       "sai": [
+        "deny",
+        "apply",
+        "occur"
+       ],
+       "giai": "Động từ đuôi -er thường nhấn âm 1. offer nhấn âm 1, ba từ kia nhấn âm 2.",
+       "en": "offer",
+       "nghia": "đề nghị (nhấn âm 1)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "correct",
+       "sai": [
+        "simple",
+        "famous",
+        "clever"
+       ],
+       "giai": "correct là tính từ ngoại lệ. correct nhấn âm 2, ba từ kia nhấn âm 1.",
+       "en": "correct",
+       "nghia": "đúng (nhấn âm 2)"
+      }
+     ]
+    },
+    {
+     "ten": "Từ 3, 4 âm tiết",
+     "lt": [
+      "# Nhấn ngay trước đuôi",
+      "* **-tion, -sion**: pol**lu**tion",
+      "* **-ic**: e**lec**tric",
+      "* **-ian**: mu**si**cian",
+      "* **-ial**: in**dus**trial",
+      "* **-ity**: a**bi**lity",
+      "* **-logy, -graphy**: bi**o**logy",
+      "# Nhấn vào chính đuôi",
+      "* **-eer**: engin**eer**",
+      "* **-ee**: guaran**tee**",
+      "* **-ese**: Japan**ese**",
+      "# Nhấn âm thứ 3 từ cuối",
+      "* **-ate**: com**mu**nicate",
+      "* **-ise**: **or**ganise",
+      "# Đuôi không đổi trọng âm",
+      "* **-ment, -ness, -ful, -less, -ly, -er, -able, -ing, -ed**",
+      "- de**vel**op → de**vel**opment",
+      "# Tiền tố không nhận trọng âm",
+      "* **un-, in-, dis-, re-**",
+      "- **hap**py → un**hap**py"
+     ],
+     "cau": [
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "volunteer",
+       "sai": [
+        "musical",
+        "family",
+        "beautiful"
+       ],
+       "giai": "Đuôi -eer nhận trọng âm. volunteer nhấn âm 3, ba từ kia nhấn âm 1.",
+       "en": "volunteer",
+       "nghia": "tình nguyện viên (nhấn âm 3)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "celebration",
+       "sai": [
+        "community",
+        "environment",
+        "traditional"
+       ],
+       "giai": "Đuôi -tion: nhấn ngay trước nó. celebration nhấn âm 3, ba từ kia nhấn âm 2.",
+       "en": "celebration",
+       "nghia": "lễ kỷ niệm (nhấn âm 3)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "Japanese",
+       "sai": [
+        "tomorrow",
+        "remember",
+        "together"
+       ],
+       "giai": "Đuôi -ese nhận trọng âm. Japanese nhấn âm 3, ba từ kia nhấn âm 2.",
+       "en": "Japanese",
+       "nghia": "người Nhật (nhấn âm 3)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "communicate",
+       "sai": [
+        "celebrate",
+        "decorate",
+        "educate"
+       ],
+       "giai": "Đuôi -ate: nhấn âm thứ 3 từ cuối. communicate nhấn âm 2, ba từ kia nhấn âm 1.",
+       "en": "communicate",
+       "nghia": "giao tiếp (nhấn âm 2)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "electric",
+       "sai": [
+        "favourite",
+        "interest",
+        "popular"
+       ],
+       "giai": "Đuôi -ic: nhấn ngay trước nó. electric nhấn âm 2, ba từ kia nhấn âm 1.",
+       "en": "electric",
+       "nghia": "thuộc về điện (nhấn âm 2)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "energy",
+       "sai": [
+        "musician",
+        "historic",
+        "location"
+       ],
+       "giai": "Đuôi -ian, -ic, -tion: nhấn ngay trước nó. energy nhấn âm 1, ba từ kia nhấn âm 2.",
+       "en": "energy",
+       "nghia": "năng lượng (nhấn âm 1)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "disappear",
+       "sai": [
+        "expensive",
+        "important",
+        "attractive"
+       ],
+       "giai": "Tiền tố dis- không làm đổi trọng âm của appear. disappear nhấn âm 3, ba từ kia nhấn âm 2.",
+       "en": "disappear",
+       "nghia": "biến mất (nhấn âm 3)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "economic",
+       "sai": [
+        "ability",
+        "activity",
+        "society"
+       ],
+       "giai": "Đuôi -ic: nhấn ngay trước nó. economic nhấn âm 3, ba từ kia nhấn âm 2.",
+       "en": "economic",
+       "nghia": "thuộc về kinh tế (nhấn âm 3)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "development",
+       "sai": [
+        "difficulty",
+        "necessary",
+        "comfortable"
+       ],
+       "giai": "Đuôi -ment không làm đổi trọng âm của develop. development nhấn âm 2, ba từ kia nhấn âm 1.",
+       "en": "development",
+       "nghia": "sự phát triển (nhấn âm 2)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "photography",
+       "sai": [
+        "television",
+        "dictionary",
+        "helicopter"
+       ],
+       "giai": "Đuôi -graphy: nhấn ngay trước nó. photography nhấn âm 2, ba từ kia nhấn âm 1.",
+       "en": "photography",
+       "nghia": "nhiếp ảnh (nhấn âm 2)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "guarantee",
+       "sai": [
+        "chemical",
+        "animal",
+        "festival"
+       ],
+       "giai": "Đuôi -ee nhận trọng âm. guarantee nhấn âm 3, ba từ kia nhấn âm 1.",
+       "en": "guarantee",
+       "nghia": "bảo đảm (nhấn âm 3)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "pollution",
+       "sai": [
+        "generous",
+        "dangerous",
+        "medicine"
+       ],
+       "giai": "Đuôi -tion: nhấn ngay trước nó. pollution nhấn âm 2, ba từ kia nhấn âm 1.",
+       "en": "pollution",
+       "nghia": "ô nhiễm (nhấn âm 2)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "understand",
+       "sai": [
+        "consider",
+        "discover",
+        "develop"
+       ],
+       "giai": "under- không nhận trọng âm. understand nhấn âm 3, ba từ kia nhấn âm 2.",
+       "en": "understand",
+       "nghia": "hiểu (nhấn âm 3)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "furniture",
+       "sai": [
+        "computer",
+        "potato",
+        "banana"
+       ],
+       "giai": "furniture là danh từ nhấn đầu. furniture nhấn âm 1, ba từ kia nhấn âm 2.",
+       "en": "furniture",
+       "nghia": "đồ nội thất (nhấn âm 1)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "responsible",
+       "sai": [
+        "agriculture",
+        "supermarket",
+        "secretary"
+       ],
+       "giai": "Đuôi -ible không làm đổi trọng âm của respond. responsible nhấn âm 2, ba từ kia nhấn âm 1.",
+       "en": "responsible",
+       "nghia": "có trách nhiệm (nhấn âm 2)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "university",
+       "sai": [
+        "competitive",
+        "historical",
+        "experience"
+       ],
+       "giai": "Đuôi -ity: nhấn ngay trước nó. university nhấn âm 3, ba từ kia nhấn âm 2.",
+       "en": "university",
+       "nghia": "trường đại học (nhấn âm 3)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "entertain",
+       "sai": [
+        "exercise",
+        "organise",
+        "recognise"
+       ],
+       "giai": "Đuôi -ise: nhấn âm thứ 3 từ cuối. entertain nhấn âm 3, ba từ kia nhấn âm 1.",
+       "en": "entertain",
+       "nghia": "giải trí (nhấn âm 3)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "information",
+       "sai": [
+        "geography",
+        "technology",
+        "biology"
+       ],
+       "giai": "Đuôi -tion, -graphy, -logy: nhấn ngay trước nó. information nhấn âm 3, ba từ kia nhấn âm 2.",
+       "en": "information",
+       "nghia": "thông tin (nhấn âm 3)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "unhappy",
+       "sai": [
+        "happily",
+        "happiness",
+        "carefully"
+       ],
+       "giai": "Tiền tố un- không nhận trọng âm. unhappy nhấn âm 2, ba từ kia nhấn âm 1.",
+       "en": "unhappy",
+       "nghia": "không vui (nhấn âm 2)"
+      },
+      {
+       "k": "ta",
+       "q": "Từ nào nhấn âm khác 3 từ còn lại?",
+       "dung": "industrial",
+       "sai": [
+        "hospital",
+        "natural",
+        "personal"
+       ],
+       "giai": "Đuôi -ial: nhấn ngay trước nó. industrial nhấn âm 2, ba từ kia nhấn âm 1.",
+       "en": "industrial",
+       "nghia": "thuộc về công nghiệp (nhấn âm 2)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

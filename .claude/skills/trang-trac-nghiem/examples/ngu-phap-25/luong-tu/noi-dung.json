@@ -1,0 +1,751 @@
+{
+ "tieu_de": "Chuyên đề 4: Lượng từ",
+ "h1": "Lượng từ",
+ "mo_ta": "Trang luyện Lượng từ (Quantifiers) với 50 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd04_luong_tu_v3",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi dựa trên tài liệu “Lượng từ.docx” của chủ trang, đã soát, sửa lại và viết thêm câu mới.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Lượng từ",
+   "phu": "Chuyên đề 4",
+   "tranh": "tet",
+   "mau": "xanh-la",
+   "phan": [
+    {
+     "ten": "Nhiều, ít, some, any",
+     "lt": [
+      "# Ít (có đủ)",
+      "= **a few** + N số nhiều",
+      "= **a little** + N không đếm được",
+      "# Ít (thiếu, gần như không)",
+      "= **few** + N số nhiều",
+      "= **little** + N không đếm được",
+      "# some: một ít, một vài",
+      "= **some** + N số nhiều / N không đếm được",
+      "> dùng trong câu khẳng định, lời mời, đề nghị",
+      "- Would you like some tea? | Bạn uống trà không?",
+      "# any: nào, bất kỳ",
+      "= **any** + N số nhiều / N không đếm được",
+      "> dùng trong câu phủ định, nghi vấn",
+      "# Nhiều",
+      "= **many** + N số nhiều",
+      "= **much** + N không đếm được",
+      "= **a lot of = lots of** + cả hai loại"
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "We still have ______ minutes left, so don’t worry.",
+       "dung": "a few",
+       "sai": [
+        "a little",
+        "few",
+        "little"
+       ],
+       "giai": "minutes đếm được số nhiều + nghĩa có đủ → a few.",
+       "en": "We still have a few minutes left, so don’t worry.",
+       "nghia": "Chúng ta vẫn còn vài phút nên đừng lo."
+      },
+      {
+       "k": "nb",
+       "q": "Hurry up!\nThere is very ______ time left.",
+       "dung": "little",
+       "sai": [
+        "few",
+        "a few",
+        "a little"
+       ],
+       "giai": "time không đếm được + nghĩa thiếu (hãy nhanh lên) → little.",
+       "en": "Hurry up! There is very little time left.",
+       "nghia": "Nhanh lên! Còn rất ít thời gian."
+      },
+      {
+       "k": "nb",
+       "q": "Could I have ______ milk in my coffee?",
+       "dung": "a little",
+       "sai": [
+        "little",
+        "a few",
+        "few"
+       ],
+       "giai": "milk không đếm được, xin một ít (đủ dùng) → a little.",
+       "en": "Could I have a little milk in my coffee?",
+       "nghia": "Cho tôi xin một ít sữa vào cà phê được không?"
+      },
+      {
+       "k": "nb",
+       "q": "He is lonely because he has very ______ friends.",
+       "dung": "few",
+       "sai": [
+        "little",
+        "a few",
+        "a little"
+       ],
+       "giai": "friends số nhiều + nghĩa thiếu (cô đơn) → few.",
+       "en": "He is lonely because he has very few friends.",
+       "nghia": "Anh ấy cô đơn vì có rất ít bạn."
+      },
+      {
+       "k": "nb",
+       "q": "I have ______ money saved, so I can buy that book.",
+       "dung": "a little",
+       "sai": [
+        "few",
+        "a few",
+        "little"
+       ],
+       "giai": "money không đếm được + nghĩa đủ để mua sách → a little.",
+       "en": "I have a little money saved, so I can buy that book.",
+       "nghia": "Tôi để dành được một ít tiền nên có thể mua quyển sách đó."
+      },
+      {
+       "k": "nb",
+       "q": "She asked ______ questions at the end of the lesson.",
+       "dung": "a few",
+       "sai": [
+        "much",
+        "little",
+        "a little"
+       ],
+       "giai": "questions đếm được số nhiều → a few.",
+       "en": "She asked a few questions at the end of the lesson.",
+       "nghia": "Cô ấy hỏi vài câu ở cuối buổi học."
+      },
+      {
+       "k": "nb",
+       "q": "There is ______ hope of winning; we are too far behind.",
+       "dung": "little",
+       "sai": [
+        "a few",
+        "few",
+        "a little"
+       ],
+       "giai": "hope không đếm được + nghĩa gần như không còn → little.",
+       "en": "There is little hope of winning; we are too far behind.",
+       "nghia": "Gần như không còn hy vọng thắng, chúng ta bị bỏ quá xa."
+      },
+      {
+       "k": "nb",
+       "q": "______ people attended the meeting because of the storm.",
+       "dung": "Few",
+       "sai": [
+        "A little",
+        "Much",
+        "Little"
+       ],
+       "giai": "people số nhiều + vì bão nên rất ít người tới → Few.",
+       "en": "Few people attended the meeting because of the storm.",
+       "nghia": "Rất ít người dự cuộc họp vì cơn bão."
+      },
+      {
+       "k": "nb",
+       "q": "Add ______ salt to the soup to make it taste better.",
+       "dung": "a little",
+       "sai": [
+        "few",
+        "many",
+        "a few"
+       ],
+       "giai": "salt không đếm được → a little.",
+       "en": "Add a little salt to the soup to make it taste better.",
+       "nghia": "Thêm một ít muối vào súp cho ngon hơn."
+      },
+      {
+       "k": "nb",
+       "q": "We spent ______ days relaxing by the beach.",
+       "dung": "a few",
+       "sai": [
+        "a little",
+        "little",
+        "much"
+       ],
+       "giai": "days đếm được số nhiều → a few.",
+       "en": "We spent a few days relaxing by the beach.",
+       "nghia": "Chúng tôi nghỉ ngơi vài ngày bên bãi biển."
+      },
+      {
+       "k": "nb",
+       "q": "Would you like ______ orange juice?",
+       "dung": "some",
+       "sai": [
+        "many",
+        "a few",
+        "few"
+       ],
+       "giai": "Câu lời mời/đề nghị dùng some.",
+       "en": "Would you like some orange juice?",
+       "nghia": "Bạn có muốn uống chút nước cam không?"
+      },
+      {
+       "k": "nb",
+       "q": "I don’t have ______ money with me right now.",
+       "dung": "any",
+       "sai": [
+        "a few",
+        "some",
+        "many"
+       ],
+       "giai": "Câu phủ định dùng any.",
+       "en": "I don’t have any money with me right now.",
+       "nghia": "Bây giờ tôi không mang theo đồng nào."
+      },
+      {
+       "k": "nb",
+       "q": "Are there ______ eggs in the kitchen?",
+       "dung": "any",
+       "sai": [
+        "much",
+        "every",
+        "a little"
+       ],
+       "giai": "Câu nghi vấn dùng any.",
+       "en": "Are there any eggs in the kitchen?",
+       "nghia": "Trong bếp có quả trứng nào không?"
+      },
+      {
+       "k": "nb",
+       "q": "She bought ______ new books yesterday.",
+       "dung": "some",
+       "sai": [
+        "much",
+        "little",
+        "any"
+       ],
+       "giai": "Câu khẳng định với N số nhiều → some.",
+       "en": "She bought some new books yesterday.",
+       "nghia": "Hôm qua cô ấy mua vài quyển sách mới."
+      },
+      {
+       "k": "nb",
+       "q": "How ______ homework do you have tonight?",
+       "dung": "much",
+       "sai": [
+        "a few",
+        "many",
+        "few"
+       ],
+       "giai": "homework không đếm được → dùng much.",
+       "en": "How much homework do you have tonight?",
+       "nghia": "Tối nay bạn có bao nhiêu bài tập về nhà?"
+      },
+      {
+       "k": "nb",
+       "q": "How ______ cousins do you have?",
+       "dung": "many",
+       "sai": [
+        "a little",
+        "little",
+        "much"
+       ],
+       "giai": "cousins đếm được số nhiều → dùng many.",
+       "en": "How many cousins do you have?",
+       "nghia": "Bạn có bao nhiêu anh chị em họ?"
+      },
+      {
+       "k": "nb",
+       "q": "There are ______ of people waiting outside.",
+       "dung": "lots",
+       "sai": [
+        "much",
+        "some",
+        "many"
+       ],
+       "giai": "Cụm từ cố định: lots of = a lot of.",
+       "en": "There are lots of people waiting outside.",
+       "nghia": "Có rất nhiều người đang đợi bên ngoài."
+      },
+      {
+       "k": "nb",
+       "q": "We didn’t see ______ interesting films last month.",
+       "dung": "any",
+       "sai": [
+        "some",
+        "little",
+        "much"
+       ],
+       "giai": "Câu phủ định dùng any.",
+       "en": "We didn’t see any interesting films last month.",
+       "nghia": "Tháng trước chúng tôi không xem bộ phim hay nào."
+      },
+      {
+       "k": "nb",
+       "q": "He doesn’t drink ______ coffee in the evening.",
+       "dung": "much",
+       "sai": [
+        "many",
+        "a few",
+        "few"
+       ],
+       "giai": "coffee không đếm được → dùng much.",
+       "en": "He doesn’t drink much coffee in the evening.",
+       "nghia": "Anh ấy không uống nhiều cà phê vào buổi tối."
+      },
+      {
+       "k": "nb",
+       "q": "She always keeps ______ snacks in her bag.",
+       "dung": "some",
+       "sai": [
+        "much",
+        "little",
+        "any"
+       ],
+       "giai": "Câu khẳng định → dùng some.",
+       "en": "She always keeps some snacks in her bag.",
+       "nghia": "Cô ấy luôn để ít đồ ăn vặt trong túi."
+      }
+     ]
+    },
+    {
+     "ten": "every, other, both",
+     "lt": [
+      "# Mỗi, mọi",
+      "= **every/each** + N số ít + Vs",
+      "= **each of the** + N số nhiều + Vs",
+      "= **every** + số + N số nhiều",
+      "- every 15 minutes | cứ 15 phút một lần",
+      "# Khác",
+      "= **another** + N số ít",
+      "> một cái khác (1 trong nhiều)",
+      "= **other** + N số nhiều = **others**",
+      "> những cái khác",
+      "# Còn lại",
+      "= **the other** + N số ít",
+      "> một cái còn lại (1 trong 2)",
+      "= **the other** + N số nhiều = **the others**",
+      "> tất cả những cái còn lại",
+      "# Tất cả (từ 3 trở lên)",
+      "= **all** + N số nhiều + Vo",
+      "# Cả hai",
+      "= **both** + N số nhiều + Vo",
+      "= **both of the** + N số nhiều + Vo",
+      "# Một trong hai",
+      "= **either** + N số ít + Vs",
+      "= **either of the** + N số nhiều + Vs",
+      "# Cả hai đều không",
+      "= **neither** + N số ít + Vs",
+      "= **neither of the** + N số nhiều + Vs",
+      "# Không",
+      "= **no** + N",
+      "= **none of the** + N"
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "______ student in the class must wear a uniform.",
+       "dung": "Every",
+       "sai": [
+        "All",
+        "Both",
+        "Many"
+       ],
+       "giai": "student là danh từ số ít → dùng Every.",
+       "en": "Every student in the class must wear a uniform.",
+       "nghia": "Mọi học sinh trong lớp đều phải mặc đồng phục."
+      },
+      {
+       "k": "nb",
+       "q": "Each of the boys ______ a blue cap.",
+       "dung": "has",
+       "sai": [
+        "are having",
+        "have",
+        "having"
+       ],
+       "giai": "Each of the + N số nhiều luôn đi với động từ số ít → has.",
+       "en": "Each of the boys has a blue cap.",
+       "nghia": "Mỗi cậu bé trong nhóm đều có một chiếc mũ xanh."
+      },
+      {
+       "k": "nb",
+       "q": "I brush my teeth ______ morning and night.",
+       "dung": "every",
+       "sai": [
+        "both",
+        "several",
+        "many"
+       ],
+       "giai": "morning số ít → dùng every.",
+       "en": "I brush my teeth every morning and night.",
+       "nghia": "Tôi đánh răng mỗi sáng và mỗi tối."
+      },
+      {
+       "k": "nb",
+       "q": "______ of the answers on this page is correct.",
+       "dung": "Each",
+       "sai": [
+        "Every",
+        "Many",
+        "All"
+       ],
+       "giai": "Trước of the chỉ dùng Each (không dùng *Every of the).",
+       "en": "Each of the answers on this page is correct.",
+       "nghia": "Từng câu trả lời trên trang này đều đúng."
+      },
+      {
+       "k": "nb",
+       "q": "She gave a gift to ______ child at the party.",
+       "dung": "each",
+       "sai": [
+        "both",
+        "many",
+        "several"
+       ],
+       "giai": "child số ít → dùng each.",
+       "en": "She gave a gift to each child at the party.",
+       "nghia": "Cô ấy tặng quà cho từng em nhỏ ở bữa tiệc."
+      },
+      {
+       "k": "nb",
+       "q": "Every room in this hotel ______ air conditioning.",
+       "dung": "has",
+       "sai": [
+        "were",
+        "are",
+        "have"
+       ],
+       "giai": "Every + N số ít chia động từ số ít → has.",
+       "en": "Every room in this hotel has air conditioning.",
+       "nghia": "Phòng nào trong khách sạn này cũng có máy lạnh."
+      },
+      {
+       "k": "nb",
+       "q": "Each ______ must sign the attendance sheet.",
+       "dung": "student",
+       "sai": [
+        "of student",
+        "the students",
+        "students"
+       ],
+       "giai": "Sau each trực tiếp là danh từ số ít → student.",
+       "en": "Each student must sign the attendance sheet.",
+       "nghia": "Mỗi học sinh phải ký vào phiếu điểm danh."
+      },
+      {
+       "k": "nb",
+       "q": "We checked ______ of the boxes carefully.",
+       "dung": "each",
+       "sai": [
+        "every",
+        "little",
+        "much"
+       ],
+       "giai": "Trước of the + N số nhiều dùng each.",
+       "en": "We checked each of the boxes carefully.",
+       "nghia": "Chúng tôi kiểm tra cẩn thận từng chiếc hộp."
+      },
+      {
+       "k": "nb",
+       "q": "The bus arrives ______ 15 minutes.",
+       "dung": "every",
+       "sai": [
+        "all",
+        "many",
+        "both"
+       ],
+       "giai": "Diễn tả chu kỳ lặp lại theo khoảng thời gian dùng every (every 15 minutes).",
+       "en": "The bus arrives every 15 minutes.",
+       "nghia": "Cứ 15 phút xe buýt đến một chuyến."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu ĐÚNG ngữ pháp:",
+       "dung": "Each of the girls is smiling.",
+       "sai": [
+        "Every of the girls is smiling.",
+        "Every girl are smiling.",
+        "Each girls are smiling."
+       ],
+       "giai": "Each of the + N số nhiều + V số ít là cấu trúc chuẩn.",
+       "en": "Each of the girls is smiling.",
+       "nghia": "Cô bé nào trong nhóm cũng đang mỉm cười."
+      },
+      {
+       "k": "nb",
+       "q": "I have two sisters.\nOne is a doctor, and ______ is a nurse.",
+       "dung": "the other",
+       "sai": [
+        "other",
+        "another",
+        "others"
+       ],
+       "giai": "1 cái còn lại trong 2 → the other.",
+       "en": "I have two sisters. One is a doctor, and the other is a nurse.",
+       "nghia": "Tôi có hai người chị. Một người là bác sĩ, người còn lại là y tá."
+      },
+      {
+       "k": "nb",
+       "q": "This cup is dirty.\nCan I have ______ one?",
+       "dung": "another",
+       "sai": [
+        "others",
+        "other",
+        "the others"
+       ],
+       "giai": "1 cái khác trong nhiều cái → another.",
+       "en": "This cup is dirty. Can I have another one?",
+       "nghia": "Chiếc cốc này bẩn. Cho tôi chiếc khác được không?"
+      },
+      {
+       "k": "nb",
+       "q": "Some students like math, while ______ prefer literature.",
+       "dung": "others",
+       "sai": [
+        "another",
+        "other",
+        "the other"
+       ],
+       "giai": "Đứng một mình thay cho other students (những người khác nói chung) → others.",
+       "en": "Some students like math, while others prefer literature.",
+       "nghia": "Một số học sinh thích toán, còn những bạn khác thích văn hơn."
+      },
+      {
+       "k": "nb",
+       "q": "I have five pens.\nTwo are blue and ______ are black.",
+       "dung": "the others",
+       "sai": [
+        "another",
+        "other",
+        "the other"
+       ],
+       "giai": "Những cái còn lại (trong tổng số 5, đã xác định) → the others.",
+       "en": "I have five pens. Two are blue and the others are black.",
+       "nghia": "Tôi có năm chiếc bút. Hai chiếc màu xanh, những chiếc còn lại màu đen."
+      },
+      {
+       "k": "nb",
+       "q": "Do you have any ______ questions?",
+       "dung": "other",
+       "sai": [
+        "others",
+        "the others",
+        "another"
+       ],
+       "giai": "Trước danh từ số nhiều questions dùng other.",
+       "en": "Do you have any other questions?",
+       "nghia": "Bạn còn câu hỏi nào khác không?"
+      },
+      {
+       "k": "nb",
+       "q": "He drank a glass of water and asked for ______ glass.",
+       "dung": "another",
+       "sai": [
+        "other",
+        "the others",
+        "others"
+       ],
+       "giai": "Thêm 1 ly nữa (N số ít, chưa xác định) → another.",
+       "en": "He drank a glass of water and asked for another glass.",
+       "nghia": "Anh ấy uống một ly nước rồi xin thêm một ly nữa."
+      },
+      {
+       "k": "nb",
+       "q": "Where are ______ boys from your football team?",
+       "dung": "the other",
+       "sai": [
+        "another",
+        "the others",
+        "others"
+       ],
+       "giai": "Trước danh từ số nhiều xác định boys → the other (= the other boys).",
+       "en": "Where are the other boys from your football team?",
+       "nghia": "Những cậu bé còn lại trong đội bóng của bạn đâu?"
+      },
+      {
+       "k": "nb",
+       "q": "We should always respect ______ people’s opinions.",
+       "dung": "other",
+       "sai": [
+        "others",
+        "another",
+        "the others"
+       ],
+       "giai": "Trước danh từ số nhiều people’s opinions → other.",
+       "en": "We should always respect other people’s opinions.",
+       "nghia": "Chúng ta nên luôn tôn trọng ý kiến của người khác."
+      },
+      {
+       "k": "nb",
+       "q": "She bought two shirts: one is white and ______ is blue.",
+       "dung": "the other",
+       "sai": [
+        "another",
+        "other",
+        "others"
+       ],
+       "giai": "1 cái còn lại trong 2 cái → the other.",
+       "en": "She bought two shirts: one is white and the other is blue.",
+       "nghia": "Cô ấy mua hai chiếc áo: một chiếc trắng, chiếc còn lại xanh."
+      },
+      {
+       "k": "nb",
+       "q": "Two tourists got lost, while ______ returned to the hotel safely.",
+       "dung": "the others",
+       "sai": [
+        "the other",
+        "other",
+        "another"
+       ],
+       "giai": "Tất cả những du khách còn lại (đứng một mình) → the others.",
+       "en": "Two tourists got lost, while the others returned to the hotel safely.",
+       "nghia": "Hai du khách bị lạc, còn những người còn lại về khách sạn an toàn."
+      },
+      {
+       "k": "nb",
+       "q": "______ of my parents like traveling.",
+       "dung": "Both",
+       "sai": [
+        "Either",
+        "Neither",
+        "Every"
+       ],
+       "giai": "Động từ like chia số nhiều → dùng Both (cả hai).",
+       "en": "Both of my parents like traveling.",
+       "nghia": "Cả bố và mẹ tôi đều thích du lịch."
+      },
+      {
+       "k": "nb",
+       "q": "Neither of the two answers ______ correct.",
+       "dung": "is",
+       "sai": [
+        "were",
+        "are",
+        "be"
+       ],
+       "giai": "Neither of + N số nhiều đi với động từ số ít → is.",
+       "en": "Neither of the two answers is correct.",
+       "nghia": "Cả hai câu trả lời đều không đúng."
+      },
+      {
+       "k": "nb",
+       "q": "We invited ten friends, but ______ of them came.",
+       "dung": "none",
+       "sai": [
+        "both",
+        "no",
+        "either"
+       ],
+       "giai": "Trước of them dùng none (no không đi với of).",
+       "en": "We invited ten friends, but none of them came.",
+       "nghia": "Chúng tôi mời mười người bạn nhưng không ai đến."
+      },
+      {
+       "k": "nb",
+       "q": "There is ______ milk left in the bottle.",
+       "dung": "no",
+       "sai": [
+        "both",
+        "none",
+        "neither"
+       ],
+       "giai": "Đứng trực tiếp trước danh từ milk dùng no.",
+       "en": "There is no milk left in the bottle.",
+       "nghia": "Trong chai không còn sữa."
+      },
+      {
+       "k": "nb",
+       "q": "______ the students in this school must follow the rules.",
+       "dung": "All",
+       "sai": [
+        "Neither",
+        "Every",
+        "Either"
+       ],
+       "giai": "Nói về tất cả (từ 3 trở lên) → dùng All.",
+       "en": "All the students in this school must follow the rules.",
+       "nghia": "Tất cả học sinh trong trường này phải tuân theo nội quy."
+      },
+      {
+       "k": "nb",
+       "q": "Either road ______ to the city center.",
+       "dung": "leads",
+       "sai": [
+        "lead",
+        "are leading",
+        "leading"
+       ],
+       "giai": "Either + N số ít đi với động từ số ít → leads.",
+       "en": "Either road leads to the city center.",
+       "nghia": "Đường nào trong hai đường cũng dẫn đến trung tâm thành phố."
+      },
+      {
+       "k": "nb",
+       "q": "Both of the ______ are working very hard.",
+       "dung": "boys",
+       "sai": [
+        "a boy",
+        "the boy",
+        "boy"
+       ],
+       "giai": "Both of the + N số nhiều → boys.",
+       "en": "Both of the boys are working very hard.",
+       "nghia": "Cả hai cậu bé đều đang làm việc rất chăm chỉ."
+      },
+      {
+       "k": "nb",
+       "q": "Neither ______ wants to go out in the rain.",
+       "dung": "child",
+       "sai": [
+        "children",
+        "kids",
+        "of child"
+       ],
+       "giai": "Sau Neither trực tiếp là danh từ số ít → child.",
+       "en": "Neither child wants to go out in the rain.",
+       "nghia": "Cả hai đứa trẻ đều không muốn ra ngoài trời mưa."
+      },
+      {
+       "k": "nb",
+       "q": "I have two jackets, but ______ of them fits me anymore.",
+       "dung": "neither",
+       "sai": [
+        "no",
+        "both",
+        "all"
+       ],
+       "giai": "Có two jackets và động từ số ít fits, nghĩa phủ định (cả hai đều không vừa) → neither.",
+       "en": "I have two jackets, but neither of them fits me anymore.",
+       "nghia": "Tôi có hai chiếc áo khoác nhưng không chiếc nào còn vừa với tôi."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu ĐÚNG:",
+       "dung": "None of the cars is red.",
+       "sai": [
+        "Either of the cars are red.",
+        "No of the cars are red.",
+        "Both of the car are red."
+       ],
+       "giai": "None of the + N số nhiều dùng đúng ngữ pháp (no không đi với of).",
+       "en": "None of the cars is red.",
+       "nghia": "Không chiếc xe nào trong số đó màu đỏ."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

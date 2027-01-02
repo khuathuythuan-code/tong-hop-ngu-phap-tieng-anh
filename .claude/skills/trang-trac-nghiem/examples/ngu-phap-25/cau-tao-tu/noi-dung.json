@@ -1,0 +1,1044 @@
+{
+ "tieu_de": "Chuyên đề 1: Cấu tạo từ",
+ "h1": "Cấu tạo từ",
+ "mo_ta": "Trang luyện Cấu tạo từ (Word Formation) với 70 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd01_cau_tao_tu_v3",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi dựa trên tài liệu “cấu tạo từ.docx” của chủ trang, đã soát, sửa lại và viết thêm câu mới.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Cấu tạo từ",
+   "phu": "Chuyên đề 1",
+   "tranh": "truyen",
+   "mau": "xanh-duong",
+   "phan": [
+    {
+     "ten": "Loại từ, từ gốc",
+     "lt": [
+      "# 1. Đuôi danh từ (Noun - N)",
+      "~ Chỉ vật, khái niệm",
+      "* **-ion**: decide → decision",
+      "* **-ment**: develop → development",
+      "* **-ness**: happy → happiness",
+      "* **-ce**: different → difference",
+      "* **-ty**: safe → safety",
+      "* **-dom**: free → freedom",
+      "* **-hood**: child → childhood",
+      "* **-ship**: friend → friendship",
+      "* **-age**: marry → marriage",
+      "* **-ure**: fail → failure",
+      "~ Chỉ người",
+      "* **-er**: teach → teacher",
+      "* **-or**: act → actor",
+      "* **-ist**: art → artist",
+      "* **-ian**: music → musician",
+      "# 2. Đuôi tính từ (Adjective - Adj)",
+      "* **-ful**: có, đầy",
+      "* **-less**: không có",
+      "* **-able / -ible**: có thể",
+      "* **-ive**",
+      "* **-ous**",
+      "* **-ic**",
+      "* **-al**",
+      "* **-ing**: tả bản chất",
+      "* **-ed**: tả cảm xúc",
+      "# 3. Đuôi trạng từ (Adverb - Adv)",
+      "= Adv = Adj + **ly**",
+      "- quick → quickly | nhanh",
+      "! **friendly, lovely, costly, daily** có đuôi -ly nhưng là **tính từ**.",
+      "# 4. Đuôi động từ (Verb - V)",
+      "* **-ate**",
+      "* **-ize / -ise**",
+      "* **-en**",
+      "* **-fy**"
+     ],
+     "cau": [
+      {
+       "k": "tl",
+       "q": "teacher",
+       "dung": "danh từ, gốc: teach",
+       "sai": [
+        "động từ, gốc: teach",
+        "danh từ, gốc: tea",
+        "động từ, gốc: tea"
+       ],
+       "giai": "Đuôi -er chỉ người: teach + er.",
+       "en": "teacher",
+       "nghia": "giáo viên (danh từ). Từ gốc: teach (dạy)"
+      },
+      {
+       "k": "tl",
+       "q": "happiness",
+       "dung": "danh từ, gốc: happy",
+       "sai": [
+        "tính từ, gốc: happy",
+        "danh từ, gốc: happen",
+        "tính từ, gốc: happen"
+       ],
+       "giai": "Đuôi -ness tạo danh từ: happy đổi y thành i rồi thêm ness.",
+       "en": "happiness",
+       "nghia": "niềm hạnh phúc (danh từ). Từ gốc: happy (vui)"
+      },
+      {
+       "k": "tl",
+       "q": "development",
+       "dung": "danh từ, gốc: develop",
+       "sai": [
+        "tính từ, gốc: develop",
+        "danh từ, gốc: envelope",
+        "tính từ, gốc: envelope"
+       ],
+       "giai": "Đuôi -ment tạo danh từ: develop + ment.",
+       "en": "development",
+       "nghia": "sự phát triển (danh từ). Từ gốc: develop (phát triển)"
+      },
+      {
+       "k": "tl",
+       "q": "decision",
+       "dung": "danh từ, gốc: decide",
+       "sai": [
+        "động từ, gốc: decide",
+        "danh từ, gốc: decorate",
+        "động từ, gốc: decorate"
+       ],
+       "giai": "Đuôi -ion tạo danh từ: decide đổi thành decision.",
+       "en": "decision",
+       "nghia": "quyết định (danh từ). Từ gốc: decide (ra quyết định)"
+      },
+      {
+       "k": "tl",
+       "q": "friendship",
+       "dung": "danh từ, gốc: friend",
+       "sai": [
+        "tính từ, gốc: friend",
+        "danh từ, gốc: ship",
+        "tính từ, gốc: ship"
+       ],
+       "giai": "Đuôi -ship tạo danh từ: friend + ship.",
+       "en": "friendship",
+       "nghia": "tình bạn (danh từ). Từ gốc: friend (người bạn)"
+      },
+      {
+       "k": "tl",
+       "q": "childhood",
+       "dung": "danh từ, gốc: child",
+       "sai": [
+        "trạng từ, gốc: child",
+        "danh từ, gốc: chill",
+        "trạng từ, gốc: chill"
+       ],
+       "giai": "Đuôi -hood tạo danh từ: child + hood.",
+       "en": "childhood",
+       "nghia": "tuổi thơ (danh từ). Từ gốc: child (đứa trẻ)"
+      },
+      {
+       "k": "tl",
+       "q": "freedom",
+       "dung": "danh từ, gốc: free",
+       "sai": [
+        "tính từ, gốc: free",
+        "danh từ, gốc: fridge",
+        "tính từ, gốc: fridge"
+       ],
+       "giai": "Đuôi -dom tạo danh từ: free + dom.",
+       "en": "freedom",
+       "nghia": "sự tự do (danh từ). Từ gốc: free (tự do)"
+      },
+      {
+       "k": "tl",
+       "q": "scientist",
+       "dung": "danh từ, gốc: science",
+       "sai": [
+        "tính từ, gốc: science",
+        "danh từ, gốc: scene",
+        "tính từ, gốc: scene"
+       ],
+       "giai": "Đuôi -ist chỉ người: science + ist.",
+       "en": "scientist",
+       "nghia": "nhà khoa học (danh từ). Từ gốc: science (khoa học)"
+      },
+      {
+       "k": "tl",
+       "q": "musician",
+       "dung": "danh từ, gốc: music",
+       "sai": [
+        "tính từ, gốc: music",
+        "danh từ, gốc: museum",
+        "tính từ, gốc: museum"
+       ],
+       "giai": "Đuôi -ian chỉ người: music + ian.",
+       "en": "musician",
+       "nghia": "nhạc sĩ (danh từ). Từ gốc: music (âm nhạc)"
+      },
+      {
+       "k": "tl",
+       "q": "marriage",
+       "dung": "danh từ, gốc: marry",
+       "sai": [
+        "động từ, gốc: marry",
+        "danh từ, gốc: mirror",
+        "động từ, gốc: mirror"
+       ],
+       "giai": "Đuôi -age tạo danh từ: marry đổi y thành i rồi thêm age.",
+       "en": "marriage",
+       "nghia": "hôn nhân (danh từ). Từ gốc: marry (kết hôn)"
+      },
+      {
+       "k": "tl",
+       "q": "safety",
+       "dung": "danh từ, gốc: safe",
+       "sai": [
+        "tính từ, gốc: safe",
+        "danh từ, gốc: save",
+        "tính từ, gốc: save"
+       ],
+       "giai": "Đuôi -ty tạo danh từ: safe + ty.",
+       "en": "safety",
+       "nghia": "sự an toàn (danh từ). Từ gốc: safe (an toàn)"
+      },
+      {
+       "k": "tl",
+       "q": "failure",
+       "dung": "danh từ, gốc: fail",
+       "sai": [
+        "động từ, gốc: fail",
+        "danh từ, gốc: fall",
+        "động từ, gốc: fall"
+       ],
+       "giai": "Đuôi -ure tạo danh từ: fail + ure.",
+       "en": "failure",
+       "nghia": "sự thất bại (danh từ). Từ gốc: fail (thất bại)"
+      },
+      {
+       "k": "tl",
+       "q": "careless",
+       "dung": "tính từ, gốc: care",
+       "sai": [
+        "danh từ, gốc: care",
+        "tính từ, gốc: car",
+        "danh từ, gốc: car"
+       ],
+       "giai": "Đuôi -less nghĩa là “không có”, tạo tính từ: care + less.",
+       "en": "careless",
+       "nghia": "bất cẩn (tính từ). Từ gốc: care (sự cẩn thận)"
+      },
+      {
+       "k": "tl",
+       "q": "useful",
+       "dung": "tính từ, gốc: use",
+       "sai": [
+        "trạng từ, gốc: use",
+        "tính từ, gốc: us",
+        "trạng từ, gốc: us"
+       ],
+       "giai": "Đuôi -ful tạo tính từ: use + ful.",
+       "en": "useful",
+       "nghia": "hữu ích (tính từ). Từ gốc: use (dùng)"
+      },
+      {
+       "k": "tl",
+       "q": "comfortable",
+       "dung": "tính từ, gốc: comfort",
+       "sai": [
+        "danh từ, gốc: comfort",
+        "tính từ, gốc: table",
+        "danh từ, gốc: table"
+       ],
+       "giai": "Đuôi -able tạo tính từ: comfort + able.",
+       "en": "comfortable",
+       "nghia": "thoải mái (tính từ). Từ gốc: comfort (sự thoải mái)"
+      },
+      {
+       "k": "tl",
+       "q": "famous",
+       "dung": "tính từ, gốc: fame",
+       "sai": [
+        "danh từ, gốc: fame",
+        "tính từ, gốc: family",
+        "danh từ, gốc: family"
+       ],
+       "giai": "Đuôi -ous tạo tính từ: fame bỏ e rồi thêm ous.",
+       "en": "famous",
+       "nghia": "nổi tiếng (tính từ). Từ gốc: fame (danh tiếng)"
+      },
+      {
+       "k": "tl",
+       "q": "natural",
+       "dung": "tính từ, gốc: nature",
+       "sai": [
+        "trạng từ, gốc: nature",
+        "tính từ, gốc: nation",
+        "trạng từ, gốc: nation"
+       ],
+       "giai": "Đuôi -al tạo tính từ: nature bỏ e rồi thêm al.",
+       "en": "natural",
+       "nghia": "thuộc về tự nhiên (tính từ). Từ gốc: nature (thiên nhiên)"
+      },
+      {
+       "k": "tl",
+       "q": "active",
+       "dung": "tính từ, gốc: act",
+       "sai": [
+        "danh từ, gốc: act",
+        "tính từ, gốc: art",
+        "danh từ, gốc: art"
+       ],
+       "giai": "Đuôi -ive tạo tính từ: act + ive.",
+       "en": "active",
+       "nghia": "năng động (tính từ). Từ gốc: act (hành động)"
+      },
+      {
+       "k": "tl",
+       "q": "friendly",
+       "dung": "tính từ, gốc: friend",
+       "sai": [
+        "trạng từ, gốc: friend",
+        "tính từ, gốc: fry",
+        "trạng từ, gốc: fry"
+       ],
+       "giai": "friendly có đuôi -ly nhưng là tính từ: friend (danh từ) + ly.",
+       "en": "friendly",
+       "nghia": "thân thiện (tính từ). Từ gốc: friend (người bạn)"
+      },
+      {
+       "k": "tl",
+       "q": "boring",
+       "dung": "tính từ, gốc: bore",
+       "sai": [
+        "danh từ, gốc: bore",
+        "tính từ, gốc: born",
+        "danh từ, gốc: born"
+       ],
+       "giai": "Đuôi -ing tả bản chất của vật: bore bỏ e rồi thêm ing.",
+       "en": "boring",
+       "nghia": "nhàm chán (tính từ). Từ gốc: bore (làm chán)"
+      },
+      {
+       "k": "tl",
+       "q": "daily",
+       "dung": "tính từ, gốc: day",
+       "sai": [
+        "động từ, gốc: day",
+        "tính từ, gốc: date",
+        "động từ, gốc: date"
+       ],
+       "giai": "daily tả danh từ (daily newspaper): day đổi y thành i rồi thêm ly.",
+       "en": "daily",
+       "nghia": "hằng ngày (tính từ). Từ gốc: day (ngày)"
+      },
+      {
+       "k": "tl",
+       "q": "quickly",
+       "dung": "trạng từ, gốc: quick",
+       "sai": [
+        "tính từ, gốc: quick",
+        "trạng từ, gốc: quiet",
+        "tính từ, gốc: quiet"
+       ],
+       "giai": "Tính từ + ly thành trạng từ: quick + ly.",
+       "en": "quickly",
+       "nghia": "một cách nhanh chóng (trạng từ). Từ gốc: quick (nhanh)"
+      },
+      {
+       "k": "tl",
+       "q": "easily",
+       "dung": "trạng từ, gốc: easy",
+       "sai": [
+        "tính từ, gốc: easy",
+        "trạng từ, gốc: east",
+        "tính từ, gốc: east"
+       ],
+       "giai": "Tính từ + ly: easy đổi y thành i rồi thêm ly.",
+       "en": "easily",
+       "nghia": "một cách dễ dàng (trạng từ). Từ gốc: easy (dễ)"
+      },
+      {
+       "k": "tl",
+       "q": "carefully",
+       "dung": "trạng từ, gốc: care",
+       "sai": [
+        "tính từ, gốc: care",
+        "trạng từ, gốc: car",
+        "tính từ, gốc: car"
+       ],
+       "giai": "care + ful thành careful, thêm ly thành trạng từ.",
+       "en": "carefully",
+       "nghia": "một cách cẩn thận (trạng từ). Từ gốc: care (sự cẩn thận)"
+      },
+      {
+       "k": "tl",
+       "q": "beautifully",
+       "dung": "trạng từ, gốc: beauty",
+       "sai": [
+        "danh từ, gốc: beauty",
+        "trạng từ, gốc: beat",
+        "danh từ, gốc: beat"
+       ],
+       "giai": "beauty + ful thành beautiful, thêm ly thành trạng từ.",
+       "en": "beautifully",
+       "nghia": "một cách đẹp đẽ (trạng từ). Từ gốc: beauty (vẻ đẹp)"
+      },
+      {
+       "k": "tl",
+       "q": "simplify",
+       "dung": "động từ, gốc: simple",
+       "sai": [
+        "tính từ, gốc: simple",
+        "động từ, gốc: sample",
+        "tính từ, gốc: sample"
+       ],
+       "giai": "Đuôi -fy tạo động từ: simple đổi thành simplify.",
+       "en": "simplify",
+       "nghia": "đơn giản hóa (động từ). Từ gốc: simple (đơn giản)"
+      },
+      {
+       "k": "tl",
+       "q": "modernize",
+       "dung": "động từ, gốc: modern",
+       "sai": [
+        "tính từ, gốc: modern",
+        "động từ, gốc: model",
+        "tính từ, gốc: model"
+       ],
+       "giai": "Đuôi -ize tạo động từ: modern + ize.",
+       "en": "modernize",
+       "nghia": "hiện đại hóa (động từ). Từ gốc: modern (hiện đại)"
+      },
+      {
+       "k": "tl",
+       "q": "widen",
+       "dung": "động từ, gốc: wide",
+       "sai": [
+        "tính từ, gốc: wide",
+        "động từ, gốc: wind",
+        "tính từ, gốc: wind"
+       ],
+       "giai": "Đuôi -en tạo động từ: wide + n.",
+       "en": "widen",
+       "nghia": "mở rộng (động từ). Từ gốc: wide (rộng)"
+      },
+      {
+       "k": "tl",
+       "q": "shorten",
+       "dung": "động từ, gốc: short",
+       "sai": [
+        "tính từ, gốc: short",
+        "động từ, gốc: shirt",
+        "tính từ, gốc: shirt"
+       ],
+       "giai": "Đuôi -en tạo động từ: short + en.",
+       "en": "shorten",
+       "nghia": "rút ngắn (động từ). Từ gốc: short (ngắn)"
+      },
+      {
+       "k": "tl",
+       "q": "realize",
+       "dung": "động từ, gốc: real",
+       "sai": [
+        "tính từ, gốc: real",
+        "động từ, gốc: rely",
+        "tính từ, gốc: rely"
+       ],
+       "giai": "Đuôi -ize tạo động từ: real + ize.",
+       "en": "realize",
+       "nghia": "nhận ra (động từ). Từ gốc: real (thật)"
+      }
+     ]
+    },
+    {
+     "ten": "Điền từ vào câu",
+     "lt": [
+      "# Chỗ cần danh từ (N)",
+      "= **a/an/the** + N",
+      "= **my/his/her** + N",
+      "= **many/some** + N",
+      "= Adj + N",
+      "- We must make a **decision**. | Chúng ta phải đưa ra quyết định.",
+      "# Chỗ cần tính từ (Adj)",
+      "= Adj + N",
+      "= **am/is/are** + Adj",
+      "= **look/feel/become** + Adj",
+      "= **very/so** + Adj",
+      "- She is **careful**. | Cô ấy cẩn thận.",
+      "# Chỗ cần trạng từ (Adv)",
+      "= Động từ thường + Adv",
+      "- She drove **carefully**. | Cô ấy lái xe cẩn thận.",
+      "# Chỗ cần động từ (V)",
+      "= **to** + Vo",
+      "= **will/can/should** + Vo",
+      "# Đuôi -ing và -ed",
+      "* **-ing**: bản chất của sự vật",
+      "* **-ed**: cảm xúc của con người",
+      "- The film was **boring**. | Bộ phim nhàm chán.",
+      "- I was **bored**. | Tôi thấy chán."
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "The ______ of this project took two years.",
+       "dung": "development",
+       "sai": [
+        "develop",
+        "developed",
+        "developing"
+       ],
+       "giai": "Sau The và trước of cần danh từ → development (sự phát triển, đuôi -ment).",
+       "en": "The development of this project took two years.",
+       "nghia": "Việc phát triển dự án này mất hai năm."
+      },
+      {
+       "k": "nb",
+       "q": "My uncle is a famous ______ who plays the violin very well.",
+       "dung": "musician",
+       "sai": [
+        "music",
+        "musical",
+        "musically"
+       ],
+       "giai": "Chỉ người (my uncle) → dùng danh từ chỉ người đuôi -ian: musician (nhạc sĩ).",
+       "en": "My uncle is a famous musician who plays the violin very well.",
+       "nghia": "Chú tôi là một nhạc sĩ nổi tiếng, chơi vĩ cầm rất hay."
+      },
+      {
+       "k": "nb",
+       "q": "We must make a ______ before Friday afternoon.",
+       "dung": "decision",
+       "sai": [
+        "decide",
+        "decided",
+        "decisive"
+       ],
+       "giai": "Sau mạo từ a cần danh từ → decision (quyết định, đuôi -ion).",
+       "en": "We must make a decision before Friday afternoon.",
+       "nghia": "Chúng ta phải đưa ra quyết định trước chiều thứ Sáu."
+      },
+      {
+       "k": "nb",
+       "q": "Everyone in the country values peace and ______.",
+       "dung": "freedom",
+       "sai": [
+        "freely",
+        "free",
+        "frees"
+       ],
+       "giai": "Song song với danh từ peace → dùng danh từ đuôi -dom: freedom (tự do).",
+       "en": "Everyone in the country values peace and freedom.",
+       "nghia": "Mọi người trong nước đều quý trọng hòa bình và tự do."
+      },
+      {
+       "k": "nb",
+       "q": "Many ______ came to visit the ancient temple last weekend.",
+       "dung": "visitors",
+       "sai": [
+        "visit",
+        "visiting",
+        "visited"
+       ],
+       "giai": "Sau Many cần danh từ chỉ người số nhiều → visitors (đuôi -or).",
+       "en": "Many visitors came to visit the ancient temple last weekend.",
+       "nghia": "Nhiều du khách đã đến thăm ngôi đền cổ vào cuối tuần trước."
+      },
+      {
+       "k": "nb",
+       "q": "The film was so ______ that everyone fell asleep.",
+       "dung": "boring",
+       "sai": [
+        "boredom",
+        "bore",
+        "bored"
+       ],
+       "giai": "Miêu tả bản chất của sự vật (the film) → dùng tính từ đuôi -ing (boring: nhàm chán).",
+       "en": "The film was so boring that everyone fell asleep.",
+       "nghia": "Bộ phim chán đến mức mọi người đều ngủ gật."
+      },
+      {
+       "k": "nb",
+       "q": "All the students felt ______ when they heard the good news.",
+       "dung": "excited",
+       "sai": [
+        "excitement",
+        "exciting",
+        "excite"
+       ],
+       "giai": "Miêu tả cảm xúc của con người (students) → dùng tính từ đuôi -ed (excited: hào hứng).",
+       "en": "All the students felt excited when they heard the good news.",
+       "nghia": "Tất cả học sinh đều thấy hào hứng khi nghe tin vui."
+      },
+      {
+       "k": "nb",
+       "q": "He was very ______ because he forgot his wallet at home.",
+       "dung": "careless",
+       "sai": [
+        "carefully",
+        "careful",
+        "care"
+       ],
+       "giai": "Đuôi -less nghĩa là “không có” → careless (bất cẩn).",
+       "en": "He was very careless because he forgot his wallet at home.",
+       "nghia": "Anh ấy rất bất cẩn vì đã để quên ví ở nhà."
+      },
+      {
+       "k": "nb",
+       "q": "Thank you for your ______ advice; it really helped me.",
+       "dung": "useful",
+       "sai": [
+        "use",
+        "useless",
+        "usefully"
+       ],
+       "giai": "Đuôi -ful nghĩa là “đầy, có” → useful (hữu ích).",
+       "en": "Thank you for your useful advice; it really helped me.",
+       "nghia": "Cảm ơn lời khuyên hữu ích của bạn, nó thật sự giúp được tôi."
+      },
+      {
+       "k": "nb",
+       "q": "This chair is very ______ to sit on during long flights.",
+       "dung": "comfortable",
+       "sai": [
+        "comfort",
+        "comfortably",
+        "comforted"
+       ],
+       "giai": "Sau is very cần tính từ: comfort + -able → comfortable (thoải mái).",
+       "en": "This chair is very comfortable to sit on during long flights.",
+       "nghia": "Chiếc ghế này ngồi rất thoải mái trên những chuyến bay dài."
+      },
+      {
+       "k": "nb",
+       "q": "We need to protect our ______ environment.",
+       "dung": "natural",
+       "sai": [
+        "naturally",
+        "nature",
+        "naturalist"
+       ],
+       "giai": "Trước danh từ environment cần tính từ → đuôi -al: natural (tự nhiên).",
+       "en": "We need to protect our natural environment.",
+       "nghia": "Chúng ta cần bảo vệ môi trường tự nhiên của mình."
+      },
+      {
+       "k": "nb",
+       "q": "Climbing that steep mountain was really ______.",
+       "dung": "tiring",
+       "sai": [
+        "tired",
+        "tire",
+        "tiredly"
+       ],
+       "giai": "Nói về tính chất của hoạt động (climbing) → dùng -ing (tiring: gây mệt mỏi).",
+       "en": "Climbing that steep mountain was really tiring.",
+       "nghia": "Leo ngọn núi dốc đó thật sự rất mệt."
+      },
+      {
+       "k": "nb",
+       "q": "She drove very ______ because the road was wet.",
+       "dung": "carefully",
+       "sai": [
+        "careful",
+        "care",
+        "carelessness"
+       ],
+       "giai": "Bổ nghĩa động từ thường drove → dùng trạng từ Adj + ly: carefully.",
+       "en": "She drove very carefully because the road was wet.",
+       "nghia": "Cô ấy lái xe rất cẩn thận vì đường ướt."
+      },
+      {
+       "k": "nb",
+       "q": "He answered all the questions ______ and won the prize.",
+       "dung": "correctly",
+       "sai": [
+        "correctness",
+        "correct",
+        "correction"
+       ],
+       "giai": "Bổ nghĩa cho động từ answered → cần trạng từ correctly.",
+       "en": "He answered all the questions correctly and won the prize.",
+       "nghia": "Anh ấy trả lời đúng tất cả câu hỏi và giành giải thưởng."
+      },
+      {
+       "k": "nb",
+       "q": "The baby is sleeping ______ in her bed.",
+       "dung": "peacefully",
+       "sai": [
+        "peace",
+        "peacefulness",
+        "peaceful"
+       ],
+       "giai": "Sau động từ is sleeping cần trạng từ → peacefully.",
+       "en": "The baby is sleeping peacefully in her bed.",
+       "nghia": "Em bé đang ngủ yên trong giường của mình."
+      },
+      {
+       "k": "nb",
+       "q": "Repairing that old car will be very ______.",
+       "dung": "costly",
+       "sai": [
+        "costing",
+        "cost",
+        "costlessly"
+       ],
+       "giai": "Sau will be very cần tính từ → costly (đắt đỏ) là tính từ đuôi -ly.",
+       "en": "Repairing that old car will be very costly.",
+       "nghia": "Sửa chiếc xe cũ đó sẽ rất tốn kém."
+      },
+      {
+       "k": "nb",
+       "q": "They plan to ______ the narrow road to reduce traffic jams.",
+       "dung": "widen",
+       "sai": [
+        "wide",
+        "widely",
+        "width"
+       ],
+       "giai": "Sau plan to cần động từ nguyên mẫu (Vo) → widen (mở rộng, đuôi -en).",
+       "en": "They plan to widen the narrow road to reduce traffic jams.",
+       "nghia": "Họ dự định mở rộng con đường hẹp để giảm kẹt xe."
+      },
+      {
+       "k": "nb",
+       "q": "The teacher tried to ______ the grammar rule so everyone understood.",
+       "dung": "simplify",
+       "sai": [
+        "simple",
+        "simply",
+        "simplicity"
+       ],
+       "giai": "Sau tried to cần động từ → simplify (đơn giản hóa, đuôi -fy).",
+       "en": "The teacher tried to simplify the grammar rule so everyone understood.",
+       "nghia": "Giáo viên cố gắng đơn giản hóa quy tắc ngữ pháp để mọi người đều hiểu."
+      },
+      {
+       "k": "nb",
+       "q": "Planting more trees helps ______ the air in big cities.",
+       "dung": "purify",
+       "sai": [
+        "purity",
+        "pure",
+        "purely"
+       ],
+       "giai": "Sau helps cần động từ → purify (làm sạch, đuôi -fy).",
+       "en": "Planting more trees helps purify the air in big cities.",
+       "nghia": "Trồng thêm cây giúp làm sạch không khí ở các thành phố lớn."
+      },
+      {
+       "k": "nb",
+       "q": "Regular exercise will ______ your muscles.",
+       "dung": "strengthen",
+       "sai": [
+        "strongly",
+        "strength",
+        "strong"
+       ],
+       "giai": "Sau will cần động từ nguyên mẫu → strengthen (làm mạnh lên, đuôi -en).",
+       "en": "Regular exercise will strengthen your muscles.",
+       "nghia": "Tập thể dục đều đặn sẽ làm cơ bắp của bạn khỏe hơn."
+      }
+     ]
+    },
+    {
+     "ten": "Dạng đề vào 10",
+     "lt": [
+      "# Cách làm câu chọn dạng từ",
+      "* Nhìn từ **trước** và **sau** chỗ trống",
+      "* Xác định cần **loại từ** nào",
+      "* Nhìn **đuôi** của 4 đáp án",
+      "| Thấy | Chọn",
+      "| a/an/the, my, many + ___ | **N**",
+      "| Adj + ___ | **N**",
+      "| ___ + N | **Adj**",
+      "| am/is/are, very + ___ | **Adj**",
+      "| Động từ thường + ___ | **Adv**",
+      "| ___ + Adj | **Adv**",
+      "| to, can, should + ___ | **Vo**",
+      "! **the** + ___ + **of** → N."
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "The ______ of the project surprised everyone.",
+       "dung": "success",
+       "sai": [
+        "succeed",
+        "successful",
+        "successfully"
+       ],
+       "giai": "the + N + of → danh từ success.",
+       "en": "The success of the project surprised everyone.",
+       "nghia": "Thành công của dự án làm mọi người ngạc nhiên."
+      },
+      {
+       "k": "nb",
+       "q": "She speaks English ______.",
+       "dung": "fluently",
+       "sai": [
+        "fluent",
+        "fluency",
+        "influence"
+       ],
+       "giai": "Sau động từ thường (speaks) → trạng từ.",
+       "en": "She speaks English fluently.",
+       "nghia": "Cô ấy nói tiếng Anh trôi chảy."
+      },
+      {
+       "k": "nb",
+       "q": "Air ______ is a serious problem.",
+       "dung": "pollution",
+       "sai": [
+        "pollute",
+        "polluted",
+        "polluter"
+       ],
+       "giai": "Làm chủ ngữ → danh từ pollution.",
+       "en": "Air pollution is a serious problem.",
+       "nghia": "Ô nhiễm không khí là vấn đề nghiêm trọng."
+      },
+      {
+       "k": "nb",
+       "q": "We should protect the ______.",
+       "dung": "environment",
+       "sai": [
+        "environmental",
+        "environmentally",
+        "environ"
+       ],
+       "giai": "the + N → danh từ environment.",
+       "en": "We should protect the environment.",
+       "nghia": "Chúng ta nên bảo vệ môi trường."
+      },
+      {
+       "k": "nb",
+       "q": "This machine is very ______.",
+       "dung": "useful",
+       "sai": [
+        "use",
+        "usefully",
+        "usefulness"
+       ],
+       "giai": "very + Adj → tính từ useful.",
+       "en": "This machine is very useful.",
+       "nghia": "Cái máy này rất hữu ích."
+      },
+      {
+       "k": "nb",
+       "q": "Hue is an ______ city for tourists.",
+       "dung": "attractive",
+       "sai": [
+        "attract",
+        "attraction",
+        "attractively"
+       ],
+       "giai": "Adj + N (city) → tính từ attractive.",
+       "en": "Hue is an attractive city for tourists.",
+       "nghia": "Huế là một thành phố hấp dẫn với du khách."
+      },
+      {
+       "k": "nb",
+       "q": "He made a quick ______.",
+       "dung": "decision",
+       "sai": [
+        "decide",
+        "decisive",
+        "decisively"
+       ],
+       "giai": "Adj + N → danh từ decision.",
+       "en": "He made a quick decision.",
+       "nghia": "Anh ấy đã ra quyết định nhanh."
+      },
+      {
+       "k": "nb",
+       "q": "The children played ______ in the garden.",
+       "dung": "happily",
+       "sai": [
+        "happy",
+        "happiness",
+        "unhappy"
+       ],
+       "giai": "Sau động từ thường (played) → trạng từ.",
+       "en": "The children played happily in the garden.",
+       "nghia": "Bọn trẻ chơi vui vẻ trong vườn."
+      },
+      {
+       "k": "nb",
+       "q": "My mother is a ______ cook.",
+       "dung": "wonderful",
+       "sai": [
+        "wonder",
+        "wonderfully",
+        "wonders"
+       ],
+       "giai": "a + Adj + N → tính từ wonderful.",
+       "en": "My mother is a wonderful cook.",
+       "nghia": "Mẹ tôi là một người nấu ăn tuyệt vời."
+      },
+      {
+       "k": "nb",
+       "q": "Many ______ visit Ha Long Bay every year.",
+       "dung": "tourists",
+       "sai": [
+        "tour",
+        "tourism",
+        "touring"
+       ],
+       "giai": "many + N số nhiều chỉ người → tourists.",
+       "en": "Many tourists visit Ha Long Bay every year.",
+       "nghia": "Nhiều du khách đến vịnh Hạ Long mỗi năm."
+      },
+      {
+       "k": "nb",
+       "q": "The film was so ______ that we fell asleep.",
+       "dung": "boring",
+       "sai": [
+        "bored",
+        "bore",
+        "boredom"
+       ],
+       "giai": "-ing tả bản chất của bộ phim.",
+       "en": "The film was so boring that we fell asleep.",
+       "nghia": "Bộ phim chán đến nỗi chúng tôi ngủ quên."
+      },
+      {
+       "k": "nb",
+       "q": "I am ______ in learning history.",
+       "dung": "interested",
+       "sai": [
+        "interesting",
+        "interest",
+        "interestingly"
+       ],
+       "giai": "-ed tả cảm xúc của người.",
+       "en": "I am interested in learning history.",
+       "nghia": "Tôi thích học lịch sử."
+      },
+      {
+       "k": "nb",
+       "q": "Smoking is ______ to your health.",
+       "dung": "harmful",
+       "sai": [
+        "harm",
+        "harmfully",
+        "harmed"
+       ],
+       "giai": "is + Adj → tính từ harmful.",
+       "en": "Smoking is harmful to your health.",
+       "nghia": "Hút thuốc có hại cho sức khỏe."
+      },
+      {
+       "k": "nb",
+       "q": "Online shopping is becoming ______ popular.",
+       "dung": "increasingly",
+       "sai": [
+        "increase",
+        "increasing",
+        "increased"
+       ],
+       "giai": "Đứng trước tính từ (popular) → trạng từ.",
+       "en": "Online shopping is becoming increasingly popular.",
+       "nghia": "Mua sắm trên mạng ngày càng phổ biến."
+      },
+      {
+       "k": "nb",
+       "q": "We need to ______ our English.",
+       "dung": "improve",
+       "sai": [
+        "improvement",
+        "improving",
+        "improved"
+       ],
+       "giai": "need to + Vo → động từ improve.",
+       "en": "We need to improve our English.",
+       "nghia": "Chúng ta cần cải thiện tiếng Anh."
+      },
+      {
+       "k": "nb",
+       "q": "The city has ______ quickly.",
+       "dung": "developed",
+       "sai": [
+        "development",
+        "develop",
+        "developing"
+       ],
+       "giai": "has + V3/ed.",
+       "en": "The city has developed quickly.",
+       "nghia": "Thành phố đã phát triển nhanh."
+      },
+      {
+       "k": "nb",
+       "q": "His ______ helped him win the game.",
+       "dung": "strength",
+       "sai": [
+        "strong",
+        "strongly",
+        "strengthen"
+       ],
+       "giai": "his + N → danh từ strength.",
+       "en": "His strength helped him win the game.",
+       "nghia": "Sức mạnh đã giúp anh ấy thắng trận."
+      },
+      {
+       "k": "nb",
+       "q": "It is ______ to cross the road here.",
+       "dung": "dangerous",
+       "sai": [
+        "danger",
+        "dangerously",
+        "endanger"
+       ],
+       "giai": "It is + Adj + to Vo.",
+       "en": "It is dangerous to cross the road here.",
+       "nghia": "Qua đường ở đây rất nguy hiểm."
+      },
+      {
+       "k": "nb",
+       "q": "This website gives us useful ______.",
+       "dung": "information",
+       "sai": [
+        "inform",
+        "informative",
+        "informed"
+       ],
+       "giai": "Adj + N → danh từ information.",
+       "en": "This website gives us useful information.",
+       "nghia": "Trang web này cho chúng ta thông tin hữu ích."
+      },
+      {
+       "k": "nb",
+       "q": "They live a ______ life in the country.",
+       "dung": "peaceful",
+       "sai": [
+        "peace",
+        "peacefully",
+        "peacefulness"
+       ],
+       "giai": "a + Adj + N → tính từ peaceful.",
+       "en": "They live a peaceful life in the country.",
+       "nghia": "Họ sống yên bình ở miền quê."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

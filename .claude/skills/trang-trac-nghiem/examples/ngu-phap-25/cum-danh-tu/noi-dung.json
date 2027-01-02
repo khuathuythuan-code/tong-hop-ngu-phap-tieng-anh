@@ -1,0 +1,475 @@
+{
+ "tieu_de": "Chuyên đề 2: Cụm danh từ",
+ "h1": "Cụm danh từ",
+ "mo_ta": "Trang luyện Cụm danh từ (Noun Phrases) với 30 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd02_cum_danh_tu_v3",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi dựa trên tài liệu “cụm danh từ.docx” của chủ trang, đã soát, sửa lại và viết thêm câu mới.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành cụm danh từ đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Cụm danh từ",
+   "phu": "Chuyên đề 2",
+   "tranh": "gia-dinh",
+   "mau": "do",
+   "phan": [
+    {
+     "ten": "Sắp xếp cụm từ",
+     "lt": [
+      "# Trật tự cụm danh từ",
+      "= **Từ hạn định** + **số lượng** + **tính từ** + **danh từ**",
+      "- those three friendly students | ba bạn học sinh thân thiện kia",
+      "# Từ hạn định",
+      "! Mỗi cụm danh từ chỉ chọn **một** từ hạn định.",
+      "~ Mạo từ",
+      "* **a / an**: một",
+      "* **the**: đã xác định",
+      "~ Từ chỉ định",
+      "* **this**: cái này",
+      "* **that**: cái kia",
+      "* **these**: những cái này",
+      "* **those**: những cái kia",
+      "~ Tính từ sở hữu",
+      "* **my**: của tôi",
+      "* **your**: của bạn",
+      "* **our**: của chúng tôi",
+      "* **their**: của họ",
+      "* **his**: của anh ấy",
+      "* **her**: của cô ấy",
+      "* **its**: của nó",
+      "# Nhiều tính từ: OSASCOMP",
+      "* **O**, ý kiến: beautiful",
+      "* **S**, kích cỡ: big",
+      "* **A**, tuổi: old",
+      "* **S**, hình dáng: round",
+      "* **C**, màu sắc: red",
+      "* **O**, xuất xứ: Japanese",
+      "* **M**, chất liệu: wooden",
+      "* **P**, mục đích: sleeping (bag)",
+      "- a nice big old house | một ngôi nhà cổ to đẹp",
+      "# Phần đứng sau danh từ chính",
+      "= N + **of** + N",
+      "- a bottle of water | một chai nước",
+      "= N + **giới từ** + N",
+      "- the book on the table | quyển sách trên bàn"
+     ],
+     "thu_tu": true,
+     "cau": [
+      {
+       "k": "sx",
+       "q": "car / red / a",
+       "dung": "a red car",
+       "sai": [
+        "a car red",
+        "red a car",
+        "car a red"
+       ],
+       "giai": "a + màu sắc + danh từ.",
+       "en": "a red car",
+       "nghia": "một chiếc ô tô đỏ"
+      },
+      {
+       "k": "sx",
+       "q": "old / house / an",
+       "dung": "an old house",
+       "sai": [
+        "old an house",
+        "an house old",
+        "house an old"
+       ],
+       "giai": "an + tính từ + danh từ.",
+       "en": "an old house",
+       "nghia": "một ngôi nhà cũ"
+      },
+      {
+       "k": "sx",
+       "q": "box / small / this",
+       "dung": "this small box",
+       "sai": [
+        "small this box",
+        "this box small",
+        "box this small"
+       ],
+       "giai": "this đứng đầu cụm, danh từ đứng cuối.",
+       "en": "this small box",
+       "nghia": "chiếc hộp nhỏ này"
+      },
+      {
+       "k": "sx",
+       "q": "bike / new / my",
+       "dung": "my new bike",
+       "sai": [
+        "new my bike",
+        "my bike new",
+        "bike my new"
+       ],
+       "giai": "my đứng đầu cụm, danh từ đứng cuối.",
+       "en": "my new bike",
+       "nghia": "chiếc xe đạp mới của tôi"
+      },
+      {
+       "k": "sx",
+       "q": "tree / tall / the",
+       "dung": "the tall tree",
+       "sai": [
+        "tall the tree",
+        "the tree tall",
+        "tree the tall"
+       ],
+       "giai": "the đứng đầu cụm, danh từ đứng cuối.",
+       "en": "the tall tree",
+       "nghia": "cái cây cao đó"
+      },
+      {
+       "k": "sx",
+       "q": "big / dogs / two",
+       "dung": "two big dogs",
+       "sai": [
+        "big two dogs",
+        "two dogs big",
+        "dogs two big"
+       ],
+       "giai": "Số lượng đứng trước tính từ.",
+       "en": "two big dogs",
+       "nghia": "hai con chó to"
+      },
+      {
+       "k": "sx",
+       "q": "green / apples / those",
+       "dung": "those green apples",
+       "sai": [
+        "green those apples",
+        "those apples green",
+        "apples those green"
+       ],
+       "giai": "those đứng đầu cụm, danh từ đứng cuối.",
+       "en": "those green apples",
+       "nghia": "những quả táo xanh kia"
+      },
+      {
+       "k": "sx",
+       "q": "water / cold / some",
+       "dung": "some cold water",
+       "sai": [
+        "cold some water",
+        "some water cold",
+        "water some cold"
+       ],
+       "giai": "Lượng từ some đứng trước tính từ.",
+       "en": "some cold water",
+       "nghia": "một ít nước lạnh"
+      },
+      {
+       "k": "sx",
+       "q": "two / cats / her",
+       "dung": "her two cats",
+       "sai": [
+        "two her cats",
+        "cats her two",
+        "her cats two"
+       ],
+       "giai": "Tính từ sở hữu đứng trước số lượng.",
+       "en": "her two cats",
+       "nghia": "hai con mèo của cô ấy"
+      },
+      {
+       "k": "sx",
+       "q": "friend / best / my",
+       "dung": "my best friend",
+       "sai": [
+        "best my friend",
+        "my friend best",
+        "friend my best"
+       ],
+       "giai": "my đứng đầu cụm, danh từ đứng cuối.",
+       "en": "my best friend",
+       "nghia": "bạn thân nhất của tôi"
+      },
+      {
+       "k": "sx",
+       "q": "young / students / many",
+       "dung": "many young students",
+       "sai": [
+        "young many students",
+        "many students young",
+        "students many young"
+       ],
+       "giai": "Lượng từ many đứng trước tính từ.",
+       "en": "many young students",
+       "nghia": "nhiều học sinh trẻ"
+      },
+      {
+       "k": "sx",
+       "q": "man / a / very / tall",
+       "dung": "a very tall man",
+       "sai": [
+        "very a tall man",
+        "a tall very man",
+        "very tall a man"
+       ],
+       "giai": "very đứng ngay trước tính từ tall.",
+       "en": "a very tall man",
+       "nghia": "một người đàn ông rất cao"
+      },
+      {
+       "k": "sx",
+       "q": "black / a / dog / big",
+       "dung": "a big black dog",
+       "sai": [
+        "a black big dog",
+        "big a black dog",
+        "a dog big black"
+       ],
+       "giai": "Kích cỡ (big) đứng trước màu sắc (black).",
+       "en": "a big black dog",
+       "nghia": "một con chó đen to"
+      },
+      {
+       "k": "sx",
+       "q": "old / black / his / shoes",
+       "dung": "his old black shoes",
+       "sai": [
+        "his black old shoes",
+        "old his black shoes",
+        "his shoes old black"
+       ],
+       "giai": "Tuổi, cũ mới (old) đứng trước màu sắc (black).",
+       "en": "his old black shoes",
+       "nghia": "đôi giày đen cũ của anh ấy"
+      },
+      {
+       "k": "sx",
+       "q": "new / English / three / books",
+       "dung": "three new English books",
+       "sai": [
+        "new three English books",
+        "three English new books",
+        "English three new books"
+       ],
+       "giai": "Số lượng, rồi new, rồi English đứng sát danh từ.",
+       "en": "three new English books",
+       "nghia": "ba quyển sách tiếng Anh mới"
+      },
+      {
+       "k": "sx",
+       "q": "these / small / rooms / three",
+       "dung": "these three small rooms",
+       "sai": [
+        "three these small rooms",
+        "these small three rooms",
+        "small these three rooms"
+       ],
+       "giai": "Từ chỉ định, rồi số lượng, rồi tính từ.",
+       "en": "these three small rooms",
+       "nghia": "ba căn phòng nhỏ này"
+      },
+      {
+       "k": "sx",
+       "q": "long / beautiful / dress / a",
+       "dung": "a beautiful long dress",
+       "sai": [
+        "a long beautiful dress",
+        "beautiful a long dress",
+        "a dress beautiful long"
+       ],
+       "giai": "Ý kiến (beautiful) đứng trước kích cỡ (long).",
+       "en": "a beautiful long dress",
+       "nghia": "một chiếc váy dài đẹp"
+      },
+      {
+       "k": "sx",
+       "q": "round / small / table / a",
+       "dung": "a small round table",
+       "sai": [
+        "a round small table",
+        "small a round table",
+        "a table small round"
+       ],
+       "giai": "Kích cỡ (small) đứng trước hình dáng (round).",
+       "en": "a small round table",
+       "nghia": "một chiếc bàn tròn nhỏ"
+      },
+      {
+       "k": "sx",
+       "q": "white / two / lovely / cats",
+       "dung": "two lovely white cats",
+       "sai": [
+        "two white lovely cats",
+        "lovely two white cats",
+        "two cats lovely white"
+       ],
+       "giai": "Số lượng, rồi ý kiến (lovely), rồi màu sắc (white).",
+       "en": "two lovely white cats",
+       "nghia": "hai con mèo trắng đáng yêu"
+      },
+      {
+       "k": "sx",
+       "q": "new / car / a / Japanese",
+       "dung": "a new Japanese car",
+       "sai": [
+        "a Japanese new car",
+        "new a Japanese car",
+        "a car new Japanese"
+       ],
+       "giai": "Cũ mới (new) đứng trước xuất xứ (Japanese).",
+       "en": "a new Japanese car",
+       "nghia": "một chiếc ô tô Nhật mới"
+      },
+      {
+       "k": "sx",
+       "q": "wooden / old / an / chair",
+       "dung": "an old wooden chair",
+       "sai": [
+        "an wooden old chair",
+        "old an wooden chair",
+        "an chair old wooden"
+       ],
+       "giai": "Cũ mới (old) đứng trước chất liệu (wooden).",
+       "en": "an old wooden chair",
+       "nghia": "một chiếc ghế gỗ cũ"
+      },
+      {
+       "k": "sx",
+       "q": "watch / expensive / gold / an",
+       "dung": "an expensive gold watch",
+       "sai": [
+        "an gold expensive watch",
+        "expensive an gold watch",
+        "an watch expensive gold"
+       ],
+       "giai": "Ý kiến (expensive) đứng trước chất liệu (gold).",
+       "en": "an expensive gold watch",
+       "nghia": "một chiếc đồng hồ vàng đắt tiền"
+      },
+      {
+       "k": "sx",
+       "q": "nice / old / house / a / big",
+       "dung": "a nice big old house",
+       "sai": [
+        "a big nice old house",
+        "a nice old big house",
+        "nice a big old house"
+       ],
+       "giai": "Ý kiến (nice), kích cỡ (big), rồi tuổi (old).",
+       "en": "a nice big old house",
+       "nghia": "một ngôi nhà cổ to đẹp"
+      },
+      {
+       "k": "sx",
+       "q": "silk / her / red / dress / beautiful",
+       "dung": "her beautiful red silk dress",
+       "sai": [
+        "her red beautiful silk dress",
+        "her beautiful silk red dress",
+        "beautiful her red silk dress"
+       ],
+       "giai": "Ý kiến (beautiful), màu sắc (red), rồi chất liệu (silk).",
+       "en": "her beautiful red silk dress",
+       "nghia": "chiếc váy lụa đỏ đẹp của cô ấy"
+      },
+      {
+       "k": "sx",
+       "q": "of / cold / water / bottle / a",
+       "dung": "a bottle of cold water",
+       "sai": [
+        "a cold of bottle water",
+        "a bottle cold of water",
+        "cold a bottle of water"
+       ],
+       "giai": "a bottle of + cụm danh từ (cold water).",
+       "en": "a bottle of cold water",
+       "nghia": "một chai nước lạnh"
+      },
+      {
+       "k": "sx",
+       "q": "some / old / friends / my / of",
+       "dung": "some of my old friends",
+       "sai": [
+        "some my of old friends",
+        "my some of old friends",
+        "some of old my friends"
+       ],
+       "giai": "some of + my + tính từ + danh từ.",
+       "en": "some of my old friends",
+       "nghia": "vài người bạn cũ của tôi"
+      },
+      {
+       "k": "sx",
+       "q": "first / day / the / school / of",
+       "dung": "the first day of school",
+       "sai": [
+        "first the day of school",
+        "the day first of school",
+        "day the first of school"
+       ],
+       "giai": "the + số thứ tự + danh từ, rồi tới cụm of.",
+       "en": "the first day of school",
+       "nghia": "ngày đầu tiên đi học"
+      },
+      {
+       "k": "sx",
+       "q": "the / the / table / book / on",
+       "dung": "the book on the table",
+       "sai": [
+        "the on book the table",
+        "book the on the table",
+        "the book the on table"
+       ],
+       "giai": "Danh từ chính (the book) đứng trước, cụm giới từ theo sau.",
+       "en": "the book on the table",
+       "nghia": "quyển sách trên bàn"
+      },
+      {
+       "k": "sx",
+       "q": "cup / a / milk / of / hot / tea",
+       "dung": "a cup of hot milk tea",
+       "sai": [
+        "a hot of cup milk tea",
+        "a cup hot of milk tea",
+        "a cup of milk hot tea"
+       ],
+       "giai": "a cup of + hot + milk tea. milk đứng sát tea.",
+       "en": "a cup of hot milk tea",
+       "nghia": "một cốc trà sữa nóng"
+      },
+      {
+       "k": "sx",
+       "q": "the / car / boys / the / two / small / red / in",
+       "dung": "the two small boys in the red car",
+       "sai": [
+        "the small two boys in the red car",
+        "two the small boys in the red car",
+        "the two boys small in the red car"
+       ],
+       "giai": "the, số lượng, tính từ, danh từ, rồi mới tới cụm giới từ.",
+       "en": "the two small boys in the red car",
+       "nghia": "hai cậu bé nhỏ trong chiếc ô tô đỏ"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

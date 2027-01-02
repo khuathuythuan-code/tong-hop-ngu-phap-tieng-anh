@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>@@TITLE@@</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#36b3ee">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#12303d;--soft:#4b6672;--d:#064a80;--sun:#ffd02e}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#d8effc;color:var(--ink);font:500 16px/1.5 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:hidden;overflow-x:clip}
+h1,h2{font-family:"Baloo 2","Be Vietnam Pro",sans-serif;font-weight:800;line-height:1.1;margin:0}
+p{margin:0}svg{display:block}
+.wrap{max-width:1000px;margin:auto;padding:0 16px}
+.hero{position:relative;height:270px;background:linear-gradient(#36b3ee,#a5e4fb);overflow:hidden}
+.hero>svg{position:absolute;top:0;right:0;bottom:0;left:0;width:100%;height:100%}
+.hero .wrap{position:relative;padding-top:22px}
+.rong{display:none}
+@media(min-width:700px){.hero{height:272px}.hero>svg{display:none}.rong{display:block;position:absolute;top:0;right:0;bottom:0;left:0}.rong svg{position:absolute;bottom:0}.rong .doi{left:0;width:100%;height:92px}.rong .nui{right:max(16px,calc(50% - 500px));width:560px;height:210px}.rong .bong{right:max(40px,calc(50% - 440px));width:130px;height:190px;bottom:46px;overflow:visible}.rong .may{left:calc(50% - 60px);width:150px;height:60px;top:26px;bottom:auto}.hero .wrap{padding-top:28px}}
+.hero h1{font-size:max(36px,min(10vw,56px));color:#062f47;max-width:7em}
+.hero p{margin-top:6px;color:#062f47;font-weight:600}
+.hang{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}a.chao{text-decoration:none}.chao{display:inline-flex;gap:10px;align-items:center;max-width:100%;min-height:44px;border:0;border-radius:14px;background:#fff;color:var(--ink);padding:4px 14px;font:600 15px "Be Vietnam Pro",sans-serif;cursor:pointer}.chao[hidden]{display:none}.chao span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.chao b{color:var(--d);text-decoration:underline;text-underline-offset:3px;flex:none}
+.balloon{animation:float 6s ease-in-out infinite alternate}.cloud{animation:drift 14s ease-in-out infinite alternate}
+@keyframes float{to{transform:translate(8px,-14px)}}@keyframes drift{to{transform:translateX(40px)}}@keyframes rise{from{transform:translateY(24px);opacity:0}}
+main{padding-top:16px!important;padding-bottom:28px!important}
+.tim{position:relative;display:block;margin-bottom:16px}
+.tim svg{position:absolute;left:16px;top:14px;width:24px;height:24px;color:var(--d);pointer-events:none}
+.tim input{width:100%;height:52px;border:0;border-radius:18px;background:#fff;padding:0 16px 0 50px;font:500 16px "Be Vietnam Pro",sans-serif;color:var(--ink);box-shadow:0 5px 0 #b9d9ea}
+.tim input::placeholder{color:var(--soft);opacity:1}
+.tim input:focus-visible,.the:focus-visible{outline:4px solid var(--sun);outline-offset:3px}
+.luoi{display:grid;gap:18px 12px;grid-template-columns:repeat(auto-fill,minmax(156px,1fr))}
+@media(min-width:700px){.luoi{gap:22px 18px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}}
+.the{display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:var(--d);color:#fff;text-decoration:none;box-shadow:0 6px 0 #0003;transition:transform .1s;animation:rise .4s both ease-out}
+.the:active{transform:translateY(5px);box-shadow:0 1px 0 #0003}
+.the .anh{position:relative;height:0;padding-top:56.25%;background:var(--c)}.the .anh svg{position:absolute;top:0;left:0;width:100%;height:100%}
+.the .so{position:absolute;left:10px;top:10px;min-width:42px;text-align:center;background:#fff;color:var(--d);border-radius:13px;padding:6px 10px 2px;font:800 24px/1 "Baloo 2",sans-serif;box-shadow:0 3px 0 #0002}
+.the .chan{flex:1;display:flex;flex-direction:column;padding:10px 12px 12px}
+.the h2{font-size:19px;margin-bottom:auto}
+.the small{margin-top:6px;font:500 13px/1.4 "Be Vietnam Pro",sans-serif}
+.bar{height:8px;border-radius:8px;background:#fff4;overflow:hidden;margin-top:4px}.bar i{display:block;height:100%;border-radius:8px;background:var(--sun);transform-origin:left}
+.yen .the{animation:none}
+.trong{padding:24px 0;text-align:center;color:var(--soft)}
+footer{margin-top:26px;font-size:13px;color:var(--soft)}footer summary{cursor:pointer;min-height:44px;padding:10px 0}footer a{color:var(--d)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.co-chat main{padding-bottom:84px!important}
+</style>@@MAYCU@@</head><body>
+<header class="hero"><div class="wrap"><h1>@@H1@@</h1><p id="stat"></p><div class="hang"><button class="chao" data-td-ten hidden></button><a class="chao" id="quanSat" href="./giao-vien.html" hidden><b>Quan sát</b></a></div></div></header>
+<main class="wrap">
+<label class="tim"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.500"/><path d="M16 16l4.500 4.500"/></svg><input id="tim" type="search" placeholder="Tìm bài" aria-label="Tìm bài" autocomplete="off"></label>
+<div class="luoi" id="luoi"></div>
+<footer><details><summary>Ghi công và lưu trữ</summary><p>Tiến độ được lưu trong trình duyệt của máy này.</p><p>Phông chữ: <a href="https://fonts.google.com/specimen/Baloo+2">Baloo 2</a> của Ek Type và <a href="https://fonts.google.com/specimen/Be+Vietnam+Pro">Be Vietnam Pro</a> của Lâm Bảo, Tony Lê, ViệtAnh Nguyễn; giấy phép SIL OFL 1.1, lấy từ Google Fonts.</p><p>@@NGUON@@</p></details></footer>
+</main>
+@@TD@@<script>
+@@HAM@@
+// tranh, màu, khóa và số câu lấy từ chính các trang con bằng scripts/trang-chu.py, đừng sửa tay
+const DS=@@DS@@;
+const TRANH=[
+@@TRANH@@];
+// màn hình rộng: HERO phóng to sẽ bị cắt, nên dùng cảnh riêng ghép từ các mảnh giữ nguyên cỡ
+const bong=HERO.match(/<g class="balloon">[\s\S]*<\/g>(?=<\/svg>)/)[0];
+const RONG=`<div class="rong" aria-hidden="true"><svg class="may" viewBox="0 0 150 60"><path class="cloud" fill="#fff" d="M20 24a14 14 0 0 1 24-8 18 18 0 0 1 32 6 11 11 0 0 1 4 21H22a10 10 0 0 1-2-19z"/></svg><svg class="nui" viewBox="0 0 560 210"><path d="M0 210l90-96 70 62 96-104 110 112 70-64 124 90z" fill="#7cc4e6"/><path d="M96 210L236 44l150 166z" fill="#3d86a8"/><path d="M236 44l150 166h-92l-24-84z" fill="#2c6b8b"/><path d="M236 44l-39 46 21-4 15 15 17-17 26 6z" fill="#fff"/></svg><svg class="doi" viewBox="0 0 1200 92" preserveAspectRatio="none"><path d="M0 40q300-44 620-8t580-14v74H0z" fill="#3fbf7f"/><path d="M0 66q340-36 680-6t520-12v44H0z" fill="#17905f"/></svg><svg class="bong" viewBox="240 92 114 166">${bong}</svg></div>`;
+document.querySelector('.hero').insertAdjacentHTML('afterbegin',HERO+RONG);
+const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const tron=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d'); // gõ không dấu vẫn tìm được
+const thuoc=t=>{try{return Math.min(t.n,Object.keys(JSON.parse((window.TD_KHO||localStorage).getItem(t.k)).known||{}).length)}catch(e){return 0}};
+function ve(){
+  const q=tron($('tim').value.trim());let tong=0;
+  const h=DS.map((t,i)=>{const n=thuoc(t);tong+=n;if(q&&!tron(`${t.so} ${t.ten} ${t.tim}`).includes(q))return'';
+    return`<a class="the" href="./${t.f}" style="--c:${t.c};--d:${t.d};animation-delay:${Math.min(i,8)*40}ms"><div class="anh">${TRANH[i]}<span class="so">${t.so}</span></div><div class="chan"><h2>${esc(t.ten)}</h2><small>${n}/${t.n} câu</small><div class="bar"><i style="transform:scaleX(${n/t.n})"></i></div></div></a>`}).join('');
+  $('luoi').innerHTML=h||'';$('luoi').hidden=!h;const tr=$('trong');if(tr)tr.parentNode.removeChild(tr);
+  if(!h)$('luoi').insertAdjacentHTML('afterend','<p class="trong" id="trong">Không có bài nào khớp.</p>');
+  $('stat').textContent=`Đã thuộc ${tong} trên ${DS.reduce((a,t)=>a+t.n,0)} câu`}
+$('tim').oninput=()=>{$('luoi').classList.add('yen');ve()};addEventListener('pageshow',ve);ve();if(window.TD){$('quanSat').hidden=false;TD.dang({k:'chon',bai:''});document.querySelector('footer').insertAdjacentHTML('beforeend','<a href="./giao-vien.html" style="display:inline-block;padding:12px 0">Trang theo dõi cho giáo viên</a>');document.querySelector('footer details').insertAdjacentHTML('beforeend',`<p>Tên và bài làm của bạn được gửi cho thầy cô. Gửi kết quả bằng <a href="https://github.com/firebase/firebase-js-sdk">Firebase JavaScript SDK</a> 9.23.0 của Google; giấy phép Apache 2.0.</p>`)}
+</script></body></html>

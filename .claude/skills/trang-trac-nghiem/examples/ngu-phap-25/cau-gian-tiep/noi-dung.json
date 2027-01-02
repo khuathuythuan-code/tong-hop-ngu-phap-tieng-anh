@@ -1,0 +1,1224 @@
+{
+ "tieu_de": "Chuyên đề 13: Câu gián tiếp",
+ "h1": "Câu gián tiếp",
+ "mo_ta": "Trang luyện Câu gián tiếp / Tường thuật (Reported Speech) với 80 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd13_gian_tiep_v3",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi dựa trên tài liệu “Câu gián tiếp.docx” của chủ trang, đã soát, sửa lại và viết thêm câu mới.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Câu gián tiếp",
+   "phu": "Chuyên đề 13",
+   "tranh": "y-te",
+   "mau": "ngoc",
+   "phan": [
+    {
+     "ten": "Câu kể, mệnh lệnh",
+     "lt": [
+      "# Ba việc cần làm",
+      "* **Đổi ngôi**",
+      "* **Lùi thì**",
+      "* **Đổi từ** chỉ thời gian, nơi chốn",
+      "~ Đổi ngôi",
+      "* **I, me, my** → đổi theo **người nói**",
+      "* **you, your** → đổi theo **người nghe**",
+      "* **he, she, they** → giữ nguyên",
+      "~ Lùi thì",
+      "| Trực tiếp | Gián tiếp",
+      "| am/is/are | **was/were**",
+      "| Vo, Vs/es | **V2/ed**",
+      "| V2/ed | **had + V3/ed**",
+      "| have/has + V3 | **had + V3/ed**",
+      "| will | **would**",
+      "| can | **could**",
+      "| must | **had to**",
+      "~ Đổi từ",
+      "* this → **that**",
+      "* here → **there**",
+      "* now → **then**",
+      "* today → **that day**",
+      "* yesterday → **the day before**",
+      "* tomorrow → **the next day**",
+      "# 1. Câu bình thường (said, told)",
+      "= S + **said (to sb)** + (that) + S + V lùi thì",
+      "= S + **told sb** + (that) + S + V lùi thì",
+      "- “I like tea.” → Lan said that she liked tea. | Lan nói rằng Lan thích trà.",
+      "! Sự thật luôn đúng thì không cần lùi thì.",
+      "# 2. Câu mệnh lệnh (told, asked)",
+      "= S + **told/asked** + sb + **to Vo**",
+      "= S + **told/asked** + sb + **not to Vo**",
+      "- “Go home!” → Mom told me to go home. | Mẹ bảo tôi về nhà.",
+      "- “Don’t go!” → Mom told me not to go. | Mẹ bảo tôi đừng đi.",
+      "~ Khuyên, cảnh báo, gợi ý",
+      "= **advise** + sb + (not) to Vo",
+      "= **remind** + sb + (not) to Vo",
+      "> nhắc nhở (Don’t forget to…)",
+      "= **warn** + sb + not to Vo",
+      "= **suggest** + V-ing"
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "Mom told me, “You will help me tomorrow.”\n→ Mom told me that I ______ her the next day.",
+       "dung": "would help",
+       "sai": [
+        "had helped",
+        "helped",
+        "will help"
+       ],
+       "giai": "Lùi thì will → would.",
+       "en": "Mom told me that I would help her the next day.",
+       "nghia": "Mẹ nói với tôi rằng hôm sau tôi sẽ giúp mẹ."
+      },
+      {
+       "k": "nb",
+       "q": "Hung told Hoang, “You have eaten this cake 3 times.”\n→ Hung told Hoang he ______ that cake 3 times.",
+       "dung": "had eaten",
+       "sai": [
+        "was eating",
+        "ate",
+        "has eaten"
+       ],
+       "giai": "Lùi thì HTHT (have eaten) → QKHT (had eaten).",
+       "en": "Hung told Hoang he had eaten that cake 3 times.",
+       "nghia": "Hùng nói với Hoàng rằng cậu ấy đã ăn chiếc bánh đó 3 lần."
+      },
+      {
+       "k": "nb",
+       "q": "She said, “I am very tired today.”\n→ She said she ______ very tired that day.",
+       "dung": "was",
+       "sai": [
+        "were",
+        "is",
+        "had been"
+       ],
+       "giai": "Lùi thì am/is/are → was/were.",
+       "en": "She said she was very tired that day.",
+       "nghia": "Cô ấy nói hôm đó cô ấy rất mệt."
+      },
+      {
+       "k": "nb",
+       "q": "He told me, “I like playing football.”\n→ He told me he ______ playing football.",
+       "dung": "liked",
+       "sai": [
+        "had liked",
+        "would like",
+        "likes"
+       ],
+       "giai": "Lùi thì HTĐ → QKĐ (liked).",
+       "en": "He told me he liked playing football.",
+       "nghia": "Anh ấy nói với tôi rằng anh ấy thích chơi bóng đá."
+      },
+      {
+       "k": "nb",
+       "q": "Lan said, “I bought a new bike yesterday.”\n→ Lan said she ______ a new bike the day before.",
+       "dung": "had bought",
+       "sai": [
+        "has bought",
+        "buys",
+        "bought"
+       ],
+       "giai": "Lùi thì QKĐ → QKHT (had bought).",
+       "en": "Lan said she had bought a new bike the day before.",
+       "nghia": "Lan nói rằng hôm trước đó bạn ấy đã mua xe đạp mới."
+      },
+      {
+       "k": "nb",
+       "q": "“We can finish the work,” they said.\n→ They said they ______ finish the work.",
+       "dung": "could",
+       "sai": [
+        "will",
+        "can",
+        "would"
+       ],
+       "giai": "Lùi thì can → could.",
+       "en": "They said they could finish the work.",
+       "nghia": "Họ nói rằng họ có thể làm xong việc."
+      },
+      {
+       "k": "hoi",
+       "q": "Khi chuyển this sang câu gián tiếp, ta đổi thành:",
+       "dung": "that",
+       "sai": [
+        "there",
+        "these",
+        "here"
+       ],
+       "giai": "this → that.",
+       "en": "“I like this book.” → He said he liked that book.",
+       "nghia": "Anh ấy nói anh ấy thích quyển sách đó."
+      },
+      {
+       "k": "hoi",
+       "q": "Khi chuyển tomorrow sang câu gián tiếp, ta đổi thành:",
+       "dung": "the next day",
+       "sai": [
+        "now",
+        "yesterday",
+        "the day before"
+       ],
+       "giai": "tomorrow → the next day.",
+       "en": "“I will go tomorrow.” → She said she would go the next day.",
+       "nghia": "Cô ấy nói hôm sau cô ấy sẽ đi."
+      },
+      {
+       "k": "nb",
+       "q": "Nam ______ Lan that he loved her cooking.",
+       "dung": "told",
+       "sai": [
+        "asked to",
+        "spoke",
+        "said"
+       ],
+       "giai": "Có tân ngữ chỉ người (Lan) đứng ngay sau, không có to → dùng told.",
+       "en": "Nam told Lan that he loved her cooking.",
+       "nghia": "Nam nói với Lan rằng cậu ấy rất thích món Lan nấu."
+      },
+      {
+       "k": "nb",
+       "q": "“I will call you later,” Tom said to me.\n→ Tom told me ______ would call me later.",
+       "dung": "he",
+       "sai": [
+        "I",
+        "you",
+        "they"
+       ],
+       "giai": "Đổi ngôi I theo người nói (Tom) → he.",
+       "en": "Tom told me he would call me later.",
+       "nghia": "Tom nói với tôi rằng lát nữa cậu ấy sẽ gọi cho tôi."
+      },
+      {
+       "k": "nb",
+       "q": "Mom told me, “Go home.”\n→ Mom told me ______ home.",
+       "dung": "to go",
+       "sai": [
+        "going",
+        "went",
+        "go"
+       ],
+       "giai": "Mệnh lệnh khẳng định: told + O + to Vo.",
+       "en": "Mom told me to go home.",
+       "nghia": "Mẹ bảo tôi về nhà."
+      },
+      {
+       "k": "nb",
+       "q": "Mom told me, “Don’t go home late.”\n→ Mom told me ______ home late.",
+       "dung": "not to go",
+       "sai": [
+        "not go",
+        "don’t go",
+        "not going"
+       ],
+       "giai": "Mệnh lệnh phủ định: đổi Don’t thành not to + Vo.",
+       "en": "Mom told me not to go home late.",
+       "nghia": "Mẹ dặn tôi đừng về nhà muộn."
+      },
+      {
+       "k": "nb",
+       "q": "“You had better do your homework,” Mom said.\n→ Mom ______ me to do my homework.",
+       "dung": "advised",
+       "sai": [
+        "said",
+        "suggested",
+        "explained"
+       ],
+       "giai": "Lời khuyên (had better) → dùng advise sb to Vo.",
+       "en": "Mom advised me to do my homework.",
+       "nghia": "Mẹ khuyên tôi làm bài tập."
+      },
+      {
+       "k": "nb",
+       "q": "“Don’t touch the hot stove!” she said to the child.\n→ She ______ the child not to touch the hot stove.",
+       "dung": "warned",
+       "sai": [
+        "promised",
+        "suggested",
+        "said"
+       ],
+       "giai": "Lời cảnh báo nguy hiểm → dùng warn sb not to Vo.",
+       "en": "She warned the child not to touch the hot stove.",
+       "nghia": "Cô ấy cảnh báo đứa trẻ đừng chạm vào bếp nóng."
+      },
+      {
+       "k": "nb",
+       "q": "“Let’s go to the beach,” Nam said.\n→ Nam ______ going to the beach.",
+       "dung": "suggested",
+       "sai": [
+        "asked",
+        "told",
+        "warned"
+       ],
+       "giai": "Lời gợi ý → suggest + V-ing.",
+       "en": "Nam suggested going to the beach.",
+       "nghia": "Nam gợi ý đi biển."
+      },
+      {
+       "k": "nb",
+       "q": "The teacher told us, “Open your books.”\n→ The teacher told us ______ our books.",
+       "dung": "to open",
+       "sai": [
+        "open",
+        "opening",
+        "not open"
+       ],
+       "giai": "told + O + to Vo.",
+       "en": "The teacher told us to open our books.",
+       "nghia": "Giáo viên bảo chúng tôi mở sách ra."
+      },
+      {
+       "k": "nb",
+       "q": "“Please help me with this box,” she said to him.\n→ She ______ him to help her with that box.",
+       "dung": "asked",
+       "sai": [
+        "suggested",
+        "said",
+        "warned to"
+       ],
+       "giai": "Lời nhờ vả lịch sự → asked + O + to Vo.",
+       "en": "She asked him to help her with that box.",
+       "nghia": "Cô ấy nhờ anh ấy giúp khiêng chiếc hộp đó."
+      },
+      {
+       "k": "nb",
+       "q": "“Don’t talk in class!” the teacher said to the students.\n→ The teacher told the students ______ in class.",
+       "dung": "not to talk",
+       "sai": [
+        "not talk",
+        "to not talking",
+        "don’t talk"
+       ],
+       "giai": "Phủ định câu mệnh lệnh → not to talk.",
+       "en": "The teacher told the students not to talk in class.",
+       "nghia": "Giáo viên bảo học sinh không nói chuyện trong lớp."
+      },
+      {
+       "k": "nb",
+       "q": "“You shouldn’t stay up late,” the doctor told me.\n→ The doctor ______ me not to stay up late.",
+       "dung": "advised",
+       "sai": [
+        "said",
+        "asked to",
+        "suggested"
+       ],
+       "giai": "Lời khuyên phủ định → advised me not to Vo.",
+       "en": "The doctor advised me not to stay up late.",
+       "nghia": "Bác sĩ khuyên tôi không nên thức khuya."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu tường thuật mệnh lệnh ĐÚNG:",
+       "dung": "He told me not to smoke.",
+       "sai": [
+        "He told me not smoking.",
+        "He told me don’t smoke.",
+        "He told me to don’t smoke."
+       ],
+       "giai": "Cấu trúc đúng: told + O + not to + Vo.",
+       "en": "He told me not to smoke.",
+       "nghia": "Anh ấy bảo tôi đừng hút thuốc."
+      }
+     ]
+    },
+    {
+     "ten": "Câu hỏi",
+     "lt": [
+      "# 1. Câu có từ để hỏi (what, where, why, how)",
+      "= S + **asked** + sb + **Wh-** + S + V lùi thì",
+      "~ Các bước làm",
+      "* Giữ **từ để hỏi**",
+      "* Biến thành **câu khẳng định** (bỏ do/does/did)",
+      "* **Đổi ngôi**",
+      "* **Lùi thì**",
+      "* **Đổi từ** chỉ thời gian, nơi chốn",
+      "- “Where do you live?” → She asked me where I lived. | Cô ấy hỏi tôi sống ở đâu.",
+      "# 2. Câu không có từ để hỏi (Yes/No)",
+      "= S + **asked** + sb + **if/whether** + S + V lùi thì",
+      "~ Các bước làm",
+      "* Thêm **if/whether**",
+      "* Làm tiếp giống câu có từ để hỏi",
+      "- “Are you OK?” → She asked me if I was OK. | Cô ấy hỏi tôi có ổn không.",
+      "! Chủ ngữ đứng **trước** động từ, không đảo như câu hỏi."
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "Mom asked me, “Why do you like games?”\n→ Mom asked me ______.",
+       "dung": "why I liked games",
+       "sai": [
+        "why do I like games",
+        "why did I like games",
+        "why I like games"
+       ],
+       "giai": "Hạ why, bỏ do, đổi you → I, lùi thì like → liked.",
+       "en": "Mom asked me why I liked games.",
+       "nghia": "Mẹ hỏi tôi tại sao tôi thích trò chơi."
+      },
+      {
+       "k": "nb",
+       "q": "Lan asked me, “Who did you like?”\n→ Lan asked me who I ______.",
+       "dung": "had liked",
+       "sai": [
+        "have liked",
+        "liked",
+        "like"
+       ],
+       "giai": "Câu gốc QKĐ → lùi về QKHT: had liked.",
+       "en": "Lan asked me who I had liked.",
+       "nghia": "Lan hỏi tôi trước đó tôi đã thích ai."
+      },
+      {
+       "k": "nb",
+       "q": "Mom asked me, “What can Nam do?”\n→ Mom asked me what Nam ______ do.",
+       "dung": "could",
+       "sai": [
+        "would",
+        "will",
+        "can"
+       ],
+       "giai": "can → could.",
+       "en": "Mom asked me what Nam could do.",
+       "nghia": "Mẹ hỏi tôi Nam có thể làm gì."
+      },
+      {
+       "k": "nb",
+       "q": "Nam asked Lan, “Where is my dog?”\n→ Nam asked Lan where ______.",
+       "dung": "his dog was",
+       "sai": [
+        "was my dog",
+        "my dog was",
+        "his dog is"
+       ],
+       "giai": "Đổi my → his, trật tự khẳng định + lùi thì is → was.",
+       "en": "Nam asked Lan where his dog was.",
+       "nghia": "Nam hỏi Lan con chó của cậu ấy ở đâu."
+      },
+      {
+       "k": "nb",
+       "q": "She asked me, “Where do you live?”\n→ She asked me ______.",
+       "dung": "where I lived",
+       "sai": [
+        "where I live",
+        "where do I live",
+        "where did I live"
+       ],
+       "giai": "Bỏ do, đổi you → I, lùi thì live → lived.",
+       "en": "She asked me where I lived.",
+       "nghia": "Cô ấy hỏi tôi sống ở đâu."
+      },
+      {
+       "k": "nb",
+       "q": "He asked her, “When will you leave?”\n→ He asked her when ______.",
+       "dung": "she would leave",
+       "sai": [
+        "will she leave",
+        "would she leave",
+        "she will leave"
+       ],
+       "giai": "Đổi you → she, lùi thì will → would, chủ ngữ đứng trước.",
+       "en": "He asked her when she would leave.",
+       "nghia": "Anh ấy hỏi khi nào cô ấy sẽ đi."
+      },
+      {
+       "k": "nb",
+       "q": "The teacher asked Tom, “How old are you?”\n→ The teacher asked Tom how old ______.",
+       "dung": "he was",
+       "sai": [
+        "is he",
+        "he is",
+        "was he"
+       ],
+       "giai": "Đổi you → he, lùi thì are → was, chủ ngữ đứng trước.",
+       "en": "The teacher asked Tom how old he was.",
+       "nghia": "Giáo viên hỏi Tom bao nhiêu tuổi."
+      },
+      {
+       "k": "nb",
+       "q": "My friend asked me, “What are you doing?”\n→ My friend asked me what ______.",
+       "dung": "I was doing",
+       "sai": [
+        "I did",
+        "was I doing",
+        "I am doing"
+       ],
+       "giai": "Đổi you → I, lùi thì are doing → was doing, chủ ngữ đứng trước.",
+       "en": "My friend asked me what I was doing.",
+       "nghia": "Bạn tôi hỏi tôi đang làm gì."
+      },
+      {
+       "k": "nb",
+       "q": "He asked me, “Who taught you English?”\n→ He asked me who ______ me English.",
+       "dung": "had taught",
+       "sai": [
+        "has taught",
+        "teaches",
+        "taught"
+       ],
+       "giai": "QKĐ (taught) lùi về QKHT → had taught.",
+       "en": "He asked me who had taught me English.",
+       "nghia": "Anh ấy hỏi ai đã dạy tôi tiếng Anh."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu tường thuật ĐÚNG:",
+       "dung": "She asked me what time the train had left.",
+       "sai": [
+        "She asked me what time does the train leave.",
+        "She asked me what time did the train leave.",
+        "She asked me what time left the train."
+       ],
+       "giai": "Câu gián tiếp luôn có trật tự S + V (lùi thì).",
+       "en": "She asked me what time the train had left.",
+       "nghia": "Cô ấy hỏi tôi tàu đã chạy lúc mấy giờ."
+      },
+      {
+       "k": "nb",
+       "q": "Mom asked me, “Are you ok?”\n→ Mom asked me ______.",
+       "dung": "if I was ok",
+       "sai": [
+        "whether I am ok",
+        "if was I ok",
+        "that I was ok"
+       ],
+       "giai": "Thêm if, đổi you → I, lùi thì are → was.",
+       "en": "Mom asked me if I was ok.",
+       "nghia": "Mẹ hỏi tôi có ổn không."
+      },
+      {
+       "k": "nb",
+       "q": "She asked him, “Do you like dogs?”\n→ She asked him ______ dogs.",
+       "dung": "if he liked",
+       "sai": [
+        "if did he like",
+        "that he liked",
+        "whether he likes"
+       ],
+       "giai": "Bỏ do, thêm if, đổi you → he, lùi thì like → liked.",
+       "en": "She asked him if he liked dogs.",
+       "nghia": "Cô ấy hỏi anh ấy có thích chó không."
+      },
+      {
+       "k": "nb",
+       "q": "He asked me, “Will you come tomorrow?”\n→ He asked me ______ the next day.",
+       "dung": "if I would come",
+       "sai": [
+        "if I will come",
+        "whether would I come",
+        "that I would come"
+       ],
+       "giai": "Thêm if, đổi you → I, lùi thì will → would.",
+       "en": "He asked me if I would come the next day.",
+       "nghia": "Anh ấy hỏi hôm sau tôi có đến không."
+      },
+      {
+       "k": "nb",
+       "q": "Lan asked Nam, “Can you swim?”\n→ Lan asked Nam ______ swim.",
+       "dung": "whether he could",
+       "sai": [
+        "if he can",
+        "if could he",
+        "that he could"
+       ],
+       "giai": "Thêm whether, đổi you → he, lùi thì can → could.",
+       "en": "Lan asked Nam whether he could swim.",
+       "nghia": "Lan hỏi Nam có biết bơi không."
+      },
+      {
+       "k": "nb",
+       "q": "The teacher asked us, “Have you finished the test?”\n→ The teacher asked us ______ the test.",
+       "dung": "if we had finished",
+       "sai": [
+        "if we have finished",
+        "if had we finished",
+        "whether we finish"
+       ],
+       "giai": "Thêm if, đổi you → we, lùi thì have finished → had finished.",
+       "en": "The teacher asked us if we had finished the test.",
+       "nghia": "Giáo viên hỏi chúng tôi đã làm xong bài kiểm tra chưa."
+      },
+      {
+       "k": "nb",
+       "q": "She asked me, “Is he a student?”\n→ She asked me ______ a student.",
+       "dung": "if he was",
+       "sai": [
+        "if was he",
+        "whether he is",
+        "that he was"
+       ],
+       "giai": "Trật tự khẳng định + lùi thì is → was.",
+       "en": "She asked me if he was a student.",
+       "nghia": "Cô ấy hỏi tôi anh ấy có phải học sinh không."
+      },
+      {
+       "k": "nb",
+       "q": "Tom asked Mary, “Did you watch the match?”\n→ Tom asked Mary if she ______ the match.",
+       "dung": "had watched",
+       "sai": [
+        "watched",
+        "has watched",
+        "watches"
+       ],
+       "giai": "QKĐ lùi về QKHT → had watched.",
+       "en": "Tom asked Mary if she had watched the match.",
+       "nghia": "Tom hỏi Mary có xem trận đấu không."
+      },
+      {
+       "k": "hoi",
+       "q": "Từ nào sau đây KHÔNG dùng để nối câu hỏi Yes/No trong lời nói gián tiếp?",
+       "dung": "that",
+       "sai": [
+        "whether",
+        "whether … or not",
+        "if"
+       ],
+       "giai": "Câu hỏi Yes/No dùng if / whether, không dùng that.",
+       "en": "She asked if I was ready.",
+       "nghia": "Cô ấy hỏi tôi đã sẵn sàng chưa. (dùng if, không dùng that)"
+      },
+      {
+       "k": "nb",
+       "q": "He asked her, “Are you reading this book?”\n→ He asked her whether she ______ that book.",
+       "dung": "was reading",
+       "sai": [
+        "had read",
+        "read",
+        "is reading"
+       ],
+       "giai": "HTTD lùi về QKTD → was reading.",
+       "en": "He asked her whether she was reading that book.",
+       "nghia": "Anh ấy hỏi cô ấy có đang đọc quyển sách đó không."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu tường thuật ĐÚNG:",
+       "dung": "He asked me if I knew her.",
+       "sai": [
+        "He asked me whether I know her.",
+        "He asked me that I knew her.",
+        "He asked me if did I know her."
+       ],
+       "giai": "Chuẩn: asked me if + S + V (lùi thì).",
+       "en": "He asked me if I knew her.",
+       "nghia": "Anh ấy hỏi tôi có quen cô ấy không."
+      }
+     ]
+    },
+    {
+     "ten": "Đổi ngược: câu kể",
+     "lt": [
+      "# Ba việc cần làm",
+      "* **Đổi ngôi**",
+      "* **Tiến thì**",
+      "* **Đổi từ** chỉ thời gian, nơi chốn",
+      "~ Đổi ngôi",
+      "* Từ chỉ **người nói** → **I, me, my**",
+      "* Từ chỉ **người nghe** → **you, your**",
+      "* Từ chỉ người khác → giữ nguyên",
+      "~ Tiến thì",
+      "| Gián tiếp | Trực tiếp",
+      "| was/were | **am/is/are**",
+      "| V2/ed | **Vo, Vs/es**",
+      "| had + V3/ed | **V2/ed**",
+      "| had + V3/ed | **have/has + V3**",
+      "| would | **will**",
+      "| could | **can**",
+      "| had to | **must**",
+      "~ Đổi từ",
+      "* that → **this**",
+      "* there → **here**",
+      "* then → **now**",
+      "* that day → **today**",
+      "* the day before → **yesterday**",
+      "* the next day → **tomorrow**",
+      "# 1. Câu bình thường (said, told)",
+      "= S + **said (to sb)**, “S + V tiến thì.”",
+      "= S + **told sb**, “S + V tiến thì.”",
+      "- Lan said that she liked tea. → “I like tea.” | Lan nói: “Tôi thích trà.”",
+      "! Bỏ **that** sau said, told.",
+      "# 2. Câu mệnh lệnh (told, asked)",
+      "= S + **told/asked** + sb, “**Vo**!”",
+      "> bỏ to",
+      "= S + **told/asked** + sb, “**Don’t** + Vo!”",
+      "> not to → Don’t",
+      "- Mom told me to go home. → “Go home!” | Mẹ bảo tôi: “Về nhà đi!”",
+      "- Mom told me not to go. → “Don’t go!” | Mẹ bảo tôi: “Đừng đi!”",
+      "~ Khuyên, cảnh báo, gợi ý",
+      "= **advised** + sb + to Vo → “You **should** + Vo.”",
+      "= **reminded** + sb + to Vo → “**Don’t forget** + to Vo.”",
+      "= **warned** + sb + not to Vo → “**Don’t** + Vo!”",
+      "= **suggested** + V-ing → “**Let’s** + Vo.”"
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "Nam said that he was tired then.\n→ Nam said, “I ______ tired now.”",
+       "dung": "am",
+       "sai": [
+        "was",
+        "is",
+        "had been"
+       ],
+       "giai": "Đổi he → I, tiến thì was → am.",
+       "en": "Nam said, “I am tired now.”",
+       "nghia": "Nam nói: “Bây giờ tôi mệt.”"
+      },
+      {
+       "k": "nb",
+       "q": "Lan said that she liked tea.\n→ Lan said, “______ tea.”",
+       "dung": "I like",
+       "sai": [
+        "She likes",
+        "She liked",
+        "I had liked"
+       ],
+       "giai": "Đổi she → I, tiến thì liked → like.",
+       "en": "Lan said, “I like tea.”",
+       "nghia": "Lan nói: “Tôi thích trà.”"
+      },
+      {
+       "k": "nb",
+       "q": "Mom told me that she would help me the next day.\n→ Mom told me, “I ______ you tomorrow.”",
+       "dung": "will help",
+       "sai": [
+        "helped",
+        "had helped",
+        "will helped"
+       ],
+       "giai": "Tiến thì would → will.",
+       "en": "Mom told me, “I will help you tomorrow.”",
+       "nghia": "Mẹ bảo tôi: “Mai mẹ sẽ giúp con.”"
+      },
+      {
+       "k": "nb",
+       "q": "Tom said that he had bought a bike the day before.\n→ Tom said, “I ______ a bike yesterday.”",
+       "dung": "bought",
+       "sai": [
+        "have bought",
+        "buy",
+        "will buy"
+       ],
+       "giai": "Có yesterday nên tiến thì had bought → bought.",
+       "en": "Tom said, “I bought a bike yesterday.”",
+       "nghia": "Tom nói: “Hôm qua tôi đã mua một chiếc xe đạp.”"
+      },
+      {
+       "k": "nb",
+       "q": "They said that they could finish the work that day.\n→ They said, “We ______ finish the work today.”",
+       "dung": "can",
+       "sai": [
+        "are",
+        "have",
+        "were"
+       ],
+       "giai": "Tiến thì could → can.",
+       "en": "They said, “We can finish the work today.”",
+       "nghia": "Họ nói: “Hôm nay chúng tôi có thể làm xong việc.”"
+      },
+      {
+       "k": "nb",
+       "q": "She said that she was reading a book then.\n→ She said, “I ______ a book now.”",
+       "dung": "am reading",
+       "sai": [
+        "was reading",
+        "is reading",
+        "had read"
+       ],
+       "giai": "Đổi she → I, tiến thì was reading → am reading.",
+       "en": "She said, “I am reading a book now.”",
+       "nghia": "Cô ấy nói: “Bây giờ tôi đang đọc sách.”"
+      },
+      {
+       "k": "nb",
+       "q": "Mai said that she had to go home then.\n→ Mai said, “I ______ go home now.”",
+       "dung": "must",
+       "sai": [
+        "had to",
+        "had",
+        "was"
+       ],
+       "giai": "Tiến thì had to → must.",
+       "en": "Mai said, “I must go home now.”",
+       "nghia": "Mai nói: “Bây giờ tôi phải về nhà.”"
+      },
+      {
+       "k": "nb",
+       "q": "Hung told me that he had finished his homework.\n→ Hung told me, “I ______ my homework.”",
+       "dung": "have finished",
+       "sai": [
+        "has finished",
+        "am finishing",
+        "will finish"
+       ],
+       "giai": "Đổi he → I, tiến thì had finished → have finished.",
+       "en": "Hung told me, “I have finished my homework.”",
+       "nghia": "Hùng bảo tôi: “Tôi đã làm xong bài tập.”"
+      },
+      {
+       "k": "hoi",
+       "q": "Khi đổi về câu trực tiếp, “the next day” thành:",
+       "dung": "tomorrow",
+       "sai": [
+        "today",
+        "yesterday",
+        "now"
+       ],
+       "giai": "the next day → tomorrow.",
+       "en": "tomorrow",
+       "nghia": "the next day: ngày hôm sau; tomorrow: ngày mai"
+      },
+      {
+       "k": "hoi",
+       "q": "Khi đổi về câu trực tiếp, “there” thành:",
+       "dung": "here",
+       "sai": [
+        "that",
+        "then",
+        "this"
+       ],
+       "giai": "there → here.",
+       "en": "here",
+       "nghia": "there: ở đó; here: ở đây"
+      },
+      {
+       "k": "hoi",
+       "q": "Khi đổi về câu trực tiếp, “the day before” thành:",
+       "dung": "yesterday",
+       "sai": [
+        "tomorrow",
+        "today",
+        "now"
+       ],
+       "giai": "the day before → yesterday.",
+       "en": "yesterday",
+       "nghia": "the day before: ngày hôm trước; yesterday: hôm qua"
+      },
+      {
+       "k": "nb",
+       "q": "Tom told me that he loved my cooking.\n→ Tom told me, “I love ______ cooking.”",
+       "dung": "your",
+       "sai": [
+        "my",
+        "his",
+        "me"
+       ],
+       "giai": "my chỉ người nghe (me) → your.",
+       "en": "Tom told me, “I love your cooking.”",
+       "nghia": "Tom bảo tôi: “Tôi thích món bạn nấu.”"
+      },
+      {
+       "k": "nb",
+       "q": "Mom told me to go home.\n→ Mom told me, “______ home!”",
+       "dung": "Go",
+       "sai": [
+        "To go",
+        "Going",
+        "Went"
+       ],
+       "giai": "Câu mệnh lệnh: bỏ to, giữ Vo.",
+       "en": "Mom told me, “Go home!”",
+       "nghia": "Mẹ bảo tôi: “Về nhà đi!”"
+      },
+      {
+       "k": "nb",
+       "q": "The teacher told us not to talk in class.\n→ The teacher told us, “______ in class!”",
+       "dung": "Don’t talk",
+       "sai": [
+        "Not to talk",
+        "Not talk",
+        "Doesn’t talk"
+       ],
+       "giai": "Câu mệnh lệnh phủ định: not to → Don’t.",
+       "en": "The teacher told us, “Don’t talk in class!”",
+       "nghia": "Cô giáo bảo chúng tôi: “Đừng nói chuyện trong lớp!”"
+      },
+      {
+       "k": "nb",
+       "q": "She asked him to help her with that box.\n→ She asked him, “Please help ______ with this box.”",
+       "dung": "me",
+       "sai": [
+        "her",
+        "him",
+        "you"
+       ],
+       "giai": "her chỉ người nói (she) → me.",
+       "en": "She asked him, “Please help me with this box.”",
+       "nghia": "Cô ấy nhờ anh ấy: “Làm ơn giúp tôi cái hộp này.”"
+      },
+      {
+       "k": "nb",
+       "q": "The doctor advised me to drink more water.\n→ The doctor told me, “You ______ more water.”",
+       "dung": "should drink",
+       "sai": [
+        "should to drink",
+        "should drinking",
+        "should drank"
+       ],
+       "giai": "advised + sb + to Vo → You should + Vo.",
+       "en": "The doctor told me, “You should drink more water.”",
+       "nghia": "Bác sĩ bảo tôi: “Bạn nên uống nhiều nước hơn.”"
+      },
+      {
+       "k": "nb",
+       "q": "Mom warned me not to touch the stove.\n→ Mom told me, “______ the stove!”",
+       "dung": "Don’t touch",
+       "sai": [
+        "Not touch",
+        "Doesn’t touch",
+        "To not touch"
+       ],
+       "giai": "warned + sb + not to Vo → Don’t + Vo.",
+       "en": "Mom told me, “Don’t touch the stove!”",
+       "nghia": "Mẹ bảo tôi: “Đừng chạm vào bếp!”"
+      },
+      {
+       "k": "nb",
+       "q": "Nam suggested going to the beach.\n→ Nam said, “______ to the beach.”",
+       "dung": "Let’s go",
+       "sai": [
+        "Let’s going",
+        "Let’s to go",
+        "To go"
+       ],
+       "giai": "suggested + V-ing → Let’s + Vo.",
+       "en": "Nam said, “Let’s go to the beach.”",
+       "nghia": "Nam nói: “Chúng ta đi biển đi.”"
+      },
+      {
+       "k": "hoi",
+       "q": "Câu trực tiếp của câu sau là:\nLan told me that she would visit me the next day.",
+       "dung": "“I will visit you tomorrow.”",
+       "sai": [
+        "“She will visit me tomorrow.”",
+        "“I will visit me tomorrow.”",
+        "“I visited you tomorrow.”"
+       ],
+       "giai": "Đổi she → I, me → you, rồi tiến thì would → will.",
+       "en": "“I will visit you tomorrow.”",
+       "nghia": "Lan bảo tôi: “Mai tôi sẽ đến thăm bạn.”"
+      },
+      {
+       "k": "hoi",
+       "q": "Câu trực tiếp của câu sau là:\nThe teacher told us to open our books.",
+       "dung": "“Open your books!”",
+       "sai": [
+        "“To open your books!”",
+        "“Open our books!”",
+        "“Opening your books!”"
+       ],
+       "giai": "Bỏ to. our chỉ người nghe (us) → your.",
+       "en": "“Open your books!”",
+       "nghia": "Cô giáo bảo chúng tôi: “Các em mở sách ra!”"
+      }
+     ]
+    },
+    {
+     "ten": "Đổi ngược: câu hỏi",
+     "lt": [
+      "# 1. Câu có từ để hỏi (what, where, why, how)",
+      "= S + **asked** + sb, “**Wh-** + trợ động từ + S + V tiến thì?”",
+      "~ Các bước làm",
+      "* Giữ **từ để hỏi**",
+      "* Biến thành **câu hỏi** (thêm do/does/did)",
+      "* **Đổi ngôi**",
+      "* **Tiến thì**",
+      "* **Đổi từ** chỉ thời gian, nơi chốn",
+      "- She asked me where I lived. → “Where do you live?” | Cô ấy hỏi tôi: “Bạn sống ở đâu?”",
+      "! Có sẵn **am/is/are, will, can, have/has** thì đảo lên trước chủ ngữ, không thêm do/does/did.",
+      "! **who** làm chủ ngữ thì không thêm do/does/did. | Who taught you?",
+      "# 2. Câu không có từ để hỏi (Yes/No)",
+      "= S + **asked** + sb, “Trợ động từ + S + V tiến thì?”",
+      "~ Các bước làm",
+      "* Bỏ **if/whether**",
+      "* Làm tiếp giống câu có từ để hỏi",
+      "- She asked me if I was OK. → “Are you OK?” | Cô ấy hỏi tôi: “Bạn có ổn không?”",
+      "! Trợ động từ đứng **trước** chủ ngữ, đảo như câu hỏi."
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "Mom asked me why I liked games.\n→ Mom asked me, “Why ______ games?”",
+       "dung": "do you like",
+       "sai": [
+        "you like",
+        "do I like",
+        "does you like"
+       ],
+       "giai": "Thêm do, đổi I → you, tiến thì liked → like.",
+       "en": "Mom asked me, “Why do you like games?”",
+       "nghia": "Mẹ hỏi tôi: “Sao con thích trò chơi?”"
+      },
+      {
+       "k": "nb",
+       "q": "She asked me where I lived.\n→ She asked me, “Where ______?”",
+       "dung": "do you live",
+       "sai": [
+        "you live",
+        "do I live",
+        "are you live"
+       ],
+       "giai": "Thêm do, đổi I → you, tiến thì lived → live.",
+       "en": "She asked me, “Where do you live?”",
+       "nghia": "Cô ấy hỏi tôi: “Bạn sống ở đâu?”"
+      },
+      {
+       "k": "nb",
+       "q": "He asked Lan when she would leave.\n→ He asked Lan, “When ______?”",
+       "dung": "will you leave",
+       "sai": [
+        "you will leave",
+        "will she leave",
+        "will you left"
+       ],
+       "giai": "Đảo will lên trước, đổi she → you, tiến thì would → will.",
+       "en": "He asked Lan, “When will you leave?”",
+       "nghia": "Anh ấy hỏi Lan: “Khi nào bạn sẽ đi?”"
+      },
+      {
+       "k": "nb",
+       "q": "The teacher asked Tom how old he was.\n→ The teacher asked Tom, “How old ______?”",
+       "dung": "are you",
+       "sai": [
+        "you are",
+        "is he",
+        "do you"
+       ],
+       "giai": "Đổi he → you, tiến thì was → are, đảo are lên trước.",
+       "en": "The teacher asked Tom, “How old are you?”",
+       "nghia": "Cô giáo hỏi Tom: “Em bao nhiêu tuổi?”"
+      },
+      {
+       "k": "nb",
+       "q": "My friend asked me what I was doing.\n→ My friend asked me, “What ______?”",
+       "dung": "are you doing",
+       "sai": [
+        "you are doing",
+        "am I doing",
+        "do you doing"
+       ],
+       "giai": "Đổi I → you, tiến thì was doing → are doing, đảo are lên trước.",
+       "en": "My friend asked me, “What are you doing?”",
+       "nghia": "Bạn tôi hỏi tôi: “Bạn đang làm gì?”"
+      },
+      {
+       "k": "nb",
+       "q": "Lan asked me what Nam could do.\n→ Lan asked me, “What ______ do?”",
+       "dung": "can Nam",
+       "sai": [
+        "Nam can",
+        "does Nam can",
+        "do Nam can"
+       ],
+       "giai": "Tiến thì could → can, đảo can lên trước Nam.",
+       "en": "Lan asked me, “What can Nam do?”",
+       "nghia": "Lan hỏi tôi: “Nam có thể làm gì?”"
+      },
+      {
+       "k": "nb",
+       "q": "Nam asked Lan where his dog was.\n→ Nam asked Lan, “Where ______?”",
+       "dung": "is my dog",
+       "sai": [
+        "my dog is",
+        "is your dog",
+        "are my dog"
+       ],
+       "giai": "his chỉ người nói (Nam) → my. Tiến thì was → is, đảo is lên trước.",
+       "en": "Nam asked Lan, “Where is my dog?”",
+       "nghia": "Nam hỏi Lan: “Con chó của tôi ở đâu?”"
+      },
+      {
+       "k": "nb",
+       "q": "He asked me who had taught me English.\n→ He asked me, “Who ______ English?”",
+       "dung": "taught you",
+       "sai": [
+        "taught me",
+        "you taught",
+        "did you taught"
+       ],
+       "giai": "who làm chủ ngữ nên không thêm did. Đổi me → you, tiến thì had taught → taught.",
+       "en": "He asked me, “Who taught you English?”",
+       "nghia": "Anh ấy hỏi tôi: “Ai đã dạy bạn tiếng Anh?”"
+      },
+      {
+       "k": "nb",
+       "q": "Lan asked me what time the train left.\n→ Lan asked me, “What time ______?”",
+       "dung": "does the train leave",
+       "sai": [
+        "the train leaves",
+        "do the train leave",
+        "does the train leaves"
+       ],
+       "giai": "the train số ít → thêm does, tiến thì left → leave.",
+       "en": "Lan asked me, “What time does the train leave?”",
+       "nghia": "Lan hỏi tôi: “Mấy giờ tàu chạy?”"
+      },
+      {
+       "k": "nb",
+       "q": "Ba asked me how I went to school.\n→ Ba asked me, “How ______ to school?”",
+       "dung": "do you go",
+       "sai": [
+        "you go",
+        "do I go",
+        "are you go"
+       ],
+       "giai": "Thêm do, đổi I → you, tiến thì went → go.",
+       "en": "Ba asked me, “How do you go to school?”",
+       "nghia": "Ba hỏi tôi: “Bạn đi học bằng gì?”"
+      },
+      {
+       "k": "nb",
+       "q": "Mom asked me if I was OK.\n→ Mom asked me, “______ OK?”",
+       "dung": "Are you",
+       "sai": [
+        "Am I",
+        "Is you",
+        "Do you"
+       ],
+       "giai": "Bỏ if, đổi I → you, tiến thì was → are.",
+       "en": "Mom asked me, “Are you OK?”",
+       "nghia": "Mẹ hỏi tôi: “Con có ổn không?”"
+      },
+      {
+       "k": "nb",
+       "q": "She asked him if he liked dogs.\n→ She asked him, “______ dogs?”",
+       "dung": "Do you like",
+       "sai": [
+        "Does he like",
+        "If you like",
+        "Are you like"
+       ],
+       "giai": "Bỏ if, thêm do, đổi he → you, tiến thì liked → like.",
+       "en": "She asked him, “Do you like dogs?”",
+       "nghia": "Cô ấy hỏi anh ấy: “Bạn có thích chó không?”"
+      },
+      {
+       "k": "nb",
+       "q": "He asked me if I would come the next day.\n→ He asked me, “______ tomorrow?”",
+       "dung": "Will you come",
+       "sai": [
+        "Will I come",
+        "If you will come",
+        "Do you will come"
+       ],
+       "giai": "Bỏ if, đổi I → you, tiến thì would → will.",
+       "en": "He asked me, “Will you come tomorrow?”",
+       "nghia": "Anh ấy hỏi tôi: “Mai bạn có đến không?”"
+      },
+      {
+       "k": "nb",
+       "q": "Lan asked Nam if he could swim.\n→ Lan asked Nam, “______ swim?”",
+       "dung": "Can you",
+       "sai": [
+        "Can he",
+        "Do you can",
+        "If you can"
+       ],
+       "giai": "Bỏ if, đổi he → you, tiến thì could → can.",
+       "en": "Lan asked Nam, “Can you swim?”",
+       "nghia": "Lan hỏi Nam: “Bạn biết bơi không?”"
+      },
+      {
+       "k": "nb",
+       "q": "The teacher asked us if we had finished the test.\n→ The teacher asked us, “______ the test?”",
+       "dung": "Have you finished",
+       "sai": [
+        "Had we finished",
+        "Have we finished",
+        "Do you finished"
+       ],
+       "giai": "Bỏ if, đổi we → you, tiến thì had finished → have finished.",
+       "en": "The teacher asked us, “Have you finished the test?”",
+       "nghia": "Cô giáo hỏi chúng tôi: “Các em làm xong bài kiểm tra chưa?”"
+      },
+      {
+       "k": "nb",
+       "q": "She asked me if Nam was a student.\n→ She asked me, “______ a student?”",
+       "dung": "Is Nam",
+       "sai": [
+        "Are Nam",
+        "If Nam is",
+        "Does Nam"
+       ],
+       "giai": "Bỏ if, tiến thì was → is. Nam là người khác nên giữ nguyên.",
+       "en": "She asked me, “Is Nam a student?”",
+       "nghia": "Cô ấy hỏi tôi: “Nam có phải học sinh không?”"
+      },
+      {
+       "k": "nb",
+       "q": "Tom asked Mary if she had watched the match the day before.\n→ Tom asked Mary, “______ the match yesterday?”",
+       "dung": "Did you watch",
+       "sai": [
+        "Did she watch",
+        "Did you watched",
+        "Do you watch"
+       ],
+       "giai": "Bỏ if, đổi she → you. Có yesterday nên had watched → Did … watch.",
+       "en": "Tom asked Mary, “Did you watch the match yesterday?”",
+       "nghia": "Tom hỏi Mary: “Hôm qua bạn có xem trận đấu không?”"
+      },
+      {
+       "k": "hoi",
+       "q": "Khi đổi câu hỏi Yes/No về trực tiếp, ta bỏ từ nào?",
+       "dung": "if/whether",
+       "sai": [
+        "what/where",
+        "do/does",
+        "you/your"
+       ],
+       "giai": "Câu trực tiếp không có if/whether.",
+       "en": "if/whether",
+       "nghia": "if/whether: liệu, có … không"
+      },
+      {
+       "k": "nb",
+       "q": "He asked her if she was reading that book.\n→ He asked her, “______ this book?”",
+       "dung": "Are you reading",
+       "sai": [
+        "Is she reading",
+        "Do you reading",
+        "If you are reading"
+       ],
+       "giai": "Bỏ if, đổi she → you, tiến thì was reading → are reading.",
+       "en": "He asked her, “Are you reading this book?”",
+       "nghia": "Anh ấy hỏi cô ấy: “Bạn đang đọc quyển sách này à?”"
+      },
+      {
+       "k": "hoi",
+       "q": "Câu trực tiếp của câu sau là:\nShe asked me where I had bought that hat.",
+       "dung": "“Where did you buy this hat?”",
+       "sai": [
+        "“Where you bought this hat?”",
+        "“Where did you bought this hat?”",
+        "“Where did I buy this hat?”"
+       ],
+       "giai": "Thêm did, đổi I → you, sau did dùng Vo: buy.",
+       "en": "“Where did you buy this hat?”",
+       "nghia": "Cô ấy hỏi tôi: “Bạn mua chiếc mũ này ở đâu?”"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

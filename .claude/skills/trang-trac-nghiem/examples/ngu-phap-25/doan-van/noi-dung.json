@@ -1,0 +1,603 @@
+{
+ "tieu_de": "Chuyên đề 25: Đoạn văn",
+ "h1": "Đoạn văn",
+ "mo_ta": "Trang luyện paragraph đọc hiểu sắp xếp câu vào 10 với 40 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd25_doan_van_v1",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi soạn mới cho trang này, theo các dạng câu của đề thi vào lớp 10 môn Tiếng Anh, Hà Nội, năm 2026.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Đoạn văn",
+   "phu": "Chuyên đề 25",
+   "tranh": "gia-sach",
+   "mau": "xanh-duong",
+   "phan": [
+    {
+     "ten": "Sắp xếp câu",
+     "lt": [
+      "# Tìm câu đầu",
+      "* Có **tên riêng** hoặc **a/an** + N",
+      "* Nêu chuyện chung",
+      "* Không bắt đầu bằng **It, They, So, However**",
+      "# Nối các câu sau",
+      "* **First → Next/Then → Finally**",
+      "* **In the morning → In the afternoon**",
+      "* **He, she, it, they** đứng sau danh từ mà nó thay",
+      "* **So, Therefore, As a result**: kết quả, đứng sau nguyên nhân",
+      "* **However**: ý ngược lại với câu trước",
+      "~ Cách làm",
+      "* Chọn **câu đầu** trước",
+      "* Loại đáp án có câu đầu sai",
+      "* Đọc lại cả đoạn"
+     ],
+     "cau": [
+      {
+       "k": "xd",
+       "q": "a. We walk to school together every day.\nb. My best friend is Mai.\nc. She lives next door to me.",
+       "dung": "b – c – a",
+       "sai": [
+        "a – b – c",
+        "a – c – b",
+        "c – a – b"
+       ],
+       "giai": "She thay cho Mai, We là hai bạn.",
+       "en": "My best friend is Mai. She lives next door to me. We walk to school together every day.",
+       "nghia": "Bạn thân của tôi là Mai. Bạn ấy sống cạnh nhà tôi. Ngày nào chúng tôi cũng đi bộ đến trường cùng nhau."
+      },
+      {
+       "k": "xd",
+       "q": "a. Then, cut them into pieces.\nb. First, wash the apples.\nc. Finally, put them in a bowl.",
+       "dung": "b – a – c",
+       "sai": [
+        "a – c – b",
+        "b – c – a",
+        "c – b – a"
+       ],
+       "giai": "First → Then → Finally.",
+       "en": "First, wash the apples. Then, cut them into pieces. Finally, put them in a bowl.",
+       "nghia": "Đầu tiên, rửa táo. Sau đó, cắt miếng. Cuối cùng, cho vào bát."
+      },
+      {
+       "k": "xd",
+       "q": "a. Last Sunday, we went to the beach.\nb. In the afternoon, we came home.\nc. We swam there all morning.",
+       "dung": "a – c – b",
+       "sai": [
+        "b – c – a",
+        "c – a – b",
+        "a – b – c"
+       ],
+       "giai": "there thay cho the beach; sáng rồi đến chiều.",
+       "en": "Last Sunday, we went to the beach. We swam there all morning. In the afternoon, we came home.",
+       "nghia": "Chủ nhật trước chúng tôi đi biển. Chúng tôi bơi ở đó cả sáng. Buổi chiều chúng tôi về nhà."
+      },
+      {
+       "k": "xd",
+       "q": "a. Ba bought a new bike last week.\nb. However, it broke down after a day.\nc. So he took it back to the shop.",
+       "dung": "a – b – c",
+       "sai": [
+        "c – a – b",
+        "c – b – a",
+        "b – a – c"
+       ],
+       "giai": "it thay cho bike; hỏng nên mới mang trả.",
+       "en": "Ba bought a new bike last week. However, it broke down after a day. So he took it back to the shop.",
+       "nghia": "Tuần trước Ba mua xe đạp mới. Tuy nhiên, nó hỏng sau một ngày. Vì vậy cậu ấy mang nó trả lại cửa hàng."
+      },
+      {
+       "k": "xd",
+       "q": "a. They plant trees every month.\nb. It has twenty members.\nc. My school has a green club.",
+       "dung": "c – b – a",
+       "sai": [
+        "c – a – b",
+        "a – b – c",
+        "b – a – c"
+       ],
+       "giai": "It thay cho club, They thay cho members.",
+       "en": "My school has a green club. It has twenty members. They plant trees every month.",
+       "nghia": "Trường tôi có câu lạc bộ xanh. Nó có hai mươi thành viên. Họ trồng cây mỗi tháng."
+      },
+      {
+       "k": "xd",
+       "q": "a. As a result, I missed the bus.\nb. Therefore, I had to walk to school.\nc. I woke up late this morning.",
+       "dung": "c – a – b",
+       "sai": [
+        "a – b – c",
+        "a – c – b",
+        "b – c – a"
+       ],
+       "giai": "Dậy muộn → lỡ xe → phải đi bộ.",
+       "en": "I woke up late this morning. As a result, I missed the bus. Therefore, I had to walk to school.",
+       "nghia": "Sáng nay tôi dậy muộn. Kết quả là tôi lỡ xe buýt. Do đó tôi phải đi bộ đến trường."
+      },
+      {
+       "k": "xd",
+       "q": "a. They make the streets beautiful at night.\nb. Hoi An is an old town.\nc. It is famous for its lanterns.",
+       "dung": "b – c – a",
+       "sai": [
+        "a – c – b",
+        "b – a – c",
+        "c – b – a"
+       ],
+       "giai": "It thay cho Hoi An, They thay cho lanterns.",
+       "en": "Hoi An is an old town. It is famous for its lanterns. They make the streets beautiful at night.",
+       "nghia": "Hội An là một phố cổ. Nơi này nổi tiếng về đèn lồng. Chúng làm đường phố đẹp vào ban đêm."
+      },
+      {
+       "k": "xd",
+       "q": "a. Fish may eat them and die.\nb. Plastic bags are bad for the sea.\nc. Therefore, we should stop using them.",
+       "dung": "b – a – c",
+       "sai": [
+        "b – c – a",
+        "c – a – b",
+        "a – b – c"
+       ],
+       "giai": "them thay cho plastic bags; Therefore nêu kết luận.",
+       "en": "Plastic bags are bad for the sea. Fish may eat them and die. Therefore, we should stop using them.",
+       "nghia": "Túi nhựa có hại cho biển. Cá có thể ăn phải và chết. Do đó chúng ta nên ngừng dùng chúng."
+      },
+      {
+       "k": "xd",
+       "q": "a. My grandma makes great cakes.\nb. Now she is teaching me, too.\nc. She learned this from her mother.",
+       "dung": "a – c – b",
+       "sai": [
+        "c – a – b",
+        "c – b – a",
+        "b – a – c"
+       ],
+       "giai": "She thay cho grandma; học trước, nay dạy lại.",
+       "en": "My grandma makes great cakes. She learned this from her mother. Now she is teaching me, too.",
+       "nghia": "Bà tôi làm bánh rất ngon. Bà học từ mẹ của bà. Bây giờ bà cũng đang dạy tôi."
+      },
+      {
+       "k": "xd",
+       "q": "a. First, turn on the computer.\nb. Next, type your password.\nc. After that, you can open your files.",
+       "dung": "a – b – c",
+       "sai": [
+        "c – b – a",
+        "a – c – b",
+        "b – c – a"
+       ],
+       "giai": "First → Next → After that.",
+       "en": "First, turn on the computer. Next, type your password. After that, you can open your files.",
+       "nghia": "Đầu tiên, bật máy tính. Tiếp theo, gõ mật khẩu. Sau đó, bạn có thể mở tệp."
+      },
+      {
+       "k": "xd",
+       "q": "a. Two months later, he looked stronger.\nb. So he joined a gym in May.\nc. Nam wanted to get fit.",
+       "dung": "c – b – a",
+       "sai": [
+        "a – b – c",
+        "a – c – b",
+        "b – c – a"
+       ],
+       "giai": "Muốn khỏe → đi tập → khỏe hơn.",
+       "en": "Nam wanted to get fit. So he joined a gym in May. Two months later, he looked stronger.",
+       "nghia": "Nam muốn khỏe mạnh. Vì vậy cậu ấy đến phòng tập hồi tháng Năm. Hai tháng sau, trông cậu ấy khỏe hơn."
+      },
+      {
+       "k": "xd",
+       "q": "a. My grandfather planted it in 1990.\nb. Now it gives us a lot of shade.\nc. There is a big tree in our yard.",
+       "dung": "c – a – b",
+       "sai": [
+        "a – c – b",
+        "b – a – c",
+        "c – b – a"
+       ],
+       "giai": "it thay cho tree; năm 1990 rồi đến Now.",
+       "en": "There is a big tree in our yard. My grandfather planted it in 1990. Now it gives us a lot of shade.",
+       "nghia": "Sân nhà tôi có một cây to. Ông tôi trồng nó năm 1990. Bây giờ nó cho chúng tôi nhiều bóng mát."
+      },
+      {
+       "k": "xd",
+       "q": "a. We ran into a shop to stay dry.\nb. We were walking home at noon.\nc. Suddenly, it started to rain.",
+       "dung": "b – c – a",
+       "sai": [
+        "b – a – c",
+        "c – a – b",
+        "a – b – c"
+       ],
+       "giai": "Đang đi → trời mưa → chạy vào trú.",
+       "en": "We were walking home at noon. Suddenly, it started to rain. We ran into a shop to stay dry.",
+       "nghia": "Buổi trưa chúng tôi đang đi bộ về nhà. Bỗng trời đổ mưa. Chúng tôi chạy vào một cửa hàng để khỏi ướt."
+      },
+      {
+       "k": "xd",
+       "q": "a. Its name is Lu.\nb. Lan has a small dog.\nc. Lu sleeps at the door every night.",
+       "dung": "b – a – c",
+       "sai": [
+        "c – a – b",
+        "c – b – a",
+        "a – c – b"
+       ],
+       "giai": "Its thay cho dog; biết tên rồi mới gọi Lu.",
+       "en": "Lan has a small dog. Its name is Lu. Lu sleeps at the door every night.",
+       "nghia": "Lan có một con chó nhỏ. Tên nó là Lu. Đêm nào Lu cũng ngủ ở cửa."
+      },
+      {
+       "k": "xd",
+       "q": "a. Many teens use phones all day.\nb. To avoid this, they should take breaks.\nc. This is bad for their eyes.",
+       "dung": "a – c – b",
+       "sai": [
+        "c – b – a",
+        "a – b – c",
+        "b – c – a"
+       ],
+       "giai": "Nêu việc → tác hại → cách tránh.",
+       "en": "Many teens use phones all day. This is bad for their eyes. To avoid this, they should take breaks.",
+       "nghia": "Nhiều bạn trẻ dùng điện thoại cả ngày. Việc này hại mắt. Để tránh, các bạn nên nghỉ giải lao."
+      },
+      {
+       "k": "xd",
+       "q": "a. First, choose a quiet place.\nb. Next, turn off your phone.\nc. Finally, start studying.",
+       "dung": "a – b – c",
+       "sai": [
+        "a – c – b",
+        "b – a – c",
+        "c – a – b"
+       ],
+       "giai": "First → Next → Finally.",
+       "en": "First, choose a quiet place. Next, turn off your phone. Finally, start studying.",
+       "nghia": "Đầu tiên, chọn chỗ yên tĩnh. Tiếp theo, tắt điện thoại. Cuối cùng, bắt đầu học."
+      },
+      {
+       "k": "xd",
+       "q": "a. It was the best dish he had ever had.\nb. He tried pho there.\nc. Tom visited Ha Noi last year.",
+       "dung": "c – b – a",
+       "sai": [
+        "a – c – b",
+        "b – a – c",
+        "c – a – b"
+       ],
+       "giai": "He thay cho Tom, It thay cho pho.",
+       "en": "Tom visited Ha Noi last year. He tried pho there. It was the best dish he had ever had.",
+       "nghia": "Năm ngoái Tom đến Hà Nội. Anh ấy ăn thử phở ở đó. Đó là món ngon nhất anh ấy từng ăn."
+      },
+      {
+       "k": "xd",
+       "q": "a. In the morning, we played games.\nb. At noon, we ate under the trees.\nc. Our class had a picnic yesterday.",
+       "dung": "c – a – b",
+       "sai": [
+        "b – a – c",
+        "b – c – a",
+        "a – b – c"
+       ],
+       "giai": "Nêu chuyện chung → buổi sáng → buổi trưa.",
+       "en": "Our class had a picnic yesterday. In the morning, we played games. At noon, we ate under the trees.",
+       "nghia": "Hôm qua lớp tôi đi dã ngoại. Buổi sáng chúng tôi chơi trò chơi. Buổi trưa chúng tôi ăn dưới tán cây."
+      },
+      {
+       "k": "xd",
+       "q": "a. So we should use both sides.\nb. Paper comes from trees.\nc. When we waste it, more trees are cut.",
+       "dung": "b – c – a",
+       "sai": [
+        "c – a – b",
+        "c – b – a",
+        "a – c – b"
+       ],
+       "giai": "it thay cho paper; So nêu kết luận.",
+       "en": "Paper comes from trees. When we waste it, more trees are cut. So we should use both sides.",
+       "nghia": "Giấy làm từ cây. Khi ta lãng phí giấy, nhiều cây bị chặt hơn. Vì vậy ta nên dùng cả hai mặt."
+      },
+      {
+       "k": "xd",
+       "q": "a. I took it to a shop.\nb. My computer stopped working.\nc. They repaired it in an hour.",
+       "dung": "b – a – c",
+       "sai": [
+        "c – b – a",
+        "a – b – c",
+        "b – c – a"
+       ],
+       "giai": "Hỏng → mang đi → được sửa.",
+       "en": "My computer stopped working. I took it to a shop. They repaired it in an hour.",
+       "nghia": "Máy tính của tôi bị hỏng. Tôi mang nó đến cửa hàng. Họ sửa xong trong một tiếng."
+      }
+     ]
+    },
+    {
+     "ten": "Điền câu vào đoạn",
+     "lt": [
+      "# Nhìn câu sau chỗ trống",
+      "* Có **they, them, it, her** → câu cần điền có danh từ đó",
+      "* Có **also** → câu cần điền cùng ý",
+      "* Có **However** → câu cần điền ngược ý với nó",
+      "* Có **So, That is why** → câu cần điền là lí do",
+      "* Có **For example** → câu cần điền là ý chung",
+      "# Từ nối ở đầu đáp án",
+      "* **However, But**: ngược ý câu trước",
+      "* **As a result, So**: kết quả của câu trước",
+      "* **Luckily**: may thay",
+      "~ Cách làm",
+      "* Hiểu ý câu **trước** và câu **sau**",
+      "* Loại đáp án **trái nghĩa** với đoạn",
+      "* Loại đáp án **lạc đề**"
+     ],
+     "cau": [
+      {
+       "k": "dc",
+       "q": "Tet is an important festival.\n______\nThey clean the house and cook special food.",
+       "dung": "Families prepare for it carefully.",
+       "sai": [
+        "Nobody likes it.",
+        "It is in my bag.",
+        "Schools open early."
+       ],
+       "giai": "They ở câu sau thay cho Families.",
+       "en": "Tet is an important festival. Families prepare for it carefully. They clean the house and cook special food.",
+       "nghia": "Tết là lễ quan trọng. Các gia đình chuẩn bị kỹ. Họ dọn nhà và nấu món đặc biệt."
+      },
+      {
+       "k": "dc",
+       "q": "I love reading.\n______\nSo I go to the library every week.",
+       "dung": "But books are expensive.",
+       "sai": [
+        "I hate books.",
+        "My bike is new.",
+        "Reading is boring."
+       ],
+       "giai": "Sách đắt nên mới đến thư viện.",
+       "en": "I love reading. But books are expensive. So I go to the library every week.",
+       "nghia": "Tôi thích đọc sách. Nhưng sách đắt. Vì vậy tuần nào tôi cũng đến thư viện."
+      },
+      {
+       "k": "dc",
+       "q": "Trees are useful.\n______\nThey also give us fruit.",
+       "dung": "They keep the air clean.",
+       "sai": [
+        "They are often cut.",
+        "They are dangerous.",
+        "Nobody needs them."
+       ],
+       "giai": "also: thêm một ích lợi nữa.",
+       "en": "Trees are useful. They keep the air clean. They also give us fruit.",
+       "nghia": "Cây rất có ích. Chúng giữ không khí trong lành. Chúng còn cho ta trái cây."
+      },
+      {
+       "k": "dc",
+       "q": "Minh used to be shy.\n______\nNow he has many friends.",
+       "dung": "Then he joined a football club.",
+       "sai": [
+        "He is still shy.",
+        "He lost all his friends.",
+        "He never went out again."
+       ],
+       "giai": "Có việc làm Minh thay đổi.",
+       "en": "Minh used to be shy. Then he joined a football club. Now he has many friends.",
+       "nghia": "Minh từng nhút nhát. Rồi cậu ấy vào câu lạc bộ bóng đá. Giờ cậu ấy có nhiều bạn."
+      },
+      {
+       "k": "dc",
+       "q": "City life is exciting.\n______\nThe streets are often crowded and noisy.",
+       "dung": "However, it has some problems.",
+       "sai": [
+        "Therefore, it is perfect.",
+        "For example, it is quiet.",
+        "It is very peaceful, too."
+       ],
+       "giai": "Câu sau nêu điều chưa tốt → However.",
+       "en": "City life is exciting. However, it has some problems. The streets are often crowded and noisy.",
+       "nghia": "Cuộc sống thành phố thú vị. Tuy nhiên, nó có vài vấn đề. Đường phố thường đông và ồn."
+      },
+      {
+       "k": "dc",
+       "q": "My father cycles to work.\n______\nIt also keeps him healthy.",
+       "dung": "This saves money.",
+       "sai": [
+        "He drives a car.",
+        "He is often ill.",
+        "Bikes are bad."
+       ],
+       "giai": "also: thêm một ích lợi nữa.",
+       "en": "My father cycles to work. This saves money. It also keeps him healthy.",
+       "nghia": "Bố tôi đạp xe đi làm. Việc này tiết kiệm tiền. Nó còn giúp bố khỏe mạnh."
+      },
+      {
+       "k": "dc",
+       "q": "Exercise is good for you.\n______\nFor example, you can walk in the park.",
+       "dung": "You don’t need a gym to do it.",
+       "sai": [
+        "Never do it.",
+        "It makes you ill.",
+        "Walking is bad."
+       ],
+       "giai": "Ví dụ đi bộ ở công viên: không cần phòng tập.",
+       "en": "Exercise is good for you. You don’t need a gym to do it. For example, you can walk in the park.",
+       "nghia": "Tập thể dục tốt cho bạn. Bạn không cần phòng tập. Ví dụ, bạn có thể đi bộ ở công viên."
+      },
+      {
+       "k": "dc",
+       "q": "Lan got up late today.\n______\nHer teacher was not happy.",
+       "dung": "As a result, she was late for school.",
+       "sai": [
+        "As a result, she came early.",
+        "However, she was on time.",
+        "So she had a big breakfast."
+       ],
+       "giai": "Dậy muộn → đi học muộn.",
+       "en": "Lan got up late today. As a result, she was late for school. Her teacher was not happy.",
+       "nghia": "Hôm nay Lan dậy muộn. Kết quả là bạn ấy đi học muộn. Cô giáo không vui."
+      },
+      {
+       "k": "dc",
+       "q": "We can save water easily.\n______\nWe can also take shorter showers.",
+       "dung": "We can turn off the tap.",
+       "sai": [
+        "We waste it every day.",
+        "Water is blue.",
+        "Long showers are nice."
+       ],
+       "giai": "also: thêm một cách nữa.",
+       "en": "We can save water easily. We can turn off the tap. We can also take shorter showers.",
+       "nghia": "Tiết kiệm nước rất dễ. Ta có thể khóa vòi nước. Ta cũng có thể tắm nhanh hơn."
+      },
+      {
+       "k": "dc",
+       "q": "Online learning is popular.\n______\nThey only need a computer.",
+       "dung": "Students can study at home.",
+       "sai": [
+        "Students must go to school.",
+        "Computers are expensive.",
+        "Nobody studies online."
+       ],
+       "giai": "They ở câu sau thay cho Students.",
+       "en": "Online learning is popular. Students can study at home. They only need a computer.",
+       "nghia": "Học trực tuyến phổ biến. Học sinh có thể học ở nhà. Các em chỉ cần một máy tính."
+      },
+      {
+       "k": "dc",
+       "q": "Bat Trang is a craft village.\n______\nVisitors can buy them as gifts.",
+       "dung": "People there make beautiful pots.",
+       "sai": [
+        "It is far from the sea.",
+        "Nobody lives there.",
+        "Gifts are expensive."
+       ],
+       "giai": "them ở câu sau thay cho pots.",
+       "en": "Bat Trang is a craft village. People there make beautiful pots. Visitors can buy them as gifts.",
+       "nghia": "Bát Tràng là làng nghề. Người ở đó làm những chiếc bình đẹp. Khách có thể mua làm quà."
+      },
+      {
+       "k": "dc",
+       "q": "Sleep is important for students.\n______\nSo go to bed before 11.",
+       "dung": "Without it, you can’t study well.",
+       "sai": [
+        "With it, you feel tired.",
+        "Students hate it.",
+        "Beds are expensive."
+       ],
+       "giai": "Nêu lí do vì sao cần ngủ.",
+       "en": "Sleep is important for students. Without it, you can’t study well. So go to bed before 11.",
+       "nghia": "Giấc ngủ quan trọng với học sinh. Thiếu ngủ, bạn không học tốt được. Vì vậy hãy đi ngủ trước 11 giờ."
+      },
+      {
+       "k": "dc",
+       "q": "I was very hungry.\n______\nIt had the best pho ever.",
+       "dung": "So I stopped at a small restaurant.",
+       "sai": [
+        "So I went to sleep.",
+        "I didn’t eat anything.",
+        "All the restaurants were closed."
+       ],
+       "giai": "It ở câu sau thay cho restaurant.",
+       "en": "I was very hungry. So I stopped at a small restaurant. It had the best pho ever.",
+       "nghia": "Tôi rất đói. Vì vậy tôi ghé một quán nhỏ. Quán đó có món phở ngon nhất."
+      },
+      {
+       "k": "dc",
+       "q": "In the past, people wrote letters.\n______\nMessages arrive in seconds.",
+       "dung": "Now they send emails.",
+       "sai": [
+        "Now they write more letters.",
+        "Letters are faster.",
+        "They didn’t have paper."
+       ],
+       "giai": "In the past đối lại với Now.",
+       "en": "In the past, people wrote letters. Now they send emails. Messages arrive in seconds.",
+       "nghia": "Ngày xưa người ta viết thư. Bây giờ họ gửi thư điện tử. Tin nhắn đến trong vài giây."
+      },
+      {
+       "k": "dc",
+       "q": "Our river is dirty.\n______\nWe should ask them to stop.",
+       "dung": "Some people throw rubbish in it.",
+       "sai": [
+        "It is very clean.",
+        "It is very long.",
+        "We swim there every day."
+       ],
+       "giai": "them ở câu sau thay cho some people.",
+       "en": "Our river is dirty. Some people throw rubbish in it. We should ask them to stop.",
+       "nghia": "Con sông của chúng ta bẩn. Vài người vứt rác xuống đó. Ta nên bảo họ dừng lại."
+      },
+      {
+       "k": "dc",
+       "q": "Hoa wants to be a doctor.\n______\nThat is why she studies hard.",
+       "dung": "She wants to help sick people.",
+       "sai": [
+        "She doesn’t like science.",
+        "She hates hospitals.",
+        "She never studies."
+       ],
+       "giai": "That is why: đó là lí do.",
+       "en": "Hoa wants to be a doctor. She wants to help sick people. That is why she studies hard.",
+       "nghia": "Hoa muốn làm bác sĩ. Bạn ấy muốn giúp người bệnh. Đó là lí do bạn ấy học chăm."
+      },
+      {
+       "k": "dc",
+       "q": "Robots do many jobs today.\n______\nHowever, they can’t replace us.",
+       "dung": "They can clean and cook.",
+       "sai": [
+        "They can do everything.",
+        "They can’t do anything.",
+        "People are robots."
+       ],
+       "giai": "Kể việc robot làm được, rồi However nêu ý ngược lại.",
+       "en": "Robots do many jobs today. They can clean and cook. However, they can’t replace us.",
+       "nghia": "Ngày nay robot làm nhiều việc. Chúng có thể dọn dẹp và nấu ăn. Tuy nhiên, chúng không thay thế được con người."
+      },
+      {
+       "k": "dc",
+       "q": "My village is peaceful.\n______\nThey often sit and talk in the evening.",
+       "dung": "People there are friendly.",
+       "sai": [
+        "Nobody lives there.",
+        "Cars run all night.",
+        "I live in the city."
+       ],
+       "giai": "They ở câu sau thay cho People.",
+       "en": "My village is peaceful. People there are friendly. They often sit and talk in the evening.",
+       "nghia": "Làng tôi yên bình. Người ở đó thân thiện. Buổi tối họ hay ngồi trò chuyện."
+      },
+      {
+       "k": "dc",
+       "q": "Fast food is quick and cheap.\n______\nYou should eat it less often.",
+       "dung": "But it isn’t good for your health.",
+       "sai": [
+        "And it is very healthy.",
+        "So it is the best food.",
+        "So eat it every day."
+       ],
+       "giai": "Khuyên ăn ít đi → câu trước nêu điều không tốt.",
+       "en": "Fast food is quick and cheap. But it isn’t good for your health. You should eat it less often.",
+       "nghia": "Đồ ăn nhanh vừa nhanh vừa rẻ. Nhưng nó không tốt cho sức khỏe. Bạn nên ăn ít đi."
+      },
+      {
+       "k": "dc",
+       "q": "Nam lost his wallet yesterday.\n______\nHe thanked her a lot.",
+       "dung": "Luckily, a girl found it.",
+       "sai": [
+        "He never saw it again.",
+        "A boy stole it.",
+        "He bought a new one."
+       ],
+       "giai": "her ở câu sau thay cho a girl.",
+       "en": "Nam lost his wallet yesterday. Luckily, a girl found it. He thanked her a lot.",
+       "nghia": "Hôm qua Nam mất ví. May thay, một bạn gái nhặt được. Cậu ấy cảm ơn bạn ấy rất nhiều."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

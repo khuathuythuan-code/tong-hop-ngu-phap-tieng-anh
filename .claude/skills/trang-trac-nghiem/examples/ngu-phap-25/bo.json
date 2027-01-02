@@ -1,0 +1,158 @@
+{
+ "tieu_de": "Ngữ pháp tiếng Anh: 25 chuyên đề",
+ "h1": "Ngữ pháp tiếng Anh",
+ "nguon": "Lí thuyết và câu hỏi dựa trên tài liệu của chủ trang, đã soát, sửa lại và viết thêm. Tranh được vẽ riêng bằng mã cho bộ trang này.",
+ "trang": [
+  {
+   "file": "cau-tao-tu.html",
+   "so": 1,
+   "ten": "Cấu tạo từ",
+   "tim": "Cấu tạo từ (Word Formation)"
+  },
+  {
+   "file": "cum-danh-tu.html",
+   "so": 2,
+   "ten": "Cụm danh từ",
+   "tim": "Cụm danh từ (Noun Phrases)"
+  },
+  {
+   "file": "mao-tu.html",
+   "so": 3,
+   "ten": "Mạo từ a, an, the",
+   "tim": "Mạo từ xác định & không xác định (a / an / the)"
+  },
+  {
+   "file": "luong-tu.html",
+   "so": 4,
+   "ten": "Lượng từ",
+   "tim": "Lượng từ (Quantifiers)"
+  },
+  {
+   "file": "gioi-tu.html",
+   "so": 5,
+   "ten": "Giới từ",
+   "tim": "Giới từ chỉ thời gian & nơi chốn (in / on / at)"
+  },
+  {
+   "file": "phat-am-s-es-ed.html",
+   "so": 6,
+   "ten": "Phát âm -s, -es, -ed",
+   "tim": "Phát âm đuôi -s/-es và -ed"
+  },
+  {
+   "file": "bat-quy-tac.html",
+   "so": 7,
+   "ten": "Động từ bất quy tắc",
+   "tim": "Động từ bất quy tắc (Irregular Verbs)"
+  },
+  {
+   "file": "cac-thi-tieng-anh.html",
+   "so": 8,
+   "ten": "Các thì tiếng Anh",
+   "tim": "Các thì tiếng Anh (9 thì + 30 câu tổng hợp)"
+  },
+  {
+   "file": "ket-hop-thi.html",
+   "so": 9,
+   "ten": "Kết hợp thì",
+   "tim": "Kết hợp thì & Ứng dụng HTHT"
+  },
+  {
+   "file": "dong-tu-khuyet-thieu.html",
+   "so": 10,
+   "ten": "Động từ khuyết thiếu",
+   "tim": "Động từ khuyết thiếu (Modal Verbs)"
+  },
+  {
+   "file": "cau-so-sanh.html",
+   "so": 11,
+   "ten": "Câu so sánh",
+   "tim": "Tính từ, Trạng từ & Câu so sánh"
+  },
+  {
+   "file": "cau-dieu-kien-cau-uoc.html",
+   "so": 12,
+   "ten": "Câu điều kiện, câu ước",
+   "tim": "Câu điều kiện & Câu ước"
+  },
+  {
+   "file": "cau-gian-tiep.html",
+   "so": 13,
+   "ten": "Câu gián tiếp",
+   "tim": "Câu gián tiếp / Tường thuật (Reported Speech)"
+  },
+  {
+   "file": "lien-tu.html",
+   "so": 14,
+   "ten": "Liên từ",
+   "tim": "Liên từ & Các cấu trúc nối câu"
+  },
+  {
+   "file": "cau-don-phuc-ghep.html",
+   "so": 15,
+   "ten": "Câu đơn, ghép, phức",
+   "tim": "Câu đơn, Câu ghép & Câu phức"
+  },
+  {
+   "file": "cac-cong-thuc-khac.html",
+   "so": 16,
+   "ten": "Công thức khác",
+   "tim": "Các công thức khác (Other Common Structures)"
+  },
+  {
+   "file": "menh-de-quan-he.html",
+   "so": 17,
+   "ten": "Mệnh đề quan hệ",
+   "tim": "Mệnh đề quan hệ (Relative Clauses)"
+  },
+  {
+   "file": "trong-am.html",
+   "so": 18,
+   "ten": "Trọng âm",
+   "tim": "stress vào 10"
+  },
+  {
+   "file": "phat-am.html",
+   "so": 19,
+   "ten": "Nguyên âm, phụ âm",
+   "tim": "phát âm pronunciation silent vào 10"
+  },
+  {
+   "file": "to-v-v-ing.html",
+   "so": 20,
+   "ten": "to V hay V-ing",
+   "tim": "gerund infinitive vào 10"
+  },
+  {
+   "file": "cum-dong-tu.html",
+   "so": 21,
+   "ten": "Cụm động từ, cụm từ",
+   "tim": "phrasal verbs collocations vào 10"
+  },
+  {
+   "file": "giao-tiep.html",
+   "so": 22,
+   "ten": "Giao tiếp",
+   "tim": "communication hội thoại vào 10"
+  },
+  {
+   "file": "bien-bao.html",
+   "so": 23,
+   "ten": "Biển báo, thông báo",
+   "tim": "signs notices vào 10"
+  },
+  {
+   "file": "viet-lai-cau.html",
+   "so": 24,
+   "ten": "Viết lại câu, dựng câu",
+   "tim": "sentence transformation vào 10"
+  },
+  {
+   "file": "doan-van.html",
+   "so": 25,
+   "ten": "Đoạn văn",
+   "tim": "paragraph đọc hiểu sắp xếp câu vào 10"
+  }
+ ],
+ "theo_doi": true
+}

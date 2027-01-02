@@ -1,0 +1,531 @@
+{
+ "tieu_de": "Chuyên đề 3: Mạo từ a, an, the",
+ "h1": "Mạo từ a, an, the",
+ "mo_ta": "Trang luyện Mạo từ xác định & không xác định (a / an / the) với 35 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd03_mao_tu_v3",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi dựa trên tài liệu “Mạo từ.docx” của chủ trang, đã soát, sửa lại và viết thêm câu mới.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Mạo từ a, an, the",
+   "phu": "Chuyên đề 3",
+   "tranh": "bien",
+   "mau": "tim",
+   "phan": [
+    {
+     "ten": "Tổng hợp",
+     "lt": [
+      "# 1. a/an: một (chưa xác định)",
+      "= **an** + từ có **âm đầu** là nguyên âm",
+      "- an apple, an hour (chữ h câm)",
+      "= **a** + các từ còn lại",
+      "- a dog, a uniform (âm đầu là /j/)",
+      "= **a/an** + nghề nghiệp số ít",
+      "- She is a doctor. | Cô ấy là bác sĩ.",
+      "# 2. Không điền gì (Ø)",
+      "* Số nhiều, nói **chung chung**",
+      "- Dogs like ribs. | Chó thích sườn.",
+      "* Danh từ không đếm được, nói **chung chung**",
+      "* **by** + phương tiện: by bus",
+      "* Bữa ăn: have breakfast",
+      "* Môn thể thao: play football",
+      "* Tên người, thành phố, một ngọn núi, hồ",
+      "# 3. the: đã xác định",
+      "* Vật **đã nhắc** ở trước",
+      "* Vật **duy nhất**: the sun",
+      "* **play the** + nhạc cụ: play the piano",
+      "* **the** + số thứ tự: the first",
+      "* **the** + so sánh nhất: the tallest",
+      "* **the** + Adj, chỉ một nhóm người: the rich",
+      "* **the** + N + **of**: the capital of Vietnam",
+      "* **the** + sông, dãy núi, biển, đại dương",
+      "* **the** + tên nước số nhiều: the United States",
+      "* Địa điểm công cộng: go to the stadium",
+      "! **go to school**: đến để học.",
+      "! **go to the school**: đến để làm việc khác."
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "She wants to become ______ engineer when she grows up.",
+       "dung": "an",
+       "sai": [
+        "many",
+        "Ø (không điền)",
+        "a"
+       ],
+       "giai": "Trước nghề nghiệp số ít dùng a/an; engineer bắt đầu bằng nguyên âm /e/ → an.",
+       "en": "She wants to become an engineer when she grows up.",
+       "nghia": "Lớn lên cô ấy muốn trở thành kỹ sư."
+      },
+      {
+       "k": "nb",
+       "q": "I ate ______ apple for breakfast this morning.",
+       "dung": "an",
+       "sai": [
+        "a",
+        "many",
+        "Ø (không điền)"
+       ],
+       "giai": "apple số ít bắt đầu bằng nguyên âm → dùng an.",
+       "en": "I ate an apple for breakfast this morning.",
+       "nghia": "Sáng nay tôi ăn một quả táo cho bữa sáng."
+      },
+      {
+       "k": "nb",
+       "q": "My uncle is ______ doctor at a big hospital.",
+       "dung": "a",
+       "sai": [
+        "Ø (không điền)",
+        "an",
+        "many"
+       ],
+       "giai": "Trước nghề nghiệp số ít bắt đầu bằng phụ âm /d/ → dùng a.",
+       "en": "My uncle is a doctor at a big hospital.",
+       "nghia": "Chú tôi là bác sĩ ở một bệnh viện lớn."
+      },
+      {
+       "k": "nb",
+       "q": "There is ______ dog barking outside my house.",
+       "dung": "a",
+       "sai": [
+        "an",
+        "the",
+        "Ø (không điền)"
+       ],
+       "giai": "Nhắc lần đầu, danh từ số ít không xác định → dùng a.",
+       "en": "There is a dog barking outside my house.",
+       "nghia": "Có một con chó đang sủa ngoài nhà tôi."
+      },
+      {
+       "k": "nb",
+       "q": "He bought ______ orange and two bananas.",
+       "dung": "an",
+       "sai": [
+        "Ø (không điền)",
+        "a",
+        "many"
+       ],
+       "giai": "orange bắt đầu bằng nguyên âm → dùng an.",
+       "en": "He bought an orange and two bananas.",
+       "nghia": "Anh ấy mua một quả cam và hai quả chuối."
+      },
+      {
+       "k": "nb",
+       "q": "Can I borrow ______ pen for a minute?",
+       "dung": "a",
+       "sai": [
+        "an",
+        "many",
+        "Ø (không điền)"
+       ],
+       "giai": "Cây bút nào cũng được (không xác định) → dùng a.",
+       "en": "Can I borrow a pen for a minute?",
+       "nghia": "Cho tôi mượn một chiếc bút một lát được không?"
+      },
+      {
+       "k": "nb",
+       "q": "It takes ______ hour to drive to the airport.",
+       "dung": "an",
+       "sai": [
+        "a",
+        "the",
+        "Ø (không điền)"
+       ],
+       "giai": "Chữ h trong hour câm, đọc bắt đầu bằng nguyên âm /aʊ/ → dùng an.",
+       "en": "It takes an hour to drive to the airport.",
+       "nghia": "Lái xe ra sân bay mất một tiếng."
+      },
+      {
+       "k": "nb",
+       "q": "She wears ______ uniform to school every day.",
+       "dung": "a",
+       "sai": [
+        "many",
+        "an",
+        "Ø (không điền)"
+       ],
+       "giai": "uniform phát âm bắt đầu bằng phụ âm /j/ (juː) → dùng a.",
+       "en": "She wears a uniform to school every day.",
+       "nghia": "Ngày nào cô ấy cũng mặc đồng phục đến trường."
+      },
+      {
+       "k": "nb",
+       "q": "I saw ______ elephant at the zoo yesterday.",
+       "dung": "an",
+       "sai": [
+        "a",
+        "many",
+        "Ø (không điền)"
+       ],
+       "giai": "elephant bắt đầu bằng nguyên âm /e/ → dùng an.",
+       "en": "I saw an elephant at the zoo yesterday.",
+       "nghia": "Hôm qua tôi thấy một con voi ở sở thú."
+      },
+      {
+       "k": "nb",
+       "q": "We need ______ umbrella because it is raining.",
+       "dung": "an",
+       "sai": [
+        "Ø (không điền)",
+        "many",
+        "a"
+       ],
+       "giai": "umbrella bắt đầu bằng nguyên âm /ʌ/ → dùng an.",
+       "en": "We need an umbrella because it is raining.",
+       "nghia": "Chúng ta cần một chiếc ô vì trời đang mưa."
+      },
+      {
+       "k": "nb",
+       "q": "I usually go to school by ______ bus.",
+       "dung": "Ø (không điền)",
+       "sai": [
+        "a",
+        "the",
+        "an"
+       ],
+       "giai": "Cấu trúc by + phương tiện không điền mạo từ.",
+       "en": "I usually go to school by bus.",
+       "nghia": "Tôi thường đi học bằng xe buýt."
+      },
+      {
+       "k": "nb",
+       "q": "What time do you usually have ______ lunch?",
+       "dung": "Ø (không điền)",
+       "sai": [
+        "a",
+        "the",
+        "an"
+       ],
+       "giai": "Trước các bữa ăn chính (breakfast, lunch, dinner) nói chung không điền mạo từ.",
+       "en": "What time do you usually have lunch?",
+       "nghia": "Bạn thường ăn trưa lúc mấy giờ?"
+      },
+      {
+       "k": "nb",
+       "q": "My friends love playing ______ football after school.",
+       "dung": "Ø (không điền)",
+       "sai": [
+        "a",
+        "the",
+        "an"
+       ],
+       "giai": "Trước tên môn thể thao không điền mạo từ.",
+       "en": "My friends love playing football after school.",
+       "nghia": "Các bạn tôi rất thích chơi bóng đá sau giờ học."
+      },
+      {
+       "k": "nb",
+       "q": "In general, ______ dogs are loyal animals.",
+       "dung": "Ø (không điền)",
+       "sai": [
+        "An",
+        "The",
+        "A"
+       ],
+       "giai": "Danh từ số nhiều nói chung (khái niệm chung) → không điền mạo từ.",
+       "en": "In general, dogs are loyal animals.",
+       "nghia": "Nói chung, chó là loài vật trung thành."
+      },
+      {
+       "k": "nb",
+       "q": "Nam goes to ______ school from Monday to Friday.",
+       "dung": "Ø (không điền)",
+       "sai": [
+        "the",
+        "a",
+        "an"
+       ],
+       "giai": "Đến trường đúng mục đích chính (để học) → go to school (Ø).",
+       "en": "Nam goes to school from Monday to Friday.",
+       "nghia": "Nam đi học từ thứ Hai đến thứ Sáu."
+      },
+      {
+       "k": "nb",
+       "q": "______ students in general like having summer holidays.",
+       "dung": "Ø (không điền)",
+       "sai": [
+        "The",
+        "An",
+        "A"
+       ],
+       "giai": "Students nói chung, không nhằm vào nhóm cụ thể nào → không điền mạo từ.",
+       "en": "Students in general like having summer holidays.",
+       "nghia": "Học sinh nói chung đều thích có kỳ nghỉ hè."
+      },
+      {
+       "k": "nb",
+       "q": "He traveled to Ho Chi Minh City by ______ plane.",
+       "dung": "Ø (không điền)",
+       "sai": [
+        "the",
+        "an",
+        "a"
+       ],
+       "giai": "by + phương tiện luôn không có mạo từ.",
+       "en": "He traveled to Ho Chi Minh City by plane.",
+       "nghia": "Anh ấy đến Thành phố Hồ Chí Minh bằng máy bay."
+      },
+      {
+       "k": "nb",
+       "q": "We often eat ______ dinner together at 7 p.m.",
+       "dung": "Ø (không điền)",
+       "sai": [
+        "the",
+        "an",
+        "a"
+       ],
+       "giai": "Trước bữa tối (dinner) nói chung không dùng mạo từ.",
+       "en": "We often eat dinner together at 7 p.m.",
+       "nghia": "Chúng tôi thường ăn tối cùng nhau lúc 7 giờ tối."
+      },
+      {
+       "k": "nb",
+       "q": "______ water is very important for all living things.",
+       "dung": "Ø (không điền)",
+       "sai": [
+        "A",
+        "An",
+        "The"
+       ],
+       "giai": "Danh từ không đếm được nói chung chung → không điền mạo từ.",
+       "en": "Water is very important for all living things.",
+       "nghia": "Nước rất quan trọng với mọi sinh vật."
+      },
+      {
+       "k": "nb",
+       "q": "She enjoys playing ______ badminton every weekend.",
+       "dung": "Ø (không điền)",
+       "sai": [
+        "a",
+        "an",
+        "the"
+       ],
+       "giai": "badminton là môn thể thao → không dùng mạo từ.",
+       "en": "She enjoys playing badminton every weekend.",
+       "nghia": "Cô ấy thích chơi cầu lông mỗi cuối tuần."
+      },
+      {
+       "k": "nb",
+       "q": "I saw a cute dog.\n______ dog was chasing a ball.",
+       "dung": "The",
+       "sai": [
+        "An",
+        "These",
+        "Ø (không điền)"
+       ],
+       "giai": "Danh từ đã được nhắc ở câu trước → dùng The.",
+       "en": "The dog was chasing a ball.",
+       "nghia": "Tôi thấy một con chó dễ thương. Con chó đó đang đuổi theo quả bóng."
+      },
+      {
+       "k": "nb",
+       "q": "______ sun rises in the east.",
+       "dung": "The",
+       "sai": [
+        "Ø (không điền)",
+        "An",
+        "A"
+       ],
+       "giai": "Trước vật duy nhất (the sun, the moon, the earth) dùng The.",
+       "en": "The sun rises in the east.",
+       "nghia": "Mặt trời mọc ở hướng đông."
+      },
+      {
+       "k": "nb",
+       "q": "My sister can play ______ piano very well.",
+       "dung": "the",
+       "sai": [
+        "Ø (không điền)",
+        "a",
+        "an"
+       ],
+       "giai": "play + the + nhạc cụ → play the piano.",
+       "en": "My sister can play the piano very well.",
+       "nghia": "Chị tôi chơi đàn piano rất hay."
+      },
+      {
+       "k": "nb",
+       "q": "We should help ______ poor in our neighborhood.",
+       "dung": "the",
+       "sai": [
+        "Ø (không điền)",
+        "an",
+        "a"
+       ],
+       "giai": "the + tính từ chỉ một nhóm người (the poor = người nghèo).",
+       "en": "We should help the poor in our neighborhood.",
+       "nghia": "Chúng ta nên giúp người nghèo ở khu mình sống."
+      },
+      {
+       "k": "nb",
+       "q": "He has visited ______ United States twice.",
+       "dung": "the",
+       "sai": [
+        "Ø (không điền)",
+        "a",
+        "an"
+       ],
+       "giai": "Quốc gia có dạng số nhiều/hợp chủng (the United States, the Philippines) → dùng the.",
+       "en": "He has visited the United States twice.",
+       "nghia": "Anh ấy đã đến Hoa Kỳ hai lần."
+      },
+      {
+       "k": "nb",
+       "q": "My mom went to ______ school to talk to my teacher.",
+       "dung": "the",
+       "sai": [
+        "many",
+        "Ø (không điền)",
+        "an"
+       ],
+       "giai": "Đến trường với mục đích khác (không phải để học) → dùng the school.",
+       "en": "My mom went to the school to talk to my teacher.",
+       "nghia": "Mẹ tôi đến trường để nói chuyện với cô giáo của tôi."
+      },
+      {
+       "k": "nb",
+       "q": "Nam is ______ tallest student in our class.",
+       "dung": "the",
+       "sai": [
+        "an",
+        "a",
+        "Ø (không điền)"
+       ],
+       "giai": "Trước so sánh hơn nhất luôn có the.",
+       "en": "Nam is the tallest student in our class.",
+       "nghia": "Nam là học sinh cao nhất lớp tôi."
+      },
+      {
+       "k": "nb",
+       "q": "She won ______ first prize in the singing contest.",
+       "dung": "the",
+       "sai": [
+        "an",
+        "some",
+        "a"
+       ],
+       "giai": "Trước số thứ tự (first, second, third…) dùng the.",
+       "en": "She won the first prize in the singing contest.",
+       "nghia": "Cô ấy giành giải nhất trong cuộc thi hát."
+      },
+      {
+       "k": "nb",
+       "q": "Hanoi is ______ capital of Vietnam.",
+       "dung": "the",
+       "sai": [
+        "an",
+        "Ø (không điền)",
+        "a"
+       ],
+       "giai": "Cấu trúc có of (xác định rõ) → dùng the trước danh từ đứng trước of.",
+       "en": "Hanoi is the capital of Vietnam.",
+       "nghia": "Hà Nội là thủ đô của Việt Nam."
+      },
+      {
+       "k": "nb",
+       "q": "We watched the football match at ______ stadium.",
+       "dung": "the",
+       "sai": [
+        "Ø (không điền)",
+        "an",
+        "these"
+       ],
+       "giai": "Địa điểm công cộng xác định → dùng the stadium.",
+       "en": "We watched the football match at the stadium.",
+       "nghia": "Chúng tôi xem trận bóng đá ở sân vận động."
+      },
+      {
+       "k": "nb",
+       "q": "She is ______ honest girl.",
+       "dung": "an",
+       "sai": [
+        "a",
+        "many",
+        "Ø (không điền)"
+       ],
+       "giai": "Chữ h trong honest câm, âm đầu là nguyên âm → an.",
+       "en": "She is an honest girl.",
+       "nghia": "Cô ấy là một cô gái thật thà."
+      },
+      {
+       "k": "nb",
+       "q": "He studies at ______ university in Hue.",
+       "dung": "a",
+       "sai": [
+        "an",
+        "many",
+        "Ø (không điền)"
+       ],
+       "giai": "university đọc bắt đầu bằng /j/, là phụ âm → a.",
+       "en": "He studies at a university in Hue.",
+       "nghia": "Anh ấy học ở một trường đại học tại Huế."
+      },
+      {
+       "k": "nb",
+       "q": "______ Mount Everest is very high.",
+       "dung": "Ø (không điền)",
+       "sai": [
+        "The",
+        "A",
+        "An"
+       ],
+       "giai": "Tên một ngọn núi không có the. Tên dãy núi mới có the.",
+       "en": "Mount Everest is very high.",
+       "nghia": "Núi Everest rất cao."
+      },
+      {
+       "k": "nb",
+       "q": "We travelled down ______ Mekong River by boat.",
+       "dung": "the",
+       "sai": [
+        "a",
+        "an",
+        "Ø (không điền)"
+       ],
+       "giai": "Tên sông dùng the.",
+       "en": "We travelled down the Mekong River by boat.",
+       "nghia": "Chúng tôi đi thuyền xuôi sông Mê Kông."
+      },
+      {
+       "k": "nb",
+       "q": "I bought a shirt and a hat.\n______ shirt is blue.",
+       "dung": "The",
+       "sai": [
+        "A",
+        "An",
+        "Ø (không điền)"
+       ],
+       "giai": "Chiếc áo đã được nhắc ở câu trước → The.",
+       "en": "I bought a shirt and a hat. The shirt is blue.",
+       "nghia": "Tôi mua một chiếc áo và một chiếc mũ. Chiếc áo màu xanh."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

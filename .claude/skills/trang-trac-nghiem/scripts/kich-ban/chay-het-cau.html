@@ -1,0 +1,12 @@
+<!-- Trang con để chay-het.js làm hết mọi câu của mọi trang. Mở /_thu/chay-het-cau.html qua chay-het.js, không mở trực tiếp -->
+<!doctype html><meta charset="utf-8"><title>Chạy hết câu</title><body style="margin:0"><script>
+const cho=ms=>new Promise(r=>setTimeout(r,ms));window.KQ={};
+async function mot(f){
+ const i=document.createElement('iframe');i.style.cssText='width:360px;height:640px;border:0;position:absolute;left:0;top:0';document.body.append(i);
+ const nap=()=>new Promise(r=>{i.onload=r;i.src='/'+f+'.html?'+Math.random()});
+ try{await nap();const k=i.contentWindow.eval('CFG.khoa');localStorage.setItem(k,'{"snd":false,"guided":1}');await nap();await cho(300);
+ const w=i.contentWindow;const ma=(await(await fetch('/_thu/kiem-tra.js')).text()).replace(/;kq\s*$/,';return kq');
+ const kq=await w.eval('(async()=>{'+ma+'})()');
+ localStorage.removeItem(k);KQ[f]=kq}catch(e){KQ[f]={loi:[String(e)]}}i.remove()}
+window.tatca=async(ds,n=5)=>{const h=[...ds];await Promise.all(Array.from({length:n},async()=>{while(h.length)await mot(h.shift())}));return KQ};
+</script>

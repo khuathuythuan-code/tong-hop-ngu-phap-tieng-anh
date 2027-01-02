@@ -1,0 +1,1467 @@
+{
+ "tieu_de": "Chuyên đề 11: Câu so sánh",
+ "h1": "Câu so sánh",
+ "mo_ta": "Trang luyện Tính từ, Trạng từ & Câu so sánh với 100 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd11_cau_so_sanh_v3",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi dựa trên tài liệu “Câu so sánh.docx” của chủ trang, đã soát, sửa lại và viết thêm câu mới.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Câu so sánh",
+   "phu": "Chuyên đề 11",
+   "tranh": "nui",
+   "mau": "tim",
+   "phan": [
+    {
+     "ten": "Tính từ, trạng từ",
+     "lt": [
+      "# Tính từ (Adj): tả danh từ",
+      "= Adj + N",
+      "- a big house | một ngôi nhà to",
+      "= **am/is/are** + Adj",
+      "= **look/feel/become/get/taste/keep** + Adj",
+      "- The cake tastes good. | Bánh có vị ngon.",
+      "# Trạng từ (Adv): tả động từ",
+      "= Động từ thường + Adv",
+      "- She sings badly. | Cô ấy hát dở.",
+      "= Adv = Adj + **ly**",
+      "- careful → carefully",
+      "! **taste** nghĩa là “nếm” thì dùng Adv. | He tasted the cake quickly.",
+      "# Trạng từ không thêm -ly",
+      "* good → **well**: tốt",
+      "* fast → **fast**: nhanh",
+      "* hard → **hard**: chăm chỉ",
+      "* late → **late**: muộn",
+      "* early → **early**: sớm",
+      "! **hardly**: hầu như không.",
+      "! **lately**: gần đây.",
+      "# Tính từ có đuôi -ly",
+      "* **friendly**: thân thiện",
+      "* **lovely**: đáng yêu",
+      "* **lonely**: cô đơn",
+      "* **silly**: ngốc nghếch",
+      "* **likely**: có khả năng"
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "He plays soccer very ______.",
+       "dung": "badly",
+       "sai": [
+        "badness",
+        "bad",
+        "worse than"
+       ],
+       "giai": "Bổ nghĩa động từ thường plays → dùng trạng từ badly.",
+       "en": "He plays soccer very badly.",
+       "nghia": "Anh ấy chơi bóng đá rất tệ."
+      },
+      {
+       "k": "nb",
+       "q": "She feels very ______ because she failed the test.",
+       "dung": "sad",
+       "sai": [
+        "sadden",
+        "sadly",
+        "sadness"
+       ],
+       "giai": "Sau linking verb feels dùng tính từ (sad).",
+       "en": "She feels very sad because she failed the test.",
+       "nghia": "Cô ấy thấy rất buồn vì trượt bài kiểm tra."
+      },
+      {
+       "k": "nb",
+       "q": "This soup tastes really ______!",
+       "dung": "delicious",
+       "sai": [
+        "deliciously",
+        "delicacy",
+        "more deliciously"
+       ],
+       "giai": "taste nghĩa “có vị” là linking verb → dùng tính từ delicious.",
+       "en": "This soup tastes really delicious!",
+       "nghia": "Món súp này có vị thật ngon!"
+      },
+      {
+       "k": "nb",
+       "q": "The chef tasted the soup ______ before serving it.",
+       "dung": "quickly",
+       "sai": [
+        "quickness",
+        "quick",
+        "quicker"
+       ],
+       "giai": "taste nghĩa “nếm thử” là động từ thường → dùng trạng từ quickly.",
+       "en": "The chef tasted the soup quickly before serving it.",
+       "nghia": "Đầu bếp nếm nhanh món súp trước khi dọn ra."
+      },
+      {
+       "k": "nb",
+       "q": "He became very ______ after working all day.",
+       "dung": "tired",
+       "sai": [
+        "tiredly",
+        "tiringly",
+        "tire"
+       ],
+       "giai": "Sau became dùng tính từ → tired.",
+       "en": "He became very tired after working all day.",
+       "nghia": "Anh ấy trở nên rất mệt sau khi làm việc cả ngày."
+      },
+      {
+       "k": "nb",
+       "q": "Lan sings ______ at the school concert.",
+       "dung": "beautifully",
+       "sai": [
+        "beauty",
+        "more beautiful",
+        "beautiful"
+       ],
+       "giai": "Bổ nghĩa động từ thường sings → dùng trạng từ beautifully.",
+       "en": "Lan sings beautifully at the school concert.",
+       "nghia": "Lan hát rất hay ở buổi hòa nhạc của trường."
+      },
+      {
+       "k": "nb",
+       "q": "Keep ______ during the library study hours.",
+       "dung": "quiet",
+       "sai": [
+        "quietly",
+        "quiets",
+        "quietness"
+       ],
+       "giai": "keep là linking verb → keep + Adj (keep quiet).",
+       "en": "Keep quiet during the library study hours.",
+       "nghia": "Hãy giữ yên lặng trong giờ học ở thư viện."
+      },
+      {
+       "k": "nb",
+       "q": "It is a ______ flower.",
+       "dung": "beautiful",
+       "sai": [
+        "beautifully",
+        "beautify",
+        "beauty"
+       ],
+       "giai": "Trước danh từ flower dùng tính từ → beautiful.",
+       "en": "It is a beautiful flower.",
+       "nghia": "Đó là một bông hoa đẹp."
+      },
+      {
+       "k": "nb",
+       "q": "They answered the question ______.",
+       "dung": "carefully",
+       "sai": [
+        "careless",
+        "care",
+        "careful"
+       ],
+       "giai": "Bổ nghĩa động từ thường answered → trạng từ carefully.",
+       "en": "They answered the question carefully.",
+       "nghia": "Họ trả lời câu hỏi một cách cẩn thận."
+      },
+      {
+       "k": "nb",
+       "q": "Your new haircut looks ______!",
+       "dung": "great",
+       "sai": [
+        "greatly",
+        "more greatly",
+        "greatness"
+       ],
+       "giai": "Sau linking verb looks dùng tính từ → great.",
+       "en": "Your new haircut looks great!",
+       "nghia": "Kiểu tóc mới của bạn trông tuyệt quá!"
+      },
+      {
+       "k": "nb",
+       "q": "He works very ______ to support his family.",
+       "dung": "hard",
+       "sai": [
+        "hardly",
+        "hardness",
+        "more hard"
+       ],
+       "giai": "hard (chăm chỉ) vừa là tính từ vừa là trạng từ. hardly = hầu như không.",
+       "en": "He works very hard to support his family.",
+       "nghia": "Anh ấy làm việc rất chăm chỉ để nuôi gia đình."
+      },
+      {
+       "k": "nb",
+       "q": "Have you seen Lan ______?\nShe hasn’t been to class for days.",
+       "dung": "lately",
+       "sai": [
+        "late",
+        "latest",
+        "later"
+       ],
+       "giai": "lately = gần đây.",
+       "en": "Have you seen Lan lately? She hasn’t been to class for days.",
+       "nghia": "Gần đây bạn có gặp Lan không? Mấy hôm nay bạn ấy không đến lớp."
+      },
+      {
+       "k": "nb",
+       "q": "She plays the piano very ______.",
+       "dung": "well",
+       "sai": [
+        "better than",
+        "good",
+        "goodly"
+       ],
+       "giai": "Trạng từ của good là well.",
+       "en": "She plays the piano very well.",
+       "nghia": "Cô ấy chơi piano rất hay."
+      },
+      {
+       "k": "nb",
+       "q": "He runs very ______.",
+       "dung": "fast",
+       "sai": [
+        "fastly",
+        "fastness",
+        "faster than"
+       ],
+       "giai": "fast không thêm -ly (Adj = Adv = fast).",
+       "en": "He runs very fast.",
+       "nghia": "Anh ấy chạy rất nhanh."
+      },
+      {
+       "k": "nb",
+       "q": "I can ______ hear you because the music is too loud.",
+       "dung": "hardly",
+       "sai": [
+        "hardness",
+        "hard",
+        "harder"
+       ],
+       "giai": "hardly = hầu như không.",
+       "en": "I can hardly hear you because the music is too loud.",
+       "nghia": "Tôi hầu như không nghe thấy bạn vì nhạc quá to."
+      },
+      {
+       "k": "nb",
+       "q": "She arrived ______ for the meeting this morning.",
+       "dung": "late",
+       "sai": [
+        "lately",
+        "lateness",
+        "later than"
+       ],
+       "giai": "late = muộn (lately = gần đây).",
+       "en": "She arrived late for the meeting this morning.",
+       "nghia": "Sáng nay cô ấy đến họp muộn."
+      },
+      {
+       "k": "hoi",
+       "q": "Từ nào sau đây là tính từ đuôi -ly?",
+       "dung": "friendly",
+       "sai": [
+        "happily",
+        "badly",
+        "quickly"
+       ],
+       "giai": "friendly (cùng với lonely, lovely, likely, silly, early) là tính từ đuôi -ly.",
+       "en": "She is a friendly teacher.",
+       "nghia": "Cô ấy là một giáo viên thân thiện."
+      },
+      {
+       "k": "nb",
+       "q": "He feels ______ when his parents are away.",
+       "dung": "lonely",
+       "sai": [
+        "loneliness",
+        "lone",
+        "along"
+       ],
+       "giai": "Sau feels cần tính từ → lonely (cô đơn).",
+       "en": "He feels lonely when his parents are away.",
+       "nghia": "Cậu ấy thấy cô đơn khi bố mẹ đi vắng."
+      },
+      {
+       "k": "nb",
+       "q": "She is a ______ little girl.",
+       "dung": "lovely",
+       "sai": [
+        "love",
+        "loved",
+        "lovingly"
+       ],
+       "giai": "Trước danh từ little girl cần tính từ → lovely.",
+       "en": "She is a lovely little girl.",
+       "nghia": "Cô bé là một bé gái đáng yêu."
+      },
+      {
+       "k": "nb",
+       "q": "The train arrived ______ so we had extra time.",
+       "dung": "early",
+       "sai": [
+        "earlily",
+        "earliness",
+        "earlier than"
+       ],
+       "giai": "early vừa là tính từ vừa là trạng từ (sớm).",
+       "en": "The train arrived early so we had extra time.",
+       "nghia": "Tàu đến sớm nên chúng tôi có thêm thời gian."
+      }
+     ]
+    },
+    {
+     "ten": "So sánh bằng, hơn",
+     "lt": [
+      "# Từ ngắn, từ dài",
+      "* **Từ ngắn**: 1 âm tiết",
+      "* **Từ dài**: 2 âm tiết trở lên",
+      "! Từ 2 âm tiết đuôi **y, le, ow, er** tính là từ ngắn: happy, simple.",
+      "! Trạng từ đuôi **-ly** tính là từ dài: more quickly.",
+      "# So sánh bằng: A bằng B",
+      "= **as** + adj/adv + **as**",
+      "= **as many** + N số nhiều + **as**",
+      "= **as much** + N không đếm được + **as**",
+      "~ Không bằng",
+      "= **not as/so** + adj/adv + **as**",
+      "# So sánh hơn: A hơn B",
+      "= Từ ngắn: **adj-er** + **than**",
+      "= Từ dài: **more** + adj + **than**",
+      "- big → bigger | gấp đôi phụ âm cuối",
+      "- happy → happier | đổi y thành i"
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "This box is not ______ heavy as that one.",
+       "dung": "so",
+       "sai": [
+        "more",
+        "than",
+        "very"
+       ],
+       "giai": "So sánh không bằng: not as / so + adj + as.",
+       "en": "This box is not so heavy as that one.",
+       "nghia": "Chiếc hộp này không nặng bằng chiếc kia."
+      },
+      {
+       "k": "nb",
+       "q": "Nam is as ______ as his older brother.",
+       "dung": "tall",
+       "sai": [
+        "more tall",
+        "taller",
+        "tallest"
+       ],
+       "giai": "Giữa as … as giữ tính từ/trạng từ nguyên thể → tall.",
+       "en": "Nam is as tall as his older brother.",
+       "nghia": "Nam cao bằng anh trai mình."
+      },
+      {
+       "k": "nb",
+       "q": "She doesn’t have as ______ books as I do.",
+       "dung": "many",
+       "sai": [
+        "less",
+        "much",
+        "little"
+       ],
+       "giai": "books là danh từ đếm được số nhiều → as many + N + as.",
+       "en": "She doesn’t have as many books as I do.",
+       "nghia": "Cô ấy không có nhiều sách bằng tôi."
+      },
+      {
+       "k": "nb",
+       "q": "He earns as ______ money as his sister.",
+       "dung": "much",
+       "sai": [
+        "more",
+        "many",
+        "few"
+       ],
+       "giai": "money không đếm được → as much + N + as.",
+       "en": "He earns as much money as his sister.",
+       "nghia": "Anh ấy kiếm được nhiều tiền bằng chị mình."
+      },
+      {
+       "k": "nb",
+       "q": "My dog runs as ______ as yours.",
+       "dung": "fast",
+       "sai": [
+        "fastest",
+        "faster",
+        "more fast"
+       ],
+       "giai": "So sánh bằng với trạng từ → giữ nguyên thể fast.",
+       "en": "My dog runs as fast as yours.",
+       "nghia": "Con chó của tôi chạy nhanh bằng con của bạn."
+      },
+      {
+       "k": "nb",
+       "q": "This test is not as ______ as the last one.",
+       "dung": "easy",
+       "sai": [
+        "easiest",
+        "easier",
+        "more easy"
+       ],
+       "giai": "Sau not as dùng tính từ nguyên thể → easy.",
+       "en": "This test is not as easy as the last one.",
+       "nghia": "Bài kiểm tra này không dễ bằng bài trước."
+      },
+      {
+       "k": "nb",
+       "q": "Today isn’t ______ cold as yesterday.",
+       "dung": "so",
+       "sai": [
+        "more",
+        "than",
+        "most"
+       ],
+       "giai": "Trong câu phủ định có thể dùng not so / as + adj + as.",
+       "en": "Today isn’t so cold as yesterday.",
+       "nghia": "Hôm nay không lạnh bằng hôm qua."
+      },
+      {
+       "k": "nb",
+       "q": "There are as ______ students in Class 9A as in Class 9B.",
+       "dung": "many",
+       "sai": [
+        "much",
+        "more",
+        "little"
+       ],
+       "giai": "students số nhiều → many.",
+       "en": "There are as many students in Class 9A as in Class 9B.",
+       "nghia": "Số học sinh lớp 9A nhiều bằng lớp 9B."
+      },
+      {
+       "k": "nb",
+       "q": "She speaks English as ______ as a native speaker.",
+       "dung": "well",
+       "sai": [
+        "better",
+        "good",
+        "best"
+       ],
+       "giai": "Bổ nghĩa động từ thường speaks → dùng trạng từ well.",
+       "en": "She speaks English as well as a native speaker.",
+       "nghia": "Cô ấy nói tiếng Anh giỏi như người bản xứ."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu so sánh bằng ĐÚNG:",
+       "dung": "He is as tall as me.",
+       "sai": [
+        "He is as taller as me.",
+        "He is as tall than me.",
+        "He is so tall as me."
+       ],
+       "giai": "Câu khẳng định dùng as + adj + as.",
+       "en": "He is as tall as me.",
+       "nghia": "Anh ấy cao bằng tôi."
+      },
+      {
+       "k": "nb",
+       "q": "My house is ______ than yours.",
+       "dung": "bigger",
+       "sai": [
+        "biggest",
+        "more big",
+        "big"
+       ],
+       "giai": "big là tính từ ngắn (1 âm tiết) → gấp đôi phụ âm: bigger.",
+       "en": "My house is bigger than yours.",
+       "nghia": "Nhà tôi to hơn nhà bạn."
+      },
+      {
+       "k": "nb",
+       "q": "This book is ______ than the one I read yesterday.",
+       "dung": "more interesting",
+       "sai": [
+        "interestinger",
+        "the most interesting",
+        "interesting"
+       ],
+       "giai": "interesting là tính từ dài → more interesting than.",
+       "en": "This book is more interesting than the one I read yesterday.",
+       "nghia": "Quyển sách này thú vị hơn quyển tôi đọc hôm qua."
+      },
+      {
+       "k": "nb",
+       "q": "She looks ______ today than she did yesterday.",
+       "dung": "happier",
+       "sai": [
+        "happy",
+        "more happier",
+        "happiest"
+       ],
+       "giai": "happy (2 âm tiết tận cùng -y) coi là từ ngắn → happier.",
+       "en": "She looks happier today than she did yesterday.",
+       "nghia": "Hôm nay trông cô ấy vui hơn hôm qua."
+      },
+      {
+       "k": "nb",
+       "q": "This exercise is ______ than the previous one.",
+       "dung": "simpler",
+       "sai": [
+        "more simpler",
+        "simplest",
+        "simple"
+       ],
+       "giai": "simple tận cùng -le coi là từ ngắn → simpler.",
+       "en": "This exercise is simpler than the previous one.",
+       "nghia": "Bài tập này đơn giản hơn bài trước."
+      },
+      {
+       "k": "nb",
+       "q": "Tom is ______ than his brother.",
+       "dung": "cleverer",
+       "sai": [
+        "clever",
+        "the cleverer",
+        "more cleverest"
+       ],
+       "giai": "clever tận cùng -er coi là từ ngắn → cleverer.",
+       "en": "Tom is cleverer than his brother.",
+       "nghia": "Tom thông minh hơn anh trai mình."
+      },
+      {
+       "k": "nb",
+       "q": "He drives ______ than his father.",
+       "dung": "more slowly",
+       "sai": [
+        "slowly",
+        "most slowly",
+        "slowlier"
+       ],
+       "giai": "Trạng từ đuôi -ly không tính là từ ngắn → more slowly.",
+       "en": "He drives more slowly than his father.",
+       "nghia": "Anh ấy lái xe chậm hơn bố mình."
+      },
+      {
+       "k": "nb",
+       "q": "Gold is ______ than silver.",
+       "dung": "more expensive",
+       "sai": [
+        "expensive",
+        "most expensive",
+        "expensiver"
+       ],
+       "giai": "Tính từ dài → more expensive than.",
+       "en": "Gold is more expensive than silver.",
+       "nghia": "Vàng đắt hơn bạc."
+      },
+      {
+       "k": "nb",
+       "q": "The street gets ______ after 6 p.m.",
+       "dung": "narrower",
+       "sai": [
+        "narrowly",
+        "more narrowest",
+        "narrowest"
+       ],
+       "giai": "narrow tận cùng -ow coi là từ ngắn → narrower.",
+       "en": "The street gets narrower after 6 p.m.",
+       "nghia": "Sau 6 giờ tối con phố trở nên hẹp hơn."
+      },
+      {
+       "k": "nb",
+       "q": "A car is ______ than a bicycle.",
+       "dung": "faster",
+       "sai": [
+        "fast",
+        "more fast",
+        "fastest"
+       ],
+       "giai": "Từ ngắn → faster.",
+       "en": "A car is faster than a bicycle.",
+       "nghia": "Ô tô nhanh hơn xe đạp."
+      },
+      {
+       "k": "nb",
+       "q": "She feels ______ at night than during the day.",
+       "dung": "lonelier",
+       "sai": [
+        "lonely",
+        "the loneliest",
+        "more lonelier"
+       ],
+       "giai": "lonely tận cùng -y → lonelier.",
+       "en": "She feels lonelier at night than during the day.",
+       "nghia": "Ban đêm cô ấy thấy cô đơn hơn ban ngày."
+      }
+     ]
+    },
+    {
+     "ten": "Nhất, bất quy tắc",
+     "lt": [
+      "# So sánh nhất",
+      "= Từ ngắn: **the** + **adj-est**",
+      "= Từ dài: **the most** + adj",
+      "= **the second/third** + adj-est",
+      "- the second tallest student | học sinh cao thứ hai",
+      "# Bất quy tắc",
+      "| Gốc | Hơn | Nhất",
+      "| good, well | **better** | **the best**",
+      "| bad, badly | **worse** | **the worst**",
+      "| far | **farther, further** | **the farthest, the furthest**",
+      "| little | **less** | **the least**",
+      "| few | **fewer** | **the fewest**",
+      "| many, much | **more** | **the most**"
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "Mount Everest is ______ mountain in the world.",
+       "dung": "the highest",
+       "sai": [
+        "highest",
+        "higher",
+        "the higher"
+       ],
+       "giai": "So sánh hơn nhất với từ ngắn → the highest.",
+       "en": "Mount Everest is the highest mountain in the world.",
+       "nghia": "Everest là ngọn núi cao nhất thế giới."
+      },
+      {
+       "k": "nb",
+       "q": "She is ______ girl in our school.",
+       "dung": "the most beautiful",
+       "sai": [
+        "most beautiful",
+        "the beautifullest",
+        "more beautiful"
+       ],
+       "giai": "Tính từ dài → the most beautiful.",
+       "en": "She is the most beautiful girl in our school.",
+       "nghia": "Cô ấy là cô gái đẹp nhất trường tôi."
+      },
+      {
+       "k": "nb",
+       "q": "Nam is the ______ tallest student in my class.",
+       "dung": "second",
+       "sai": [
+        "twice",
+        "both",
+        "two"
+       ],
+       "giai": "Dùng số thứ tự: the second tallest (cao thứ hai).",
+       "en": "Nam is the second tallest student in my class.",
+       "nghia": "Nam là học sinh cao thứ hai trong lớp tôi."
+      },
+      {
+       "k": "nb",
+       "q": "This is ______ day of my life!",
+       "dung": "the happiest",
+       "sai": [
+        "happiest",
+        "most happy",
+        "the happier"
+       ],
+       "giai": "happy (từ ngắn) → the happiest.",
+       "en": "This is the happiest day of my life!",
+       "nghia": "Đây là ngày hạnh phúc nhất đời tôi!"
+      },
+      {
+       "k": "nb",
+       "q": "What is ______ river in Vietnam?",
+       "dung": "the longest",
+       "sai": [
+        "most long",
+        "longest",
+        "the longer"
+       ],
+       "giai": "So sánh hơn nhất luôn có the → the longest.",
+       "en": "What is the longest river in Vietnam?",
+       "nghia": "Con sông nào dài nhất Việt Nam?"
+      },
+      {
+       "k": "nb",
+       "q": "That was ______ movie I have ever watched.",
+       "dung": "the most boring",
+       "sai": [
+        "the boringer",
+        "more boring",
+        "most boring"
+       ],
+       "giai": "Tính từ dài → the most boring.",
+       "en": "That was the most boring movie I have ever watched.",
+       "nghia": "Đó là bộ phim chán nhất tôi từng xem."
+      },
+      {
+       "k": "nb",
+       "q": "Lan is the ______ cleverest student in her group.",
+       "dung": "third",
+       "sai": [
+        "thrice",
+        "three",
+        "thirty"
+       ],
+       "giai": "Số thứ tự: the third cleverest.",
+       "en": "Lan is the third cleverest student in her group.",
+       "nghia": "Lan là học sinh thông minh thứ ba trong nhóm."
+      },
+      {
+       "k": "nb",
+       "q": "December is usually ______ month of the year here.",
+       "dung": "the coldest",
+       "sai": [
+        "the colder",
+        "coldest",
+        "colder"
+       ],
+       "giai": "So sánh hơn nhất → the coldest.",
+       "en": "December is usually the coldest month of the year here.",
+       "nghia": "Ở đây tháng Mười Hai thường là tháng lạnh nhất trong năm."
+      },
+      {
+       "k": "nb",
+       "q": "He is ______ student in the entire class.",
+       "dung": "the most hard-working",
+       "sai": [
+        "more hard-working",
+        "most hard-working",
+        "hard-workingest"
+       ],
+       "giai": "Tính từ dài → the most hard-working.",
+       "en": "He is the most hard-working student in the entire class.",
+       "nghia": "Anh ấy là học sinh chăm chỉ nhất lớp."
+      },
+      {
+       "k": "nb",
+       "q": "Which planet is ______ to the Sun?",
+       "dung": "the closest",
+       "sai": [
+        "more close",
+        "the closer",
+        "close than"
+       ],
+       "giai": "So sánh hơn nhất → the closest.",
+       "en": "Which planet is the closest to the Sun?",
+       "nghia": "Hành tinh nào gần Mặt Trời nhất?"
+      },
+      {
+       "k": "nb",
+       "q": "He plays badminton ______ than anyone else on the team.",
+       "dung": "worse",
+       "sai": [
+        "badly",
+        "more badly",
+        "worst"
+       ],
+       "giai": "Bất quy tắc: bad/badly → worse → the worst.",
+       "en": "He plays badminton worse than anyone else on the team.",
+       "nghia": "Anh ấy chơi cầu lông tệ hơn mọi người khác trong đội."
+      },
+      {
+       "k": "nb",
+       "q": "This is ______ cake I have ever tasted!",
+       "dung": "the best",
+       "sai": [
+        "better",
+        "the goodest",
+        "good"
+       ],
+       "giai": "Bất quy tắc: good → better → the best.",
+       "en": "This is the best cake I have ever tasted!",
+       "nghia": "Đây là chiếc bánh ngon nhất tôi từng ăn!"
+      },
+      {
+       "k": "nb",
+       "q": "Yesterday was ______ day of the week because of the heavy storm.",
+       "dung": "the worst",
+       "sai": [
+        "the baddest",
+        "the worse",
+        "worse"
+       ],
+       "giai": "So sánh hơn nhất của bad là the worst.",
+       "en": "Yesterday was the worst day of the week because of the heavy storm.",
+       "nghia": "Hôm qua là ngày tệ nhất trong tuần vì cơn bão lớn."
+      },
+      {
+       "k": "nb",
+       "q": "My house is ______ from school than yours.",
+       "dung": "farther",
+       "sai": [
+        "far",
+        "farer",
+        "the farthest"
+       ],
+       "giai": "Bất quy tắc: far → farther / further.",
+       "en": "My house is farther from school than yours.",
+       "nghia": "Nhà tôi xa trường hơn nhà bạn."
+      },
+      {
+       "k": "nb",
+       "q": "I have ______ free time this week than last week.",
+       "dung": "less",
+       "sai": [
+        "more little",
+        "least",
+        "little"
+       ],
+       "giai": "Bất quy tắc: little → less → the least.",
+       "en": "I have less free time this week than last week.",
+       "nghia": "Tuần này tôi có ít thời gian rảnh hơn tuần trước."
+      },
+      {
+       "k": "nb",
+       "q": "She sings ______ than her sister.",
+       "dung": "better",
+       "sai": [
+        "gooder",
+        "more well",
+        "best"
+       ],
+       "giai": "Bất quy tắc: well → better.",
+       "en": "She sings better than her sister.",
+       "nghia": "Cô ấy hát hay hơn chị mình."
+      },
+      {
+       "k": "nb",
+       "q": "There are 15 guests but only 10 chairs.\nWe need ______ chairs.",
+       "dung": "more",
+       "sai": [
+        "mucher",
+        "most",
+        "much"
+       ],
+       "giai": "So sánh hơn của many/much là more.",
+       "en": "There are 15 guests but only 10 chairs. We need more chairs.",
+       "nghia": "Có 15 khách mà chỉ có 10 chiếc ghế. Chúng ta cần thêm ghế."
+      },
+      {
+       "k": "nb",
+       "q": "Of all the students, who made ______ mistakes?",
+       "dung": "the fewest",
+       "sai": [
+        "the least",
+        "fewer",
+        "few"
+       ],
+       "giai": "mistakes đếm được số nhiều → few, fewer, the fewest. the least dùng cho N không đếm được.",
+       "en": "Of all the students, who made the fewest mistakes?",
+       "nghia": "Trong tất cả học sinh, ai mắc ít lỗi nhất?"
+      },
+      {
+       "k": "nb",
+       "q": "Of all the players, who got ______ points?",
+       "dung": "the most",
+       "sai": [
+        "many",
+        "more",
+        "most of"
+       ],
+       "giai": "So sánh hơn nhất của many là the most.",
+       "en": "Of all the players, who got the most points?",
+       "nghia": "Trong tất cả người chơi, ai được nhiều điểm nhất?"
+      },
+      {
+       "k": "nb",
+       "q": "Today’s weather is much ______ than yesterday’s.",
+       "dung": "worse",
+       "sai": [
+        "bad",
+        "badder",
+        "worst"
+       ],
+       "giai": "Trước than dùng so sánh hơn bất quy tắc → worse.",
+       "en": "Today’s weather is much worse than yesterday’s.",
+       "nghia": "Thời tiết hôm nay tệ hơn hôm qua nhiều."
+      }
+     ]
+    },
+    {
+     "ten": "Càng, gấp mấy lần",
+     "lt": [
+      "# Càng ngày càng (1 tính từ)",
+      "= Từ ngắn: **adj-er and adj-er**",
+      "= Từ dài: **more and more** + adj",
+      "- It is getting hotter and hotter. | Trời ngày càng nóng.",
+      "# Càng… càng… (2 tính từ)",
+      "= **The** + so sánh hơn + S + V,",
+      "= **the** + so sánh hơn + S + V",
+      "- The more I eat, the fatter I am. | Càng ăn nhiều, tôi càng béo.",
+      "= **The more/less/fewer** + N + S + V",
+      "- The less time we have, the faster we work. | Càng ít thời gian, chúng tôi làm càng nhanh.",
+      "# Gấp mấy lần",
+      "= Số lần + **as** + adj + **as**",
+      "* **twice**: 2 lần",
+      "* **three times**: 3 lần",
+      "* **ten times**: 10 lần",
+      "- I am twice as heavy as Nam. | Tôi nặng gấp đôi Nam.",
+      "# Nhấn mạnh",
+      "= **much** + so sánh hơn",
+      "> hơn nhiều",
+      "= **a bit / a little** + so sánh hơn",
+      "> hơn một chút",
+      "! Không dùng **very, so, too** trước so sánh hơn."
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "The weather is getting ______ as summer approaches.",
+       "dung": "hotter and hotter",
+       "sai": [
+        "more and more hot",
+        "hot and hot",
+        "the hottest"
+       ],
+       "giai": "Tăng tiến 1 tính từ ngắn: adj-er and adj-er.",
+       "en": "The weather is getting hotter and hotter as summer approaches.",
+       "nghia": "Thời tiết ngày càng nóng khi hè đến gần."
+      },
+      {
+       "k": "nb",
+       "q": "She is becoming ______.",
+       "dung": "more and more beautiful",
+       "sai": [
+        "the more beautiful",
+        "most and most beautiful",
+        "beautifuler and beautifuler"
+       ],
+       "giai": "Tăng tiến 1 tính từ dài: more and more + adj.",
+       "en": "She is becoming more and more beautiful.",
+       "nghia": "Cô ấy ngày càng xinh đẹp."
+      },
+      {
+       "k": "hoi",
+       "q": "______ you practice, ______ you will speak English.",
+       "dung": "The more / the better",
+       "sai": [
+        "More / better",
+        "More / the better",
+        "The most / the best"
+       ],
+       "giai": "So sánh kép: The + SS hơn + S + V, the + SS hơn + S + V.",
+       "en": "The more you practice, the better you will speak English.",
+       "nghia": "Càng luyện tập nhiều, bạn càng nói tiếng Anh tốt hơn."
+      },
+      {
+       "k": "hoi",
+       "q": "The ______ she eats, the ______ she feels.",
+       "dung": "more / fatter",
+       "sai": [
+        "much / fatter",
+        "more / fat",
+        "most / fattest"
+       ],
+       "giai": "Cả 2 vế đều dùng so sánh hơn → more / fatter.",
+       "en": "The more she eats, the fatter she feels.",
+       "nghia": "Càng ăn nhiều, cô ấy càng thấy mình béo hơn."
+      },
+      {
+       "k": "hoi",
+       "q": "The ______ I read, the ______ I understand.",
+       "dung": "more / more",
+       "sai": [
+        "many / many",
+        "most / most",
+        "much / much"
+       ],
+       "giai": "Càng đọc nhiều càng hiểu nhiều → The more…, the more…",
+       "en": "The more I read, the more I understand.",
+       "nghia": "Càng đọc nhiều, tôi càng hiểu nhiều."
+      },
+      {
+       "k": "nb",
+       "q": "The days are getting ______ in autumn.",
+       "dung": "shorter and shorter",
+       "sai": [
+        "more and more short",
+        "the shortest",
+        "short and short"
+       ],
+       "giai": "short là tính từ ngắn → shorter and shorter.",
+       "en": "The days are getting shorter and shorter in autumn.",
+       "nghia": "Vào mùa thu, ngày càng lúc càng ngắn."
+      },
+      {
+       "k": "hoi",
+       "q": "The ______ you study, the ______ your grades will be.",
+       "dung": "harder / better",
+       "sai": [
+        "hard / good",
+        "more hard / better",
+        "hardest / best"
+       ],
+       "giai": "So sánh kép: harder / better.",
+       "en": "The harder you study, the better your grades will be.",
+       "nghia": "Càng học chăm, điểm của bạn càng cao."
+      },
+      {
+       "k": "nb",
+       "q": "Cities are becoming ______ every year.",
+       "dung": "more and more crowded",
+       "sai": [
+        "the most crowded",
+        "crowdeder and crowdeder",
+        "crowded and crowded"
+       ],
+       "giai": "crowded (tính từ dài) → more and more crowded.",
+       "en": "Cities are becoming more and more crowded every year.",
+       "nghia": "Các thành phố mỗi năm một đông đúc hơn."
+      },
+      {
+       "k": "hoi",
+       "q": "The ______ the test is, the ______ students feel.",
+       "dung": "harder / more nervous",
+       "sai": [
+        "hard / nervous",
+        "more hard / more nervous",
+        "hardest / most nervous"
+       ],
+       "giai": "Vế 1 từ ngắn (harder), vế 2 từ dài (more nervous).",
+       "en": "The harder the test is, the more nervous students feel.",
+       "nghia": "Bài kiểm tra càng khó, học sinh càng lo lắng."
+      },
+      {
+       "k": "hoi",
+       "q": "The ______ he sings, the ______ he becomes.",
+       "dung": "more beautifully / more famous",
+       "sai": [
+        "most beautifully / most famous",
+        "beautifuller / famouser",
+        "beautifully / famous"
+       ],
+       "giai": "Cả hai vế đều là từ dài → more beautifully / more famous.",
+       "en": "The more beautifully he sings, the more famous he becomes.",
+       "nghia": "Anh ấy hát càng hay thì càng nổi tiếng."
+      },
+      {
+       "k": "nb",
+       "q": "My house is ______ as big as yours.",
+       "dung": "twice",
+       "sai": [
+        "second",
+        "double than",
+        "two"
+       ],
+       "giai": "So sánh gấp lần: twice + as + adj + as.",
+       "en": "My house is twice as big as yours.",
+       "nghia": "Nhà tôi to gấp đôi nhà bạn."
+      },
+      {
+       "k": "nb",
+       "q": "This new phone is ______ more expensive than my old one.",
+       "dung": "much",
+       "sai": [
+        "many",
+        "so",
+        "very"
+       ],
+       "giai": "Nhấn mạnh trước so sánh hơn dùng much (không dùng very).",
+       "en": "This new phone is much more expensive than my old one.",
+       "nghia": "Chiếc điện thoại mới này đắt hơn chiếc cũ của tôi nhiều."
+      },
+      {
+       "k": "nb",
+       "q": "He is ______ taller than his younger brother.",
+       "dung": "a little",
+       "sai": [
+        "so",
+        "too",
+        "very"
+       ],
+       "giai": "Nhấn mạnh mức độ nhẹ trước so sánh hơn: a little / a bit.",
+       "en": "He is a little taller than his younger brother.",
+       "nghia": "Anh ấy cao hơn em trai một chút."
+      },
+      {
+       "k": "nb",
+       "q": "A car is ______ times as fast as a bicycle.",
+       "dung": "five",
+       "sai": [
+        "fives",
+        "fifth",
+        "fifteen than"
+       ],
+       "giai": "Công thức gấp lần: số đếm + times + as + adj + as.",
+       "en": "A car is five times as fast as a bicycle.",
+       "nghia": "Ô tô nhanh gấp năm lần xe đạp."
+      },
+      {
+       "k": "nb",
+       "q": "She feels ______ better today.",
+       "dung": "a bit",
+       "sai": [
+        "too",
+        "so",
+        "very"
+       ],
+       "giai": "a bit + SS hơn (đỡ hơn một chút).",
+       "en": "She feels a bit better today.",
+       "nghia": "Hôm nay cô ấy thấy đỡ hơn một chút."
+      },
+      {
+       "k": "nb",
+       "q": "This dictionary is ______ times as thick as my notebook.",
+       "dung": "three",
+       "sai": [
+        "third",
+        "thrice than",
+        "more three"
+       ],
+       "giai": "three times as + adj + as.",
+       "en": "This dictionary is three times as thick as my notebook.",
+       "nghia": "Quyển từ điển này dày gấp ba lần quyển vở của tôi."
+      },
+      {
+       "k": "nb",
+       "q": "He is ______ more intelligent than me.",
+       "dung": "much",
+       "sai": [
+        "too",
+        "many",
+        "very"
+       ],
+       "giai": "much + SS hơn (thông minh hơn nhiều).",
+       "en": "He is much more intelligent than me.",
+       "nghia": "Anh ấy thông minh hơn tôi nhiều."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn câu nhấn mạnh so sánh hơn ĐÚNG:",
+       "dung": "She is much taller than me.",
+       "sai": [
+        "She is very taller than me.",
+        "She is so taller than me.",
+        "She is too taller than me."
+       ],
+       "giai": "Chỉ dùng much / a bit / a little trước so sánh hơn.",
+       "en": "She is much taller than me.",
+       "nghia": "Cô ấy cao hơn tôi nhiều."
+      },
+      {
+       "k": "nb",
+       "q": "This box is twice as ______ as that one.",
+       "dung": "heavy",
+       "sai": [
+        "more heavy",
+        "heaviest",
+        "heavier"
+       ],
+       "giai": "Giữa as … as luôn giữ tính từ nguyên thể → heavy.",
+       "en": "This box is twice as heavy as that one.",
+       "nghia": "Chiếc hộp này nặng gấp đôi chiếc kia."
+      },
+      {
+       "k": "nb",
+       "q": "Today is a ______ colder than yesterday.",
+       "dung": "bit",
+       "sai": [
+        "many",
+        "very",
+        "lot of"
+       ],
+       "giai": "Cụm nhấn mạnh nhẹ: a bit colder.",
+       "en": "Today is a bit colder than yesterday.",
+       "nghia": "Hôm nay lạnh hơn hôm qua một chút."
+      }
+     ]
+    },
+    {
+     "ten": "Dạng đề vào 10",
+     "lt": [
+      "# Cách làm câu so sánh",
+      "| Thấy | Chọn",
+      "| than | **so sánh hơn**",
+      "| as … as | **adj/adv gốc**",
+      "| the … in/of, ever | **so sánh nhất**",
+      "| The …, the … | **so sánh hơn** ở cả 2 vế",
+      "| much, a bit + ___ | **so sánh hơn**",
+      "# Tả danh từ hay động từ?",
+      "= **be** + so sánh của **adj**",
+      "= Động từ thường + so sánh của **adv**",
+      "- She writes more carefully than me. | Cô ấy viết cẩn thận hơn tôi.",
+      "# Ít hơn",
+      "= **fewer** + N số nhiều",
+      "= **less** + N không đếm được"
+     ],
+     "cau": [
+      {
+       "k": "nb",
+       "q": "The less you sleep, ______ you feel.",
+       "dung": "the more tired",
+       "sai": [
+        "the tired",
+        "more tired",
+        "the most tired"
+       ],
+       "giai": "Càng … càng …: the + so sánh hơn ở cả hai vế.",
+       "en": "The less you sleep, the more tired you feel.",
+       "nghia": "Bạn càng ngủ ít thì càng thấy mệt."
+      },
+      {
+       "k": "nb",
+       "q": "The more books you read, ______ knowledge you have.",
+       "dung": "the more",
+       "sai": [
+        "more",
+        "the most",
+        "much"
+       ],
+       "giai": "The more + N, the more + N.",
+       "en": "The more books you read, the more knowledge you have.",
+       "nghia": "Bạn càng đọc nhiều sách thì càng nhiều kiến thức."
+      },
+      {
+       "k": "nb",
+       "q": "Lan writes ______ than her brother.",
+       "dung": "more carefully",
+       "sai": [
+        "more careful",
+        "carefuller",
+        "most carefully"
+       ],
+       "giai": "Tả động từ writes → trạng từ dài: more carefully.",
+       "en": "Lan writes more carefully than her brother.",
+       "nghia": "Lan viết cẩn thận hơn em trai."
+      },
+      {
+       "k": "nb",
+       "q": "This exercise is ______ than the last one.",
+       "dung": "easier",
+       "sai": [
+        "more easy",
+        "easy",
+        "easiest"
+       ],
+       "giai": "easy đuôi y là từ ngắn: easier.",
+       "en": "This exercise is easier than the last one.",
+       "nghia": "Bài tập này dễ hơn bài trước."
+      },
+      {
+       "k": "nb",
+       "q": "City life is ______ than country life.",
+       "dung": "more expensive",
+       "sai": [
+        "expensive",
+        "most expensive",
+        "expensiver"
+       ],
+       "giai": "Từ dài: more + adj + than.",
+       "en": "City life is more expensive than country life.",
+       "nghia": "Cuộc sống thành phố đắt đỏ hơn ở quê."
+      },
+      {
+       "k": "nb",
+       "q": "Nam is ______ student in my class.",
+       "dung": "the best",
+       "sai": [
+        "the better",
+        "best",
+        "the good"
+       ],
+       "giai": "So sánh nhất: good → the best.",
+       "en": "Nam is the best student in my class.",
+       "nghia": "Nam là học sinh giỏi nhất lớp tôi."
+      },
+      {
+       "k": "nb",
+       "q": "My bag is as ______ as yours.",
+       "dung": "heavy",
+       "sai": [
+        "heavier",
+        "heaviest",
+        "more heavy"
+       ],
+       "giai": "as + adj gốc + as.",
+       "en": "My bag is as heavy as yours.",
+       "nghia": "Túi của tôi nặng bằng túi của bạn."
+      },
+      {
+       "k": "nb",
+       "q": "It is getting ______.",
+       "dung": "colder and colder",
+       "sai": [
+        "more cold and cold",
+        "cold and colder",
+        "the colder and colder"
+       ],
+       "giai": "Càng ngày càng: adj-er and adj-er.",
+       "en": "It is getting colder and colder.",
+       "nghia": "Trời ngày càng lạnh."
+      },
+      {
+       "k": "nb",
+       "q": "There are ______ cars today than yesterday.",
+       "dung": "fewer",
+       "sai": [
+        "less",
+        "little",
+        "few"
+       ],
+       "giai": "cars đếm được, có than → fewer.",
+       "en": "There are fewer cars today than yesterday.",
+       "nghia": "Hôm nay ít xe hơn hôm qua."
+      },
+      {
+       "k": "nb",
+       "q": "I have ______ free time than you.",
+       "dung": "less",
+       "sai": [
+        "fewer",
+        "few",
+        "little"
+       ],
+       "giai": "time không đếm được, có than → less.",
+       "en": "I have less free time than you.",
+       "nghia": "Tôi có ít thời gian rảnh hơn bạn."
+      },
+      {
+       "k": "nb",
+       "q": "He drives ______ than his father.",
+       "dung": "faster",
+       "sai": [
+        "more fastly",
+        "more fast",
+        "fast"
+       ],
+       "giai": "fast là trạng từ ngắn: faster.",
+       "en": "He drives faster than his father.",
+       "nghia": "Anh ấy lái xe nhanh hơn bố."
+      },
+      {
+       "k": "nb",
+       "q": "This is ______ film I have ever seen.",
+       "dung": "the most interesting",
+       "sai": [
+        "the more interesting",
+        "most interesting",
+        "interesting"
+       ],
+       "giai": "I have ever seen → so sánh nhất.",
+       "en": "This is the most interesting film I have ever seen.",
+       "nghia": "Đây là bộ phim hay nhất tôi từng xem."
+      },
+      {
+       "k": "nb",
+       "q": "Ha Noi is ______ noisier than my village.",
+       "dung": "much",
+       "sai": [
+        "very",
+        "so",
+        "too"
+       ],
+       "giai": "much + so sánh hơn: hơn nhiều.",
+       "en": "Ha Noi is much noisier than my village.",
+       "nghia": "Hà Nội ồn hơn làng tôi nhiều."
+      },
+      {
+       "k": "nb",
+       "q": "Today is ______ than yesterday.",
+       "dung": "hotter",
+       "sai": [
+        "hoter",
+        "more hot",
+        "hottest"
+       ],
+       "giai": "hot: gấp đôi phụ âm cuối rồi thêm -er.",
+       "en": "Today is hotter than yesterday.",
+       "nghia": "Hôm nay nóng hơn hôm qua."
+      },
+      {
+       "k": "nb",
+       "q": "The ______ you work, the better your marks are.",
+       "dung": "harder",
+       "sai": [
+        "hard",
+        "hardest",
+        "more hard"
+       ],
+       "giai": "Càng … càng …: hard → the harder.",
+       "en": "The harder you work, the better your marks are.",
+       "nghia": "Bạn càng học chăm thì điểm càng cao."
+      },
+      {
+       "k": "nb",
+       "q": "Nobody in my family gets up ______ than Mom.",
+       "dung": "earlier",
+       "sai": [
+        "more early",
+        "early",
+        "earliest"
+       ],
+       "giai": "early đuôi y: earlier.",
+       "en": "Nobody in my family gets up earlier than Mom.",
+       "nghia": "Không ai trong nhà tôi dậy sớm hơn mẹ."
+      },
+      {
+       "k": "nb",
+       "q": "Her voice is ______ than mine.",
+       "dung": "more beautiful",
+       "sai": [
+        "beautifuler",
+        "beautiful",
+        "most beautiful"
+       ],
+       "giai": "Từ dài: more + adj + than.",
+       "en": "Her voice is more beautiful than mine.",
+       "nghia": "Giọng cô ấy hay hơn giọng tôi."
+      },
+      {
+       "k": "nb",
+       "q": "This road is ______ as that one.",
+       "dung": "twice as long",
+       "sai": [
+        "twice longer",
+        "two as long",
+        "twice long"
+       ],
+       "giai": "Số lần + as + adj + as.",
+       "en": "This road is twice as long as that one.",
+       "nghia": "Con đường này dài gấp đôi con đường kia."
+      },
+      {
+       "k": "nb",
+       "q": "My English is not ______ as yours.",
+       "dung": "as good",
+       "sai": [
+        "as better",
+        "as well",
+        "good"
+       ],
+       "giai": "is + tính từ: not as good as.",
+       "en": "My English is not as good as yours.",
+       "nghia": "Tiếng Anh của tôi không tốt bằng bạn."
+      },
+      {
+       "k": "nb",
+       "q": "The more we recycle, ______ rubbish there is.",
+       "dung": "the less",
+       "sai": [
+        "the fewer",
+        "less",
+        "the least"
+       ],
+       "giai": "rubbish không đếm được → the less.",
+       "en": "The more we recycle, the less rubbish there is.",
+       "nghia": "Chúng ta càng tái chế nhiều thì càng ít rác."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

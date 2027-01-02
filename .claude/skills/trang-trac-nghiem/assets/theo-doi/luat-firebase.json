@@ -1,0 +1,31 @@
+{
+  "rules": {
+    "hs": {
+      ".read": true,
+      "$uid": {
+        ".write": "auth != null && auth.uid === $uid",
+        "ten": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 40" }
+      }
+    },
+    "bai": {
+      ".read": true,
+      "$uid": {
+        "$t": { ".write": "auth != null && auth.uid === $uid && newData.exists()", ".validate": "$t.matches(/^[0-9]{13}$/) && newData.hasChildren(['tr', 't', 'n', 'st'])" }
+      }
+    },
+    "chat": {
+      "$uid": {
+        ".read": true,
+        "$tin": {
+          ".write": "auth != null && !data.exists() && newData.exists()",
+          ".validate": "newData.hasChildren(['tu', 'nd', 't']) && ((newData.child('tu').val() === 'hs' && auth.uid === $uid) || (newData.child('tu').val() === 'gv'))",
+          "nd": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 800" },
+          "t": { ".validate": "newData.val() === now" },
+          "b": { ".validate": "newData.isNumber()" },
+          "s": { ".validate": "newData.isNumber()" },
+          "$khac": { ".validate": "newData.isString() && newData.val().length <= 300" }
+        }
+      }
+    }
+  }
+}

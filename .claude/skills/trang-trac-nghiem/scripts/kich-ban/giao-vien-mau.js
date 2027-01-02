@@ -1,0 +1,2 @@
+// giao-vien.html: dữ liệu mẫu, mở bài của một em trong khung nhúng
+(async()=>{const ngu=ms=>new Promise(r=>setTimeout(r,ms));const L=[];addEventListener('error',e=>L.push(e.message));document.getElementById('nMau').click();await ngu(1500);document.querySelector('.viec [data-h]').click();await ngu(3500);const f=document.querySelector('#khung iframe');window.KQX=[...L.map(x=>"LỖI "+x),location.hash,f.contentWindow.XEMBAI?"ok mở được khung xem bài":"SAI không mở được khung",f.contentDocument.getElementById('app').innerText.slice(0,60)]})().catch(e=>window.KQX='NÉM '+e);1

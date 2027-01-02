@@ -1,0 +1,24 @@
+{
+ "tieu_de": "Tiếng Anh mẫu Unit 1 đến 2",
+ "h1": "Tiếng Anh mẫu",
+ "mo_ta": "Trang luyện tiếng Anh trắc nghiệm 4 đáp án trên điện thoại, có lí thuyết, hướng dẫn từng bước và làm lại câu sai.",
+ "khoa": "vi-du-trac-nghiem",
+ "don_vi": "câu",
+ "goi_unit": "Unit",
+ "tieng": "en-US",
+ "nguon": "Câu hỏi mẫu viết riêng cho ví dụ này.",
+ "cum_giong": [["big", "large"]],
+ "units": [
+  {"n": 1, "ten": "Hiện tại đơn", "phu": "Present simple", "tranh": "the-thao", "mau": "xanh-la",
+   "lt": "<div class=\"theory-subtitle\">Ngôi thứ 3 số ít</div><div class=\"formula\">He/She/It + V(s/es)</div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ</span><p>She plays tennis.</p></div><div class=\"note-box\">Sau does, động từ giữ nguyên mẫu.</div>",
+   "phan": [
+    {"ten": "Nhận biết và dịch", "cau": [
+     {"k": "nb", "q": "She ______ tennis every day.", "dung": "plays", "sai": ["play", "playing", "to play"], "giai": "She là ngôi thứ 3 số ít nên động từ thêm s.", "nghia": "Cô ấy chơi quần vợt mỗi ngày."},
+     {"k": "nb", "q": "What ______ he do every morning?", "dung": "does", "sai": ["do", "is", "are"], "giai": "Chủ ngữ he dùng does.", "nghia": "Anh ấy làm gì mỗi sáng?"},
+     {"k": "nb", "q": "They ______ to school by bus every day.", "dung": "go", "sai": ["goes", "going", "gone"], "giai": "They dùng động từ nguyên mẫu.", "nghia": "Họ đi học bằng xe buýt mỗi ngày."},
+     {"k": "vi", "q": "He plays football.", "dung": "Anh ấy chơi bóng đá.", "sai": ["Anh ấy đã chơi bóng đá.", "Anh ấy chơi bóng rổ.", "Họ chơi bóng đá."]},
+     {"k": "sx", "q": "tennis / plays / She / .", "dung": "She plays tennis.", "sai": ["She tennis plays.", "Plays she tennis.", "Tennis plays she."], "nghia": "Cô ấy chơi quần vợt."}]}]},
+  {"n": 2, "ten": "Con vật", "phu": "Animals", "tranh": "nui", "phan": [
+    {"ten": "Từ vựng", "cau": [
+     {"en": "cat", "vi": "con mèo"}, {"en": "dog", "vi": "con chó"}, {"en": "bird", "vi": "con chim"}, {"en": "fish", "vi": "con cá"}, {"en": "tiger", "vi": "con hổ"}]}]}]
+}

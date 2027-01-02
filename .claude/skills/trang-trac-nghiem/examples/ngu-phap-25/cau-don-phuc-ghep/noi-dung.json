@@ -1,0 +1,459 @@
+{
+ "tieu_de": "Chuyên đề 15: Câu đơn, ghép, phức",
+ "h1": "Câu đơn, ghép, phức",
+ "mo_ta": "Trang luyện Câu đơn, Câu ghép & Câu phức với 30 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd15_don_phuc_ghep_v3",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi dựa trên tài liệu “Câu đơn, phức, ghép.docx” của chủ trang, đã soát, sửa lại và viết thêm câu mới.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Câu đơn, ghép, phức",
+   "phu": "Chuyên đề 15",
+   "tranh": "xep-hinh",
+   "mau": "hong",
+   "phan": [
+    {
+     "ten": "Tổng hợp",
+     "lt": [
+      "# Mệnh đề",
+      "= **Mệnh đề = S + V**",
+      "# Câu đơn",
+      "= **1** mệnh đề",
+      "- I play games. | Tôi chơi trò chơi.",
+      "# Câu ghép",
+      "= Mệnh đề + **and/but/or/so** + mệnh đề",
+      "> nhiều mệnh đề, không phụ thuộc nhau",
+      "- I am a student and my dad is a doctor. | Tôi là học sinh, còn bố tôi là bác sĩ.",
+      "# Câu phức",
+      "= Mệnh đề chính + **mệnh đề phụ thuộc**",
+      "> có mệnh đề không đứng một mình được",
+      "- When I sleep, he reads. | Khi tôi ngủ, anh ấy đọc sách.",
+      "~ Mệnh đề phụ thuộc bắt đầu bằng",
+      "* **when**: khi",
+      "* **after / before**: sau khi / trước khi",
+      "* **because**: bởi vì",
+      "* **although**: mặc dù",
+      "* **if**: nếu",
+      "* **who / which**: người mà / cái mà",
+      "! **despite, because of** + N không phải mệnh đề."
+     ],
+     "cau": [
+      {
+       "k": "hoi",
+       "q": "Một mệnh đề (clause) tối thiểu gồm những thành phần nào?",
+       "dung": "Chủ ngữ (S) + Động từ (V)",
+       "sai": [
+        "Chỉ 1 động từ",
+        "Tính từ + Danh từ",
+        "Chỉ 1 danh từ"
+       ],
+       "giai": "Định nghĩa: Mệnh đề = S + V.",
+       "en": "Birds fly.",
+       "nghia": "Chim bay. (Birds là S, fly là V)"
+      },
+      {
+       "k": "hoi",
+       "q": "Câu đơn (Simple sentence) có bao nhiêu mệnh đề?",
+       "dung": "1 mệnh đề độc lập",
+       "sai": [
+        "2 mệnh đề độc lập",
+        "1 mệnh đề chính và 1 phụ thuộc",
+        "Ít nhất 3 mệnh đề"
+       ],
+       "giai": "Đơn → 1 mệnh đề.",
+       "en": "I like music.",
+       "nghia": "Tôi thích âm nhạc. (câu đơn)"
+      },
+      {
+       "k": "hoi",
+       "q": "Câu sau là loại câu gì?\nI play games.",
+       "dung": "Câu đơn",
+       "sai": [
+        "Câu ghép – phức",
+        "Câu phức",
+        "Câu ghép"
+       ],
+       "giai": "Chỉ có 1 S + V (I play) → Câu đơn.",
+       "en": "I play games.",
+       "nghia": "Tôi chơi trò chơi."
+      },
+      {
+       "k": "hoi",
+       "q": "Câu sau là loại câu gì?\nTom and Jerry run around the house.",
+       "dung": "Câu đơn",
+       "sai": [
+        "Câu phức",
+        "Câu mệnh lệnh",
+        "Câu ghép"
+       ],
+       "giai": "Dù có chủ ngữ kép (Tom and Jerry), câu vẫn chỉ có 1 mệnh đề → Câu đơn.",
+       "en": "Tom and Jerry run around the house.",
+       "nghia": "Tom và Jerry chạy quanh nhà."
+      },
+      {
+       "k": "hoi",
+       "q": "Câu nào sau đây là CÂU ĐƠN?",
+       "dung": "She reads books every evening.",
+       "sai": [
+        "When I arrived, she left.",
+        "I am tired, so I go to bed.",
+        "Because it rained, we stayed home."
+       ],
+       "giai": "She reads books every evening chỉ có 1 mệnh đề độc lập.",
+       "en": "She reads books every evening.",
+       "nghia": "Tối nào cô ấy cũng đọc sách."
+      },
+      {
+       "k": "hoi",
+       "q": "Câu sau là loại câu gì?\nDespite the heavy rain, they played football.",
+       "dung": "Câu đơn",
+       "sai": [
+        "Câu ghép",
+        "Câu phức",
+        "Câu hỏi"
+       ],
+       "giai": "Despite the heavy rain chỉ là cụm giới từ (không có S+V) → toàn câu chỉ có 1 mệnh đề → Câu đơn.",
+       "en": "Despite the heavy rain, they played football.",
+       "nghia": "Mặc dù mưa to, họ vẫn chơi bóng đá."
+      },
+      {
+       "k": "hoi",
+       "q": "Đâu là mệnh đề trong câu sau?\nMy mother cooks delicious meals.",
+       "dung": "My mother cooks delicious meals",
+       "sai": [
+        "cooks",
+        "delicious meals",
+        "My mother"
+       ],
+       "giai": "Mệnh đề phải gồm đầy đủ S + V.",
+       "en": "My mother cooks delicious meals",
+       "nghia": "Mẹ tôi nấu những món ngon."
+      },
+      {
+       "k": "hoi",
+       "q": "Cụm từ nào sau đây KHÔNG phải là một mệnh đề?",
+       "dung": "In the morning",
+       "sai": [
+        "She smiles",
+        "They are studying",
+        "Birds fly"
+       ],
+       "giai": "In the morning không có chủ ngữ và động từ nên không phải mệnh đề.",
+       "en": "In the morning, I drink milk.",
+       "nghia": "Buổi sáng tôi uống sữa. (mệnh đề là I drink milk)"
+      },
+      {
+       "k": "hoi",
+       "q": "Câu sau có bao nhiêu mệnh đề?\nHe likes swimming and running.",
+       "dung": "1 mệnh đề",
+       "sai": [
+        "4 mệnh đề",
+        "2 mệnh đề",
+        "3 mệnh đề"
+       ],
+       "giai": "Chỉ có 1 S + V (He likes…) → 1 mệnh đề (Câu đơn).",
+       "en": "He likes swimming and running.",
+       "nghia": "Anh ấy thích bơi và chạy bộ."
+      },
+      {
+       "k": "hoi",
+       "q": "Nhận định nào sau đây về câu đơn là ĐÚNG?",
+       "dung": "Chỉ chứa 1 mệnh đề độc lập",
+       "sai": [
+        "Không thể có chủ ngữ kép",
+        "Luôn phải có từ nối because",
+        "Luôn dài dưới 5 từ"
+       ],
+       "giai": "Câu đơn chỉ chứa đúng 1 mệnh đề độc lập.",
+       "en": "Lan and Mai sing well.",
+       "nghia": "Lan và Mai hát hay. (câu đơn, chủ ngữ kép)"
+      },
+      {
+       "k": "hoi",
+       "q": "Câu ghép gồm những mệnh đề như thế nào?",
+       "dung": "Nhiều mệnh đề độc lập (không phụ thuộc)",
+       "sai": [
+        "Không có động từ",
+        "Chỉ 1 mệnh đề",
+        "Ít nhất 1 mệnh đề phụ thuộc"
+       ],
+       "giai": "Ghép → nhiều mệnh đề không phụ thuộc.",
+       "en": "I sing and she dances.",
+       "nghia": "Tôi hát và cô ấy nhảy múa."
+      },
+      {
+       "k": "hoi",
+       "q": "Câu sau là loại câu gì?\nI am a student and my dad is a doctor.",
+       "dung": "Câu ghép",
+       "sai": [
+        "Câu cảm thán",
+        "Câu đơn",
+        "Câu phức"
+       ],
+       "giai": "2 mệnh đề độc lập nối với nhau bằng and → Câu ghép.",
+       "en": "I am a student and my dad is a doctor.",
+       "nghia": "Tôi là học sinh và bố tôi là bác sĩ."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn CÂU GHÉP trong các câu dưới đây:",
+       "dung": "He was sick, so he stayed home.",
+       "sai": [
+        "Because of his sickness, he stayed home.",
+        "He stayed home because he was sick.",
+        "After he ate, he slept."
+       ],
+       "giai": "so nối 2 mệnh đề độc lập → Câu ghép.",
+       "en": "He was sick, so he stayed home.",
+       "nghia": "Anh ấy bị ốm nên ở nhà."
+      },
+      {
+       "k": "hoi",
+       "q": "Liên từ nào sau đây thường dùng để nối câu ghép?",
+       "dung": "but",
+       "sai": [
+        "because",
+        "although",
+        "when"
+       ],
+       "giai": "and, but, or, so nối các mệnh đề độc lập tạo câu ghép.",
+       "en": "I ran, but I was late.",
+       "nghia": "Tôi đã chạy nhưng vẫn muộn."
+      },
+      {
+       "k": "hoi",
+       "q": "Câu sau là:\nShe wanted to buy the dress, but it was too expensive.",
+       "dung": "Câu ghép",
+       "sai": [
+        "Câu mệnh lệnh",
+        "Câu phức",
+        "Câu đơn"
+       ],
+       "giai": "2 mệnh đề độc lập nối bằng but → Câu ghép.",
+       "en": "She wanted to buy the dress, but it was too expensive.",
+       "nghia": "Cô ấy muốn mua chiếc váy nhưng nó quá đắt."
+      },
+      {
+       "k": "hoi",
+       "q": "Câu sau là:\nStudy harder, or you will fail the test.",
+       "dung": "Câu ghép",
+       "sai": [
+        "Câu cảm thán",
+        "Câu phức",
+        "Câu đơn"
+       ],
+       "giai": "Nối bằng liên từ kết hợp or → Câu ghép.",
+       "en": "Study harder, or you will fail the test.",
+       "nghia": "Học chăm hơn đi, nếu không bạn sẽ trượt bài kiểm tra."
+      },
+      {
+       "k": "hoi",
+       "q": "Câu sau có bao nhiêu mệnh đề độc lập?\nMy brother plays football, and I play badminton.",
+       "dung": "2",
+       "sai": [
+        "1",
+        "0",
+        "3"
+       ],
+       "giai": "Gồm 2 mệnh đề độc lập hoàn chỉnh.",
+       "en": "My brother plays football, and I play badminton.",
+       "nghia": "Anh tôi chơi bóng đá, còn tôi chơi cầu lông."
+      },
+      {
+       "k": "nb",
+       "q": "Điền liên từ thích hợp để tạo câu ghép:\nIt was raining, ______ we stayed inside.",
+       "dung": "so",
+       "sai": [
+        "when",
+        "although",
+        "because"
+       ],
+       "giai": "so nối 2 mệnh đề độc lập thành câu ghép.",
+       "en": "It was raining, so we stayed inside.",
+       "nghia": "Trời đang mưa nên chúng tôi ở trong nhà."
+      },
+      {
+       "k": "hoi",
+       "q": "Câu nào sau đây KHÔNG phải là câu ghép?",
+       "dung": "She smiled when she saw me.",
+       "sai": [
+        "He ran fast, but he missed the bus.",
+        "I like tea, and she likes coffee.",
+        "Hurry up, or we’ll be late."
+       ],
+       "giai": "when she saw me là mệnh đề phụ thuộc → đây là câu phức.",
+       "en": "She smiled when she saw me.",
+       "nghia": "Cô ấy mỉm cười khi nhìn thấy tôi. (câu phức)"
+      },
+      {
+       "k": "hoi",
+       "q": "Trong câu ghép, nếu bỏ liên từ nối (and, but, or, so) đi thì mỗi mệnh đề:",
+       "dung": "Vẫn đứng độc lập có nghĩa đầy đủ",
+       "sai": [
+        "Mất động từ",
+        "Mất chủ ngữ",
+        "Trở nên vô nghĩa"
+       ],
+       "giai": "Vì các mệnh đề trong câu ghép là độc lập (không phụ thuộc).",
+       "en": "I like tea. She likes coffee.",
+       "nghia": "Tôi thích trà. Cô ấy thích cà phê. (bỏ and vẫn đủ nghĩa)"
+      },
+      {
+       "k": "hoi",
+       "q": "Câu sau là loại câu gì?\nWhen I arrived home, it started to rain.",
+       "dung": "Câu phức",
+       "sai": [
+        "Câu ghép",
+        "Câu mệnh lệnh",
+        "Câu đơn"
+       ],
+       "giai": "Có mệnh đề phụ thuộc When I arrived home → Câu phức.",
+       "en": "When I arrived home, it started to rain.",
+       "nghia": "Khi tôi về đến nhà, trời bắt đầu mưa."
+      },
+      {
+       "k": "hoi",
+       "q": "Chọn CÂU PHỨC trong các câu sau:",
+       "dung": "Although she was tired, she finished her work.",
+       "sai": [
+        "My brother plays football and I play chess.",
+        "He is tall, but his brother is short.",
+        "They live near the river."
+       ],
+       "giai": "Although she was tired là mệnh đề phụ thuộc → Câu phức.",
+       "en": "Although she was tired, she finished her work.",
+       "nghia": "Mặc dù mệt, cô ấy vẫn làm xong việc."
+      },
+      {
+       "k": "hoi",
+       "q": "Câu sau có bao nhiêu mệnh đề?\nAfter I play games, I will do homework and my dad will go to work.",
+       "dung": "3 mệnh đề",
+       "sai": [
+        "4 mệnh đề",
+        "1 mệnh đề",
+        "2 mệnh đề"
+       ],
+       "giai": "Gồm 3 mệnh đề: After I play games; I will do homework; my dad will go to work.",
+       "en": "After I play games, I will do homework and my dad will go to work.",
+       "nghia": "Sau khi chơi trò chơi, tôi sẽ làm bài tập còn bố tôi sẽ đi làm."
+      },
+      {
+       "k": "hoi",
+       "q": "Liên từ nào sau đây thường mở đầu mệnh đề phụ thuộc?",
+       "dung": "when",
+       "sai": [
+        "and",
+        "or",
+        "but"
+       ],
+       "giai": "when, after, before, because, although, if mở đầu mệnh đề phụ thuộc.",
+       "en": "I was sleeping when you called.",
+       "nghia": "Tôi đang ngủ khi bạn gọi."
+      },
+      {
+       "k": "hoi",
+       "q": "Điểm khác nhau chính giữa câu ghép và câu phức là:",
+       "dung": "Câu phức có ít nhất 1 mệnh đề phụ thuộc",
+       "sai": [
+        "Câu phức không có động từ",
+        "Câu ghép chỉ có 1 chủ ngữ",
+        "Câu ghép không có dấu phẩy"
+       ],
+       "giai": "Câu phức luôn chứa ít nhất 1 mệnh đề phụ thuộc.",
+       "en": "I stayed home because I was sick.",
+       "nghia": "Tôi ở nhà vì bị ốm. (câu phức)"
+      },
+      {
+       "k": "hoi",
+       "q": "Mệnh đề nào trong câu sau là mệnh đề phụ thuộc?\nIf it rains, we will cancel the trip.",
+       "dung": "If it rains",
+       "sai": [
+        "cancel",
+        "we will cancel the trip",
+        "the trip"
+       ],
+       "giai": "Mệnh đề bắt đầu bằng If không thể đứng độc lập → là mệnh đề phụ thuộc.",
+       "en": "If it rains, we will cancel the trip.",
+       "nghia": "Nếu trời mưa, chúng tôi sẽ hủy chuyến đi."
+      },
+      {
+       "k": "hoi",
+       "q": "Câu sau là loại câu gì?\nI know a girl who speaks five languages.",
+       "dung": "Câu phức",
+       "sai": [
+        "Câu đơn",
+        "Câu ghép",
+        "Câu hỏi"
+       ],
+       "giai": "Có mệnh đề quan hệ phụ thuộc (who speaks five languages) → Câu phức.",
+       "en": "I know a girl who speaks five languages.",
+       "nghia": "Tôi quen một cô gái nói được năm thứ tiếng."
+      },
+      {
+       "k": "hoi",
+       "q": "Câu sau là:\nBecause he studied hard, he passed the exam.",
+       "dung": "Câu phức",
+       "sai": [
+        "Câu cảm thán",
+        "Câu ghép",
+        "Câu đơn"
+       ],
+       "giai": "Because he studied hard là mệnh đề phụ thuộc → Câu phức.",
+       "en": "Because he studied hard, he passed the exam.",
+       "nghia": "Vì học chăm, anh ấy đã thi đỗ."
+      },
+      {
+       "k": "hoi",
+       "q": "Ba câu sau lần lượt là câu gì?\n(1) I sleep.\n(2) I sleep and he reads.\n(3) When I sleep, he reads.",
+       "dung": "Đơn – Ghép – Phức",
+       "sai": [
+        "Phức – Ghép – Đơn",
+        "Đơn – Phức – Ghép",
+        "Ghép – Đơn – Phức"
+       ],
+       "giai": "(1) 1 MĐ → Đơn; (2) 2 MĐ độc lập → Ghép; (3) có MĐ phụ thuộc When → Phức.",
+       "en": "I sleep. I sleep and he reads. When I sleep, he reads.",
+       "nghia": "Tôi ngủ. Tôi ngủ và anh ấy đọc sách. Khi tôi ngủ, anh ấy đọc sách."
+      },
+      {
+       "k": "hoi",
+       "q": "Khi đổi như sau thì cả câu là loại câu gì?\nBecause it was cold\n→ Because of the cold",
+       "dung": "Câu đơn",
+       "sai": [
+        "Câu ghép",
+        "Câu hỏi",
+        "Câu phức"
+       ],
+       "giai": "Because of the cold là cụm giới từ, không còn mệnh đề phụ thuộc → chỉ còn 1 mệnh đề → Câu đơn.",
+       "en": "Because of the cold, we stayed home.",
+       "nghia": "Vì trời lạnh, chúng tôi ở nhà."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

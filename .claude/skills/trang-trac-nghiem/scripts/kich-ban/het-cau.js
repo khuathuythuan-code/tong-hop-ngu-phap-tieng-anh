@@ -1,0 +1,2 @@
+localStorage.clear();localStorage.setItem('trac-nghiem-ten','May chay');localStorage.setItem('trac-nghiem-da-xem-huong-dan','1');
+(async()=>{const q=new URLSearchParams(location.search).get('p');const ds=[...(await(await fetch('/index.html')).text()).matchAll(/"f": ?"([\w-]+)\.html"/g)].map(m=>m[1]).filter((_,i)=>i%3==q);await tatca(ds,3);const v=Object.entries(KQ);window.KQX=[v.length,v.reduce((s,x)=>s+(x[1].da_lam||0),0),v.filter(x=>x[1].loi.length||(x[1].cao||[]).length).map(x=>[x[0],x[1].loi.slice(0,3),(x[1].cao||[]).slice(0,3)])]})().catch(e=>window.KQX='NÉM '+e);1

@@ -1,0 +1,620 @@
+{
+ "tieu_de": "Chuyên đề 22: Giao tiếp",
+ "h1": "Giao tiếp",
+ "mo_ta": "Trang luyện communication hội thoại vào 10 với 40 câu trắc nghiệm 4 đáp án, có công thức, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai.",
+ "theo_doi": true,
+ "khoa": "cd22_giao_tiep_v1",
+ "don_vi": "câu",
+ "goi_unit": "Bài",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết và câu hỏi soạn mới cho trang này, theo các dạng câu của đề thi vào lớp 10 môn Tiếng Anh, Hà Nội, năm 2026.",
+ "ve": {
+  "href": "./index.html",
+  "ten": "25 chuyên đề"
+ },
+ "dang": {
+  "nb": "Chọn từ đúng vào chỗ trống",
+  "hoi": "Chọn đáp án đúng",
+  "vl": "Chọn câu viết lại cùng nghĩa",
+  "ct": "Đổi thành câu cảm thán đúng",
+  "tl": "Từ này là từ loại gì, từ gốc là gì?",
+  "sx": "Sắp xếp thành câu đúng",
+  "ta": "Tìm từ có trọng âm khác",
+  "am": "Tìm từ có cách đọc khác",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "bb": "Biển báo này có nghĩa là gì?",
+  "gy": "Dựng câu từ gợi ý",
+  "xd": "Sắp xếp thành đoạn văn",
+  "dc": "Chọn câu điền vào chỗ trống"
+ },
+ "units": [
+  {
+   "n": 1,
+   "ten": "Giao tiếp",
+   "phu": "Chuyên đề 22",
+   "tranh": "tro-chuyen",
+   "mau": "cam",
+   "phan": [
+    {
+     "ten": "Cảm ơn, khen, chúc",
+     "lt": [
+      "# Đáp lời cảm ơn",
+      "* **You’re welcome.**",
+      "* **My pleasure.**",
+      "* **Not at all.**",
+      "* **No problem.**",
+      "# Đáp lời xin lỗi",
+      "* **That’s all right.**",
+      "* **Never mind.**",
+      "* **Don’t worry.**",
+      "# Đáp lời khen",
+      "* **Thank you.**",
+      "* **It’s kind of you to say so.**",
+      "# Đáp lời chúc",
+      "* **Thanks. You too!**",
+      "* **The same to you!**",
+      "# Nghe tin vui",
+      "* **Congratulations!**",
+      "* **Well done!**",
+      "# Nghe tin buồn",
+      "* **I’m sorry to hear that.**",
+      "* **Better luck next time!**",
+      "* **Cheer up!**",
+      "# Sắp làm việc khó",
+      "* **Good luck!**"
+     ],
+     "cau": [
+      {
+       "k": "dap",
+       "q": "Thank you for helping me.",
+       "dung": "You’re welcome.",
+       "sai": [
+        "Yes, please.",
+        "Congratulations!",
+        "Good luck!"
+       ],
+       "giai": "Đáp lời cảm ơn.",
+       "en": "Thank you for helping me. – You’re welcome.",
+       "nghia": "– Cảm ơn bạn đã giúp. – Không có gì."
+      },
+      {
+       "k": "dap",
+       "q": "I’m sorry I’m late.",
+       "dung": "That’s all right.",
+       "sai": [
+        "Well done!",
+        "Yes, I’d love to.",
+        "The same to you."
+       ],
+       "giai": "Đáp lời xin lỗi.",
+       "en": "I’m sorry I’m late. – That’s all right.",
+       "nghia": "– Xin lỗi tôi đến muộn. – Không sao đâu."
+      },
+      {
+       "k": "dap",
+       "q": "What a nice dress!",
+       "dung": "Thank you. My mom made it.",
+       "sai": [
+        "You’re welcome.",
+        "No, thanks.",
+        "Never mind."
+       ],
+       "giai": "Đáp lời khen: cảm ơn.",
+       "en": "What a nice dress! – Thank you. My mom made it.",
+       "nghia": "– Cái váy đẹp quá! – Cảm ơn. Mẹ mình may đấy."
+      },
+      {
+       "k": "dap",
+       "q": "I passed my exam!",
+       "dung": "Congratulations!",
+       "sai": [
+        "Never mind.",
+        "Good luck!",
+        "I’m sorry to hear that."
+       ],
+       "giai": "Nghe tin vui: chúc mừng.",
+       "en": "I passed my exam! – Congratulations!",
+       "nghia": "– Mình thi đỗ rồi! – Chúc mừng bạn!"
+      },
+      {
+       "k": "dap",
+       "q": "I have a big test tomorrow.",
+       "dung": "Good luck!",
+       "sai": [
+        "Congratulations!",
+        "Well done!",
+        "You’re welcome."
+       ],
+       "giai": "Việc sắp tới: chúc may mắn.",
+       "en": "I have a big test tomorrow. – Good luck!",
+       "nghia": "– Mai mình có bài kiểm tra lớn. – Chúc may mắn!"
+      },
+      {
+       "k": "dap",
+       "q": "My cat died yesterday.",
+       "dung": "I’m sorry to hear that.",
+       "sai": [
+        "That’s great!",
+        "Congratulations!",
+        "Not at all."
+       ],
+       "giai": "Nghe tin buồn: chia buồn.",
+       "en": "My cat died yesterday. – I’m sorry to hear that.",
+       "nghia": "– Con mèo của mình chết hôm qua. – Mình rất tiếc."
+      },
+      {
+       "k": "dap",
+       "q": "Happy New Year!",
+       "dung": "The same to you!",
+       "sai": [
+        "You’re welcome.",
+        "Never mind.",
+        "Good job!"
+       ],
+       "giai": "Đáp lời chúc: chúc lại.",
+       "en": "Happy New Year! – The same to you!",
+       "nghia": "– Chúc mừng năm mới! – Chúc bạn cũng vậy!"
+      },
+      {
+       "k": "dap",
+       "q": "Your English is excellent!",
+       "dung": "Thanks. It’s kind of you to say so.",
+       "sai": [
+        "No, thanks.",
+        "Never mind.",
+        "Yes, please."
+       ],
+       "giai": "Đáp lời khen: cảm ơn.",
+       "en": "Your English is excellent! – Thanks. It’s kind of you to say so.",
+       "nghia": "– Tiếng Anh của bạn giỏi quá! – Cảm ơn, bạn tử tế quá."
+      },
+      {
+       "k": "dap",
+       "q": "Thanks for the lovely gift.",
+       "dung": "I’m glad you like it.",
+       "sai": [
+        "Yes, I do.",
+        "That’s a good idea.",
+        "Good luck!"
+       ],
+       "giai": "Đáp lời cảm ơn vì món quà.",
+       "en": "Thanks for the lovely gift. – I’m glad you like it.",
+       "nghia": "– Cảm ơn món quà dễ thương. – Mình vui vì bạn thích."
+      },
+      {
+       "k": "dap",
+       "q": "I’m sorry.\nI broke your pen.",
+       "dung": "Never mind. I have another one.",
+       "sai": [
+        "You’re welcome.",
+        "Well done!",
+        "Me too."
+       ],
+       "giai": "Đáp lời xin lỗi.",
+       "en": "I’m sorry. I broke your pen. – Never mind. I have another one.",
+       "nghia": "– Xin lỗi, mình làm hỏng bút của bạn. – Không sao, mình có cái khác."
+      },
+      {
+       "k": "dap",
+       "q": "Have a nice weekend!",
+       "dung": "Thanks. You too!",
+       "sai": [
+        "Never mind.",
+        "Yes, I have.",
+        "Not at all."
+       ],
+       "giai": "Đáp lời chúc: chúc lại.",
+       "en": "Have a nice weekend! – Thanks. You too!",
+       "nghia": "– Cuối tuần vui vẻ! – Cảm ơn, bạn cũng vậy!"
+      },
+      {
+       "k": "dap",
+       "q": "I lost the game.",
+       "dung": "Better luck next time!",
+       "sai": [
+        "Congratulations!",
+        "You’re welcome.",
+        "That’s great!"
+       ],
+       "giai": "Nghe tin buồn: động viên.",
+       "en": "I lost the game. – Better luck next time!",
+       "nghia": "– Mình thua trận rồi. – Lần sau may mắn hơn nhé!"
+      },
+      {
+       "k": "dap",
+       "q": "You sang beautifully!",
+       "dung": "Thanks. I’m happy you liked it.",
+       "sai": [
+        "Never mind.",
+        "I’m sorry.",
+        "Yes, please."
+       ],
+       "giai": "Đáp lời khen: cảm ơn.",
+       "en": "You sang beautifully! – Thanks. I’m happy you liked it.",
+       "nghia": "– Bạn hát hay quá! – Cảm ơn, mình vui vì bạn thích."
+      },
+      {
+       "k": "dap",
+       "q": "How are you today?",
+       "dung": "I’m fine, thanks.",
+       "sai": [
+        "I’m a student.",
+        "I’m fifteen.",
+        "I’m from Hue."
+       ],
+       "giai": "How are you? hỏi sức khỏe.",
+       "en": "How are you today? – I’m fine, thanks.",
+       "nghia": "– Hôm nay bạn khỏe không? – Mình khỏe, cảm ơn."
+      },
+      {
+       "k": "dap",
+       "q": "Sorry for the noise last night.",
+       "dung": "It’s OK. Don’t worry.",
+       "sai": [
+        "Thank you very much.",
+        "Yes, please.",
+        "Good luck!"
+       ],
+       "giai": "Đáp lời xin lỗi.",
+       "en": "Sorry for the noise last night. – It’s OK. Don’t worry.",
+       "nghia": "– Xin lỗi vì tối qua ồn ào. – Không sao đâu, đừng lo."
+      },
+      {
+       "k": "dap",
+       "q": "See you tomorrow.",
+       "dung": "See you. Goodbye!",
+       "sai": [
+        "Nice to meet you.",
+        "I saw you.",
+        "Not at all."
+       ],
+       "giai": "Đáp lời tạm biệt.",
+       "en": "See you tomorrow. – See you. Goodbye!",
+       "nghia": "– Mai gặp nhé. – Hẹn gặp lại. Tạm biệt!"
+      },
+      {
+       "k": "dap",
+       "q": "Thanks for inviting me.",
+       "dung": "My pleasure.",
+       "sai": [
+        "No, thanks.",
+        "Good luck!",
+        "Well done!"
+       ],
+       "giai": "Đáp lời cảm ơn.",
+       "en": "Thanks for inviting me. – My pleasure.",
+       "nghia": "– Cảm ơn đã mời mình. – Rất hân hạnh."
+      },
+      {
+       "k": "dap",
+       "q": "I got a bad mark.",
+       "dung": "Cheer up! You’ll do better next time.",
+       "sai": [
+        "Well done!",
+        "Congratulations!",
+        "You’re welcome."
+       ],
+       "giai": "Nghe tin buồn: động viên.",
+       "en": "I got a bad mark. – Cheer up! You’ll do better next time.",
+       "nghia": "– Mình bị điểm kém. – Vui lên! Lần sau sẽ tốt hơn."
+      },
+      {
+       "k": "dap",
+       "q": "Nice to meet you.",
+       "dung": "Nice to meet you, too.",
+       "sai": [
+        "See you.",
+        "I’m sorry.",
+        "You’re welcome."
+       ],
+       "giai": "Gặp lần đầu: chào lại.",
+       "en": "Nice to meet you. – Nice to meet you, too.",
+       "nghia": "– Rất vui được gặp bạn. – Mình cũng rất vui được gặp bạn."
+      },
+      {
+       "k": "dap",
+       "q": "I won first prize!",
+       "dung": "Well done! I’m proud of you.",
+       "sai": [
+        "Never mind.",
+        "I’m sorry to hear that.",
+        "Don’t mention it."
+       ],
+       "giai": "Nghe tin vui: khen, chúc mừng.",
+       "en": "I won first prize! – Well done! I’m proud of you.",
+       "nghia": "– Mình được giải nhất! – Giỏi quá! Mình tự hào về bạn."
+      }
+     ]
+    },
+    {
+     "ten": "Mời, rủ, ý kiến",
+     "lt": [
+      "# Lời mời: Would you like …?",
+      "* Nhận: **Yes, please. / I’d love to.**",
+      "* Từ chối: **No, thanks.**",
+      "# Lời rủ: Let’s …, Why don’t we …?",
+      "* Đồng ý: **Good idea! / Sounds good!**",
+      "# Nhờ giúp: Can you …?",
+      "* Đồng ý: **Sure. / Of course.**",
+      "# Xin phép: May I …?",
+      "* Đồng ý: **Of course. Go ahead.**",
+      "! **Do you mind if…?** đồng ý thì đáp **Not at all**.",
+      "# Ý kiến: I think …",
+      "* Đồng tình: **I agree with you.**",
+      "* Không đồng tình: **I don’t agree.**",
+      "* Đồng tình với câu khẳng định: **So do I. / Me too.**",
+      "* Đồng tình với câu phủ định: **Neither do I. / Me neither.**",
+      "# Câu hỏi có từ để hỏi",
+      "* **How often**: bao lâu một lần",
+      "* **How long**: bao lâu",
+      "* **How far**: bao xa",
+      "* **What … look like**: trông thế nào",
+      "* **What’s the matter**: bị làm sao"
+     ],
+     "cau": [
+      {
+       "k": "dap",
+       "q": "Would you like some tea?",
+       "dung": "Yes, please.",
+       "sai": [
+        "Yes, I am.",
+        "You’re welcome.",
+        "Never mind."
+       ],
+       "giai": "Nhận lời mời: Yes, please.",
+       "en": "Would you like some tea? – Yes, please.",
+       "nghia": "– Bạn uống trà không? – Có, cho mình xin."
+      },
+      {
+       "k": "dap",
+       "q": "Let’s go swimming.",
+       "dung": "That’s a great idea!",
+       "sai": [
+        "You’re welcome.",
+        "Yes, I did.",
+        "Congratulations!"
+       ],
+       "giai": "Đồng ý với lời rủ.",
+       "en": "Let’s go swimming. – That’s a great idea!",
+       "nghia": "– Đi bơi đi. – Ý hay đấy!"
+      },
+      {
+       "k": "dap",
+       "q": "Would you like to come to my party?",
+       "dung": "I’d love to. Thank you.",
+       "sai": [
+        "Yes, I like.",
+        "Never mind.",
+        "You’re welcome."
+       ],
+       "giai": "Nhận lời mời: I’d love to.",
+       "en": "Would you like to come to my party? – I’d love to. Thank you.",
+       "nghia": "– Bạn đến dự tiệc của mình nhé? – Mình rất thích. Cảm ơn."
+      },
+      {
+       "k": "dap",
+       "q": "Can you help me with this bag?",
+       "dung": "Sure. No problem.",
+       "sai": [
+        "Yes, please.",
+        "You’re welcome.",
+        "Good luck!"
+       ],
+       "giai": "Nhận lời giúp: Sure.",
+       "en": "Can you help me with this bag? – Sure. No problem.",
+       "nghia": "– Bạn giúp mình cái túi này được không? – Được chứ, không vấn đề gì."
+      },
+      {
+       "k": "dap",
+       "q": "Shall I open the window?",
+       "dung": "Yes, please. It’s hot.",
+       "sai": [
+        "Well done!",
+        "You’re welcome.",
+        "The same to you."
+       ],
+       "giai": "Người khác đề nghị giúp: Yes, please.",
+       "en": "Shall I open the window? – Yes, please. It’s hot.",
+       "nghia": "– Mình mở cửa sổ nhé? – Ừ, nhờ bạn. Nóng quá."
+      },
+      {
+       "k": "dap",
+       "q": "May I use your dictionary?",
+       "dung": "Of course. Here you are.",
+       "sai": [
+        "You’re welcome.",
+        "Yes, I may.",
+        "Never mind."
+       ],
+       "giai": "Cho phép: Of course.",
+       "en": "May I use your dictionary? – Of course. Here you are.",
+       "nghia": "– Mình dùng từ điển của bạn được không? – Được chứ. Đây."
+      },
+      {
+       "k": "dap",
+       "q": "I think we should plant more trees.",
+       "dung": "I agree with you.",
+       "sai": [
+        "You’re welcome.",
+        "Me neither.",
+        "Yes, please."
+       ],
+       "giai": "Đồng tình với ý kiến.",
+       "en": "I think we should plant more trees. – I agree with you.",
+       "nghia": "– Mình nghĩ nên trồng thêm cây. – Mình đồng ý với bạn."
+      },
+      {
+       "k": "dap",
+       "q": "I think maths is boring.",
+       "dung": "I don’t agree. It’s fun.",
+       "sai": [
+        "Yes, please.",
+        "Congratulations!",
+        "You’re welcome."
+       ],
+       "giai": "Không đồng tình với ý kiến.",
+       "en": "I think maths is boring. – I don’t agree. It’s fun.",
+       "nghia": "– Mình thấy toán chán. – Mình không đồng ý. Toán vui mà."
+      },
+      {
+       "k": "dap",
+       "q": "Why don’t we watch a film tonight?",
+       "dung": "Good idea! What time?",
+       "sai": [
+        "Because I’m busy.",
+        "Yes, we did.",
+        "You’re welcome."
+       ],
+       "giai": "Why don’t we…? là lời rủ, không hỏi lí do.",
+       "en": "Why don’t we watch a film tonight? – Good idea! What time?",
+       "nghia": "– Tối nay xem phim đi? – Ý hay đấy! Mấy giờ?"
+      },
+      {
+       "k": "dap",
+       "q": "Do you mind if I sit here?",
+       "dung": "Not at all. Go ahead.",
+       "sai": [
+        "Good luck!",
+        "You’re welcome.",
+        "Congratulations!"
+       ],
+       "giai": "Do you mind…? đồng ý thì đáp Not at all.",
+       "en": "Do you mind if I sit here? – Not at all. Go ahead.",
+       "nghia": "– Mình ngồi đây có phiền bạn không? – Không phiền. Cứ ngồi đi."
+      },
+      {
+       "k": "dap",
+       "q": "How about having pizza?",
+       "dung": "Sounds good!",
+       "sai": [
+        "You’re welcome.",
+        "Never mind.",
+        "Yes, I had."
+       ],
+       "giai": "Đồng ý với lời gợi ý.",
+       "en": "How about having pizza? – Sounds good!",
+       "nghia": "– Ăn pizza nhé? – Nghe hay đấy!"
+      },
+      {
+       "k": "dap",
+       "q": "How often do you do sport?",
+       "dung": "Twice a week.",
+       "sai": [
+        "Two hours.",
+        "At 5 p.m.",
+        "Since 2020."
+       ],
+       "giai": "How often: hỏi bao lâu một lần.",
+       "en": "How often do you do sport? – Twice a week.",
+       "nghia": "– Bạn chơi thể thao thường xuyên thế nào? – Hai lần một tuần."
+      },
+      {
+       "k": "dap",
+       "q": "How long does it take to get there?",
+       "dung": "About ten minutes.",
+       "sai": [
+        "Ten kilometres.",
+        "By bus.",
+        "At ten o’clock."
+       ],
+       "giai": "How long: hỏi mất bao lâu.",
+       "en": "How long does it take to get there? – About ten minutes.",
+       "nghia": "– Đến đó mất bao lâu? – Khoảng mười phút."
+      },
+      {
+       "k": "dap",
+       "q": "What does your brother look like?",
+       "dung": "He is tall and thin.",
+       "sai": [
+        "He likes football.",
+        "He is a doctor.",
+        "He is fine."
+       ],
+       "giai": "look like: hỏi ngoại hình.",
+       "en": "What does your brother look like? – He is tall and thin.",
+       "nghia": "– Anh bạn trông thế nào? – Anh ấy cao và gầy."
+      },
+      {
+       "k": "dap",
+       "q": "How do you go to school?",
+       "dung": "By bike.",
+       "sai": [
+        "At 7 a.m.",
+        "Every day.",
+        "Two kilometres."
+       ],
+       "giai": "How: hỏi đi bằng gì.",
+       "en": "How do you go to school? – By bike.",
+       "nghia": "– Bạn đi học bằng gì? – Bằng xe đạp."
+      },
+      {
+       "k": "dap",
+       "q": "What’s the matter with you?",
+       "dung": "I have a headache.",
+       "sai": [
+        "I’m a student.",
+        "I like maths.",
+        "It’s Monday."
+       ],
+       "giai": "What’s the matter? hỏi bị làm sao.",
+       "en": "What’s the matter with you? – I have a headache.",
+       "nghia": "– Bạn bị sao thế? – Mình đau đầu."
+      },
+      {
+       "k": "dap",
+       "q": "Could you tell me the way to the bank?",
+       "dung": "Go straight and turn left.",
+       "sai": [
+        "It opens at eight.",
+        "Yes, I told you.",
+        "It’s very big."
+       ],
+       "giai": "the way to: hỏi đường.",
+       "en": "Could you tell me the way to the bank? – Go straight and turn left.",
+       "nghia": "– Bạn chỉ mình đường đến ngân hàng được không? – Đi thẳng rồi rẽ trái."
+      },
+      {
+       "k": "dap",
+       "q": "Would you like a piece of cake?",
+       "dung": "No, thanks. I’m full.",
+       "sai": [
+        "No, I’m not.",
+        "You’re welcome.",
+        "Good luck!"
+       ],
+       "giai": "Từ chối lời mời: No, thanks.",
+       "en": "Would you like a piece of cake? – No, thanks. I’m full.",
+       "nghia": "– Bạn ăn một miếng bánh nhé? – Không, cảm ơn. Mình no rồi."
+      },
+      {
+       "k": "dap",
+       "q": "I don’t like noisy places.",
+       "dung": "Me neither.",
+       "sai": [
+        "So do I.",
+        "Me too.",
+        "Neither I do."
+       ],
+       "giai": "Đồng tình với câu phủ định: Me neither.",
+       "en": "I don’t like noisy places. – Me neither.",
+       "nghia": "– Mình không thích nơi ồn ào. – Mình cũng không."
+      },
+      {
+       "k": "dap",
+       "q": "I love summer.",
+       "dung": "So do I.",
+       "sai": [
+        "Neither do I.",
+        "So am I.",
+        "Me neither."
+       ],
+       "giai": "Đồng tình với câu khẳng định, love → do.",
+       "en": "I love summer. – So do I.",
+       "nghia": "– Mình thích mùa hè. – Mình cũng vậy."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
