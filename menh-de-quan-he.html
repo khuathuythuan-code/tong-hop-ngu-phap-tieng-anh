@@ -687,7 +687,8 @@ function ktXong(){
   ktLuu(r);D.kt=null;save();go('bao-cao-'+r.t);sWin();burst(innerWidth/2,innerHeight*.3,90,13)}
 // câu đang làm: câu vừa bấm, hoặc sau khi cuộn thì là câu ở ngang vạch đọc (vạch đi từ trên xuống dưới theo mức cuộn, để câu đầu và câu cuối đều có lúc được tính)
 let ktAc='',ktY=0,ktGiu=0;
-function ktDoi(e){if(!e||ktAc==e.dataset.w)return;ktAc=e.dataset.w;tdKt();const c=$(`.chips [data-i="${e.id.slice(2)}"]`),n=c.parentNode;n.scrollTo(c.offsetLeft-n.offsetLeft-120,c.offsetTop-n.offsetTop-40)}
+function ktDoi(e){if(!e||ktAc==e.dataset.w)return;const c=$(`.chips [data-i="${e.id.slice(2)}"]`);if(!c)return;ktAc=e.dataset.w;tdKt();const n=c.parentNode; // chưa có nút số câu: địa chỉ đã đổi sang bài kiểm tra mà trang chưa vẽ xong
+  n.scrollTo(c.offsetLeft-n.offsetLeft-120,c.offsetTop-n.offsetTop-40)}
 function ktNhin(){
   if(dlg.open)return;if(ktGiu){if(Date.now()<ktGiu||scrollY!=ktY)return void(ktY=scrollY);ktGiu=0} // vừa bấm số câu: chờ trang trượt xong hẳn
   if(Math.abs(scrollY-ktY)<60)return;ktY=scrollY;

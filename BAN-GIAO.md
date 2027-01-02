@@ -1,6 +1,6 @@
 # Bàn giao: trang Ngữ pháp tiếng Anh 25 chuyên đề
 
-Ngày viết: 01/01/2027. Bản đang chạy: commit `ff318c4` trên nhánh `main`.
+Ngày viết: 01/01/2027. Cập nhật: 02/01/2027. Bản đang chạy là bản mới nhất trên nhánh `main`.
 
 Tài liệu này dành cho người tiếp quản trang, hoặc cho một phiên Claude Code mới. Đọc xong bạn biết trang có gì, sửa ở đâu, đẩy lên thế nào và cần tránh gì.
 
@@ -18,8 +18,6 @@ Trang web tĩnh cho học sinh ôn ngữ pháp thi vào 10 trên điện thoại
 | Công cụ dựng trang và nguồn câu hỏi | skill `trang-trac-nghiem`, nằm trong repo ở `.claude/skills/trang-trac-nghiem/` |
 
 **Tình trạng:** mọi việc đã yêu cầu đều xong và đang chạy trên trang thật.
-
-**Còn một sửa nhỏ chưa đẩy lên:** lúc quay từ màn "Câu thầy nhận xét" về bài kiểm tra, thỉnh thoảng trang báo lỗi ngầm trong một nhịp giây. Học sinh không mất bài. Mẫu trong skill đã có bản sửa, còn 25 file HTML trên `main` thì chưa. Dựng lại cả bộ (mục 4) rồi đẩy lên là xong.
 
 **Người tiếp quản cần có:**
 - quyền ghi vào repo GitHub ở trên;
