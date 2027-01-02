@@ -24,4 +24,5 @@ Bật ở `noi-dung.json` của mọi trang và ở `bo.json`. Trang hỏi tên 
 - Học sinh: bấm câu thầy nhận xét ("Xem câu này") thì tới đúng câu. Câu ngoài phần đang làm thì hỏi trước khi rời; bài đang làm được lưu và có nút quay lại. Câu thuộc bài kiểm tra chưa xong thì không hiện đáp án. Mã: `toiCau`, `thayCau`, `hienCau` trong `mau.html`.
 - Giáo viên: chấm đỏ chỉ mất khi bấm mở khung chat của đúng em đó, hoặc bấm, gõ trong khung đang mở. Chọn em ở danh sách ngoài, hay tin tới lúc khung đang mở, đều chưa tính là đã đọc. Mã: `danhDau`, `moCua`, `xepCua` trong `giao-vien.html`.
 - Mỗi em một khung, mở nhiều khung cùng lúc; hết chỗ thì khung lâu chưa đụng tới tự đóng, tin gõ dở được giữ. Điện thoại chỉ một khung.
+- **Câu em hỏi:** mở câu từ "Chờ thầy trả lời" thì ngay ở câu có nút "Đã giải quyết": bấm là bỏ câu khỏi danh sách chờ và về danh sách. Màn rộng thì nút nằm cạnh câu, điện thoại hoặc khi ẩn số liệu thì ghim ở đáy. Thầy nhắn trả lời rồi nút vẫn còn để bấm về. Mã: `daGiai`, `veXg` trong `giao-vien.html`, `xXg` trong `mau.html`.
 - Trạng thái đã đọc lưu theo từng trình duyệt của giáo viên (`gv-doc` trong localStorage).

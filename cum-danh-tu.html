@@ -254,6 +254,7 @@ dialog h2{font-size:25px}dialog p{margin:8px 0 18px}
 .xem.yen .card,.xem.yen .ans,.xem.yen .bird{animation:none}
 .xem .kt{max-width:640px}.xem.so .kt{max-width:960px}.xem.so .kbar .r1,.xem.so .chips{max-width:640px}
 .xcau{display:grid;gap:12px;align-items:start}.xso{background:#fff;border-radius:18px;padding:14px;font-size:14.5px;line-height:1.45}.xem:not(.so) .xso{display:none}
+.xso .xg{display:block;width:100%;min-height:48px;border-radius:14px;background:var(--sun);color:var(--ink);padding:3px 14px 1px;font-size:18px;text-align:center;margin-bottom:12px}@media(max-width:759px){.xso .xg{display:none}} /* số liệu nằm dưới câu thì giao-vien.html ghim nút này ở đáy */
 .xso .ls{font:800 26px/1.1 "Baloo 2",sans-serif;color:var(--no);display:block}.xso .ls.k{color:var(--ok)}.xso .ls.c{color:var(--soft)}.xso p{margin-top:5px;color:var(--soft)}.xso p b{color:var(--ink)}
 .xso .lc{display:inline-block;border-radius:8px;padding:2px 9px;background:#fdecea;color:#8b1512;font-weight:600;margin-top:5px}.xso .lc.d{background:#e3f6ea;color:#075b2c}
 .xso .tn{background:#eaf3f8;border-radius:10px;padding:7px 10px;margin-top:8px;color:var(--ink);white-space:pre-line;overflow-wrap:break-word}.xso .tn.hs{background:#fff3bf}
@@ -834,7 +835,7 @@ dlgY.onclick=()=>{dlg.close();onYes()};dlgN.onclick=()=>dlg.close();
 const act={
   hoi:e=>{const w=W[e.w],q={tr:trangNay,b:+e.t,c:w.id,s:+e.n,bai:thuan(w.u.t),de:(thuan(w.q)+(w.q.includes('______')||w.auto||w.o.join('').length>90?'':' ('+[...w.o].sort().join(', ')+')')).slice(0,300)};
     TDo.chat.daHoi(trangNay,e.t,w.id)?TDo.chat.mo(q):TDo.chat.hoi(q)},
-  xDi:e=>X.goi('cau',e.i),xNx:e=>X.goi('nx',e.i),xLt:()=>{const u=W[X.ds[0]].u;list(u,X.p<u.parts.length?X.p:-1)},
+  xDi:e=>X.goi('cau',e.i),xNx:e=>X.goi('nx',e.i),xXg:e=>X.goi('xong',e.i),xLt:()=>{const u=W[X.ds[0]].u;list(u,X.p<u.parts.length?X.p:-1)},
   kt:e=>{lst.close();ktHoi(unit(e.u),+e.p)},ktChon,ktNop,ktDi:e=>ktDi(e.i),ktTiep:()=>go('kiem-tra'),ktLs:()=>go('lich-su'),ktXem:e=>go('bao-cao-'+e.t),ktGui:e=>ktGui(D.ls.find(r=>r.t==e.t)),
   ktLt:()=>{const r=D.kt;moc(r,'q',ktAc);save();tdKt();list(unit(r.u),r.p)},
   ktLai:()=>{const r=D.kt;r.v.push(ktLuot(ktQ(r,r.v.length)));r.nop=0;moc(r,'l',r.v.length);save();ktView();scrollTo(0,0)},
@@ -856,7 +857,7 @@ addEventListener('keydown',e=>{if(XEM&&!lst.open&&X&&X.che=='tung'&&/^Arrow(Left
 document.addEventListener('click',e=>{const s=e.target.closest('[data-say]');if(s)return say(s.dataset.say);const b=e.target.closest('[data-a]');if(b)act[b.dataset.a](b.dataset)});
 addEventListener('keydown',e=>{if(location.hash!='#hoc'||dlg.open||lst.open||tour.open||e.repeat)return;const i='1234'.indexOf(e.key),j='abcd'.indexOf(e.key.toLowerCase()),k=i>=0?i:j;if(k>=0&&e.key.length==1&&!S.end)answer(k)});
 // ---------- chế độ xem của giáo viên: giao-vien.html gọi XEMBAI.ve(x) mỗi khi có thay đổi ----------
-// x: {che:'ca' cả bài | 'tung' từng câu, tieu, phu, p:phần, ds:[câu], cau:câu đang xem, dang:câu học sinh đang làm, chon:{câu:mã đã chọn}, o:{câu:thứ tự đáp án}, sd:{câu:'dung'|'sai'}, slot:{câu:HTML số liệu}, so:có hiện số liệu, hc:có hiện lựa chọn, to:chữ to, toi:cần trượt tới câu đang xem, goi(việc, câu)}
+// x: {che:'ca' cả bài | 'tung' từng câu, tieu, phu, p:phần, ds:[câu], cau:câu đang xem, dang:câu học sinh đang làm, chon:{câu:mã đã chọn}, o:{câu:thứ tự đáp án}, sd:{câu:'dung'|'sai'}, slot:{câu:HTML số liệu}, cho:{câu:1} câu em đang hỏi, có nút Đã giải quyết, so:có hiện số liệu, hc:có hiện lựa chọn, to:chữ to, toi:cần trượt tới câu đang xem, goi(việc, câu)}
 let X=null,xCu='';const xThu={};
 // đáp án theo đúng thứ tự học sinh đã thấy. Bài cũ chưa ghi thứ tự thì xếp cố định theo mã câu, để không lộ câu đúng
 const xO=w=>{const o=X.o&&X.o[w.id];if(w.auto)return Array.isArray(o)&&o.length?o.map(String):xThu[w.id]=xThu[w.id]||options(w);
@@ -868,7 +869,7 @@ function xVe(x){
   const moi=!X||X.cau!=x.cau||X.che!=x.che||x.toi;x.ds=x.ds.filter(id=>W[id]);if(!x.ds.length)return;if(!x.ds.includes(x.cau))x.cau=x.ds[0];X=x;
   const c=document.documentElement.classList;c.toggle('so',!!x.so);c.toggle('to',!!x.to);c.toggle('yen',!moi);const ws=x.ds.map(id=>W[id]),u=ws[0].u;theme(u);if(!(x.p<u.parts.length))x.p=-1;
   const ten=(w,g)=>{const p=u.parts.findIndex(q=>q.includes(w)),m=soCau(w,p);return!x.phan||p<0?(g?'':'Câu ')+soCau(w,x.p):g?m:`Phần ${p+1}, câu ${m}`};
-  const lt=coLt({u:u.n,p:x.p})?`<button class="klt" data-a="xLt">${ic.list}Lí thuyết</button>`:'',slot=w=>`<aside class="xso">${x.slot[w.id]||''}</aside>`;let h;
+  const lt=coLt({u:u.n,p:x.p})?`<button class="klt" data-a="xLt">${ic.list}Lí thuyết</button>`:'',slot=w=>`<aside class="xso">${x.cho&&x.cho[w.id]?`<button class="xg" data-a="xXg" data-i="${w.id}">Đã giải quyết</button>`:''}${x.slot[w.id]||''}</aside>`;let h;
   if(x.che=='tung'){const w=W[x.cau],i=x.ds.indexOf(x.cau),k=x.ds.filter(id=>x.chon[id]!=null).length/x.ds.length;
     h=`<main class="xtung"><div class="quiz"><section class="stage">${SC[w.u.n]}<div class="qtop wrap"><button class="icon" data-a="xLui" aria-label="Câu trước"${i?'':' disabled'}>${ic.back}</button><div class="prog"><i style="transform:scaleX(${k})"></i></div><span class="count big">${i+1}/${x.ds.length}</span>${lt}<button class="icon" data-a="xToi" aria-label="Câu sau"${i<x.ds.length-1?'':' disabled'}>${I('<path d="M9 5l7 7-7 7"/>')}</button></div>
     <div class="card">${bird}<p>${ten(w)}. ${esc(CFG.dang[w.k])}</p>${deTo(w)}</div></section><section class="answers">${xO(w).map((c,i)=>`<div class="ans ${xTrung(w,c)?'chon':''}"><i>${'ABCD'[i]}</i><span>${esc(xChu(w,c))}</span></div>`).join('')}</section></div>${slot(w)}</main>`}

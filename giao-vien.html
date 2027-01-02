@@ -46,6 +46,7 @@ button,select,input{font:600 15px "Be Vietnam Pro",sans-serif;color:inherit}butt
 .doi{display:flex;border:1px solid #a9c1ce;border-radius:12px;overflow:hidden}.doi button{min-height:42px;border:0;background:#fff;padding:0 13px;color:var(--d)}.doi button+button{border-left:1px solid #a9c1ce}.doi [aria-pressed=true]{background:var(--d);color:#fff}
 .nut[aria-pressed=true]{background:var(--l);border-color:var(--c)}
 #khung{flex:1;position:relative;min-height:0;background:#e2f3ff}#khung iframe{position:absolute;top:0;left:0;width:1px;min-width:100%;height:100%;border:0}#khung p{position:absolute;left:0;right:0;top:40%;text-align:center;color:var(--soft)}
+#xg{flex:none;display:flex;justify-content:center;padding:9px 86px 9px 14px;background:#fff;border-top:1px solid var(--vien)}#xg[hidden]{display:none}#xg button{flex:0 1 360px;min-height:50px;border:0;border-radius:14px;background:var(--sun);color:var(--ink);font-weight:700;font-size:16px}
 .lui{display:none}
 .trinh .top,.trinh #em,.trinh .bao,.trinh .xb .an{display:none!important}.trinh .xb{padding:6px 12px}
 /* bảng */
@@ -77,7 +78,7 @@ dialog{border:0;border-radius:20px;padding:22px;width:min(92vw,420px);color:var(
 <div class="than" id="ben" hidden>
 <aside id="em" aria-label="Học sinh"><div class="tk"><input type="search" id="tim" placeholder="Tìm tên học sinh" aria-label="Tìm tên học sinh"><details><summary>Lọc và xếp</summary><div class="ch2" id="xepHs"></div></details></div><div id="emD"></div></aside>
 <main id="nd" tabindex="-1"></main>
-<section id="xem" aria-label="Bài của học sinh" hidden><div class="xb" id="xb"></div><div id="khung"><p>Đang mở bài</p></div></section>
+<section id="xem" aria-label="Bài của học sinh" hidden><div class="xb" id="xb"></div><div id="khung"><p>Đang mở bài</p></div><div id="xg" hidden><button data-a="giai"></button></div></section>
 </div>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="hoi" aria-labelledby="hoiT"><h2 id="hoiT"></h2><p id="hoiP"></p><div><button class="nut" id="hoiN">Không xóa</button><button class="nut xoa" id="hoiY">Xóa</button></div></dialog>
@@ -241,7 +242,7 @@ function ve1(){
   $('em').hidden=!(c.contains('nha')||xemEm);$('nd').hidden=!!x;$('xem').hidden=!x;
   dat($('tab'),[['hs','Học sinh'],['bai','Bài đã làm'],['cau','Câu hay sai']].map(([k,t])=>`<a href="#${k}"${k==tr||k=='hs'&&['lam','em','ct'].includes(tr)?' aria-current="page"':''}>${t}</a>`).join(''));
   if(!$('em').hidden)veEm(id);
-  if(xemEm)veXemEm(id,xemEm,cau);else if(xemCau)veXemCau(id,t);
+  if(xemEm)veXemEm(id,xemEm,cau);else if(xemCau){$('xg').hidden=true;veXemCau(id,t)}
   else{const nd=$('nd');let loc='',h='';nd.classList.toggle('hep',c.contains('nha'));
     if(tr=='em'&&HS[id])[loc,h]=trangEm(id);else if(tr=='ct'&&lay(BAI,id,t))[loc,h]=trangBai(id,t);else if(tr=='bai')[loc,h]=trangDs();else if(tr=='cau')[loc,h]=trangCau();else h=trangNha();
     const k=tr+id+loc.replace(/ value="[^"]*"/,'');if(k!=locKhoa||!$('locO')){locKhoa=k;nd._h='';nd.innerHTML=(loc?`<div class="loc" id="loc">${loc}</div>`:'')+'<div id="locO"></div>'}
@@ -262,14 +263,17 @@ const luuXv=()=>ghi('gv-xem-bai',{so:XV.so,hc:XV.hc});
 function khung(tr,x){
   if(KH.tr!=tr){KH.tr=tr;KH.cua=null;$('khung').innerHTML='<p>Đang mở bài</p>';const f=document.createElement('iframe');f.title='Bài làm';f.src='./'+encodeURIComponent(tr)+'#xem';
     f.onload=()=>{if(KH.tr!=tr)return;KH.cua=f.contentWindow.XEMBAI;if(!KH.cua)return $('khung').innerHTML='<p>Không mở được trang bài học này.</p>';$('khung').querySelector('p').remove();NH.toi=NH.toi||2;ve1()};$('khung').append(f)}
-  if(!KH.cua)return;x.goi=(v,cau)=>{if(v=='nx')return nhanXet(cau);NH.cau=cau;NH.theo=0;NH.toi=1;ve1()};x.toi=NH.toi;NH.toi=0;x.to=document.body.classList.contains('trinh');x.so=XV.so;x.hc=XV.hc;KH.cua.ve(x)}
+  if(!KH.cua)return;x.goi=(v,cau)=>{if(v=='nx')return nhanXet(cau);if(v=='xong')return daGiai(cau);NH.cau=cau;NH.theo=0;NH.toi=1;ve1()};x.toi=NH.toi;NH.toi=0;x.to=document.body.classList.contains('trinh');x.so=XV.so;x.hc=XV.hc;KH.cua.ve(x)}
 const goc=(W,a)=>Object.values(W.cau).filter(c=>c.id.startsWith(a.u+'|')&&(a.p<0||c.p==a.p)).map(c=>c.id);
 const lanCua=(a,id,l)=>{const q=(a.ch[id]||[]).filter(x=>a.k!='kt'||+x[4]==l);return q.at(-1)};
 const dinhCau=(a,cid)=>{const c=cauCua(a.tr,cid);return{tr:a.tr,b:a.t,c:cid,s:soCau(a,cid),bai:a.bai,de:c?c.q.slice(0,300):''}};
 function nhanXet(cau){const[tr,id,t]=duong();if(tr=='lam')nhanVoi(id,dinhCau(BAI[id][t],cau))}
+// bấm Đã giải quyết ngay ở câu đang xem: bỏ mọi lần em này hỏi câu đó khỏi danh sách chờ rồi về danh sách
+function daGiai(cau){const[,id,t]=duong(),tr=lay(BAI,id,t,'tr');xongHoi(tinCua(id).filter(m=>m.loai=='hoi'&&m.c==cau&&m.tr==tr).map(m=>m.k));location.hash='hs'}
+const xongHoi=ks=>{ks.forEach(k=>daXong[k]=1);if(!mau)ghi('gv-xong',{...doc('gv-xong',{}),...daXong})};
 function veXemEm(id,a,cau){
   const W=KHOW[a.tr],song=dangLam(id)==a,k=id+'/'+a.t+'/'+(cau||'');
-  if(NH.k!=k)NH={k,che:a.k=='kt'||!song&&!cau?'ca':'tung',luot:0,cau:cau||'',theo:!cau&&song,toi:cau||song?2:0};
+  if(NH.k!=k)NH={k,che:a.k=='kt'||!song&&!cau?'ca':'tung',luot:0,cau:cau||'',theo:!cau&&song,toi:cau||song?2:0,cho:{}};
   const L0=a.k!='kt'?1:NH.luot||(a.st=='dang'?a.luot:1),bai=Object.values(BAI[id]).sort((x,y)=>y.t-x.t);
   dat($('xb'),`<button class="nut lui an" data-a="di" data-h="#hs">Danh sách</button><div class="ai"><a href="${duong1('em',id)}">${esc(HS[id].ten)}</a><small>${song&&a.cau?NH.theo?`<span style="margin-right:10px">Đang ở câu ${soCau(a,a.cau)}</span>`:`<button data-a="theo">Tới câu ${soCau(a,a.cau)} em đang làm</button>`:`<span style="margin-right:10px">${song?'Đã nộp, xem câu sai':trangThai(id,a)}</span>`}<a class="an" href="${duong1('ct',id,a.t)}">Chi tiết</a></small></div>
   <select class="an" data-x="bai" aria-label="Chọn bài">${bai.slice(0,60).map(b=>`<option value="${b.t}"${b==a?' selected':''}>${esc(b.bai)}, ${b.p<0?esc(b.ph):'phần '+(b.p+1)} (${luc(b.t)})</option>`).join('')}</select>
@@ -280,7 +284,10 @@ function veXemEm(id,a,cau){
   if(NH.cau&&!ds.includes(NH.cau))ds=goc(W,a);if(NH.theo&&a.cau&&NH.cau!=a.cau){NH.cau=a.cau;if(NH.che=='tung')NH.toi=1}
   const chon={},sd={},o={},slot={},lop=gomTrang(a.tr);
   for(const c of ds){const l=lanCua(a,c,L0);if(l&&l[0]!==-1){chon[c]=l[0]}if(l)sd[c]=l[1]?'dung':'sai';const x=lay(a,'o',a.k=='kt'?L0-1:0,c)||lay(a,'o',0,c);if(x)o[c]=x;slot[c]=slotEm(id,a,c,lop[c])}
-  khung(a.tr,{che:NH.che,tieu:a.k=='kt'?L0>1?'Làm lại, lượt '+L0:'Kiểm tra':'Luyện tập',phu:`${Object.keys(chon).length}/${ds.length} câu, ${a.ph}`,p:a.p<0?99:a.p,ds,cau:NH.cau,dang:song?a.cau:'',chon,o,sd,slot})}
+  for(const x of choTl())if(x.id==id&&x.m.tr==a.tr)NH.cho[x.m.c]=1; // nhắn trả lời xong thì câu tự rời danh sách chờ, nhưng nút vẫn ở lại để bấm về
+  khung(a.tr,{che:NH.che,tieu:a.k=='kt'?L0>1?'Làm lại, lượt '+L0:'Kiểm tra':'Luyện tập',phu:`${Object.keys(chon).length}/${ds.length} câu, ${a.ph}`,p:a.p<0?99:a.p,ds,cau:NH.cau,dang:song?a.cau:'',chon,o,sd,slot,cho:NH.cho});veXg(a)}
+// số liệu đứng cạnh câu thì nút nằm trong đó; số liệu ẩn hoặc rơi xuống dưới câu (điện thoại) thì ghim nút ở đáy cho luôn thấy
+function veXg(a){const e=$('xg'),c=NH.cau;e.hidden=!(a&&NH.cho[c]&&(!XV.so||$('khung').clientWidth<760));if(!e.hidden){e.firstChild.textContent='Đã giải quyết câu '+soCau(a,c);e.firstChild.dataset.i=c}}
 const nutXem=()=>`<div class="doi" role="group" aria-label="Cách xem">${[['ca','Cả bài'],['tung','Từng câu']].map(([k,t])=>`<button data-a="che" data-k="${k}" aria-pressed="${NH.che==k}">${t}</button>`).join('')}</div><button class="nut" data-a="anSo">${XV.so?'Ẩn số liệu':'Hiện số liệu'}</button>${duong()[0]=='lam'&&(!XV.so||!XV.hc||document.body.classList.contains('trinh'))?`<button class="nut" data-a="anChon">${XV.hc?'Ẩn câu em chọn':'Hiện câu em chọn'}</button>`:''}<button class="nut chinh" data-a="trinh">${document.body.classList.contains('trinh')?'Thoát trình chiếu':'Trình chiếu'}</button>`;
 function slotEm(id,a,cid,g){
   const l=a.ch[cid]||[],c=cauCua(a.tr,cid),sai=l.filter(x=>!x[1]).length,s=l.reduce((s,x)=>s+(+x[2]||0),0),doi=l.reduce((s,x)=>s+(+x[3]||0),0),tin=tinCua(id).filter(m=>m.c==cid&&m.tr==a.tr).slice(-3);
@@ -359,7 +366,7 @@ const doiChieu=k=>{L.xep[k]=[L.xep[k][0],-L.xep[k][1]];luuL();locKhoa='';ve1()};
 const act={
   em:e=>{const a=dangLam(e.id)||ganNhat(e.id);location.hash=a?duong1('lam',e.id,a.t):duong1('em',e.id)},
   lam:e=>{location.hash=duong1('lam',e.id,e.t)},di:e=>{location.hash=e.h},nhan:e=>nhanVoi(e.id),
-  xongHoi:e=>{daXong[e.k]=1;if(!mau)ghi('gv-xong',daXong);ve1()},
+  giai:e=>daGiai(e.i),xongHoi:e=>{xongHoi([e.k]);ve1()},
   che:e=>{NH.che=e.k;NH.toi=1;ve1()},anSo:()=>{XV.so=XV.so?0:1;luuXv();NH.toi=NH.cau?2:0;ve1()},anChon:()=>{XV.hc=XV.hc?0:1;luuXv();ve1()},theo:()=>{NH.theo=1;NH.luot=0;NH.cau='';NH.toi=1;ve1()},
   trinh:()=>{const c=document.body.classList;if(c.contains('trinh'))thoatTrinh();else{c.add('trinh');const r=document.documentElement;if(r.requestFullscreen)r.requestFullscreen().catch(()=>{})}NH.toi=NH.cau?2:0;ve1()},
   chieu:e=>doiChieu(e.k),cot:e=>{if(L.xep[e.k][0]==e.c)return doiChieu(e.k);L.xep[e.k]=[e.c,e.c=='ten'||e.c=='so'?1:-1];luuL();locKhoa='';ve1()},
@@ -374,7 +381,7 @@ const doiLoc=e=>{const k=e.target.dataset.l,x=e.target.dataset.x,v=e.target.valu
   if(x=='bai')return void(location.hash=duong1('lam',duong()[1],v));if(x=='luot'){NH.luot=+v;NH.theo=0;NH.cau='';return ve1()}
   if(!k)return;if(k=='xep'){L.xep[e.target.dataset.k]=[v,v=='ten'||v=='so'?1:-1];locKhoa=''}else L[k]=v;if(k!='tim')luuL();ve1()};
 document.addEventListener('change',doiLoc);$('tim').oninput=()=>ve1();$('nd').addEventListener('input',e=>{if(e.target.dataset.l=='tim')doiLoc(e)});
-addEventListener('hashchange',()=>{L.tim='';locKhoa='';ve1();$('nd').scrollTop=0});
+addEventListener('resize',()=>{if(duong()[0]=='lam')ve()});addEventListener('hashchange',()=>{L.tim='';locKhoa='';ve1();$('nd').scrollTop=0});
 L.tim='';veChuong();chay();
 })();
 </script></body></html>

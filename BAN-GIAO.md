@@ -37,6 +37,7 @@ Trang web tĩnh cho học sinh ôn ngữ pháp thi vào 10 trên điện thoại
 - Danh sách học sinh, ai đang làm câu nào, thời gian, số lần rời bài, câu hay sai.
 - Xem bài của từng em bằng đúng giao diện em đó thấy, có chế độ trình chiếu và ẩn số liệu.
 - Nhận xét từng câu, chat với nhiều em cùng lúc. Chấm đỏ chỉ mất khi mở đúng khung chat của em đó.
+- Mở câu học sinh hỏi thì có nút **Đã giải quyết** ngay ở câu đó, bấm là về lại danh sách câu đang chờ.
 - **Giả lập học sinh:** dùng trang như học sinh mà không gửi gì lên dữ liệu lớp.
 - Xuất bảng bài làm ra CSV.
 

@@ -4,7 +4,7 @@
 
 `node "<skill>/scripts/chay-het.js" "<thư mục các trang đã dựng>"`, khoảng 1 phút, chỉ chạy trên Windows.
 
-- Làm hết mọi câu của mọi trang ở khung 360x640, rồi thử: bấm câu thầy nhận xét, làm lại từ 0, giả lập học sinh, xem bài mẫu, chat giáo viên ở cỡ máy tính và điện thoại. Cần dòng cuối `ĐẠT HẾT` và số câu đúng bằng tổng của bộ.
+- Làm hết mọi câu của mọi trang ở khung 360x640, rồi thử: bấm câu thầy nhận xét, làm lại từ 0, giả lập học sinh, xem bài mẫu, chat giáo viên và nút Đã giải quyết ở cỡ máy tính và điện thoại. Cần dòng cuối `ĐẠT HẾT` và số câu đúng bằng tổng của bộ.
 - Máy chủ tạm của script luôn thay cấu hình Firebase bằng bản trống, nên không đụng dữ liệu thật của lớp.
 - Cần WebKit 15.4 và biến `WEBKIT`, cách lấy ghi ở đầu `scripts/thu-safari.js` (59 MB, **hỏi người dùng trước khi tải**).
 - Các kịch bản chat và nhận xét dùng trang `cau-tao-tu` và `mao-tu` của bộ 25 chuyên đề; bộ khác không có hai trang này thì chúng tự bỏ qua, sửa kịch bản trong `scripts/kich-ban/` cho hợp.
